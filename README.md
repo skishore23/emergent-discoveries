@@ -12,6 +12,7 @@ This repository publishes mathematical results and algorithms developed with Eme
 | If resources can fail in pairs, how many different backup plans can be first to work? | [Capacity for ranked reserve plans](studies/pair-outage-capacity/README.md) computes the exact answer in linear time and updates it efficiently when the list of possible failures changes. It returns an outage that shows why each plan wins. |
 | How many reading swaps restore a required calibration period? | [Exact calibration-period repair](studies/calibration-period-repair/README.md) reduces the minimum swap count to modular cycle partitioning and reconstructs the actual swaps. |
 | How many distinct queries can win on a Latin square, and what happens after erasures? | [Latin witness capacity](studies/latin-witness-capacity/README.md) classifies complete squares and gives a six-cell test for sparse erasures. |
+| Can calibration be repaired in one round, and how does that relate to surface maps? | [One-round repair and map realization](studies/round-repair-and-maps/README.md) uses transportation on a small set of endpoints to reconstruct original swaps or an embedded map. |
 
 ## Try a check
 

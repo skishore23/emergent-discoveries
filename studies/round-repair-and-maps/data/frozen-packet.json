@@ -1,0 +1,2828 @@
+{
+  "seed": 307206127,
+  "cases": [
+    {
+      "id": "native-0-2",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          "obs-b8cb294e3d755f4b",
+          "obs-4738e111c7ad7f63",
+          -198,
+          -200,
+          -196,
+          -192,
+          "obs-7eb44357f9b2cd38",
+          "obs-15c2d15dc8f44d9f",
+          -194
+        ],
+        "b": [
+          -196,
+          -192,
+          "obs-b8cb294e3d755f4b",
+          "obs-15c2d15dc8f44d9f",
+          "obs-7eb44357f9b2cd38",
+          -198,
+          -194,
+          -200,
+          "obs-4738e111c7ad7f63"
+        ],
+        "period": 3,
+        "budget": 2
+      },
+      "minimum": 3,
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 441,
+        "initial_lengths": [
+          2,
+          7
+        ]
+      }
+    },
+    {
+      "id": "native-0-3",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          "obs-b8cb294e3d755f4b",
+          "obs-4738e111c7ad7f63",
+          -198,
+          -200,
+          -196,
+          -192,
+          "obs-7eb44357f9b2cd38",
+          "obs-15c2d15dc8f44d9f",
+          -194
+        ],
+        "b": [
+          -196,
+          -192,
+          "obs-b8cb294e3d755f4b",
+          "obs-15c2d15dc8f44d9f",
+          "obs-7eb44357f9b2cd38",
+          -198,
+          -194,
+          -200,
+          "obs-4738e111c7ad7f63"
+        ],
+        "period": 3,
+        "budget": 3
+      },
+      "minimum": 3,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 441,
+        "initial_lengths": [
+          2,
+          7
+        ]
+      }
+    },
+    {
+      "id": "native-1-2",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          "obs-fd4f2c20f500bf7e",
+          -196,
+          -192,
+          "obs-5f84ffa2f17bff41",
+          "obs-77903d14edbd17ce",
+          -200,
+          -194,
+          "obs-f1cefdb5e4501b91",
+          -198
+        ],
+        "b": [
+          -194,
+          "obs-fd4f2c20f500bf7e",
+          -196,
+          -198,
+          -192,
+          "obs-5f84ffa2f17bff41",
+          "obs-77903d14edbd17ce",
+          -200,
+          "obs-f1cefdb5e4501b91"
+        ],
+        "period": 3,
+        "budget": 2
+      },
+      "minimum": 3,
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 594,
+        "initial_lengths": [
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "native-1-3",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          "obs-fd4f2c20f500bf7e",
+          -196,
+          -192,
+          "obs-5f84ffa2f17bff41",
+          "obs-77903d14edbd17ce",
+          -200,
+          -194,
+          "obs-f1cefdb5e4501b91",
+          -198
+        ],
+        "b": [
+          -194,
+          "obs-fd4f2c20f500bf7e",
+          -196,
+          -198,
+          -192,
+          "obs-5f84ffa2f17bff41",
+          "obs-77903d14edbd17ce",
+          -200,
+          "obs-f1cefdb5e4501b91"
+        ],
+        "period": 3,
+        "budget": 3
+      },
+      "minimum": 3,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 594,
+        "initial_lengths": [
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "relabeled-1",
+      "operation": "repair",
+      "group": "native-relabel",
+      "args": {
+        "a": [
+          -194,
+          "obs-4c2bb7d775b58439",
+          -200,
+          "obs-9d52a977df70ecad",
+          "obs-beb7f2a4ecb440fa",
+          "obs-3a354b085b7d76ac",
+          -198,
+          -196,
+          -192
+        ],
+        "b": [
+          "obs-3a354b085b7d76ac",
+          -200,
+          "obs-9d52a977df70ecad",
+          -198,
+          -194,
+          -192,
+          "obs-4c2bb7d775b58439",
+          "obs-beb7f2a4ecb440fa",
+          -196
+        ],
+        "period": 3,
+        "budget": 3
+      },
+      "minimum": 3,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 594,
+        "initial_lengths": [
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "native-2-0",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          "obs-78b99c6c14ba8bac",
+          -192,
+          -194,
+          "obs-67b40351beabb643",
+          "obs-4a71cb396cb5e93f",
+          -198,
+          -200,
+          -196,
+          "obs-effe5220cdcb0bc1"
+        ],
+        "b": [
+          -194,
+          "obs-67b40351beabb643",
+          "obs-4a71cb396cb5e93f",
+          -196,
+          -192,
+          -200,
+          "obs-effe5220cdcb0bc1",
+          "obs-78b99c6c14ba8bac",
+          -198
+        ],
+        "period": 3,
+        "budget": 0
+      },
+      "minimum": 1,
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 19,
+        "initial_lengths": [
+          3,
+          6
+        ]
+      }
+    },
+    {
+      "id": "native-2-1",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          "obs-78b99c6c14ba8bac",
+          -192,
+          -194,
+          "obs-67b40351beabb643",
+          "obs-4a71cb396cb5e93f",
+          -198,
+          -200,
+          -196,
+          "obs-effe5220cdcb0bc1"
+        ],
+        "b": [
+          -194,
+          "obs-67b40351beabb643",
+          "obs-4a71cb396cb5e93f",
+          -196,
+          -192,
+          -200,
+          "obs-effe5220cdcb0bc1",
+          "obs-78b99c6c14ba8bac",
+          -198
+        ],
+        "period": 3,
+        "budget": 1
+      },
+      "minimum": 1,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 19,
+        "initial_lengths": [
+          3,
+          6
+        ]
+      }
+    },
+    {
+      "id": "native-3-1",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          -198,
+          "obs-35741627615b8147",
+          -200,
+          -196,
+          "obs-0fa3b0a9d2c27b1c",
+          "obs-2c2b3a51159605f8",
+          -192,
+          -194,
+          "obs-44f0367b88db01e2"
+        ],
+        "b": [
+          "obs-2c2b3a51159605f8",
+          -192,
+          "obs-44f0367b88db01e2",
+          -198,
+          -194,
+          -196,
+          "obs-0fa3b0a9d2c27b1c",
+          "obs-35741627615b8147",
+          -200
+        ],
+        "period": 3,
+        "budget": 1
+      },
+      "minimum": 2,
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 173,
+        "initial_lengths": [
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "id": "native-3-2",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          -198,
+          "obs-35741627615b8147",
+          -200,
+          -196,
+          "obs-0fa3b0a9d2c27b1c",
+          "obs-2c2b3a51159605f8",
+          -192,
+          -194,
+          "obs-44f0367b88db01e2"
+        ],
+        "b": [
+          "obs-2c2b3a51159605f8",
+          -192,
+          "obs-44f0367b88db01e2",
+          -198,
+          -194,
+          -196,
+          "obs-0fa3b0a9d2c27b1c",
+          "obs-35741627615b8147",
+          -200
+        ],
+        "period": 3,
+        "budget": 2
+      },
+      "minimum": 2,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 173,
+        "initial_lengths": [
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "id": "native-4-0",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          -198,
+          -194,
+          "obs-634794bc928182f0",
+          "obs-29cb86f69b027454",
+          -200,
+          -196,
+          -192,
+          "obs-1795ec06c7e26f7b",
+          "obs-10560653a446bd88"
+        ],
+        "b": [
+          "obs-29cb86f69b027454",
+          "obs-1795ec06c7e26f7b",
+          -200,
+          -198,
+          "obs-634794bc928182f0",
+          "obs-10560653a446bd88",
+          -196,
+          -192,
+          -194
+        ],
+        "period": 3,
+        "budget": 0
+      },
+      "minimum": null,
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 2620,
+        "initial_lengths": [
+          2,
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "id": "native-4-4",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          -198,
+          -194,
+          "obs-634794bc928182f0",
+          "obs-29cb86f69b027454",
+          -200,
+          -196,
+          -192,
+          "obs-1795ec06c7e26f7b",
+          "obs-10560653a446bd88"
+        ],
+        "b": [
+          "obs-29cb86f69b027454",
+          "obs-1795ec06c7e26f7b",
+          -200,
+          -198,
+          "obs-634794bc928182f0",
+          "obs-10560653a446bd88",
+          -196,
+          -192,
+          -194
+        ],
+        "period": 3,
+        "budget": 4
+      },
+      "minimum": null,
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 2620,
+        "initial_lengths": [
+          2,
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "id": "native-5-4",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          "obs-3f2949589aa3154d",
+          -200,
+          "obs-aa1e3258b25649aa",
+          -190,
+          -192,
+          -194,
+          -196,
+          "obs-a5750d1dfbf724c2",
+          "obs-e64a585d13994570",
+          -198,
+          "obs-88ce18dc42add9b0",
+          "obs-eb905ddf960f8889"
+        ],
+        "b": [
+          -194,
+          "obs-e64a585d13994570",
+          -190,
+          "obs-eb905ddf960f8889",
+          "obs-aa1e3258b25649aa",
+          -198,
+          "obs-3f2949589aa3154d",
+          -196,
+          -200,
+          "obs-a5750d1dfbf724c2",
+          -192,
+          "obs-88ce18dc42add9b0"
+        ],
+        "period": 3,
+        "budget": 4
+      },
+      "minimum": 5,
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 68586,
+        "initial_lengths": [
+          2,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "id": "native-5-5",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          "obs-3f2949589aa3154d",
+          -200,
+          "obs-aa1e3258b25649aa",
+          -190,
+          -192,
+          -194,
+          -196,
+          "obs-a5750d1dfbf724c2",
+          "obs-e64a585d13994570",
+          -198,
+          "obs-88ce18dc42add9b0",
+          "obs-eb905ddf960f8889"
+        ],
+        "b": [
+          -194,
+          "obs-e64a585d13994570",
+          -190,
+          "obs-eb905ddf960f8889",
+          "obs-aa1e3258b25649aa",
+          -198,
+          "obs-3f2949589aa3154d",
+          -196,
+          -200,
+          "obs-a5750d1dfbf724c2",
+          -192,
+          "obs-88ce18dc42add9b0"
+        ],
+        "period": 3,
+        "budget": 5
+      },
+      "minimum": 5,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 68586,
+        "initial_lengths": [
+          2,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "id": "native-6-0",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          "obs-b9d49ef2e8b23740",
+          -194,
+          -198,
+          -190,
+          -200,
+          "obs-0387ab24600ceefc",
+          "obs-40dbddb13cbf0cfd",
+          -192,
+          "obs-745864a76759fb8a",
+          -196,
+          "obs-46a5d08486803669",
+          "obs-2adb1407570c99f9"
+        ],
+        "b": [
+          -196,
+          "obs-b9d49ef2e8b23740",
+          "obs-40dbddb13cbf0cfd",
+          "obs-46a5d08486803669",
+          "obs-745864a76759fb8a",
+          -190,
+          -198,
+          "obs-0387ab24600ceefc",
+          -200,
+          "obs-2adb1407570c99f9",
+          -192,
+          -194
+        ],
+        "period": 4,
+        "budget": 0
+      },
+      "minimum": 1,
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 37,
+        "initial_lengths": [
+          2,
+          2,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "id": "native-6-1",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          "obs-b9d49ef2e8b23740",
+          -194,
+          -198,
+          -190,
+          -200,
+          "obs-0387ab24600ceefc",
+          "obs-40dbddb13cbf0cfd",
+          -192,
+          "obs-745864a76759fb8a",
+          -196,
+          "obs-46a5d08486803669",
+          "obs-2adb1407570c99f9"
+        ],
+        "b": [
+          -196,
+          "obs-b9d49ef2e8b23740",
+          "obs-40dbddb13cbf0cfd",
+          "obs-46a5d08486803669",
+          "obs-745864a76759fb8a",
+          -190,
+          -198,
+          "obs-0387ab24600ceefc",
+          -200,
+          "obs-2adb1407570c99f9",
+          -192,
+          -194
+        ],
+        "period": 4,
+        "budget": 1
+      },
+      "minimum": 1,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 37,
+        "initial_lengths": [
+          2,
+          2,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "id": "relabeled-6",
+      "operation": "repair",
+      "group": "native-relabel",
+      "args": {
+        "a": [
+          -200,
+          -190,
+          "obs-86b83c15548f6a48",
+          "obs-495e238e8c993bb1",
+          -192,
+          "obs-4128200d2de257cb",
+          "obs-d7b92c168664ff51",
+          -194,
+          "obs-1c03fb5f7c4c316a",
+          -198,
+          -196,
+          "obs-189205519e270a4a"
+        ],
+        "b": [
+          "obs-86b83c15548f6a48",
+          "obs-1c03fb5f7c4c316a",
+          -200,
+          -190,
+          "obs-495e238e8c993bb1",
+          -198,
+          -194,
+          "obs-189205519e270a4a",
+          -192,
+          "obs-4128200d2de257cb",
+          "obs-d7b92c168664ff51",
+          -196
+        ],
+        "period": 4,
+        "budget": 1
+      },
+      "minimum": 1,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 37,
+        "initial_lengths": [
+          2,
+          2,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "id": "native-7-1",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          "obs-a2c1d8bdee80333d",
+          "obs-e2105958347ad9c5",
+          "obs-e9a000b5581a5566",
+          -200,
+          -194,
+          "obs-6d00584a42bbb0b0",
+          -196,
+          -190,
+          -198,
+          "obs-fd83e2acad7d2f56",
+          -192,
+          "obs-cf4cb007f9aae1d8"
+        ],
+        "b": [
+          -190,
+          -198,
+          -192,
+          "obs-6d00584a42bbb0b0",
+          "obs-fd83e2acad7d2f56",
+          -200,
+          "obs-cf4cb007f9aae1d8",
+          "obs-e9a000b5581a5566",
+          "obs-e2105958347ad9c5",
+          -196,
+          "obs-a2c1d8bdee80333d",
+          -194
+        ],
+        "period": 6,
+        "budget": 1
+      },
+      "minimum": 2,
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 133,
+        "initial_lengths": [
+          2,
+          2,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "id": "native-7-2",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          "obs-a2c1d8bdee80333d",
+          "obs-e2105958347ad9c5",
+          "obs-e9a000b5581a5566",
+          -200,
+          -194,
+          "obs-6d00584a42bbb0b0",
+          -196,
+          -190,
+          -198,
+          "obs-fd83e2acad7d2f56",
+          -192,
+          "obs-cf4cb007f9aae1d8"
+        ],
+        "b": [
+          -190,
+          -198,
+          -192,
+          "obs-6d00584a42bbb0b0",
+          "obs-fd83e2acad7d2f56",
+          -200,
+          "obs-cf4cb007f9aae1d8",
+          "obs-e9a000b5581a5566",
+          "obs-e2105958347ad9c5",
+          -196,
+          "obs-a2c1d8bdee80333d",
+          -194
+        ],
+        "period": 6,
+        "budget": 2
+      },
+      "minimum": 2,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 133,
+        "initial_lengths": [
+          2,
+          2,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "id": "native-8-2",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          "obs-17339b0c7f3a2be7",
+          "obs-88cdbe816a9a7566",
+          -194,
+          -190,
+          "obs-af127f0c0e9c68fc",
+          -192,
+          -200,
+          "obs-43403cec834ee8da",
+          -198,
+          "obs-5e69226e3ae70611",
+          -196,
+          "obs-f968ff87069517f4"
+        ],
+        "b": [
+          -192,
+          -190,
+          "obs-17339b0c7f3a2be7",
+          "obs-f968ff87069517f4",
+          -194,
+          "obs-88cdbe816a9a7566",
+          "obs-5e69226e3ae70611",
+          -196,
+          -200,
+          -198,
+          "obs-af127f0c0e9c68fc",
+          "obs-43403cec834ee8da"
+        ],
+        "period": 4,
+        "budget": 2
+      },
+      "minimum": 3,
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 1744,
+        "initial_lengths": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "id": "native-8-3",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          "obs-17339b0c7f3a2be7",
+          "obs-88cdbe816a9a7566",
+          -194,
+          -190,
+          "obs-af127f0c0e9c68fc",
+          -192,
+          -200,
+          "obs-43403cec834ee8da",
+          -198,
+          "obs-5e69226e3ae70611",
+          -196,
+          "obs-f968ff87069517f4"
+        ],
+        "b": [
+          -192,
+          -190,
+          "obs-17339b0c7f3a2be7",
+          "obs-f968ff87069517f4",
+          -194,
+          "obs-88cdbe816a9a7566",
+          "obs-5e69226e3ae70611",
+          -196,
+          -200,
+          -198,
+          "obs-af127f0c0e9c68fc",
+          "obs-43403cec834ee8da"
+        ],
+        "period": 4,
+        "budget": 3
+      },
+      "minimum": 3,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 1744,
+        "initial_lengths": [
+          3,
+          9
+        ]
+      }
+    },
+    {
+      "id": "native-9-0",
+      "operation": "repair",
+      "group": "native-period-two",
+      "args": {
+        "a": [
+          -194,
+          -192,
+          "obs-2f4795cd637f73c5",
+          -198,
+          -190,
+          "obs-286e24c4e02b961b",
+          "obs-66eec5d09d336685",
+          "obs-4f453ed1996e1269",
+          "obs-eb2b53a5234a0813",
+          "obs-d0bf239f9bec5fbf",
+          -200,
+          -196
+        ],
+        "b": [
+          -200,
+          "obs-eb2b53a5234a0813",
+          -192,
+          "obs-66eec5d09d336685",
+          "obs-4f453ed1996e1269",
+          -198,
+          -196,
+          "obs-2f4795cd637f73c5",
+          -190,
+          -194,
+          "obs-286e24c4e02b961b",
+          "obs-d0bf239f9bec5fbf"
+        ],
+        "period": 2,
+        "budget": 0
+      },
+      "minimum": null,
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 140152,
+        "initial_lengths": [
+          7,
+          5
+        ]
+      }
+    },
+    {
+      "id": "native-9-6",
+      "operation": "repair",
+      "group": "native-period-two",
+      "args": {
+        "a": [
+          -194,
+          -192,
+          "obs-2f4795cd637f73c5",
+          -198,
+          -190,
+          "obs-286e24c4e02b961b",
+          "obs-66eec5d09d336685",
+          "obs-4f453ed1996e1269",
+          "obs-eb2b53a5234a0813",
+          "obs-d0bf239f9bec5fbf",
+          -200,
+          -196
+        ],
+        "b": [
+          -200,
+          "obs-eb2b53a5234a0813",
+          -192,
+          "obs-66eec5d09d336685",
+          "obs-4f453ed1996e1269",
+          -198,
+          -196,
+          "obs-2f4795cd637f73c5",
+          -190,
+          -194,
+          "obs-286e24c4e02b961b",
+          "obs-d0bf239f9bec5fbf"
+        ],
+        "period": 2,
+        "budget": 6
+      },
+      "minimum": null,
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 140152,
+        "initial_lengths": [
+          7,
+          5
+        ]
+      }
+    },
+    {
+      "id": "native-10-4",
+      "operation": "repair",
+      "group": "native-period-two",
+      "args": {
+        "a": [
+          -196,
+          -194,
+          -190,
+          -200,
+          -198,
+          "obs-07a01a7267c6d48a",
+          "obs-a2ed8630c186d4d3",
+          "obs-7c8ee420b78834d2",
+          "obs-12cd9f50f8d375d7",
+          "obs-f5fda6b2715d424d",
+          "obs-207102be6fb5c73c",
+          -192
+        ],
+        "b": [
+          "obs-07a01a7267c6d48a",
+          "obs-12cd9f50f8d375d7",
+          "obs-f5fda6b2715d424d",
+          "obs-a2ed8630c186d4d3",
+          -200,
+          "obs-7c8ee420b78834d2",
+          -198,
+          -196,
+          -192,
+          -194,
+          -190,
+          "obs-207102be6fb5c73c"
+        ],
+        "period": 2,
+        "budget": 4
+      },
+      "minimum": 5,
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 89982,
+        "initial_lengths": [
+          3,
+          3,
+          6
+        ]
+      }
+    },
+    {
+      "id": "native-10-5",
+      "operation": "repair",
+      "group": "native-period-two",
+      "args": {
+        "a": [
+          -196,
+          -194,
+          -190,
+          -200,
+          -198,
+          "obs-07a01a7267c6d48a",
+          "obs-a2ed8630c186d4d3",
+          "obs-7c8ee420b78834d2",
+          "obs-12cd9f50f8d375d7",
+          "obs-f5fda6b2715d424d",
+          "obs-207102be6fb5c73c",
+          -192
+        ],
+        "b": [
+          "obs-07a01a7267c6d48a",
+          "obs-12cd9f50f8d375d7",
+          "obs-f5fda6b2715d424d",
+          "obs-a2ed8630c186d4d3",
+          -200,
+          "obs-7c8ee420b78834d2",
+          -198,
+          -196,
+          -192,
+          -194,
+          -190,
+          "obs-207102be6fb5c73c"
+        ],
+        "period": 2,
+        "budget": 5
+      },
+      "minimum": 5,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 89982,
+        "initial_lengths": [
+          3,
+          3,
+          6
+        ]
+      }
+    },
+    {
+      "id": "native-11-0",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          -196,
+          -192,
+          "obs-e4a133f63a88cd75",
+          "obs-34efc99a7c82d749",
+          -200,
+          -198,
+          "obs-5a52441a44d716e3",
+          "obs-f642c8ed46c1c2dc",
+          "obs-3ccb04c8211c2b40",
+          -190,
+          -194,
+          "obs-11ed871cc57f076f"
+        ],
+        "b": [
+          "obs-34efc99a7c82d749",
+          "obs-5a52441a44d716e3",
+          -200,
+          -194,
+          "obs-3ccb04c8211c2b40",
+          "obs-e4a133f63a88cd75",
+          -190,
+          -192,
+          -198,
+          "obs-f642c8ed46c1c2dc",
+          "obs-11ed871cc57f076f",
+          -196
+        ],
+        "period": 4,
+        "budget": 0
+      },
+      "minimum": 0,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 1,
+        "initial_lengths": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "id": "native-11-6",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          -196,
+          -192,
+          "obs-e4a133f63a88cd75",
+          "obs-34efc99a7c82d749",
+          -200,
+          -198,
+          "obs-5a52441a44d716e3",
+          "obs-f642c8ed46c1c2dc",
+          "obs-3ccb04c8211c2b40",
+          -190,
+          -194,
+          "obs-11ed871cc57f076f"
+        ],
+        "b": [
+          "obs-34efc99a7c82d749",
+          "obs-5a52441a44d716e3",
+          -200,
+          -194,
+          "obs-3ccb04c8211c2b40",
+          "obs-e4a133f63a88cd75",
+          -190,
+          -192,
+          -198,
+          "obs-f642c8ed46c1c2dc",
+          "obs-11ed871cc57f076f",
+          -196
+        ],
+        "period": 4,
+        "budget": 6
+      },
+      "minimum": 0,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 1,
+        "initial_lengths": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "id": "native-12-0",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          -200,
+          -196,
+          "obs-0aa3754f060983ad",
+          -194,
+          "obs-bc5156f6dddec651",
+          "obs-ace86bcd88efb14a",
+          -198,
+          "obs-d036fcd1d6a17130",
+          -192,
+          "obs-3cb17ee381a9c708"
+        ],
+        "b": [
+          "obs-ace86bcd88efb14a",
+          -200,
+          -194,
+          "obs-bc5156f6dddec651",
+          -192,
+          -198,
+          "obs-d036fcd1d6a17130",
+          -196,
+          "obs-3cb17ee381a9c708",
+          "obs-0aa3754f060983ad"
+        ],
+        "period": 5,
+        "budget": 0
+      },
+      "minimum": 0,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 1,
+        "initial_lengths": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "id": "native-12-5",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          -200,
+          -196,
+          "obs-0aa3754f060983ad",
+          -194,
+          "obs-bc5156f6dddec651",
+          "obs-ace86bcd88efb14a",
+          -198,
+          "obs-d036fcd1d6a17130",
+          -192,
+          "obs-3cb17ee381a9c708"
+        ],
+        "b": [
+          "obs-ace86bcd88efb14a",
+          -200,
+          -194,
+          "obs-bc5156f6dddec651",
+          -192,
+          -198,
+          "obs-d036fcd1d6a17130",
+          -196,
+          "obs-3cb17ee381a9c708",
+          "obs-0aa3754f060983ad"
+        ],
+        "period": 5,
+        "budget": 5
+      },
+      "minimum": 0,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 1,
+        "initial_lengths": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "id": "native-13-1",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          "obs-36ca9d9e7114508b",
+          "obs-6aed04cb31e23645",
+          -198,
+          -200,
+          "obs-6647882ef97956ac",
+          -196,
+          -192,
+          "obs-8be1bf1f38ce4f00",
+          "obs-094ab517546ea5a9",
+          -194
+        ],
+        "b": [
+          -194,
+          -200,
+          "obs-8be1bf1f38ce4f00",
+          "obs-6aed04cb31e23645",
+          -198,
+          "obs-36ca9d9e7114508b",
+          "obs-6647882ef97956ac",
+          -196,
+          -192,
+          "obs-094ab517546ea5a9"
+        ],
+        "period": 5,
+        "budget": 1
+      },
+      "minimum": 2,
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 110,
+        "initial_lengths": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "id": "native-13-2",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          "obs-36ca9d9e7114508b",
+          "obs-6aed04cb31e23645",
+          -198,
+          -200,
+          "obs-6647882ef97956ac",
+          -196,
+          -192,
+          "obs-8be1bf1f38ce4f00",
+          "obs-094ab517546ea5a9",
+          -194
+        ],
+        "b": [
+          -194,
+          -200,
+          "obs-8be1bf1f38ce4f00",
+          "obs-6aed04cb31e23645",
+          -198,
+          "obs-36ca9d9e7114508b",
+          "obs-6647882ef97956ac",
+          -196,
+          -192,
+          "obs-094ab517546ea5a9"
+        ],
+        "period": 5,
+        "budget": 2
+      },
+      "minimum": 2,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 110,
+        "initial_lengths": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "id": "relabeled-13",
+      "operation": "repair",
+      "group": "native-relabel",
+      "args": {
+        "a": [
+          "obs-41ae7ad2e64d4564",
+          "obs-5487b6388343908b",
+          "obs-948c34e97cde1392",
+          "obs-72489f50be555f55",
+          -192,
+          -200,
+          "obs-347e73a270f8a722",
+          -194,
+          -196,
+          -198
+        ],
+        "b": [
+          -200,
+          -198,
+          -196,
+          -192,
+          "obs-5487b6388343908b",
+          "obs-41ae7ad2e64d4564",
+          -194,
+          "obs-72489f50be555f55",
+          "obs-347e73a270f8a722",
+          "obs-948c34e97cde1392"
+        ],
+        "period": 5,
+        "budget": 2
+      },
+      "minimum": 2,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 110,
+        "initial_lengths": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "id": "native-14-0",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          -192,
+          -194,
+          "obs-256e5503ce4e269c",
+          "obs-eeb1544670c3c955",
+          -196,
+          -198,
+          "obs-2d1b4919ddec00df",
+          "obs-082670b9c1e48fb0",
+          -200,
+          "obs-bf1532196e665bc4"
+        ],
+        "b": [
+          "obs-eeb1544670c3c955",
+          "obs-2d1b4919ddec00df",
+          -194,
+          "obs-256e5503ce4e269c",
+          -198,
+          "obs-bf1532196e665bc4",
+          -192,
+          -200,
+          "obs-082670b9c1e48fb0",
+          -196
+        ],
+        "period": 5,
+        "budget": 0
+      },
+      "minimum": 1,
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 2,
+        "initial_lengths": [
+          2,
+          3,
+          5
+        ]
+      }
+    },
+    {
+      "id": "native-14-1",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          -192,
+          -194,
+          "obs-256e5503ce4e269c",
+          "obs-eeb1544670c3c955",
+          -196,
+          -198,
+          "obs-2d1b4919ddec00df",
+          "obs-082670b9c1e48fb0",
+          -200,
+          "obs-bf1532196e665bc4"
+        ],
+        "b": [
+          "obs-eeb1544670c3c955",
+          "obs-2d1b4919ddec00df",
+          -194,
+          "obs-256e5503ce4e269c",
+          -198,
+          "obs-bf1532196e665bc4",
+          -192,
+          -200,
+          "obs-082670b9c1e48fb0",
+          -196
+        ],
+        "period": 5,
+        "budget": 1
+      },
+      "minimum": 1,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 2,
+        "initial_lengths": [
+          2,
+          3,
+          5
+        ]
+      }
+    },
+    {
+      "id": "native-15-2",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          "obs-1ebd70bb10306a23",
+          -198,
+          "obs-1dbe11f588618d51",
+          "obs-e15674c058474dfe",
+          "obs-7d0fe7812cc1f953",
+          -192,
+          -200,
+          -194,
+          -196,
+          "obs-7a529c4963b25616"
+        ],
+        "b": [
+          -200,
+          "obs-e15674c058474dfe",
+          -194,
+          -196,
+          -198,
+          "obs-1dbe11f588618d51",
+          "obs-1ebd70bb10306a23",
+          "obs-7a529c4963b25616",
+          "obs-7d0fe7812cc1f953",
+          -192
+        ],
+        "period": 5,
+        "budget": 2
+      },
+      "minimum": 3,
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 684,
+        "initial_lengths": [
+          2,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "id": "native-15-3",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          "obs-1ebd70bb10306a23",
+          -198,
+          "obs-1dbe11f588618d51",
+          "obs-e15674c058474dfe",
+          "obs-7d0fe7812cc1f953",
+          -192,
+          -200,
+          -194,
+          -196,
+          "obs-7a529c4963b25616"
+        ],
+        "b": [
+          -200,
+          "obs-e15674c058474dfe",
+          -194,
+          -196,
+          -198,
+          "obs-1dbe11f588618d51",
+          "obs-1ebd70bb10306a23",
+          "obs-7a529c4963b25616",
+          "obs-7d0fe7812cc1f953",
+          -192
+        ],
+        "period": 5,
+        "budget": 3
+      },
+      "minimum": 3,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 684,
+        "initial_lengths": [
+          2,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "id": "native-16-2",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          -194,
+          -190,
+          "obs-fd18264b9f764387",
+          -198,
+          -200,
+          "obs-41360fe77f87bee3",
+          "obs-1ec0bbfed8ac7a10",
+          "obs-9033179af8725e44",
+          -196,
+          -192,
+          "obs-b26ec3435194be38",
+          "obs-bf1cbbbc9dbee054"
+        ],
+        "b": [
+          "obs-9033179af8725e44",
+          "obs-41360fe77f87bee3",
+          -194,
+          "obs-1ec0bbfed8ac7a10",
+          "obs-b26ec3435194be38",
+          "obs-fd18264b9f764387",
+          -196,
+          -192,
+          -198,
+          "obs-bf1cbbbc9dbee054",
+          -200,
+          -190
+        ],
+        "period": 6,
+        "budget": 2
+      },
+      "minimum": 3,
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 1555,
+        "initial_lengths": [
+          2,
+          3,
+          7
+        ]
+      }
+    },
+    {
+      "id": "native-16-3",
+      "operation": "repair",
+      "group": "native-general",
+      "args": {
+        "a": [
+          -194,
+          -190,
+          "obs-fd18264b9f764387",
+          -198,
+          -200,
+          "obs-41360fe77f87bee3",
+          "obs-1ec0bbfed8ac7a10",
+          "obs-9033179af8725e44",
+          -196,
+          -192,
+          "obs-b26ec3435194be38",
+          "obs-bf1cbbbc9dbee054"
+        ],
+        "b": [
+          "obs-9033179af8725e44",
+          "obs-41360fe77f87bee3",
+          -194,
+          "obs-1ec0bbfed8ac7a10",
+          "obs-b26ec3435194be38",
+          "obs-fd18264b9f764387",
+          -196,
+          -192,
+          -198,
+          "obs-bf1cbbbc9dbee054",
+          -200,
+          -190
+        ],
+        "period": 6,
+        "budget": 3
+      },
+      "minimum": 3,
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 1555,
+        "initial_lengths": [
+          2,
+          3,
+          7
+        ]
+      }
+    },
+    {
+      "id": "map-0",
+      "operation": "map",
+      "group": "planar-or-invalid-map",
+      "args": {
+        "degrees": [
+          6,
+          2
+        ],
+        "perimeters": [
+          5,
+          3
+        ],
+        "edges": 2,
+        "genus": 0
+      },
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 10
+      }
+    },
+    {
+      "id": "map-1",
+      "operation": "map",
+      "group": "planar-or-invalid-map",
+      "args": {
+        "degrees": [
+          1,
+          8
+        ],
+        "perimeters": [
+          1,
+          8
+        ],
+        "edges": 2,
+        "genus": 0
+      },
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 211
+      }
+    },
+    {
+      "id": "map-2",
+      "operation": "map",
+      "group": "planar-or-invalid-map",
+      "args": {
+        "degrees": [
+          1,
+          8
+        ],
+        "perimeters": [
+          4,
+          5
+        ],
+        "edges": 2,
+        "genus": 0
+      },
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 220
+      }
+    },
+    {
+      "id": "map-3",
+      "operation": "map",
+      "group": "planar-or-invalid-map",
+      "args": {
+        "degrees": [
+          1,
+          1,
+          7
+        ],
+        "perimeters": [
+          7,
+          2
+        ],
+        "edges": 3,
+        "genus": 0
+      },
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 573
+      }
+    },
+    {
+      "id": "map-4",
+      "operation": "map",
+      "group": "planar-or-invalid-map",
+      "args": {
+        "degrees": [
+          2,
+          5,
+          2
+        ],
+        "perimeters": [
+          6,
+          3
+        ],
+        "edges": 3,
+        "genus": 0
+      },
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 115
+      }
+    },
+    {
+      "id": "map-5",
+      "operation": "map",
+      "group": "planar-or-invalid-map",
+      "args": {
+        "degrees": [
+          5,
+          2,
+          3
+        ],
+        "perimeters": [
+          3,
+          6,
+          1
+        ],
+        "edges": 4,
+        "genus": 0
+      },
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 16
+      }
+    },
+    {
+      "id": "map-6",
+      "operation": "map",
+      "group": "planar-or-invalid-map",
+      "args": {
+        "degrees": [
+          3,
+          5,
+          2
+        ],
+        "perimeters": [
+          3,
+          4,
+          3
+        ],
+        "edges": 4,
+        "genus": 0
+      },
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 233
+      }
+    },
+    {
+      "id": "map-7",
+      "operation": "map",
+      "group": "planar-or-invalid-map",
+      "args": {
+        "degrees": [
+          2,
+          7,
+          1
+        ],
+        "perimeters": [
+          5,
+          2,
+          3
+        ],
+        "edges": 4,
+        "genus": 0
+      },
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 116
+      }
+    },
+    {
+      "id": "map-8",
+      "operation": "map",
+      "group": "planar-or-invalid-map",
+      "args": {
+        "degrees": [
+          8,
+          1,
+          1
+        ],
+        "perimeters": [
+          7,
+          2,
+          1
+        ],
+        "edges": 4,
+        "genus": 0
+      },
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 32
+      }
+    },
+    {
+      "id": "map-9",
+      "operation": "map",
+      "group": "positive-genus-map",
+      "args": {
+        "degrees": [
+          4,
+          6
+        ],
+        "perimeters": [
+          7,
+          3
+        ],
+        "edges": 4,
+        "genus": 1
+      },
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 20
+      }
+    },
+    {
+      "id": "map-10",
+      "operation": "map",
+      "group": "positive-genus-map",
+      "args": {
+        "degrees": [
+          1,
+          9
+        ],
+        "perimeters": [
+          2,
+          8
+        ],
+        "edges": 4,
+        "genus": 1
+      },
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 954
+      }
+    },
+    {
+      "id": "map-11",
+      "operation": "map",
+      "group": "positive-genus-map",
+      "args": {
+        "degrees": [
+          8
+        ],
+        "perimeters": [
+          1,
+          7
+        ],
+        "edges": 3,
+        "genus": 1
+      },
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 2
+      }
+    },
+    {
+      "id": "map-12",
+      "operation": "map",
+      "group": "positive-genus-map",
+      "args": {
+        "degrees": [
+          9
+        ],
+        "perimeters": [
+          9
+        ],
+        "edges": 4,
+        "genus": 2
+      },
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 17
+      }
+    },
+    {
+      "id": "map-13",
+      "operation": "map",
+      "group": "positive-genus-map",
+      "args": {
+        "degrees": [
+          10
+        ],
+        "perimeters": [
+          5,
+          4,
+          1
+        ],
+        "edges": 4,
+        "genus": 1
+      },
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 5
+      }
+    },
+    {
+      "id": "map-14",
+      "operation": "map",
+      "group": "planar-or-invalid-map",
+      "args": {
+        "degrees": [
+          10
+        ],
+        "perimeters": [
+          5,
+          1,
+          4
+        ],
+        "edges": 4,
+        "genus": 0
+      },
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 0
+      }
+    },
+    {
+      "id": "map-15",
+      "operation": "map",
+      "group": "planar-or-invalid-map",
+      "args": {
+        "degrees": [
+          2,
+          1,
+          6
+        ],
+        "perimeters": [
+          1,
+          8
+        ],
+        "edges": 3,
+        "genus": null
+      },
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 166
+      }
+    },
+    {
+      "id": "map-16",
+      "operation": "map",
+      "group": "planar-or-invalid-map",
+      "args": {
+        "degrees": [
+          1,
+          7,
+          1
+        ],
+        "perimeters": [
+          3,
+          6
+        ],
+        "edges": 3,
+        "genus": 0
+      },
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 422
+      }
+    },
+    {
+      "id": "map-17",
+      "operation": "map",
+      "group": "planar-or-invalid-map",
+      "args": {
+        "degrees": [
+          3,
+          3,
+          2
+        ],
+        "perimeters": [
+          4,
+          5
+        ],
+        "edges": 3,
+        "genus": 0
+      },
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 0
+      }
+    },
+    {
+      "id": "map-18",
+      "operation": "map",
+      "group": "positive-genus-map",
+      "args": {
+        "degrees": [
+          3,
+          7
+        ],
+        "perimeters": [
+          6,
+          4
+        ],
+        "edges": 6,
+        "genus": 2
+      },
+      "expected": false,
+      "reference": {
+        "original_matchings_visited": 0
+      }
+    },
+    {
+      "id": "map-19",
+      "operation": "map",
+      "group": "planar-or-invalid-map",
+      "args": {
+        "degrees": [
+          2,
+          2,
+          8
+        ],
+        "perimeters": [
+          3,
+          9
+        ],
+        "edges": 3,
+        "genus": 0
+      },
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 3366
+      }
+    },
+    {
+      "id": "map-20",
+      "operation": "map",
+      "group": "planar-or-invalid-map",
+      "args": {
+        "degrees": [
+          1,
+          7,
+          4
+        ],
+        "perimeters": [
+          10,
+          2
+        ],
+        "edges": 3,
+        "genus": 0
+      },
+      "expected": true,
+      "reference": {
+        "original_matchings_visited": 6936
+      }
+    },
+    {
+      "id": "succinct-split-37",
+      "operation": "repair-profile",
+      "group": "succinct-repair",
+      "minimum": 1,
+      "expected": true,
+      "args": {
+        "length_counts": [
+          [
+            20000000000000000000000000000000000078,
+            1
+          ],
+          [
+            10000000000000000000000000000000000039,
+            7
+          ]
+        ],
+        "period": 10000000000000000000000000000000000039,
+        "budget": 1
+      },
+      "reference": {
+        "construction_or_bound": "split"
+      }
+    },
+    {
+      "id": "succinct-balance-37",
+      "operation": "repair-profile",
+      "group": "succinct-repair",
+      "minimum": 2,
+      "expected": true,
+      "args": {
+        "length_counts": [
+          [
+            9999999999999999999999999999999999708,
+            1
+          ],
+          [
+            10000000000000000000000000000000000370,
+            1
+          ],
+          [
+            10000000000000000000000000000000000039,
+            100000000000000000000
+          ]
+        ],
+        "period": 10000000000000000000000000000000000039,
+        "budget": 2
+      },
+      "reference": {
+        "construction_or_bound": "balance"
+      }
+    },
+    {
+      "id": "succinct-balance-below-37",
+      "operation": "repair-profile",
+      "group": "succinct-repair",
+      "minimum": 2,
+      "expected": false,
+      "args": {
+        "length_counts": [
+          [
+            9999999999999999999999999999999999768,
+            1
+          ],
+          [
+            10000000000000000000000000000000000310,
+            1
+          ],
+          [
+            10000000000000000000000000000000000039,
+            3
+          ]
+        ],
+        "period": 10000000000000000000000000000000000039,
+        "budget": 1
+      },
+      "reference": {
+        "construction_or_bound": "balance-below"
+      }
+    },
+    {
+      "id": "succinct-too-few-splits-37",
+      "operation": "repair-profile",
+      "group": "succinct-repair",
+      "minimum": 2,
+      "expected": false,
+      "args": {
+        "length_counts": [
+          [
+            30000000000000000000000000000000000117,
+            1
+          ]
+        ],
+        "period": 10000000000000000000000000000000000039,
+        "budget": 1
+      },
+      "reference": {
+        "construction_or_bound": "too-few-splits"
+      }
+    },
+    {
+      "id": "succinct-already-balanced-37",
+      "operation": "repair-profile",
+      "group": "succinct-repair",
+      "minimum": 0,
+      "expected": true,
+      "args": {
+        "length_counts": [
+          [
+            10000000000000000000000000000000000039,
+            100000000000000000000
+          ]
+        ],
+        "period": 10000000000000000000000000000000000039,
+        "budget": 0
+      },
+      "reference": {
+        "construction_or_bound": "already-balanced"
+      }
+    },
+    {
+      "id": "succinct-map-tree-37",
+      "operation": "map-profile",
+      "group": "succinct-map",
+      "expected": true,
+      "args": {
+        "degrees": [
+          10000000000000000000000000000000000039,
+          3
+        ],
+        "perimeters": [
+          10000000000000000000000000000000000042
+        ],
+        "edges": 1,
+        "genus": 0
+      },
+      "reference": {
+        "construction_or_bound": "tree"
+      }
+    },
+    {
+      "id": "succinct-map-handle-37",
+      "operation": "map-profile",
+      "group": "succinct-map",
+      "expected": true,
+      "args": {
+        "degrees": [
+          10000000000000000000000000000000000039
+        ],
+        "perimeters": [
+          10000000000000000000000000000000000039
+        ],
+        "edges": 2,
+        "genus": 1
+      },
+      "reference": {
+        "construction_or_bound": "handle"
+      }
+    },
+    {
+      "id": "succinct-map-two-faces-37",
+      "operation": "map-profile",
+      "group": "succinct-map",
+      "expected": true,
+      "args": {
+        "degrees": [
+          10000000000000000000000000000000000039
+        ],
+        "perimeters": [
+          10000000000000000000000000000000000038,
+          1
+        ],
+        "edges": 1,
+        "genus": 0
+      },
+      "reference": {
+        "construction_or_bound": "two-faces"
+      }
+    },
+    {
+      "id": "succinct-map-wrong-genus-37",
+      "operation": "map-profile",
+      "group": "succinct-map",
+      "expected": false,
+      "args": {
+        "degrees": [
+          10000000000000000000000000000000000039
+        ],
+        "perimeters": [
+          10000000000000000000000000000000000038,
+          1
+        ],
+        "edges": 1,
+        "genus": 1
+      },
+      "reference": {
+        "construction_or_bound": "wrong-genus"
+      }
+    },
+    {
+      "id": "succinct-map-wrong-sum-37",
+      "operation": "map-profile",
+      "group": "succinct-map",
+      "expected": false,
+      "args": {
+        "degrees": [
+          10000000000000000000000000000000000039,
+          3
+        ],
+        "perimeters": [
+          10000000000000000000000000000000000043
+        ],
+        "edges": 1,
+        "genus": 0
+      },
+      "reference": {
+        "construction_or_bound": "wrong-sum"
+      }
+    },
+    {
+      "id": "succinct-split-83",
+      "operation": "repair-profile",
+      "group": "succinct-repair",
+      "minimum": 1,
+      "expected": true,
+      "args": {
+        "length_counts": [
+          [
+            200000000000000000000000000000000000000000000000000000000000000000000000000000000078,
+            1
+          ],
+          [
+            100000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+            7
+          ]
+        ],
+        "period": 100000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+        "budget": 1
+      },
+      "reference": {
+        "construction_or_bound": "split"
+      }
+    },
+    {
+      "id": "succinct-balance-83",
+      "operation": "repair-profile",
+      "group": "succinct-repair",
+      "minimum": 2,
+      "expected": true,
+      "args": {
+        "length_counts": [
+          [
+            99999999999999999999999999999999999999999999999999999999999999999999999999999999708,
+            1
+          ],
+          [
+            100000000000000000000000000000000000000000000000000000000000000000000000000000000370,
+            1
+          ],
+          [
+            100000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+            100000000000000000000
+          ]
+        ],
+        "period": 100000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+        "budget": 2
+      },
+      "reference": {
+        "construction_or_bound": "balance"
+      }
+    },
+    {
+      "id": "succinct-balance-below-83",
+      "operation": "repair-profile",
+      "group": "succinct-repair",
+      "minimum": 2,
+      "expected": false,
+      "args": {
+        "length_counts": [
+          [
+            99999999999999999999999999999999999999999999999999999999999999999999999999999999768,
+            1
+          ],
+          [
+            100000000000000000000000000000000000000000000000000000000000000000000000000000000310,
+            1
+          ],
+          [
+            100000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+            3
+          ]
+        ],
+        "period": 100000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+        "budget": 1
+      },
+      "reference": {
+        "construction_or_bound": "balance-below"
+      }
+    },
+    {
+      "id": "succinct-too-few-splits-83",
+      "operation": "repair-profile",
+      "group": "succinct-repair",
+      "minimum": 2,
+      "expected": false,
+      "args": {
+        "length_counts": [
+          [
+            300000000000000000000000000000000000000000000000000000000000000000000000000000000117,
+            1
+          ]
+        ],
+        "period": 100000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+        "budget": 1
+      },
+      "reference": {
+        "construction_or_bound": "too-few-splits"
+      }
+    },
+    {
+      "id": "succinct-already-balanced-83",
+      "operation": "repair-profile",
+      "group": "succinct-repair",
+      "minimum": 0,
+      "expected": true,
+      "args": {
+        "length_counts": [
+          [
+            100000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+            100000000000000000000
+          ]
+        ],
+        "period": 100000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+        "budget": 0
+      },
+      "reference": {
+        "construction_or_bound": "already-balanced"
+      }
+    },
+    {
+      "id": "succinct-map-tree-83",
+      "operation": "map-profile",
+      "group": "succinct-map",
+      "expected": true,
+      "args": {
+        "degrees": [
+          100000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+          3
+        ],
+        "perimeters": [
+          100000000000000000000000000000000000000000000000000000000000000000000000000000000042
+        ],
+        "edges": 1,
+        "genus": 0
+      },
+      "reference": {
+        "construction_or_bound": "tree"
+      }
+    },
+    {
+      "id": "succinct-map-handle-83",
+      "operation": "map-profile",
+      "group": "succinct-map",
+      "expected": true,
+      "args": {
+        "degrees": [
+          100000000000000000000000000000000000000000000000000000000000000000000000000000000039
+        ],
+        "perimeters": [
+          100000000000000000000000000000000000000000000000000000000000000000000000000000000039
+        ],
+        "edges": 2,
+        "genus": 1
+      },
+      "reference": {
+        "construction_or_bound": "handle"
+      }
+    },
+    {
+      "id": "succinct-map-two-faces-83",
+      "operation": "map-profile",
+      "group": "succinct-map",
+      "expected": true,
+      "args": {
+        "degrees": [
+          100000000000000000000000000000000000000000000000000000000000000000000000000000000039
+        ],
+        "perimeters": [
+          100000000000000000000000000000000000000000000000000000000000000000000000000000000038,
+          1
+        ],
+        "edges": 1,
+        "genus": 0
+      },
+      "reference": {
+        "construction_or_bound": "two-faces"
+      }
+    },
+    {
+      "id": "succinct-map-wrong-genus-83",
+      "operation": "map-profile",
+      "group": "succinct-map",
+      "expected": false,
+      "args": {
+        "degrees": [
+          100000000000000000000000000000000000000000000000000000000000000000000000000000000039
+        ],
+        "perimeters": [
+          100000000000000000000000000000000000000000000000000000000000000000000000000000000038,
+          1
+        ],
+        "edges": 1,
+        "genus": 1
+      },
+      "reference": {
+        "construction_or_bound": "wrong-genus"
+      }
+    },
+    {
+      "id": "succinct-map-wrong-sum-83",
+      "operation": "map-profile",
+      "group": "succinct-map",
+      "expected": false,
+      "args": {
+        "degrees": [
+          100000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+          3
+        ],
+        "perimeters": [
+          100000000000000000000000000000000000000000000000000000000000000000000000000000000043
+        ],
+        "edges": 1,
+        "genus": 0
+      },
+      "reference": {
+        "construction_or_bound": "wrong-sum"
+      }
+    },
+    {
+      "id": "succinct-split-211",
+      "operation": "repair-profile",
+      "group": "succinct-repair",
+      "minimum": 1,
+      "expected": true,
+      "args": {
+        "length_counts": [
+          [
+            20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000078,
+            1
+          ],
+          [
+            10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+            7
+          ]
+        ],
+        "period": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+        "budget": 1
+      },
+      "reference": {
+        "construction_or_bound": "split"
+      }
+    },
+    {
+      "id": "succinct-balance-211",
+      "operation": "repair-profile",
+      "group": "succinct-repair",
+      "minimum": 2,
+      "expected": true,
+      "args": {
+        "length_counts": [
+          [
+            9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999708,
+            1
+          ],
+          [
+            10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000370,
+            1
+          ],
+          [
+            10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+            100000000000000000000
+          ]
+        ],
+        "period": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+        "budget": 2
+      },
+      "reference": {
+        "construction_or_bound": "balance"
+      }
+    },
+    {
+      "id": "succinct-balance-below-211",
+      "operation": "repair-profile",
+      "group": "succinct-repair",
+      "minimum": 2,
+      "expected": false,
+      "args": {
+        "length_counts": [
+          [
+            9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999768,
+            1
+          ],
+          [
+            10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000310,
+            1
+          ],
+          [
+            10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+            3
+          ]
+        ],
+        "period": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+        "budget": 1
+      },
+      "reference": {
+        "construction_or_bound": "balance-below"
+      }
+    },
+    {
+      "id": "succinct-too-few-splits-211",
+      "operation": "repair-profile",
+      "group": "succinct-repair",
+      "minimum": 2,
+      "expected": false,
+      "args": {
+        "length_counts": [
+          [
+            30000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000117,
+            1
+          ]
+        ],
+        "period": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+        "budget": 1
+      },
+      "reference": {
+        "construction_or_bound": "too-few-splits"
+      }
+    },
+    {
+      "id": "succinct-already-balanced-211",
+      "operation": "repair-profile",
+      "group": "succinct-repair",
+      "minimum": 0,
+      "expected": true,
+      "args": {
+        "length_counts": [
+          [
+            10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+            100000000000000000000
+          ]
+        ],
+        "period": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+        "budget": 0
+      },
+      "reference": {
+        "construction_or_bound": "already-balanced"
+      }
+    },
+    {
+      "id": "succinct-map-tree-211",
+      "operation": "map-profile",
+      "group": "succinct-map",
+      "expected": true,
+      "args": {
+        "degrees": [
+          10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+          3
+        ],
+        "perimeters": [
+          10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000042
+        ],
+        "edges": 1,
+        "genus": 0
+      },
+      "reference": {
+        "construction_or_bound": "tree"
+      }
+    },
+    {
+      "id": "succinct-map-handle-211",
+      "operation": "map-profile",
+      "group": "succinct-map",
+      "expected": true,
+      "args": {
+        "degrees": [
+          10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000039
+        ],
+        "perimeters": [
+          10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000039
+        ],
+        "edges": 2,
+        "genus": 1
+      },
+      "reference": {
+        "construction_or_bound": "handle"
+      }
+    },
+    {
+      "id": "succinct-map-two-faces-211",
+      "operation": "map-profile",
+      "group": "succinct-map",
+      "expected": true,
+      "args": {
+        "degrees": [
+          10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000039
+        ],
+        "perimeters": [
+          10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000038,
+          1
+        ],
+        "edges": 1,
+        "genus": 0
+      },
+      "reference": {
+        "construction_or_bound": "two-faces"
+      }
+    },
+    {
+      "id": "succinct-map-wrong-genus-211",
+      "operation": "map-profile",
+      "group": "succinct-map",
+      "expected": false,
+      "args": {
+        "degrees": [
+          10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000039
+        ],
+        "perimeters": [
+          10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000038,
+          1
+        ],
+        "edges": 1,
+        "genus": 1
+      },
+      "reference": {
+        "construction_or_bound": "wrong-genus"
+      }
+    },
+    {
+      "id": "succinct-map-wrong-sum-211",
+      "operation": "map-profile",
+      "group": "succinct-map",
+      "expected": false,
+      "args": {
+        "degrees": [
+          10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000039,
+          3
+        ],
+        "perimeters": [
+          10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000043
+        ],
+        "edges": 1,
+        "genus": 0
+      },
+      "reference": {
+        "construction_or_bound": "wrong-sum"
+      }
+    }
+  ],
+  "guards": [
+    {
+      "operation": "repair",
+      "args": {
+        "a": [
+          0,
+          1
+        ],
+        "b": [
+          0,
+          1
+        ],
+        "period": 2,
+        "budget": 0
+      }
+    },
+    {
+      "operation": "repair",
+      "args": {
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          1,
+          0
+        ],
+        "period": 2,
+        "budget": 1
+      }
+    },
+    {
+      "operation": "repair-profile",
+      "args": {
+        "length_counts": [
+          [
+            3,
+            1
+          ]
+        ],
+        "period": 2,
+        "budget": 1
+      }
+    },
+    {
+      "operation": "repair-profile",
+      "args": {
+        "length_counts": [
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "period": 2,
+        "budget": 1
+      }
+    },
+    {
+      "operation": "map-profile",
+      "args": {
+        "degrees": [
+          2
+        ],
+        "perimeters": [
+          2
+        ],
+        "edges": 0
+      }
+    },
+    {
+      "operation": "map-profile",
+      "args": {
+        "degrees": [
+          2
+        ],
+        "perimeters": [
+          2
+        ],
+        "edges": 1,
+        "genus": -1
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "decision": "PASS_INDEPENDENT_EXACT_ROUND_REPAIR_AND_MAP_TRANSFER",
+  "freeze_sha256": "a6e51f899d1a0ec5a7ff6da0ce1d3af9c4b893d257057181ef4fb44c7993f7c9",
+  "packet_sha256": "71696f526ab8eac2c6f2747ac379495c28f4f91dc948ece946517f95b38b9403",
+  "verification_sha256": "c777587315a17df438600ad929fe357e99666a4fbb37898f61bcb6107d668953",
+  "independent_cases": 88,
+  "groups": {
+    "native-general": 30,
+    "native-relabel": 3,
+    "native-period-two": 4,
+    "planar-or-invalid-map": 15,
+    "positive-genus-map": 6,
+    "succinct-repair": 15,
+    "succinct-map": 15
+  },
+  "native_matchings_visited": 306834,
+  "native_map_matchings_visited": 13414,
+  "candidate_cold_trials": 264,
+  "feasible_verified_witnesses": 56,
+  "mutations_rejected": 56,
+  "guards_rejected": 6,
+  "timing": [
+    {
+      "method": "candidate",
+      "scope": "cold",
+      "statuses": {
+        "verified": 264
+      },
+      "sum_group_median_cpu_ns": 65061000,
+      "matched_trials": 264
+    },
+    {
+      "method": "ordinary-flow",
+      "scope": "cold",
+      "statuses": {
+        "verified": 264
+      },
+      "sum_group_median_cpu_ns": 66771000,
+      "matched_trials": 264
+    },
+    {
+      "method": "gap-erasure",
+      "scope": "cold",
+      "statuses": {
+        "verified": 174
+      },
+      "sum_group_median_cpu_ns": 63953000,
+      "matched_trials": 174
+    },
+    {
+      "method": "candidate",
+      "scope": "warm-repeat",
+      "statuses": {
+        "verified": 9
+      },
+      "sum_group_median_cpu_ns": 2429000,
+      "matched_trials": 9
+    },
+    {
+      "method": "ordinary-flow",
+      "scope": "warm-repeat",
+      "statuses": {
+        "verified": 9
+      },
+      "sum_group_median_cpu_ns": 2667000,
+      "matched_trials": 9
+    },
+    {
+      "method": "warm-hall-cache",
+      "scope": "warm-repeat",
+      "statuses": {
+        "verified": 9
+      },
+      "sum_group_median_cpu_ns": 1873000,
+      "matched_trials": 9
+    }
+  ],
+  "strongest_control_advantage": "not established, equally informed flow has the same parameter dependence",
+  "causal_advantage": null,
+  "novelty": "external priority open",
+  "actual_account_charges": null
+}
