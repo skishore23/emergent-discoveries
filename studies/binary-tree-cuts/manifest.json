@@ -1,0 +1,11 @@
+{
+  "source_sha256": {
+    "independent_cut_check.py": "cb0f3e0eb184fe556f311b4f126bcc227958bd8f473c97df9f11a4a34ac7920e",
+    "independent_shape_check.py": "467546f37b7227139adc30abef15a55e06d027cacf502ce82fcaee66780120aa",
+    "research/check.py": "02406d6a52ad380bbbd02ffb9f6616688202c083940dc6a417673de81190bbd2",
+    "research/envelope.py": "50851c4f85991f564a3119d8b239a772f09b7d38def559bb4f9bf70b1546afba",
+    "research/original.py": "cdc8a6058385acfd805d5e963faf57532975c26d0c3e15a9adcbfa88513ec32c"
+  },
+  "coverage": "All leaf assignments on rooted shapes through 10 leaves and all terminal subsets in four quartet fixtures in the research scorer. Exact attainable-state enumeration through 64 leaves. Independent root-state enumeration through 11 leaves, and max-flow verification of all four supplied cut certificates.",
+  "interpretation": "The replay compares exact outcomes and witnesses. Analytical claims require the proof. Runtime metadata is excluded from the public reference results."
+}
