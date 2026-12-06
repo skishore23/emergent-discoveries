@@ -1,6 +1,8 @@
 # Emergent Discoveries
 
-Research notes from Emergent with proofs, executable witnesses, and independent checks. Each entry states the precise result, credits the closest prior work, and includes a reproduction command.
+Research notes with proofs, executable witnesses, and independent checks. An internal research agent generates candidate results. Each entry states the precise result, credits the closest prior work, and includes a reproduction command.
+
+Emergent is a private research system. The MIT license applies to the research notes, witness data, and standalone verification code published in this repository.
 
 | Result | Evidence |
 | --- | --- |

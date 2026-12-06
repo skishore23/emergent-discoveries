@@ -1,6 +1,6 @@
 # Fibonacci bounds for binary-tree forcing and terminal cuts
 
-Two trees share 16 named terminals arranged in four perfect four-leaf branches, A through D. One tree pairs A with B and the other pairs A with C. A terminal-cut query gives a subset and asks how many edges must be deleted to separate it from the remaining terminals. Every query with at most five terminals gives the same answer on both trees. Emergent found the subset `{0,1,2,4,5,6}`, which requires three deletions in the first tree and four in the second. The ordinary solver received each whole tree and computed its minimum cut from scratch. The witness generator used the least-cost assignments at the branch roots, then reconstructed original edge deletions. A standalone max-flow verifier confirmed optimality and checked both deletion lists. [Witness packets](expected/witnesses.json) · [Independent flow results](expected/independent-cut-check.json)
+Two trees share 16 named terminals arranged in four perfect four-leaf branches, A through D. One tree pairs A with B and the other pairs A with C. A terminal-cut query gives a subset and asks how many edges must be deleted to separate it from the remaining terminals. Every query with at most five terminals gives the same answer on both trees. An internal research agent found the subset `{0,1,2,4,5,6}`, which requires three deletions in the first tree and four in the second. The ordinary solver received each whole tree and computed its minimum cut from scratch. The witness generator used the least-cost assignments at the branch roots, then reconstructed original edge deletions. A standalone max-flow verifier confirmed optimality and checked both deletion lists. [Witness packets](expected/witnesses.json) · [Independent flow results](expected/independent-cut-check.json)
 
 ## Statements
 
@@ -54,7 +54,7 @@ The contribution here is the all-size least concave envelope, the equality chara
 
 The envelope is sharp as a concave bound. It can exceed the exact discrete maximum even after rounding down. With 11 leaves the exact maximum is 5 over all 207 shapes, while $A(11)=49/8$. The research result provides regression cases for terminal-cut compressors or reconstruction methods that only query small shores. The study does not establish a speed advantage, real-data transfer, or adoption. The proof assumes binary states, unit costs, and the named tree families throughout.
 
-Emergent generated the candidate and built the witness generator. Codex reviewed the proof and ran distinct flow and shape verifiers. The archived research results are a development check. The proof supports the general statement. This note has not received external peer review.
+An internal research agent generated the candidate and built the witness generator. Codex reviewed the proof and ran distinct flow and shape verifiers. The archived research results are a development check. The proof supports the general statement. This note has not received external peer review.
 
 ## Reproduce
 
