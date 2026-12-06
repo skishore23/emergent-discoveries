@@ -3,7 +3,7 @@ message: "Please cite this repository and the version of the research note used.
 title: "Emergent Discoveries"
 authors:
   - name: "Emergent Project"
-version: 0.9.0
+version: 0.10.0
 date-released: 2026-12-06
 repository-code: "https://github.com/skishore23/emergent-discoveries"
 license: MIT

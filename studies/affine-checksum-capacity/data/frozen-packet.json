@@ -1,0 +1,719 @@
+{
+  "seed": 309206121,
+  "cases": [
+    {
+      "id": "vander-native-0",
+      "H": [
+        [
+          2,
+          2
+        ]
+      ],
+      "b": [
+        1
+      ],
+      "p": 3,
+      "capacity": 3,
+      "control": "native",
+      "independent": {
+        "original_table_size": 3,
+        "computed_full_monomial_rank": 3,
+        "direct_capacity": 3,
+        "query_masks": 7,
+        "states": 4
+      }
+    },
+    {
+      "id": "dense-native-1",
+      "H": [
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "b": [
+        0,
+        3
+      ],
+      "p": 5,
+      "capacity": 4,
+      "control": "native",
+      "independent": {
+        "original_table_size": 5,
+        "computed_full_monomial_rank": 4,
+        "direct_capacity": 4,
+        "query_masks": 26,
+        "states": 5
+      }
+    },
+    {
+      "id": "vander-native-2",
+      "H": [
+        [
+          4,
+          3,
+          2
+        ],
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "b": [
+        2,
+        2
+      ],
+      "p": 7,
+      "capacity": 4,
+      "control": "native",
+      "independent": {
+        "original_table_size": 7,
+        "computed_full_monomial_rank": 4,
+        "direct_capacity": 4,
+        "query_masks": 64,
+        "states": 5
+      }
+    },
+    {
+      "id": "dense-native-3",
+      "H": [
+        [
+          6,
+          4,
+          4,
+          4
+        ],
+        [
+          6,
+          3,
+          4,
+          0
+        ],
+        [
+          2,
+          1,
+          5,
+          2
+        ]
+      ],
+      "b": [
+        1,
+        5,
+        1
+      ],
+      "p": 7,
+      "capacity": 5,
+      "control": "native",
+      "independent": {
+        "original_table_size": 7,
+        "computed_full_monomial_rank": 5,
+        "direct_capacity": 5,
+        "query_masks": 99,
+        "states": 6
+      }
+    },
+    {
+      "id": "vander-native-4",
+      "H": [
+        [
+          4,
+          6,
+          2,
+          6,
+          2
+        ],
+        [
+          4,
+          1,
+          2,
+          1,
+          0
+        ],
+        [
+          6,
+          4,
+          2,
+          5,
+          4
+        ],
+        [
+          4,
+          3,
+          2,
+          4,
+          2
+        ]
+      ],
+      "b": [
+        2,
+        6,
+        0,
+        4
+      ],
+      "p": 7,
+      "capacity": 6,
+      "control": "native",
+      "independent": {
+        "original_table_size": 7,
+        "computed_full_monomial_rank": 6,
+        "direct_capacity": 6,
+        "query_masks": 120,
+        "states": 7
+      }
+    },
+    {
+      "id": "dense-rank-5",
+      "H": [
+        [
+          1,
+          6,
+          3,
+          0
+        ],
+        [
+          5,
+          1,
+          5,
+          2
+        ]
+      ],
+      "b": [
+        1,
+        2
+      ],
+      "p": 7,
+      "capacity": 11,
+      "control": "rank",
+      "independent": {
+        "original_table_size": 49,
+        "computed_full_monomial_rank": 11
+      }
+    },
+    {
+      "id": "vander-rank-6",
+      "H": [
+        [
+          6,
+          5,
+          6,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          0,
+          1,
+          5
+        ],
+        [
+          2,
+          5,
+          3,
+          5,
+          3
+        ]
+      ],
+      "b": [
+        4,
+        4,
+        3
+      ],
+      "p": 7,
+      "capacity": 16,
+      "control": "rank",
+      "independent": {
+        "original_table_size": 49,
+        "computed_full_monomial_rank": 16
+      }
+    },
+    {
+      "id": "dense-rank-7",
+      "H": [
+        [
+          8,
+          4,
+          10,
+          3,
+          4,
+          6
+        ],
+        [
+          2,
+          10,
+          0,
+          3,
+          1,
+          7
+        ],
+        [
+          2,
+          2,
+          9,
+          6,
+          6,
+          10
+        ],
+        [
+          6,
+          2,
+          2,
+          4,
+          2,
+          1
+        ]
+      ],
+      "b": [
+        3,
+        7,
+        7,
+        7
+      ],
+      "p": 11,
+      "capacity": 22,
+      "control": "rank",
+      "independent": {
+        "original_table_size": 121,
+        "computed_full_monomial_rank": 22
+      }
+    },
+    {
+      "id": "vander-rank-8",
+      "H": [
+        [
+          8,
+          2,
+          9,
+          1,
+          2,
+          5,
+          5
+        ],
+        [
+          2,
+          6,
+          2,
+          0,
+          6,
+          10,
+          2
+        ],
+        [
+          8,
+          8,
+          10,
+          0,
+          2,
+          8,
+          7
+        ],
+        [
+          7,
+          8,
+          0,
+          0,
+          6,
+          1,
+          1
+        ],
+        [
+          4,
+          5,
+          7,
+          0,
+          4,
+          4,
+          1
+        ]
+      ],
+      "b": [
+        6,
+        5,
+        5,
+        5,
+        4
+      ],
+      "p": 11,
+      "capacity": 29,
+      "control": "rank",
+      "independent": {
+        "original_table_size": 121,
+        "computed_full_monomial_rank": 29
+      }
+    },
+    {
+      "id": "vander-rank-9",
+      "H": [
+        [
+          9,
+          0,
+          1,
+          2,
+          8,
+          9,
+          8
+        ],
+        [
+          0,
+          11,
+          10,
+          12,
+          10,
+          5,
+          3
+        ],
+        [
+          0,
+          2,
+          4,
+          8,
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          2,
+          11,
+          10,
+          2,
+          10,
+          4
+        ]
+      ],
+      "b": [
+        2,
+        6,
+        3,
+        12
+      ],
+      "p": 13,
+      "capacity": 64,
+      "control": "rank",
+      "independent": {
+        "original_table_size": 2197,
+        "computed_full_monomial_rank": 64
+      }
+    },
+    {
+      "id": "vander-symbolic-10",
+      "H": [
+        [
+          30,
+          70,
+          70,
+          83,
+          91,
+          69,
+          92,
+          4
+        ],
+        [
+          4,
+          54,
+          47,
+          67,
+          47,
+          87,
+          31,
+          30
+        ],
+        [
+          5,
+          57,
+          17,
+          83,
+          29,
+          28,
+          97,
+          30
+        ],
+        [
+          39,
+          48,
+          81,
+          17,
+          59,
+          51,
+          55,
+          31
+        ],
+        [
+          33,
+          58,
+          21,
+          71,
+          33,
+          25,
+          16,
+          33
+        ]
+      ],
+      "b": [
+        98,
+        83,
+        20,
+        12,
+        61
+      ],
+      "p": 101,
+      "capacity": 93,
+      "control": "symbolic",
+      "independent": {
+        "original_table_size": 1030301
+      }
+    },
+    {
+      "id": "vander-symbolic-11",
+      "H": [
+        [
+          403,
+          724,
+          415,
+          446,
+          99,
+          935,
+          845,
+          119,
+          517
+        ],
+        [
+          462,
+          433,
+          152,
+          87,
+          940,
+          610,
+          950,
+          1006,
+          939
+        ],
+        [
+          42,
+          709,
+          706,
+          123,
+          41,
+          813,
+          725,
+          336,
+          998
+        ],
+        [
+          916,
+          841,
+          671,
+          35,
+          405,
+          58,
+          398,
+          295,
+          404
+        ],
+        [
+          487,
+          788,
+          135,
+          428,
+          750,
+          203,
+          700,
+          361,
+          750
+        ],
+        [
+          602,
+          278,
+          111,
+          825,
+          538,
+          20,
+          176,
+          843,
+          985
+        ],
+        [
+          36,
+          861,
+          146,
+          725,
+          270,
+          719,
+          940,
+          945,
+          434
+        ]
+      ],
+      "b": [
+        287,
+        882,
+        440,
+        236,
+        729,
+        28,
+        468
+      ],
+      "p": 1009,
+      "capacity": 46,
+      "control": "symbolic",
+      "independent": {
+        "original_table_size": 1018081
+      }
+    },
+    {
+      "id": "vander-symbolic-12",
+      "H": [
+        [
+          170,
+          190,
+          709,
+          306,
+          999,
+          101,
+          160,
+          971,
+          761
+        ],
+        [
+          487,
+          793,
+          356,
+          670,
+          1001,
+          895,
+          190,
+          283,
+          298
+        ],
+        [
+          570,
+          110,
+          317,
+          52,
+          744,
+          446,
+          134,
+          935,
+          628
+        ]
+      ],
+      "b": [
+        699,
+        148,
+        543
+      ],
+      "p": 1009,
+      "capacity": 466,
+      "control": "symbolic",
+      "independent": {
+        "original_table_size": 1055229678769825441
+      }
+    }
+  ],
+  "guards": [
+    {
+      "id": "non-prime",
+      "H": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "b": [
+        1
+      ],
+      "p": 9
+    },
+    {
+      "id": "poor-field-size",
+      "H": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "b": [
+        1
+      ],
+      "p": 3
+    },
+    {
+      "id": "dependent-columns",
+      "H": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "b": [
+        1,
+        1
+      ],
+      "p": 5
+    },
+    {
+      "id": "low-support-target",
+      "H": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "b": [
+        1,
+        1
+      ],
+      "p": 7
+    },
+    {
+      "id": "wider-target",
+      "H": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "b": [
+        1,
+        2
+      ],
+      "p": 5
+    },
+    {
+      "id": "outside-field-range",
+      "H": [
+        [
+          1,
+          1,
+          5
+        ]
+      ],
+      "b": [
+        1
+      ],
+      "p": 5
+    }
+  ]
+}

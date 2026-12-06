@@ -1,0 +1,1 @@
+The v1 evaluation stopped at the first rank assertion. Its Gaussian elimination iterated a stale row object after rebinding the row. The constructor and native verifier passed earlier assertions on this case. All v1 fixtures are development only. The v2 freeze replaces the evaluator, all positive seeds and the two negative field fixtures.

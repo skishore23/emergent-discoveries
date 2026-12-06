@@ -1,0 +1,20 @@
+{
+  "decision": "PASS_PROSPECTIVE_AFFINE_CHECKSUM_CAPACITY_AND_NATIVE_WITNESSES",
+  "freeze_sha256": "cb6660f6363cad29e6720451bff13cedb4892ed17e7a441f919efa91292ce08f",
+  "packet_sha256": "a68d2597c4a0de7320ec9950d0cf56f1c84bdc6cf2ed057c9e56040c6be78af9",
+  "verification_sha256": "1ddd4aa0ea057c8d0617d12525261e9c2863e5c68280fc65e9fb7b732dcebb4e",
+  "original_instances": 13,
+  "explicit_original_optima": 5,
+  "explicit_monomial_rank_checks": 10,
+  "symbolic_large_instances": 3,
+  "original_witnesses_replayed": 769,
+  "mutations_rejected": 26,
+  "invalid_inputs_rejected": 6,
+  "largest_implicit_original_table": 1055229678769825441,
+  "longest_original_menu": 466,
+  "theorem_scope": "First-win and weighted-representative mechanism, with a new independently tested affine checksum inference. Permutation cut/join and integral transport remain outside the Boolean-only criterion.",
+  "prior_art": "The unrestricted ordered/rank machinery is established. Exact affine formula priority is open.",
+  "strongest_control_advantage": null,
+  "causal_advantage": null,
+  "actual_account_charges": null
+}

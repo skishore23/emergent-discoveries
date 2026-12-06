@@ -14,6 +14,7 @@ This repository publishes mathematical results and algorithms developed with Eme
 | How many distinct queries can win on a Latin square, and what happens after erasures? | [Latin witness capacity](studies/latin-witness-capacity/README.md) classifies complete squares and gives a six-cell test for sparse erasures. |
 | Can calibration be repaired in one round, and how does that relate to surface maps? | [One-round repair and map realization](studies/round-repair-and-maps/README.md) uses transportation on a small set of endpoints to reconstruct original swaps or an embedded map. |
 | When can partial graphs or equation systems be summarized for every continuation? | [Continuation rank](studies/continuation-rank/README.md) gives exact compression thresholds for graph component counts and binary nullities. |
+| How many exclusion queries can win on records satisfying affine checksums? | [Affine checksum capacity](studies/affine-checksum-capacity/README.md) proves an exact binomial count and recovers original witnesses without expanding the record set. |
 
 ## Try a check
 

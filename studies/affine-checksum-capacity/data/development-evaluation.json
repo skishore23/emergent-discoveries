@@ -1,0 +1,1245 @@
+{
+  "protocol": "public-v2",
+  "cases": [
+    {
+      "name": "public-741",
+      "p": 5,
+      "H": [
+        [
+          4,
+          4
+        ]
+      ],
+      "b": [
+        3
+      ],
+      "guarded": true,
+      "prediction": 3,
+      "native_replay": true,
+      "certificate": {
+        "capacity": 3,
+        "menu": [
+          {
+            "query": [
+              0,
+              0
+            ],
+            "record": [
+              1,
+              1
+            ]
+          },
+          {
+            "query": [
+              0,
+              null
+            ],
+            "record": [
+              2,
+              0
+            ]
+          },
+          {
+            "query": [
+              null,
+              0
+            ],
+            "record": [
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      "records": 5,
+      "product_evaluation_rank": 3,
+      "native_dp": {
+        "status": "exact",
+        "query_masks": 16,
+        "optimum": 3,
+        "states": 3,
+        "transitions": 3
+      }
+    },
+    {
+      "name": "public-742",
+      "p": 7,
+      "H": [
+        [
+          5,
+          1,
+          6
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "b": [
+        0,
+        5
+      ],
+      "guarded": true,
+      "prediction": 4,
+      "native_replay": true,
+      "certificate": {
+        "capacity": 4,
+        "menu": [
+          {
+            "query": [
+              0,
+              0,
+              0
+            ],
+            "record": [
+              5,
+              4,
+              1
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              null
+            ],
+            "record": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "query": [
+              0,
+              null,
+              0
+            ],
+            "record": [
+              4,
+              0,
+              6
+            ]
+          },
+          {
+            "query": [
+              null,
+              0,
+              0
+            ],
+            "record": [
+              0,
+              5,
+              5
+            ]
+          }
+        ]
+      },
+      "records": 7,
+      "product_evaluation_rank": 4,
+      "native_dp": {
+        "status": "exact",
+        "query_masks": 64,
+        "optimum": 4,
+        "states": 4,
+        "transitions": 4
+      }
+    },
+    {
+      "name": "public-743",
+      "p": 11,
+      "H": [
+        [
+          7,
+          7,
+          6,
+          4
+        ],
+        [
+          6,
+          8,
+          0,
+          10
+        ],
+        [
+          2,
+          6,
+          0,
+          3
+        ]
+      ],
+      "b": [
+        0,
+        0,
+        5
+      ],
+      "guarded": true,
+      "prediction": 5,
+      "native_replay": true,
+      "certificate": {
+        "capacity": 5,
+        "menu": [
+          {
+            "query": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "record": [
+              5,
+              6,
+              3,
+              1
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              0,
+              null
+            ],
+            "record": [
+              9,
+              7,
+              7,
+              0
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              null,
+              0
+            ],
+            "record": [
+              2,
+              8,
+              0,
+              10
+            ]
+          },
+          {
+            "query": [
+              0,
+              null,
+              0,
+              0
+            ],
+            "record": [
+              3,
+              0,
+              1,
+              7
+            ]
+          },
+          {
+            "query": [
+              null,
+              0,
+              0,
+              0
+            ],
+            "record": [
+              0,
+              2,
+              9,
+              5
+            ]
+          }
+        ]
+      },
+      "records": 11,
+      "product_evaluation_rank": 5,
+      "native_dp": {
+        "status": "size cap"
+      }
+    },
+    {
+      "name": "public-744",
+      "p": 7,
+      "H": [
+        [
+          1,
+          3,
+          3,
+          3
+        ],
+        [
+          2,
+          5,
+          4,
+          0
+        ]
+      ],
+      "b": [
+        0,
+        3
+      ],
+      "guarded": true,
+      "prediction": 11,
+      "native_replay": true,
+      "certificate": {
+        "capacity": 11,
+        "menu": [
+          {
+            "query": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "record": [
+              6,
+              3,
+              1,
+              1
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              0,
+              null
+            ],
+            "record": [
+              5,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              null,
+              0
+            ],
+            "record": [
+              3,
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "query": [
+              0,
+              null,
+              0,
+              0
+            ],
+            "record": [
+              6,
+              0,
+              3,
+              2
+            ]
+          },
+          {
+            "query": [
+              null,
+              0,
+              0,
+              0
+            ],
+            "record": [
+              0,
+              4,
+              1,
+              2
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              null,
+              null
+            ],
+            "record": [
+              2,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "query": [
+              0,
+              null,
+              0,
+              null
+            ],
+            "record": [
+              1,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "query": [
+              0,
+              null,
+              null,
+              0
+            ],
+            "record": [
+              5,
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "query": [
+              null,
+              0,
+              0,
+              null
+            ],
+            "record": [
+              0,
+              3,
+              4,
+              0
+            ]
+          },
+          {
+            "query": [
+              null,
+              0,
+              null,
+              0
+            ],
+            "record": [
+              0,
+              2,
+              0,
+              5
+            ]
+          },
+          {
+            "query": [
+              null,
+              null,
+              0,
+              0
+            ],
+            "record": [
+              0,
+              0,
+              6,
+              1
+            ]
+          }
+        ]
+      },
+      "records": 49,
+      "product_evaluation_rank": 11,
+      "native_dp": {
+        "status": "size cap"
+      }
+    },
+    {
+      "name": "public-745",
+      "p": 7,
+      "H": [
+        [
+          1,
+          4,
+          5,
+          4,
+          4
+        ],
+        [
+          1,
+          6,
+          6,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          2,
+          0
+        ]
+      ],
+      "b": [
+        0,
+        0,
+        4
+      ],
+      "guarded": true,
+      "prediction": 16,
+      "native_replay": true,
+      "certificate": {
+        "capacity": 16,
+        "menu": [
+          {
+            "query": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "record": [
+              1,
+              5,
+              4,
+              1,
+              1
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              0,
+              0,
+              null
+            ],
+            "record": [
+              3,
+              6,
+              5,
+              1,
+              0
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              0,
+              null,
+              0
+            ],
+            "record": [
+              3,
+              1,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              null,
+              0,
+              0
+            ],
+            "record": [
+              5,
+              4,
+              0,
+              6,
+              1
+            ]
+          },
+          {
+            "query": [
+              0,
+              null,
+              0,
+              0,
+              0
+            ],
+            "record": [
+              2,
+              0,
+              4,
+              2,
+              3
+            ]
+          },
+          {
+            "query": [
+              null,
+              0,
+              0,
+              0,
+              0
+            ],
+            "record": [
+              0,
+              2,
+              2,
+              4,
+              2
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              0,
+              null,
+              null
+            ],
+            "record": [
+              5,
+              2,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              null,
+              0,
+              null
+            ],
+            "record": [
+              1,
+              3,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              null,
+              null,
+              0
+            ],
+            "record": [
+              6,
+              6,
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "query": [
+              0,
+              null,
+              0,
+              0,
+              null
+            ],
+            "record": [
+              6,
+              0,
+              2,
+              3,
+              0
+            ]
+          },
+          {
+            "query": [
+              0,
+              null,
+              0,
+              null,
+              0
+            ],
+            "record": [
+              1,
+              0,
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "query": [
+              0,
+              null,
+              null,
+              0,
+              0
+            ],
+            "record": [
+              3,
+              0,
+              0,
+              4,
+              4
+            ]
+          },
+          {
+            "query": [
+              null,
+              0,
+              0,
+              0,
+              null
+            ],
+            "record": [
+              0,
+              5,
+              1,
+              6,
+              0
+            ]
+          },
+          {
+            "query": [
+              null,
+              0,
+              0,
+              null,
+              0
+            ],
+            "record": [
+              0,
+              3,
+              4,
+              0,
+              6
+            ]
+          },
+          {
+            "query": [
+              null,
+              0,
+              null,
+              0,
+              0
+            ],
+            "record": [
+              0,
+              1,
+              0,
+              1,
+              5
+            ]
+          },
+          {
+            "query": [
+              null,
+              null,
+              0,
+              0,
+              0
+            ],
+            "record": [
+              0,
+              0,
+              5,
+              5,
+              1
+            ]
+          }
+        ]
+      },
+      "records": 49,
+      "product_evaluation_rank": 16,
+      "native_dp": {
+        "status": "size cap"
+      }
+    },
+    {
+      "name": "public-746",
+      "p": 11,
+      "H": [
+        [
+          8,
+          10,
+          9,
+          4,
+          4
+        ],
+        [
+          4,
+          3,
+          7,
+          7,
+          6
+        ],
+        [
+          2,
+          2,
+          3,
+          4,
+          9
+        ]
+      ],
+      "b": [
+        0,
+        0,
+        3
+      ],
+      "guarded": true,
+      "prediction": 16,
+      "native_replay": true,
+      "certificate": {
+        "capacity": 16,
+        "menu": [
+          {
+            "query": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "record": [
+              7,
+              2,
+              9,
+              1,
+              1
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              0,
+              0,
+              null
+            ],
+            "record": [
+              8,
+              4,
+              10,
+              1,
+              0
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              0,
+              null,
+              0
+            ],
+            "record": [
+              6,
+              6,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              null,
+              0,
+              0
+            ],
+            "record": [
+              10,
+              1,
+              0,
+              4,
+              1
+            ]
+          },
+          {
+            "query": [
+              0,
+              null,
+              0,
+              0,
+              0
+            ],
+            "record": [
+              2,
+              0,
+              2,
+              7,
+              1
+            ]
+          },
+          {
+            "query": [
+              null,
+              0,
+              0,
+              0,
+              0
+            ],
+            "record": [
+              0,
+              8,
+              8,
+              5,
+              1
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              0,
+              null,
+              null
+            ],
+            "record": [
+              7,
+              8,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              null,
+              0,
+              null
+            ],
+            "record": [
+              4,
+              9,
+              0,
+              8,
+              0
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              null,
+              null,
+              0
+            ],
+            "record": [
+              5,
+              4,
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "query": [
+              0,
+              null,
+              0,
+              0,
+              null
+            ],
+            "record": [
+              9,
+              0,
+              7,
+              2,
+              0
+            ]
+          },
+          {
+            "query": [
+              0,
+              null,
+              0,
+              null,
+              0
+            ],
+            "record": [
+              3,
+              0,
+              9,
+              0,
+              4
+            ]
+          },
+          {
+            "query": [
+              0,
+              null,
+              null,
+              0,
+              0
+            ],
+            "record": [
+              8,
+              0,
+              0,
+              9,
+              8
+            ]
+          },
+          {
+            "query": [
+              null,
+              0,
+              0,
+              0,
+              null
+            ],
+            "record": [
+              0,
+              3,
+              1,
+              4,
+              0
+            ]
+          },
+          {
+            "query": [
+              null,
+              0,
+              0,
+              null,
+              0
+            ],
+            "record": [
+              0,
+              5,
+              6,
+              0,
+              7
+            ]
+          },
+          {
+            "query": [
+              null,
+              0,
+              null,
+              0,
+              0
+            ],
+            "record": [
+              0,
+              7,
+              0,
+              7,
+              3
+            ]
+          },
+          {
+            "query": [
+              null,
+              null,
+              0,
+              0,
+              0
+            ],
+            "record": [
+              0,
+              0,
+              10,
+              10,
+              6
+            ]
+          }
+        ]
+      },
+      "records": 121,
+      "product_evaluation_rank": 16,
+      "native_dp": {
+        "status": "size cap"
+      }
+    },
+    {
+      "name": "public-747",
+      "p": 5,
+      "H": [
+        [
+          3,
+          3,
+          4
+        ]
+      ],
+      "b": [
+        2
+      ],
+      "guarded": true,
+      "prediction": 7,
+      "native_replay": true,
+      "certificate": {
+        "capacity": 7,
+        "menu": [
+          {
+            "query": [
+              0,
+              0,
+              0
+            ],
+            "record": [
+              2,
+              1,
+              2
+            ]
+          },
+          {
+            "query": [
+              0,
+              0,
+              null
+            ],
+            "record": [
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "query": [
+              0,
+              null,
+              0
+            ],
+            "record": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "query": [
+              null,
+              0,
+              0
+            ],
+            "record": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "query": [
+              0,
+              null,
+              null
+            ],
+            "record": [
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "query": [
+              null,
+              0,
+              null
+            ],
+            "record": [
+              0,
+              4,
+              0
+            ]
+          },
+          {
+            "query": [
+              null,
+              null,
+              0
+            ],
+            "record": [
+              0,
+              0,
+              3
+            ]
+          }
+        ]
+      },
+      "records": 25,
+      "product_evaluation_rank": 7,
+      "native_dp": {
+        "status": "exact",
+        "query_masks": 216,
+        "optimum": 7,
+        "states": 5353,
+        "transitions": 98653
+      }
+    },
+    {
+      "name": "fixed-coordinate",
+      "p": 7,
+      "H": [
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "b": [
+        4,
+        6
+      ],
+      "guarded": false,
+      "guard_rejection": "dependent columns",
+      "records": 7,
+      "product_evaluation_rank": 3,
+      "native_dp": {
+        "status": "exact",
+        "query_masks": 29,
+        "optimum": 3,
+        "states": 3,
+        "transitions": 3
+      }
+    },
+    {
+      "name": "target-on-column",
+      "p": 7,
+      "H": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "b": [
+        2,
+        6
+      ],
+      "guarded": false,
+      "guard_rejection": "target belongs to a span of r-1 columns",
+      "records": 7,
+      "product_evaluation_rank": 4,
+      "native_dp": {
+        "status": "exact",
+        "query_masks": 64,
+        "optimum": 4,
+        "states": 4,
+        "transitions": 4
+      }
+    },
+    {
+      "name": "composite-modulus",
+      "p": 15,
+      "H": [
+        [
+          1,
+          1
+        ]
+      ],
+      "b": [
+        1
+      ],
+      "guarded": false,
+      "guard_rejection": "p must be prime"
+    }
+  ]
+}
