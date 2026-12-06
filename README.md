@@ -1,16 +1,30 @@
 # Emergent Discoveries
 
-Research notes with proofs, executable witnesses, and independent checks. An internal research agent generates candidate results. Each entry states the precise result, credits the closest prior work, and includes a reproduction command.
+This repository publishes mathematical results and algorithms developed with Emergent, a private AI research system. Emergent's agents explore questions, look for counterexamples, and develop candidate proofs and programs. Each public study explains the problem with a worked example, states what was proved, credits related work, and includes code to reproduce the checks.
 
-Emergent is a private research system. The MIT license applies to the research notes, witness data, and standalone verification code published in this repository.
+## What you can explore
 
-| Result | Evidence |
+| Question | Result |
 | --- | --- |
-| [Fibonacci bounds for binary-tree cuts](studies/binary-tree-cuts/README.md) | A proof for all tree sizes, an equality characterization, and an exact cut witness verified by max flow |
-| [Exact binary-tree forcing by pairing leaves](studies/forcing-cherries/README.md) | A shape reduction, exact worst-case solver, and 100 independently checked original-tree witnesses |
-| [Geometry of Observability](studies/geometry-of-observability/README.md) | A fixed-width tree family separating pointwise continuation equivalence from cheapest distinguishing-query search |
-| [Exact static and dynamic capacity for ranked reserve plans](studies/pair-outage-capacity/README.md) | Deterministic linear-time solving and worst-case squared-logarithmic updates, each with original outage witnesses |
+| How many leaves does it take to force a particular label at the root of a binary tree? | [Fibonacci bounds for binary-tree cuts](studies/binary-tree-cuts/README.md) gives sharp bounds at powers of two and uses them to compare tree shapes. |
+| Can we find the exact worst case for a tree of any size? | [Exact binary-tree forcing by pairing leaves](studies/forcing-cherries/README.md) reduces the search to trees with paired leaves and constructs a tree that attains the bound. |
+| What's the smallest set of leaves that reveals a difference between two trees? | [Geometry of Observability](studies/geometry-of-observability/README.md) shows when two partial answers per state suffice to find the cheapest distinguishing query. |
+| If resources can fail in pairs, how many different backup plans can be first to work? | [Capacity for ranked reserve plans](studies/pair-outage-capacity/README.md) computes the exact answer in linear time and updates it efficiently when the list of possible failures changes. It returns an outage that shows why each plan wins. |
 
-For future entries, use a separate directory under `studies/` with a worked example, claim and assumptions, proof or validation evidence, closest prior results, limitations, and a fresh-checkout reproduction command. Link each entry here and tag releases so findings can be cited by version. Evidence that invalidates or narrows an earlier result belongs alongside it.
+## Try a check
 
-We welcome exact prior-art references, counterexamples, and reproduction reports through GitHub Issues. The code and notes use the [MIT License](LICENSE). Citation metadata is in [CITATION.cff](CITATION.cff).
+With Python 3.10 or later, run the standalone verifier for the backup-plan study.
+
+```sh
+git clone https://github.com/skishore23/emergent-discoveries.git
+cd emergent-discoveries
+python3 -B studies/pair-outage-capacity/verify.py
+```
+
+The verifier checks six example inputs against a separate exact solver. One example is a six-resource cycle. The result is five distinct backup plans, each of which is the first working plan for at least one outage.
+
+## Cite, reuse, or report an issue
+
+The public notes, data, and standalone code are available under the [MIT License](LICENSE). Cite the specific study and its version tag using the repository's [citation metadata](CITATION.cff). We welcome prior-art references, counterexamples, and reproduction reports through [GitHub Issues](https://github.com/skishore23/emergent-discoveries/issues).
+
+New studies belong in their own directory under `studies/`. Include a worked example, the claim and its assumptions, proof or validation evidence, related work, limitations, and a reproduction command. Link the study from this page and tag its release. Record any evidence that narrows a result alongside the original finding.
