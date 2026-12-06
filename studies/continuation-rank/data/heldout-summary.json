@@ -1,0 +1,40 @@
+{
+  "decision": "PASS_INDEPENDENT_EXACT_CONTINUATION_CLASSIFICATION_AND_NATIVE_TRANSFER",
+  "freeze_sha256": "d2f682d459c111005ce0d97169e62d93cdafb1607618b7a5dde4ee5dd1fff28a",
+  "packet_sha256": "01d5cb2c449775afb7b603390bf76420b1c2dafe44c12e38acaa64e9ebba003f",
+  "verification_sha256": "659a89453364ed17e4264d5d1711bbeb94da7cd92e1505b11b9b7ceb53de2096",
+  "cases": 50,
+  "domains": {
+    "graph": 28,
+    "span": 22
+  },
+  "original_continuation_queries": 5035,
+  "original_infeasible_queries": 834,
+  "distinct_frozen_ranked_predicates": 14,
+  "bounded_classifications": 28,
+  "unbounded_classifications": 22,
+  "all_five_controls_verified": true,
+  "decision_trials": 750,
+  "mutations_rejected": 49,
+  "guard_refusals": 7,
+  "same_basis_as_generic_zeta": 50,
+  "aggregate_case_median_solve_cpu_ns": {
+    "graph": {
+      "factor": 53142000,
+      "ordinary": 93595000,
+      "full": 516437000,
+      "dedup": 76465000,
+      "native": 100001000
+    },
+    "span": {
+      "factor": 53753000,
+      "ordinary": 236058000,
+      "full": 128646000,
+      "dedup": 23702000,
+      "native": 54589000
+    }
+  },
+  "strongest_control_advantage": "unestablished; informed ordinary factorization can use the same formulas and linear basis",
+  "scope": "closed two-domain GF(2) classification, not the four-archive unifying theorem",
+  "actual_account_charges": null
+}

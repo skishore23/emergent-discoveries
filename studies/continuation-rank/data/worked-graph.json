@@ -1,0 +1,10 @@
+{
+  "model": "graph",
+  "n": 2,
+  "predicate": {"prefix": [0, 1], "period": [0]},
+  "candidates": [
+    {"weight": "0", "object": {"internal": 1, "edges": [[0, 2], [2, 1]]}},
+    {"weight": "1", "object": {"internal": 1, "edges": [[0, 2]]}}
+  ],
+  "queries": [{"internal": 1, "edges": [[1, 2]]}]
+}

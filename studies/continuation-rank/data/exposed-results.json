@@ -1,0 +1,163 @@
+{
+  "python": "3.13.12",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "exhaustive_matrix_ranks": 92,
+  "weighted_cases": 53,
+  "queries": 1058,
+  "infeasible": 172,
+  "benchmarks": [
+    {
+      "case": "graph-6-benchmark",
+      "rank": 32,
+      "methods": {
+        "factor": {
+          "features": 32,
+          "kept": 31,
+          "ns": {
+            "prepare": 334000,
+            "build": 918250,
+            "query": 616834
+          }
+        },
+        "ordinary": {
+          "features": 32,
+          "kept": 31,
+          "ns": {
+            "prepare": 336250,
+            "build": 3787000,
+            "query": 619125
+          }
+        },
+        "full": {
+          "features": 203,
+          "kept": 31,
+          "ns": {
+            "prepare": 322792,
+            "build": 59634125,
+            "query": 618208
+          }
+        },
+        "dedup": {
+          "features": 0,
+          "kept": 41,
+          "ns": {
+            "prepare": 332292,
+            "build": 4875,
+            "query": 575417
+          }
+        },
+        "native": {
+          "features": 0,
+          "kept": 60,
+          "ns": {
+            "prepare": 334417,
+            "build": 416,
+            "query": 447125
+          }
+        }
+      }
+    },
+    {
+      "case": "graph-7-benchmark",
+      "rank": 64,
+      "methods": {
+        "factor": {
+          "features": 64,
+          "kept": 54,
+          "ns": {
+            "prepare": 357000,
+            "build": 1785875,
+            "query": 657417
+          }
+        },
+        "ordinary": {
+          "features": 64,
+          "kept": 54,
+          "ns": {
+            "prepare": 374458,
+            "build": 27432750,
+            "query": 658958
+          }
+        },
+        "full": {
+          "features": 877,
+          "kept": 54,
+          "ns": {
+            "prepare": 367333,
+            "build": 289495542,
+            "query": 609541
+          }
+        },
+        "dedup": {
+          "features": 0,
+          "kept": 54,
+          "ns": {
+            "prepare": 363875,
+            "build": 5833,
+            "query": 659584
+          }
+        },
+        "native": {
+          "features": 0,
+          "kept": 60,
+          "ns": {
+            "prepare": 375083,
+            "build": 417,
+            "query": 472917
+          }
+        }
+      }
+    },
+    {
+      "case": "binary-5-benchmark",
+      "rank": 186,
+      "methods": {
+        "factor": {
+          "features": 186,
+          "kept": 40,
+          "ns": {
+            "prepare": 229542,
+            "build": 3029708,
+            "query": 119666
+          }
+        },
+        "ordinary": {
+          "features": 186,
+          "kept": 40,
+          "ns": {
+            "prepare": 232959,
+            "build": 28502125,
+            "query": 117334
+          }
+        },
+        "full": {
+          "features": 374,
+          "kept": 40,
+          "ns": {
+            "prepare": 235209,
+            "build": 14024625,
+            "query": 107500
+          }
+        },
+        "dedup": {
+          "features": 0,
+          "kept": 41,
+          "ns": {
+            "prepare": 234875,
+            "build": 5917,
+            "query": 117542
+          }
+        },
+        "native": {
+          "features": 0,
+          "kept": 60,
+          "ns": {
+            "prepare": 229958,
+            "build": 458,
+            "query": 165500
+          }
+        }
+      }
+    }
+  ]
+}
