@@ -1,0 +1,1479 @@
+{
+  "results": [
+    {
+      "id": "cyclic-six",
+      "group": "abelian-isotopes",
+      "order": 6,
+      "direct_exact": true,
+      "capacity": 7,
+      "noncommuting_pair": null,
+      "nonassociativity_triple": null,
+      "original_records_checked": 36,
+      "winner_counts": [
+        20,
+        5,
+        4,
+        1,
+        4,
+        1,
+        1
+      ],
+      "answer": {
+        "capacity": 7,
+        "queries": [
+          [
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            6
+          ],
+          [
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            6,
+            5
+          ],
+          [
+            5,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            5
+          ],
+          [
+            5,
+            5,
+            6
+          ]
+        ],
+        "witnesses": [
+          [
+            5,
+            5,
+            1
+          ],
+          [
+            5,
+            1,
+            5
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            5
+          ]
+        ],
+        "structural_certificate": {
+          "kind": "abelian",
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "two-by-four",
+      "group": "abelian-isotopes",
+      "order": 8,
+      "direct_exact": false,
+      "capacity": 7,
+      "noncommuting_pair": null,
+      "nonassociativity_triple": null,
+      "original_records_checked": 64,
+      "winner_counts": [
+        42,
+        7,
+        6,
+        1,
+        6,
+        1,
+        1
+      ],
+      "answer": {
+        "capacity": 7,
+        "queries": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            8
+          ],
+          [
+            0,
+            7,
+            1
+          ],
+          [
+            0,
+            8,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            1,
+            7,
+            8
+          ]
+        ],
+        "witnesses": [
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            1,
+            7,
+            0
+          ],
+          [
+            4,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            4,
+            2
+          ],
+          [
+            0,
+            7,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "structural_certificate": {
+          "kind": "abelian",
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "three-by-nine",
+      "group": "abelian-isotopes",
+      "order": 27,
+      "direct_exact": false,
+      "capacity": 7,
+      "noncommuting_pair": null,
+      "nonassociativity_triple": null,
+      "original_records_checked": 729,
+      "winner_counts": [
+        650,
+        26,
+        25,
+        1,
+        25,
+        1,
+        1
+      ],
+      "answer": {
+        "capacity": 7,
+        "queries": [
+          [
+            0,
+            0,
+            11
+          ],
+          [
+            0,
+            0,
+            27
+          ],
+          [
+            0,
+            15,
+            0
+          ],
+          [
+            0,
+            27,
+            11
+          ],
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            27,
+            0,
+            11
+          ],
+          [
+            10,
+            15,
+            27
+          ]
+        ],
+        "witnesses": [
+          [
+            10,
+            15,
+            24
+          ],
+          [
+            10,
+            19,
+            11
+          ],
+          [
+            14,
+            0,
+            1
+          ],
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            15,
+            0
+          ],
+          [
+            0,
+            0,
+            11
+          ]
+        ],
+        "structural_certificate": {
+          "kind": "abelian",
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "cyclic-thirty-one",
+      "group": "abelian-isotopes",
+      "order": 31,
+      "direct_exact": false,
+      "capacity": 7,
+      "noncommuting_pair": null,
+      "nonassociativity_triple": null,
+      "original_records_checked": 961,
+      "winner_counts": [
+        870,
+        30,
+        29,
+        1,
+        29,
+        1,
+        1
+      ],
+      "answer": {
+        "capacity": 7,
+        "queries": [
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            31
+          ],
+          [
+            0,
+            11,
+            0
+          ],
+          [
+            0,
+            31,
+            2
+          ],
+          [
+            16,
+            0,
+            0
+          ],
+          [
+            31,
+            0,
+            2
+          ],
+          [
+            16,
+            11,
+            31
+          ]
+        ],
+        "witnesses": [
+          [
+            16,
+            11,
+            7
+          ],
+          [
+            16,
+            14,
+            2
+          ],
+          [
+            10,
+            0,
+            1
+          ],
+          [
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            24,
+            1
+          ],
+          [
+            0,
+            11,
+            0
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "structural_certificate": {
+          "kind": "abelian",
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "symmetric-three",
+      "group": "nonabelian-isotopes",
+      "order": 6,
+      "direct_exact": true,
+      "capacity": 8,
+      "noncommuting_pair": [
+        0,
+        1
+      ],
+      "nonassociativity_triple": null,
+      "original_records_checked": 36,
+      "winner_counts": [
+        21,
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "answer": {
+        "capacity": 8,
+        "queries": [
+          [
+            0,
+            0,
+            5
+          ],
+          [
+            1,
+            4,
+            1
+          ],
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            6,
+            4,
+            0
+          ],
+          [
+            6,
+            6,
+            6
+          ]
+        ],
+        "witnesses": [
+          [
+            3,
+            1,
+            4
+          ],
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            4,
+            0
+          ]
+        ],
+        "structural_certificate": {
+          "kind": "noncommutation",
+          "data": [
+            1,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "dihedral-ten",
+      "group": "nonabelian-isotopes",
+      "order": 10,
+      "direct_exact": false,
+      "capacity": 8,
+      "noncommuting_pair": [
+        0,
+        2
+      ],
+      "nonassociativity_triple": null,
+      "original_records_checked": 100,
+      "winner_counts": [
+        73,
+        21,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "answer": {
+        "capacity": 8,
+        "queries": [
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            5,
+            4,
+            2
+          ],
+          [
+            3,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            4,
+            2
+          ],
+          [
+            10,
+            4,
+            0
+          ],
+          [
+            10,
+            10,
+            10
+          ]
+        ],
+        "witnesses": [
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            6,
+            5,
+            3
+          ],
+          [
+            5,
+            8,
+            3
+          ],
+          [
+            3,
+            4,
+            3
+          ],
+          [
+            3,
+            0,
+            2
+          ],
+          [
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            4,
+            0
+          ]
+        ],
+        "structural_certificate": {
+          "kind": "noncommutation",
+          "data": [
+            2,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "symmetric-four",
+      "group": "nonabelian-isotopes",
+      "order": 24,
+      "direct_exact": false,
+      "capacity": 8,
+      "noncommuting_pair": [
+        0,
+        1
+      ],
+      "nonassociativity_triple": null,
+      "original_records_checked": 576,
+      "winner_counts": [
+        507,
+        63,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "answer": {
+        "capacity": 8,
+        "queries": [
+          [
+            0,
+            0,
+            13
+          ],
+          [
+            22,
+            15,
+            1
+          ],
+          [
+            20,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            15,
+            0
+          ],
+          [
+            0,
+            15,
+            1
+          ],
+          [
+            24,
+            15,
+            0
+          ],
+          [
+            24,
+            24,
+            24
+          ]
+        ],
+        "witnesses": [
+          [
+            20,
+            10,
+            15
+          ],
+          [
+            9,
+            18,
+            13
+          ],
+          [
+            22,
+            13,
+            13
+          ],
+          [
+            20,
+            15,
+            13
+          ],
+          [
+            20,
+            0,
+            1
+          ],
+          [
+            22,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            1
+          ],
+          [
+            0,
+            15,
+            0
+          ]
+        ],
+        "structural_certificate": {
+          "kind": "noncommutation",
+          "data": [
+            1,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "bose-sixteen",
+      "group": "commutative-nonassociative-seeds",
+      "order": 16,
+      "direct_exact": false,
+      "capacity": 8,
+      "noncommuting_pair": null,
+      "nonassociativity_triple": [
+        1,
+        2,
+        4
+      ],
+      "original_records_checked": 256,
+      "winner_counts": [
+        211,
+        39,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "answer": {
+        "capacity": 8,
+        "queries": [
+          [
+            4,
+            0,
+            8
+          ],
+          [
+            11,
+            1,
+            13
+          ],
+          [
+            13,
+            2,
+            11
+          ],
+          [
+            4,
+            0,
+            11
+          ],
+          [
+            4,
+            1,
+            11
+          ],
+          [
+            4,
+            1,
+            13
+          ],
+          [
+            16,
+            1,
+            11
+          ],
+          [
+            16,
+            16,
+            16
+          ]
+        ],
+        "witnesses": [
+          [
+            13,
+            2,
+            4
+          ],
+          [
+            0,
+            8,
+            8
+          ],
+          [
+            11,
+            3,
+            8
+          ],
+          [
+            13,
+            1,
+            8
+          ],
+          [
+            13,
+            0,
+            13
+          ],
+          [
+            11,
+            0,
+            11
+          ],
+          [
+            4,
+            2,
+            13
+          ],
+          [
+            4,
+            1,
+            11
+          ]
+        ],
+        "structural_certificate": {
+          "kind": "translations",
+          "data": [
+            4,
+            2,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "bose-twenty-two",
+      "group": "commutative-nonassociative-seeds",
+      "order": 22,
+      "direct_exact": false,
+      "capacity": 8,
+      "noncommuting_pair": [
+        0,
+        2
+      ],
+      "nonassociativity_triple": [
+        0,
+        0,
+        2
+      ],
+      "original_records_checked": 484,
+      "winner_counts": [
+        421,
+        57,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "answer": {
+        "capacity": 8,
+        "queries": [
+          [
+            0,
+            0,
+            19
+          ],
+          [
+            13,
+            7,
+            2
+          ],
+          [
+            4,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            7,
+            2
+          ],
+          [
+            22,
+            7,
+            0
+          ],
+          [
+            22,
+            22,
+            22
+          ]
+        ],
+        "witnesses": [
+          [
+            4,
+            2,
+            18
+          ],
+          [
+            8,
+            13,
+            19
+          ],
+          [
+            13,
+            14,
+            19
+          ],
+          [
+            4,
+            7,
+            19
+          ],
+          [
+            4,
+            0,
+            2
+          ],
+          [
+            13,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            7,
+            0
+          ]
+        ],
+        "structural_certificate": {
+          "kind": "noncommutation",
+          "data": [
+            2,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "bose-twenty-eight",
+      "group": "commutative-nonassociative-seeds",
+      "order": 28,
+      "direct_exact": false,
+      "capacity": 8,
+      "noncommuting_pair": null,
+      "nonassociativity_triple": [
+        0,
+        1,
+        2
+      ],
+      "original_records_checked": 784,
+      "winner_counts": [
+        703,
+        75,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "answer": {
+        "capacity": 8,
+        "queries": [
+          [
+            5,
+            0,
+            10
+          ],
+          [
+            21,
+            22,
+            5
+          ],
+          [
+            19,
+            11,
+            8
+          ],
+          [
+            5,
+            0,
+            8
+          ],
+          [
+            5,
+            22,
+            8
+          ],
+          [
+            5,
+            22,
+            5
+          ],
+          [
+            28,
+            22,
+            8
+          ],
+          [
+            28,
+            28,
+            28
+          ]
+        ],
+        "witnesses": [
+          [
+            19,
+            11,
+            2
+          ],
+          [
+            25,
+            21,
+            10
+          ],
+          [
+            21,
+            24,
+            10
+          ],
+          [
+            19,
+            22,
+            10
+          ],
+          [
+            19,
+            0,
+            5
+          ],
+          [
+            21,
+            0,
+            8
+          ],
+          [
+            5,
+            11,
+            5
+          ],
+          [
+            5,
+            22,
+            8
+          ]
+        ],
+        "structural_certificate": {
+          "kind": "translations",
+          "data": [
+            2,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "trade-six",
+      "group": "latin-trades",
+      "order": 6,
+      "direct_exact": true,
+      "capacity": 8,
+      "noncommuting_pair": null,
+      "nonassociativity_triple": [
+        0,
+        0,
+        1
+      ],
+      "original_records_checked": 36,
+      "winner_counts": [
+        21,
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "answer": {
+        "capacity": 8,
+        "queries": [
+          [
+            4,
+            0,
+            4
+          ],
+          [
+            3,
+            5,
+            5
+          ],
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            4,
+            0,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ],
+          [
+            4,
+            5,
+            5
+          ],
+          [
+            6,
+            5,
+            1
+          ],
+          [
+            6,
+            6,
+            6
+          ]
+        ],
+        "witnesses": [
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            3,
+            4,
+            4
+          ],
+          [
+            1,
+            5,
+            4
+          ],
+          [
+            1,
+            0,
+            5
+          ],
+          [
+            3,
+            0,
+            1
+          ],
+          [
+            4,
+            3,
+            5
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "structural_certificate": {
+          "kind": "translations",
+          "data": [
+            0,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "trade-eighteen",
+      "group": "latin-trades",
+      "order": 18,
+      "direct_exact": false,
+      "capacity": 8,
+      "noncommuting_pair": [
+        1,
+        13
+      ],
+      "nonassociativity_triple": [
+        0,
+        5,
+        1
+      ],
+      "original_records_checked": 324,
+      "winner_counts": [
+        273,
+        45,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "answer": {
+        "capacity": 8,
+        "queries": [
+          [
+            0,
+            0,
+            7
+          ],
+          [
+            15,
+            2,
+            9
+          ],
+          [
+            2,
+            1,
+            5
+          ],
+          [
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            2,
+            9
+          ],
+          [
+            18,
+            2,
+            5
+          ],
+          [
+            18,
+            18,
+            18
+          ]
+        ],
+        "witnesses": [
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            17,
+            8,
+            7
+          ],
+          [
+            15,
+            15,
+            7
+          ],
+          [
+            2,
+            2,
+            7
+          ],
+          [
+            2,
+            0,
+            9
+          ],
+          [
+            15,
+            0,
+            5
+          ],
+          [
+            0,
+            1,
+            9
+          ],
+          [
+            0,
+            2,
+            5
+          ]
+        ],
+        "structural_certificate": {
+          "kind": "noncommutation",
+          "data": [
+            9,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "id": "trade-fourteen",
+      "group": "latin-trades",
+      "order": 14,
+      "direct_exact": false,
+      "capacity": 8,
+      "noncommuting_pair": [
+        0,
+        2
+      ],
+      "nonassociativity_triple": [
+        0,
+        0,
+        0
+      ],
+      "original_records_checked": 196,
+      "winner_counts": [
+        157,
+        33,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "answer": {
+        "capacity": 8,
+        "queries": [
+          [
+            0,
+            0,
+            6
+          ],
+          [
+            11,
+            2,
+            2
+          ],
+          [
+            7,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            14,
+            2,
+            0
+          ],
+          [
+            14,
+            14,
+            14
+          ]
+        ],
+        "witnesses": [
+          [
+            7,
+            3,
+            1
+          ],
+          [
+            8,
+            9,
+            6
+          ],
+          [
+            11,
+            10,
+            6
+          ],
+          [
+            7,
+            2,
+            6
+          ],
+          [
+            7,
+            0,
+            2
+          ],
+          [
+            11,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            2
+          ],
+          [
+            0,
+            2,
+            0
+          ]
+        ],
+        "structural_certificate": {
+          "kind": "noncommutation",
+          "data": [
+            2,
+            0
+          ]
+        }
+      }
+    }
+  ],
+  "guard_refusals": [
+    "order-five",
+    "duplicate-Latin-entry"
+  ]
+}

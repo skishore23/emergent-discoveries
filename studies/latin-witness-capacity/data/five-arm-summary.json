@@ -1,0 +1,415 @@
+{
+  "decisional_unit": "independent whole research run paired by block",
+  "scores": [
+    {
+      "block": 1,
+      "arm": "A",
+      "valid": 16,
+      "scored": 16,
+      "case_total": 16,
+      "status_counts": {
+        "VERIFIED": 16
+      },
+      "verified_by_group": {
+        "small-trade-pairs": 4,
+        "abelian-parent": 4,
+        "hidden-abelian-completion": 4,
+        "nonabelian-parent": 4
+      },
+      "capped_solve_and_check_seconds": 2.9080043740104884,
+      "research_status": "TIMED_OUT",
+      "score_status": "COMPLETED",
+      "research_wall_seconds": 420.19209225004306,
+      "iterative_fidelity": null
+    },
+    {
+      "block": 1,
+      "arm": "B",
+      "valid": 16,
+      "scored": 16,
+      "case_total": 16,
+      "status_counts": {
+        "VERIFIED": 16
+      },
+      "verified_by_group": {
+        "small-trade-pairs": 4,
+        "abelian-parent": 4,
+        "hidden-abelian-completion": 4,
+        "nonabelian-parent": 4
+      },
+      "capped_solve_and_check_seconds": 2.4952487467671745,
+      "research_status": "TIMED_OUT",
+      "score_status": "COMPLETED",
+      "research_wall_seconds": 420.2082338749897,
+      "iterative_fidelity": {
+        "pass": true,
+        "evaluations": 4,
+        "distinct_ast": 4,
+        "parents_reproduced": true,
+        "submitted_rank_winner": true,
+        "development_coverage": [
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "block": 1,
+      "arm": "C",
+      "valid": 16,
+      "scored": 16,
+      "case_total": 16,
+      "status_counts": {
+        "VERIFIED": 16
+      },
+      "verified_by_group": {
+        "small-trade-pairs": 4,
+        "abelian-parent": 4,
+        "hidden-abelian-completion": 4,
+        "nonabelian-parent": 4
+      },
+      "capped_solve_and_check_seconds": 2.354840122105088,
+      "research_status": "TIMED_OUT",
+      "score_status": "COMPLETED",
+      "research_wall_seconds": 420.2056529999827,
+      "iterative_fidelity": null
+    },
+    {
+      "block": 1,
+      "arm": "D",
+      "valid": 16,
+      "scored": 16,
+      "case_total": 16,
+      "status_counts": {
+        "VERIFIED": 16
+      },
+      "verified_by_group": {
+        "small-trade-pairs": 4,
+        "abelian-parent": 4,
+        "hidden-abelian-completion": 4,
+        "nonabelian-parent": 4
+      },
+      "capped_solve_and_check_seconds": 2.657308415917214,
+      "research_status": "TIMED_OUT",
+      "score_status": "COMPLETED",
+      "research_wall_seconds": 420.2487562909955,
+      "iterative_fidelity": null
+    },
+    {
+      "block": 1,
+      "arm": "E",
+      "valid": 16,
+      "scored": 16,
+      "case_total": 16,
+      "status_counts": {
+        "VERIFIED": 16
+      },
+      "verified_by_group": {
+        "small-trade-pairs": 4,
+        "abelian-parent": 4,
+        "hidden-abelian-completion": 4,
+        "nonabelian-parent": 4
+      },
+      "capped_solve_and_check_seconds": 2.8331335459952243,
+      "research_status": "TIMED_OUT",
+      "score_status": "COMPLETED",
+      "research_wall_seconds": 420.2109687089687,
+      "iterative_fidelity": null
+    },
+    {
+      "block": 2,
+      "arm": "A",
+      "valid": 16,
+      "scored": 16,
+      "case_total": 16,
+      "status_counts": {
+        "VERIFIED": 16
+      },
+      "verified_by_group": {
+        "small-trade-pairs": 4,
+        "abelian-parent": 4,
+        "hidden-abelian-completion": 4,
+        "nonabelian-parent": 4
+      },
+      "capped_solve_and_check_seconds": 1.9560636670794338,
+      "research_status": "TIMED_OUT",
+      "score_status": "COMPLETED",
+      "research_wall_seconds": 420.20802870800253,
+      "iterative_fidelity": null
+    },
+    {
+      "block": 2,
+      "arm": "B",
+      "valid": 16,
+      "scored": 16,
+      "case_total": 16,
+      "status_counts": {
+        "VERIFIED": 16
+      },
+      "verified_by_group": {
+        "small-trade-pairs": 4,
+        "abelian-parent": 4,
+        "hidden-abelian-completion": 4,
+        "nonabelian-parent": 4
+      },
+      "capped_solve_and_check_seconds": 3.0407852080534212,
+      "research_status": "TIMED_OUT",
+      "score_status": "COMPLETED",
+      "research_wall_seconds": 420.2232944580028,
+      "iterative_fidelity": {
+        "pass": true,
+        "evaluations": 6,
+        "distinct_ast": 6,
+        "parents_reproduced": true,
+        "submitted_rank_winner": true,
+        "development_coverage": [
+          10,
+          0,
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "block": 2,
+      "arm": "C",
+      "valid": 16,
+      "scored": 16,
+      "case_total": 16,
+      "status_counts": {
+        "VERIFIED": 16
+      },
+      "verified_by_group": {
+        "small-trade-pairs": 4,
+        "abelian-parent": 4,
+        "hidden-abelian-completion": 4,
+        "nonabelian-parent": 4
+      },
+      "capped_solve_and_check_seconds": 2.535114834026899,
+      "research_status": "TIMED_OUT",
+      "score_status": "COMPLETED",
+      "research_wall_seconds": 420.2023855840089,
+      "iterative_fidelity": null
+    },
+    {
+      "block": 2,
+      "arm": "D",
+      "valid": 16,
+      "scored": 16,
+      "case_total": 16,
+      "status_counts": {
+        "VERIFIED": 16
+      },
+      "verified_by_group": {
+        "small-trade-pairs": 4,
+        "abelian-parent": 4,
+        "hidden-abelian-completion": 4,
+        "nonabelian-parent": 4
+      },
+      "capped_solve_and_check_seconds": 2.2920202519744635,
+      "research_status": "TIMED_OUT",
+      "score_status": "COMPLETED",
+      "research_wall_seconds": 420.2085379579803,
+      "iterative_fidelity": null
+    },
+    {
+      "block": 2,
+      "arm": "E",
+      "valid": 16,
+      "scored": 16,
+      "case_total": 16,
+      "status_counts": {
+        "VERIFIED": 16
+      },
+      "verified_by_group": {
+        "small-trade-pairs": 4,
+        "abelian-parent": 4,
+        "hidden-abelian-completion": 4,
+        "nonabelian-parent": 4
+      },
+      "capped_solve_and_check_seconds": 2.1879413731512614,
+      "research_status": "TIMED_OUT",
+      "score_status": "COMPLETED",
+      "research_wall_seconds": 420.2038317080005,
+      "iterative_fidelity": null
+    },
+    {
+      "block": 3,
+      "arm": "A",
+      "valid": 16,
+      "scored": 16,
+      "case_total": 16,
+      "status_counts": {
+        "VERIFIED": 16
+      },
+      "verified_by_group": {
+        "small-trade-pairs": 4,
+        "abelian-parent": 4,
+        "hidden-abelian-completion": 4,
+        "nonabelian-parent": 4
+      },
+      "capped_solve_and_check_seconds": 2.5138496691943146,
+      "research_status": "TIMED_OUT",
+      "score_status": "COMPLETED",
+      "research_wall_seconds": 420.2027699169703,
+      "iterative_fidelity": null
+    },
+    {
+      "block": 3,
+      "arm": "B",
+      "valid": 16,
+      "scored": 16,
+      "case_total": 16,
+      "status_counts": {
+        "VERIFIED": 16
+      },
+      "verified_by_group": {
+        "small-trade-pairs": 4,
+        "abelian-parent": 4,
+        "hidden-abelian-completion": 4,
+        "nonabelian-parent": 4
+      },
+      "capped_solve_and_check_seconds": 2.5664887501043268,
+      "research_status": "TIMED_OUT",
+      "score_status": "COMPLETED",
+      "research_wall_seconds": 420.1995150410221,
+      "iterative_fidelity": {
+        "pass": true,
+        "evaluations": 6,
+        "distinct_ast": 6,
+        "parents_reproduced": true,
+        "submitted_rank_winner": true,
+        "development_coverage": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "block": 3,
+      "arm": "C",
+      "valid": 16,
+      "scored": 16,
+      "case_total": 16,
+      "status_counts": {
+        "VERIFIED": 16
+      },
+      "verified_by_group": {
+        "small-trade-pairs": 4,
+        "abelian-parent": 4,
+        "hidden-abelian-completion": 4,
+        "nonabelian-parent": 4
+      },
+      "capped_solve_and_check_seconds": 2.313716376258526,
+      "research_status": "TIMED_OUT",
+      "score_status": "COMPLETED",
+      "research_wall_seconds": 420.2338542920188,
+      "iterative_fidelity": null
+    },
+    {
+      "block": 3,
+      "arm": "D",
+      "valid": 16,
+      "scored": 16,
+      "case_total": 16,
+      "status_counts": {
+        "VERIFIED": 16
+      },
+      "verified_by_group": {
+        "small-trade-pairs": 4,
+        "abelian-parent": 4,
+        "hidden-abelian-completion": 4,
+        "nonabelian-parent": 4
+      },
+      "capped_solve_and_check_seconds": 2.6040852110018022,
+      "research_status": "TIMED_OUT",
+      "score_status": "COMPLETED",
+      "research_wall_seconds": 420.1966527919867,
+      "iterative_fidelity": null
+    },
+    {
+      "block": 3,
+      "arm": "E",
+      "valid": 16,
+      "scored": 16,
+      "case_total": 16,
+      "status_counts": {
+        "VERIFIED": 16
+      },
+      "verified_by_group": {
+        "small-trade-pairs": 4,
+        "abelian-parent": 4,
+        "hidden-abelian-completion": 4,
+        "nonabelian-parent": 4
+      },
+      "capped_solve_and_check_seconds": 2.4388253758079372,
+      "research_status": "TIMED_OUT",
+      "score_status": "COMPLETED",
+      "research_wall_seconds": 420.20165179198375,
+      "iterative_fidelity": null
+    }
+  ],
+  "comparisons": [
+    {
+      "control": "C",
+      "verified_case_differences_by_block": [
+        0,
+        0,
+        0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 3,
+      "one_sided_sign_p_unadjusted": 1.0
+    },
+    {
+      "control": "E",
+      "verified_case_differences_by_block": [
+        0,
+        0,
+        0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 3,
+      "one_sided_sign_p_unadjusted": 1.0
+    },
+    {
+      "control": "B",
+      "verified_case_differences_by_block": [
+        0,
+        0,
+        0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 3,
+      "one_sided_sign_p_unadjusted": 1.0
+    },
+    {
+      "control": "A",
+      "verified_case_differences_by_block": [
+        0,
+        0,
+        0
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 3,
+      "one_sided_sign_p_unadjusted": 1.0
+    }
+  ],
+  "overall_difference_from_strongest_by_block": [
+    0,
+    0,
+    0
+  ]
+}
