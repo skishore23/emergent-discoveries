@@ -10,6 +10,7 @@ This repository publishes mathematical results and algorithms developed with Eme
 | Can we find the exact worst case for a tree of any size? | [Exact binary-tree forcing by pairing leaves](studies/forcing-cherries/README.md) reduces the search to trees with paired leaves and constructs a tree that attains the bound. |
 | What's the smallest set of leaves that reveals a difference between two trees? | [Geometry of Observability](studies/geometry-of-observability/README.md) shows when two partial answers per state suffice to find the cheapest distinguishing query. |
 | If resources can fail in pairs, how many different backup plans can be first to work? | [Capacity for ranked reserve plans](studies/pair-outage-capacity/README.md) computes the exact answer in linear time and updates it efficiently when the list of possible failures changes. It returns an outage that shows why each plan wins. |
+| How many reading swaps restore a required calibration period? | [Exact calibration-period repair](studies/calibration-period-repair/README.md) reduces the minimum swap count to modular cycle partitioning and reconstructs the actual swaps. |
 
 ## Try a check
 

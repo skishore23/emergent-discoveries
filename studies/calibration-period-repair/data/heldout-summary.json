@@ -1,0 +1,223 @@
+{
+  "decision": "PASS_EXACT_NATIVE_TRANSPORT",
+  "freeze_sha256": "210de6b3ffceab1f41c822fa3059082ffaac4b4b1396d5c6da4ff7d6f2f3e5a8",
+  "sealed_packet_sha256": "b25f85fa5b1f208abe57479c9e518aa62b61d732cffb7875141726b726f26181",
+  "independent_audit_sha256": "ce02e2f3faa0c804ed958b7c7c265da5571df4a592a5b7d237799edd458d275f",
+  "measurement_sha256": "723ef4f51d9c26e6a77e5166e02f3cf0d54d5ecb5e4f1fd6bef3c93b58f892e5",
+  "native_cases": 27,
+  "native_named_BFS_cases": 4,
+  "guard_refusals": 4,
+  "answer_mutations_rejected": 52,
+  "candidate_independent_branch_counts": {
+    "character": 18,
+    "residue_dp": 9
+  },
+  "shared_repeat_hits": 3,
+  "strata": {
+    "unconditioned_cold": {
+      "groups": 6,
+      "wins": 1,
+      "aggregate_ratio": 0.9624138651075381,
+      "median_ratio": 0.9088768250203809,
+      "per_group": [
+        {
+          "group": "unconditioned-10",
+          "candidate_cpu_ns": 484000,
+          "strongest_ordinary_cpu_ns": 418000,
+          "erased_cpu_ns": 465000,
+          "ratio": 0.8636363636363636
+        },
+        {
+          "group": "unconditioned-12",
+          "candidate_cpu_ns": 469000,
+          "strongest_ordinary_cpu_ns": 715000,
+          "erased_cpu_ns": 773000,
+          "ratio": 1.5245202558635393
+        },
+        {
+          "group": "unconditioned-13",
+          "candidate_cpu_ns": 1048000,
+          "strongest_ordinary_cpu_ns": 944000,
+          "erased_cpu_ns": 1022000,
+          "ratio": 0.9007633587786259
+        },
+        {
+          "group": "unconditioned-17",
+          "candidate_cpu_ns": 2060000,
+          "strongest_ordinary_cpu_ns": 1889000,
+          "erased_cpu_ns": 2042000,
+          "ratio": 0.9169902912621359
+        },
+        {
+          "group": "unconditioned-5",
+          "candidate_cpu_ns": 352000,
+          "strongest_ordinary_cpu_ns": 339000,
+          "erased_cpu_ns": 387000,
+          "ratio": 0.9630681818181818
+        },
+        {
+          "group": "unconditioned-8",
+          "candidate_cpu_ns": 376000,
+          "strongest_ordinary_cpu_ns": 304000,
+          "erased_cpu_ns": 354000,
+          "ratio": 0.8085106382978723
+        }
+      ]
+    },
+    "constructed_index_one": {
+      "groups": 4,
+      "wins": 3,
+      "aggregate_ratio": 15.089506172839506,
+      "median_ratio": 8.77828243091815,
+      "per_group": [
+        {
+          "group": "planted-11",
+          "candidate_cpu_ns": 323000,
+          "strongest_ordinary_cpu_ns": 313000,
+          "erased_cpu_ns": 341000,
+          "ratio": 0.9690402476780186
+        },
+        {
+          "group": "planted-14",
+          "candidate_cpu_ns": 246000,
+          "strongest_ordinary_cpu_ns": 2374000,
+          "erased_cpu_ns": 2411000,
+          "ratio": 9.65040650406504
+        },
+        {
+          "group": "planted-22",
+          "candidate_cpu_ns": 341000,
+          "strongest_ordinary_cpu_ns": 2696000,
+          "erased_cpu_ns": 2754000,
+          "ratio": 7.906158357771261
+        },
+        {
+          "group": "planted-23",
+          "candidate_cpu_ns": 386000,
+          "strongest_ordinary_cpu_ns": 14173000,
+          "erased_cpu_ns": 14298000,
+          "ratio": 36.71761658031088
+        }
+      ]
+    },
+    "shared_nonrepeat": {
+      "groups": 3,
+      "wins": 3,
+      "aggregate_ratio": 1.6687641580669519,
+      "median_ratio": 1.5053304904051172,
+      "per_group": [
+        {
+          "group": "shared-11",
+          "candidate_cpu_ns": 524000,
+          "strongest_ordinary_cpu_ns": 625000,
+          "erased_cpu_ns": 667000,
+          "ratio": 1.1927480916030535
+        },
+        {
+          "group": "shared-12",
+          "candidate_cpu_ns": 938000,
+          "strongest_ordinary_cpu_ns": 1412000,
+          "erased_cpu_ns": 1535000,
+          "ratio": 1.5053304904051172
+        },
+        {
+          "group": "shared-14",
+          "candidate_cpu_ns": 2511000,
+          "strongest_ordinary_cpu_ns": 4593000,
+          "erased_cpu_ns": 4668000,
+          "ratio": 1.8291517323775388
+        }
+      ]
+    },
+    "shared_changed_only": {
+      "groups": 3,
+      "wins": 2,
+      "aggregate_ratio": 0.5521390374331551,
+      "median_ratio": 1.2452107279693487,
+      "per_group": [
+        {
+          "group": "shared-11",
+          "candidate_cpu_ns": 184000,
+          "strongest_ordinary_cpu_ns": 323000,
+          "erased_cpu_ns": 347000,
+          "ratio": 1.7554347826086956
+        },
+        {
+          "group": "shared-12",
+          "candidate_cpu_ns": 522000,
+          "strongest_ordinary_cpu_ns": 650000,
+          "erased_cpu_ns": 838000,
+          "ratio": 1.2452107279693487
+        },
+        {
+          "group": "shared-14",
+          "candidate_cpu_ns": 2286000,
+          "strongest_ordinary_cpu_ns": 679000,
+          "erased_cpu_ns": 2342000,
+          "ratio": 0.29702537182852146
+        }
+      ]
+    },
+    "exact_repeat": {
+      "groups": 3,
+      "wins": 2,
+      "aggregate_ratio": 0.9430255402750491,
+      "median_ratio": 1.0444444444444445,
+      "per_group": [
+        {
+          "group": "shared-11",
+          "candidate_cpu_ns": 287000,
+          "strongest_ordinary_cpu_ns": 187000,
+          "erased_cpu_ns": 286000,
+          "ratio": 0.6515679442508711
+        },
+        {
+          "group": "shared-12",
+          "candidate_cpu_ns": 461000,
+          "strongest_ordinary_cpu_ns": 491000,
+          "erased_cpu_ns": 626000,
+          "ratio": 1.0650759219088937
+        },
+        {
+          "group": "shared-14",
+          "candidate_cpu_ns": 270000,
+          "strongest_ordinary_cpu_ns": 282000,
+          "erased_cpu_ns": 1583000,
+          "ratio": 1.0444444444444445
+        }
+      ]
+    },
+    "known_index_two": {
+      "groups": 3,
+      "wins": 0,
+      "aggregate_ratio": 0.8196872125114996,
+      "median_ratio": 0.8184615384615385,
+      "per_group": [
+        {
+          "group": "index-two-31",
+          "candidate_cpu_ns": 325000,
+          "strongest_ordinary_cpu_ns": 266000,
+          "erased_cpu_ns": 296000,
+          "ratio": 0.8184615384615385
+        },
+        {
+          "group": "index-two-37",
+          "candidate_cpu_ns": 367000,
+          "strongest_ordinary_cpu_ns": 302000,
+          "erased_cpu_ns": 339000,
+          "ratio": 0.8228882833787466
+        },
+        {
+          "group": "index-two-41",
+          "candidate_cpu_ns": 395000,
+          "strongest_ordinary_cpu_ns": 323000,
+          "erased_cpu_ns": 365000,
+          "ratio": 0.8177215189873418
+        }
+      ]
+    }
+  },
+  "broad_advantage_registered_gate_passed": false,
+  "conditional_index_one_registered_threshold_passed": true,
+  "interpretation": "Ratios compare sums of group-median process CPU times to the fastest ordinary exact control per group. They include original lift and the frozen checker. Dictated localized synthetic saturation and exact repeat results are separate. No result by itself establishes novelty, architectural advantage, or actual lifetime savings."
+}

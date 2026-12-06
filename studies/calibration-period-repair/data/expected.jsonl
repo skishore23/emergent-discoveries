@@ -1,0 +1,27 @@
+{"id": "native-a", "group": "native-a", "stratum": "small-native", "stations": 6, "optimum": 3, "group_optimum": 1, "native_search": [3, 442]}
+{"id": "native-b", "group": "native-b", "stratum": "small-native", "stations": 6, "optimum": 3, "group_optimum": 1, "native_search": [3, 326]}
+{"id": "native-c", "group": "native-c", "stratum": "small-native", "stations": 8, "optimum": 3, "group_optimum": 1, "native_search": [3, 2799]}
+{"id": "native-d", "group": "native-d", "stratum": "small-native", "stations": 8, "optimum": 0, "group_optimum": 4, "native_search": [0, 1]}
+{"id": "planted-11", "group": "planted-11", "stratum": "constructed-index-one", "stations": 66, "optimum": 10, "group_optimum": 3, "native_search": null}
+{"id": "planted-23", "group": "planted-23", "stratum": "constructed-index-one", "stations": 184, "optimum": 15, "group_optimum": 4, "native_search": null}
+{"id": "planted-14", "group": "planted-14", "stratum": "constructed-index-one", "stations": 112, "optimum": 13, "group_optimum": 4, "native_search": null}
+{"id": "planted-22", "group": "planted-22", "stratum": "constructed-index-one", "stations": 154, "optimum": 13, "group_optimum": 4, "native_search": null}
+{"id": "unconditioned-5", "group": "unconditioned-5", "stratum": "unconditioned", "stations": 160, "optimum": 29, "group_optimum": 13, "native_search": null}
+{"id": "unconditioned-13", "group": "unconditioned-13", "stratum": "unconditioned", "stations": 273, "optimum": 22, "group_optimum": 8, "native_search": null}
+{"id": "unconditioned-17", "group": "unconditioned-17", "stratum": "unconditioned", "stations": 323, "optimum": 21, "group_optimum": 6, "native_search": null}
+{"id": "unconditioned-8", "group": "unconditioned-8", "stratum": "unconditioned", "stations": 168, "optimum": 19, "group_optimum": 10, "native_search": null}
+{"id": "unconditioned-12", "group": "unconditioned-12", "stratum": "unconditioned", "stations": 240, "optimum": 23, "group_optimum": 6, "native_search": null}
+{"id": "unconditioned-10", "group": "unconditioned-10", "stratum": "unconditioned", "stations": 190, "optimum": 21, "group_optimum": 8, "native_search": null}
+{"id": "index-two-31", "group": "index-two-31", "stratum": "published-index-two", "stations": 124, "optimum": 7, "group_optimum": 1, "native_search": null}
+{"id": "index-two-37", "group": "index-two-37", "stratum": "published-index-two", "stations": 148, "optimum": 7, "group_optimum": 1, "native_search": null}
+{"id": "index-two-41", "group": "index-two-41", "stratum": "published-index-two", "stations": 164, "optimum": 7, "group_optimum": 1, "native_search": null}
+{"id": "no-edit-6", "group": "no-edit-6", "stratum": "no-edit", "stations": 30, "optimum": 0, "group_optimum": 5, "native_search": null}
+{"id": "prime-11", "group": "shared-11", "stratum": "seed", "stations": 66, "optimum": 10, "group_optimum": 3, "native_search": null}
+{"id": "repeat-11", "group": "shared-11", "stratum": "exact-repeat", "stations": 110, "optimum": 14, "group_optimum": 3, "native_search": null}
+{"id": "changed-11", "group": "shared-11", "stratum": "changed-summary", "stations": 77, "optimum": 11, "group_optimum": 4, "native_search": null}
+{"id": "prime-14", "group": "shared-14", "stratum": "seed", "stations": 112, "optimum": 13, "group_optimum": 4, "native_search": null}
+{"id": "repeat-14", "group": "shared-14", "stratum": "exact-repeat", "stations": 182, "optimum": 18, "group_optimum": 4, "native_search": null}
+{"id": "changed-14", "group": "shared-14", "stratum": "changed-summary", "stations": 126, "optimum": 14, "group_optimum": 5, "native_search": null}
+{"id": "prime-12", "group": "shared-12", "stratum": "seed", "stations": 240, "optimum": 23, "group_optimum": 6, "native_search": null}
+{"id": "repeat-12", "group": "shared-12", "stratum": "exact-repeat", "stations": 300, "optimum": 28, "group_optimum": 6, "native_search": null}
+{"id": "changed-12", "group": "shared-12", "stratum": "changed-summary", "stations": 288, "optimum": 27, "group_optimum": 7, "native_search": null}

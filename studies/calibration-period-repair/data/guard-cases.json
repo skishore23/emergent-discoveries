@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "channels": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "order": 1,
+      "expected": "reject invalid prescribed order"
+    },
+    {
+      "channels": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "order": 3,
+      "expected": "reject duplicate observation"
+    },
+    {
+      "channels": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "order": 2,
+      "expected": "reject order not dividing station count"
+    },
+    {
+      "channels": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "order": 3,
+      "expected": "reject initial channel agreement"
+    }
+  ],
+  "actual": "all rejected with nonzero exit and no answer"
+}
