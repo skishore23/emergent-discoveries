@@ -7,6 +7,7 @@ Emergent is a private research system. The MIT license applies to the research n
 | Result | Evidence |
 | --- | --- |
 | [Fibonacci bounds for binary-tree cuts](studies/binary-tree-cuts/README.md) | A proof for all tree sizes, an equality characterization, and an exact cut witness verified by max flow |
+| [Exact binary-tree forcing by pairing leaves](studies/forcing-cherries/README.md) | A shape reduction, exact worst-case solver, and 100 independently checked original-tree witnesses |
 
 For future entries, use a separate directory under `studies/` with a worked example, claim and assumptions, proof or validation evidence, closest prior results, limitations, and a fresh-checkout reproduction command. Link each entry here and tag releases so findings can be cited by version. Evidence that invalidates or narrows an earlier result belongs alongside it.
 

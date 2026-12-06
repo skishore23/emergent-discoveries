@@ -1,0 +1,21 @@
+{
+  "source_sha256": {
+    "research/exact.py": "4d11831507269fe177314d4d906dd04f3ea1fb827f3bbb90eb5d1da4f1c2f30c",
+    "research/check.py": "359f2fdda739ad6d082e77b27ee8e330b3f53a32fd701435df9af7a172c5b26c",
+    "research/guesses.json": "06b9cc8976b0947a5842608edd2b42aa29cad79ed0a5a1adabc4ec7eca94aa80",
+    "evidence/ordinary/original.py": "cdc8a6058385acfd805d5e963faf57532975c26d0c3e15a9adcbfa88513ec32c",
+    "evidence/ordinary/envelope.py": "50851c4f85991f564a3119d8b239a772f09b7d38def559bb4f9bf70b1546afba",
+    "independent_forcing.py": "64b6f1fc7f31a9e00c41cc0e599efe6a172e866ebb2082e5b83a748a9993261d",
+    "demo-11.json": "a61f50494298085fdc49a30f8bafa11e1a420f885fd1845c8cfe7c3f6ae76245"
+  },
+  "witnesses_sha256": "d5a1fe9725f34fd8e1098f708ea8bc40f09ae8102a444e5deaf9cfa79610ea32",
+  "checks": {
+    "assignments": 7822,
+    "shapes": 48,
+    "ordinary_pairs_dominated": 935,
+    "threshold_comparisons": 378,
+    "original_lifts": 200,
+    "negative_certificate_rejections": 1
+  },
+  "scope": "Deterministic verification of the standalone research artifact; runtime observations are in the research note."
+}

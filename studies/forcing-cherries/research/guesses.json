@@ -1,0 +1,6 @@
+{
+  "maxima": {"1": 1, "2": 2, "3": 2, "8": 5, "11": 5, "12": 6, "16": 8, "32": 13, "64": 21, "100": 26},
+  "weighted_odd_failure": {"two_skeleton_leaves": [3, 2], "three_skeleton_leaves": [4, 2]},
+  "weighted_even_failure": {"six_skeleton_leaves": [6, 4], "three_reweighted_leaves": [6, 3]},
+  "ranges": {"all_labelings": 8, "domination": 40, "extremal_witnesses": 100, "weighted_controls": 50}
+}
