@@ -1,0 +1,372 @@
+{
+  "original_dart_rotation": [
+    4,
+    5,
+    6,
+    7,
+    1,
+    0,
+    3,
+    2
+  ],
+  "rounds": [
+    [
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    [
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        0
+      ]
+    ]
+  ],
+  "original_station_cycles": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  ],
+  "anchored_placements_enumerated": 16,
+  "single_round_valid_placement_counts": [
+    2,
+    2
+  ],
+  "integral_simultaneous_placements": 0,
+  "rational_gap_witness": [
+    "3/2",
+    "3/2",
+    "3/2",
+    "3/2",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "records": [
+    {
+      "first": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "second": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "validated_rounds": [
+        false,
+        true
+      ]
+    },
+    {
+      "first": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "second": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "validated_rounds": [
+        false,
+        false
+      ]
+    },
+    {
+      "first": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "second": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "validated_rounds": [
+        true,
+        false
+      ]
+    },
+    {
+      "first": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "second": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "validated_rounds": [
+        false,
+        false
+      ]
+    },
+    {
+      "first": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "second": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "validated_rounds": [
+        false,
+        false
+      ]
+    },
+    {
+      "first": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "second": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "validated_rounds": [
+        false,
+        false
+      ]
+    },
+    {
+      "first": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "second": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "validated_rounds": [
+        false,
+        false
+      ]
+    },
+    {
+      "first": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "second": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "validated_rounds": [
+        false,
+        false
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "second": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "validated_rounds": [
+        true,
+        false
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "second": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "validated_rounds": [
+        false,
+        false
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "second": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "validated_rounds": [
+        false,
+        true
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "second": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "validated_rounds": [
+        false,
+        false
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "second": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "validated_rounds": [
+        false,
+        false
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "second": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "validated_rounds": [
+        false,
+        false
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "second": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "validated_rounds": [
+        false,
+        false
+      ]
+    },
+    {
+      "first": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "second": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "validated_rounds": [
+        false,
+        false
+      ]
+    }
+  ]
+}

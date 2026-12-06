@@ -1,0 +1,19 @@
+{
+  "decision": "PASS_EXACT_SIMULTANEOUS_QUOTA_EMBEDDING_AND_NATIVE_LIFT",
+  "freeze_sha256": "4006927c80f144deacc8975c62a8efe761b499390d37f5ec634fd5042e8892bc",
+  "original_packet_sha256": "949d73cd38d0ef3d37533fa30891c7624a2f090f79c73e8e787cfb1387a7bdbb",
+  "verification_sha256": "4be54655cb3badce5b2dd763fd4e6b9dd0684a2f7ab3f36122dc5edfab384a3c",
+  "independent_cases": 18,
+  "decisions": {
+    "rational_only": 2,
+    "integer": 13,
+    "infeasible": 3
+  },
+  "anchored_placements_enumerated": 10400,
+  "anchored_enumeration_cases": 14,
+  "feasible_anchors_exactly_matched": 76,
+  "individual_flow_checks": 36,
+  "certified_scope": "Exactly realizes all tripartite quota systems on four darts per edge. One alternative has bipartite integral flow; two give NP-completeness of the fixed-skeleton anchored problem and a rational-only common gap on named stations.",
+  "open_scope": "General theorem linking original optimum preservation to exact integral reconstruction across the full archive. Performance and causal advantages unestablished.",
+  "actual_account_charges": null
+}

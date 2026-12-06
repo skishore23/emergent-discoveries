@@ -1,0 +1,44 @@
+# Two alternative swap rounds realize arbitrary tripartite quotas
+
+## Native semantics
+
+An instance gives a finite set of named slots, a permutation σ giving their cyclic orders, an original station length for each σ-orbit, two fixed-point-free involutions α₁, α₂ on the slots, and a target length for each labelled orbit of each αⱼσ. Label each orbit by its least slot. Each original orbit specifies a named station cycle of the given length and an anchor for its least slot. A witness places slots injectively in cyclic order, with those anchors fixed. Both edited permutations use this placement, and each starts with the original successor P. Extend αⱼ by identity away from placed slots. The edit exchanges outgoing labels to give Pαⱼ, with composition right to left. The target orbit indexed by slot e is the edited cycle containing the **original successor** of e's station.
+
+The gap g(e) counts original steps from e to σ(e). A segment is the list of stations starting just after e and ending at σ(e). Every step inside a segment follows P. Its last station advances under the edit to the original successor of αⱼσ(e). Thus the orbit of e under αⱼσ gives precisely the segment list of the edited cycle. Its length is the sum of the gaps in that orbit. Original sums likewise run along σ-orbits. Conversely, positive integer gaps with the stated sums specify an anchored placement by prefix sums and satisfy the edited margins. This is a bijection. A rational gap assignment is a relaxation of these equations.
+
+## Exact realization theorem
+
+Take any finite nonempty tripartite multihypergraph with m named edges, no isolated vertices, and nonnegative integer quota q(v) at each vertex. Each edge e has a nonnegative variable x(e), and each vertex requires the sum over its incident edges to equal q(v). Order the edges by identifier. For axis i in {0,1,2}, let βᵢ be the permutation on edge IDs cycling each vertex's incident edge IDs in increasing order. The same triple can occur repeatedly with distinct IDs.
+
+Make four copies of the edge IDs numbered 0,1,2,3. Put the following rotations on the four copies, using composition right to left.
+
+    σ₀ = β₀
+    σ₁ = β₁ β₀⁻¹
+    σ₂ = β₂ β₀⁻¹
+    σ₃ = identity
+
+Set the original length of each layer-0 orbit to its size plus the corresponding axis-0 quota. Set the original length of every other orbit to its size. After subtracting the unit gap at every dart, nonnegativity and these latter sums force all nonbase residuals to zero.
+
+For j in {1,2}, αⱼ exchanges each ID between layer 0 and layer j and between the remaining two layers. Its 2m transpositions have no fixed points. The product αⱼσ alternates between layers 0 and j within that pair. Its square restricted to layer 0 is σⱼσ₀ = βⱼ. Therefore each axis-j part is the base projection of exactly one edited orbit of twice its size. Set that orbit's length to its size plus its quota. On the other layer pair, all residuals vanish and each target length is its orbit size.
+
+Every native margin in residual coordinates is now either a quota equation or a zero equation on auxiliary coordinates. Projection drops the forced zeroes. Extension by zero is its inverse over the nonnegative reals, rationals and integers. The integer correspondence is also a bijection with anchored placements by the segment argument. This proves feasibility preservation even for inconsistent part totals; equality of total lengths was never assumed. In the two rounds the permutation products have different outputs on the same station set, and the prescribed labelled cycle lengths can differ.
+
+Construction uses O(m) index operations and O(m) quota additions when vertices and edges use consecutive IDs, with O(m) stored indices. Counting bit operations for binary indices and margins adds the bit cost of indexing and of adding O(log(m+1))-bit sizes. Each margin is copied into a constant number of locations. The succinct station count is N = 4m + sum of axis-0 quotas. Explicit named replay uses O(N+m) index operations and space with word-sized IDs. Large binary margins can make that verification pseudo-polynomial. A succinct witness instead specifies 4m gaps, each at most N; checking all cycle sums and positivity is polynomial in the binary input size.
+
+## Hardness and the single-round boundary
+
+Start with perfect 3-dimensional matching, an NP-complete decision problem, and assign every vertex quota one. An integer vector necessarily has entries in {0,1}. It chooses exactly one incident edge per vertex, which is a perfect matching. Conversely such a matching gives the desired integer vector and anchored placement. If a source instance has an isolated vertex, map it to the fixed six-station no-instance below. Map the empty instance to the single-edge quota-one construction. The reduction gives 4m darts, 2m swaps per round and N = 4m + |V₀| ≤ 5m stations on nonempty guarded inputs. It is polynomial even with explicit station arrays. Membership in NP follows from the succinct certificate above. The hardness is for fixed skeletons, fixed labelled output lengths and two independent alternative matchings on a shared placement. Sequential composition, searching unconstrained edits, uniform periods and unrestricted calibration have different semantics.
+
+With only one round, each dart has exactly one original and one edited orbit. Residual margins become a bipartite flow network, with integer capacities after a common-total check. Each cut constraint and integral max flow has both a necessary and a constructive interpretation. This is the archived one-round lift. With two alternatives, the realization theorem makes the loss of joint integrality structural: any tripartite constraint can occur, even with full shared swap support. Integer joint solving and direct quota search give sound exact controls. A real relaxation or two independent integral flows can miss infeasibility.
+
+## Worked six-station obstruction
+
+Let original P = (0 1 2)(3 4 5). On each original cycle place two slots, a,b and c,d, anchored at a=0 and c=3. The original skeleton is σ=(a b)(c d). Round 1 swaps (a d)(b c), with face pairs ac, bd. Round 2 swaps (a c)(b d), with face pairs ad, bc. Every target is three. Each residual pair sum is one. Together the three perfect matchings give all six pair sums on four variables, whose unique solution is (1/2,1/2,1/2,1/2). The native placements can be enumerated simply by choosing b∈{1,2} and d∈{4,5}. Round 1 accepts (b,d)=(1,5),(2,4). Round 2 accepts (1,4),(2,5). Thus no shared injection works.
+
+For a native round-1 witness use (a,b,c,d)=(0,1,3,5). Swapping outgoing labels of 0 with 5 and 1 with 3 gives cycles (0 3 2)(1 4 5). The same placement under round 2 gives (0 4 5 2)(1 3), violating both prescribed fates. For round 2 use (0,1,3,4), giving (0 4 2)(1 5 3). The group generated by σ, α₁, α₂ is transitive. The same four-edge system appears as the quota instance with edges 000,011,101,110 and all quotas one, providing a separate check of the general embedding on sixteen darts.
+
+## Archive and conventional controls
+
+One-round transport has an explicit structural reason for reconstruction: the exact native constraints are integral bipartite incidence, and segments then reconstruct stations. The common two-round requirement admits arbitrary labelled third partitions after extension. This discharges a specific missing integrality obligation from the affine proof's final hypothesis and limits that attempted synthesis. In contrast the guarded affine construction returns a record for each support through field assignments that stay nonzero. Its polynomial rank argument preserves first winners after such records exist. The Boolean relation alone cannot guarantee a common integer lift, as verified by the obstruction. The Latin and paired-cut witnesses likewise have their own native acceptance and constructive substitutions. Neither creates a shared placement across simultaneous rewires. Sequential repair uses swap-history components, an edit-count lower bound and a construction matching that bound. No optimum for that problem follows from these margin equations.
+
+Compare classical bipartite incidence integrality, annotated-relation transportation and acyclicity, and multiway transportation hardness. They explain why the exposed quota problem is hard after the reduction. Standard permutation factorization permits grouping rotations, but by itself supplies neither the same full-support involution constraint nor forced-zero gap margins on one original layout. The claim is the exact incidence realization with this guard. External priority is open. Historical five-arm results remain tied. The comparisons here evaluate mathematical mechanisms and exact checks. They supply no comparative research-cost or performance advantage.
