@@ -1,0 +1,623 @@
+{
+  "development": [
+    {
+      "name": "ADR-296",
+      "cost": 6,
+      "witness": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "values": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "multiple-edits",
+      "cost": 2,
+      "witness": [
+        0,
+        1
+      ],
+      "values": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "same-child-order-reversed",
+      "cost": null,
+      "witness": null,
+      "values": null
+    },
+    {
+      "name": "same-crossed-label-order",
+      "cost": null,
+      "witness": null,
+      "values": null
+    },
+    {
+      "name": "same-crossed-cherry-order",
+      "cost": null,
+      "witness": null,
+      "values": null
+    },
+    {
+      "name": "crossed-vs-clustered",
+      "cost": 2,
+      "witness": [
+        0,
+        1
+      ],
+      "values": [
+        2,
+        1
+      ]
+    },
+    {
+      "name": "drift-seam",
+      "cost": 2,
+      "witness": [
+        0,
+        1
+      ],
+      "values": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "singleton",
+      "cost": null,
+      "witness": null,
+      "values": null
+    },
+    {
+      "name": "zero-query",
+      "cost": 0,
+      "witness": [],
+      "values": [
+        1,
+        0
+      ]
+    },
+    {
+      "name": "no-complement",
+      "cost": 2,
+      "witness": [
+        0,
+        1
+      ],
+      "values": [
+        1,
+        0
+      ]
+    },
+    {
+      "name": "labeled-difference",
+      "cost": 2,
+      "witness": [
+        3,
+        19
+      ],
+      "values": [
+        1,
+        0
+      ]
+    },
+    {
+      "name": "modular-equality",
+      "cost": null,
+      "witness": null,
+      "values": null
+    },
+    {
+      "name": "large-circuit",
+      "cost": 5,
+      "witness": [
+        0,
+        1,
+        2,
+        8,
+        9
+      ],
+      "values": [
+        1,
+        0
+      ]
+    }
+  ],
+  "independent": [
+    {
+      "domain": "tree_base_change",
+      "name": "crossed_irregular_ten_terminals",
+      "reference": {
+        "cost": 2,
+        "witness": [
+          41,
+          56
+        ],
+        "values": [
+          2,
+          1
+        ],
+        "native_queries": 15
+      },
+      "schedules": [
+        {
+          "cost": 2,
+          "witness": [
+            44,
+            47
+          ],
+          "values": [
+            1,
+            2
+          ],
+          "order": [
+            41,
+            44,
+            47,
+            50,
+            53,
+            56,
+            59,
+            62,
+            65
+          ],
+          "events": 25,
+          "peak_live_width": 12,
+          "same_state_after_three_segments": true
+        },
+        {
+          "cost": 2,
+          "witness": [
+            62,
+            65
+          ],
+          "values": [
+            1,
+            2
+          ],
+          "order": [
+            65,
+            62,
+            59,
+            56,
+            53,
+            50,
+            47,
+            44,
+            41
+          ],
+          "events": 25,
+          "peak_live_width": 10,
+          "same_state_after_three_segments": true
+        }
+      ]
+    },
+    {
+      "domain": "tree_base_change",
+      "name": "asymmetric_eleven_terminals",
+      "reference": {
+        "cost": 2,
+        "witness": [
+          9,
+          16
+        ],
+        "values": [
+          1,
+          2
+        ],
+        "native_queries": 13
+      },
+      "schedules": [
+        {
+          "cost": 2,
+          "witness": [
+            9,
+            16
+          ],
+          "values": [
+            1,
+            2
+          ],
+          "order": [
+            9,
+            16,
+            23,
+            30,
+            37,
+            44,
+            51,
+            58,
+            65,
+            72,
+            79
+          ],
+          "events": 31,
+          "peak_live_width": 16,
+          "same_state_after_three_segments": true
+        },
+        {
+          "cost": 2,
+          "witness": [
+            72,
+            79
+          ],
+          "values": [
+            1,
+            2
+          ],
+          "order": [
+            79,
+            72,
+            65,
+            58,
+            51,
+            44,
+            37,
+            30,
+            23,
+            16,
+            9
+          ],
+          "events": 31,
+          "peak_live_width": 8,
+          "same_state_after_three_segments": true
+        }
+      ]
+    },
+    {
+      "domain": "tree_base_change",
+      "name": "left_right_order_equivalence",
+      "reference": {
+        "cost": null,
+        "witness": null,
+        "values": null,
+        "native_queries": 2048
+      },
+      "schedules": [
+        {
+          "cost": null,
+          "witness": null,
+          "values": null,
+          "order": [
+            9,
+            16,
+            23,
+            30,
+            37,
+            44,
+            51,
+            58,
+            65,
+            72,
+            79
+          ],
+          "events": 31,
+          "peak_live_width": 12,
+          "same_state_after_three_segments": true
+        },
+        {
+          "cost": null,
+          "witness": null,
+          "values": null,
+          "order": [
+            79,
+            72,
+            65,
+            58,
+            51,
+            44,
+            37,
+            30,
+            23,
+            16,
+            9
+          ],
+          "events": 31,
+          "peak_live_width": 8,
+          "same_state_after_three_segments": true
+        }
+      ]
+    },
+    {
+      "domain": "circuit_transfer",
+      "name": "mod_7_cancellation",
+      "reference": {
+        "cost": null,
+        "witness": null,
+        "values": null,
+        "native_queries": 128
+      },
+      "schedules": [
+        {
+          "cost": null,
+          "witness": null,
+          "values": null,
+          "order": [
+            3,
+            9,
+            14,
+            27,
+            31,
+            44,
+            71
+          ],
+          "events": 19,
+          "peak_live_width": 7,
+          "same_state_after_three_segments": true
+        },
+        {
+          "cost": null,
+          "witness": null,
+          "values": null,
+          "order": [
+            71,
+            44,
+            31,
+            27,
+            14,
+            9,
+            3
+          ],
+          "events": 19,
+          "peak_live_width": 7,
+          "same_state_after_three_segments": true
+        }
+      ]
+    },
+    {
+      "domain": "circuit_transfer",
+      "name": "mod_7_zero_cost_mismatch",
+      "reference": {
+        "cost": 0,
+        "witness": [],
+        "values": [
+          1,
+          0
+        ],
+        "native_queries": 1
+      },
+      "schedules": [
+        {
+          "cost": 0,
+          "witness": [],
+          "values": [
+            1,
+            0
+          ],
+          "order": [
+            10,
+            21,
+            52,
+            85
+          ],
+          "events": 10,
+          "peak_live_width": 6,
+          "same_state_after_three_segments": true
+        },
+        {
+          "cost": 0,
+          "witness": [],
+          "values": [
+            1,
+            0
+          ],
+          "order": [
+            85,
+            52,
+            21,
+            10
+          ],
+          "events": 10,
+          "peak_live_width": 6,
+          "same_state_after_three_segments": true
+        }
+      ]
+    },
+    {
+      "domain": "circuit_transfer",
+      "name": "mod_11_sparse_difference",
+      "reference": {
+        "cost": 2,
+        "witness": [
+          9,
+          72
+        ],
+        "values": [
+          1,
+          0
+        ],
+        "native_queries": 12
+      },
+      "schedules": [
+        {
+          "cost": 2,
+          "witness": [
+            9,
+            72
+          ],
+          "values": [
+            1,
+            0
+          ],
+          "order": [
+            9,
+            33,
+            42,
+            55,
+            66,
+            72
+          ],
+          "events": 16,
+          "peak_live_width": 7,
+          "same_state_after_three_segments": true
+        },
+        {
+          "cost": 2,
+          "witness": [
+            9,
+            72
+          ],
+          "values": [
+            1,
+            0
+          ],
+          "order": [
+            72,
+            66,
+            55,
+            42,
+            33,
+            9
+          ],
+          "events": 16,
+          "peak_live_width": 7,
+          "same_state_after_three_segments": true
+        }
+      ]
+    },
+    {
+      "domain": "circuit_transfer",
+      "name": "mod_9_independent_coefficients",
+      "reference": {
+        "cost": 1,
+        "witness": [
+          39
+        ],
+        "values": [
+          0,
+          1
+        ],
+        "native_queries": 5
+      },
+      "schedules": [
+        {
+          "cost": 1,
+          "witness": [
+            39
+          ],
+          "values": [
+            0,
+            1
+          ],
+          "order": [
+            7,
+            13,
+            23,
+            39,
+            50,
+            61,
+            71,
+            82
+          ],
+          "events": 22,
+          "peak_live_width": 8,
+          "same_state_after_three_segments": true
+        },
+        {
+          "cost": 1,
+          "witness": [
+            82
+          ],
+          "values": [
+            1,
+            0
+          ],
+          "order": [
+            82,
+            71,
+            61,
+            50,
+            39,
+            23,
+            13,
+            7
+          ],
+          "events": 22,
+          "peak_live_width": 8,
+          "same_state_after_three_segments": true
+        }
+      ]
+    }
+  ],
+  "width_eight": [
+    {
+      "labels": 24,
+      "compiled_width": 8,
+      "peak_full": 464,
+      "peak_pruned": 96,
+      "peak_pruned_transient": 96,
+      "sum_full_rows": 8297,
+      "sum_pruned_rows": 2760,
+      "witness": [
+        2,
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "labels": 40,
+      "compiled_width": 8,
+      "peak_full": 848,
+      "peak_pruned": 96,
+      "peak_pruned_transient": 96,
+      "sum_full_rows": 25125,
+      "sum_pruned_rows": 5040,
+      "witness": [
+        2,
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "labels": 64,
+      "compiled_width": 8,
+      "peak_full": 1424,
+      "peak_pruned": 96,
+      "peak_pruned_transient": 96,
+      "sum_full_rows": 67467,
+      "sum_pruned_rows": 8460,
+      "witness": [
+        2,
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "pointwise_separation": [
+    {
+      "quartets_per_half": 3,
+      "labels": 24,
+      "live_width": 8,
+      "pairwise_distinguishable_offsets_at_neutral_seam": 7,
+      "native_pair_checks": 49
+    },
+    {
+      "quartets_per_half": 5,
+      "labels": 40,
+      "live_width": 8,
+      "pairwise_distinguishable_offsets_at_neutral_seam": 11,
+      "native_pair_checks": 121
+    },
+    {
+      "quartets_per_half": 8,
+      "labels": 64,
+      "live_width": 8,
+      "pairwise_distinguishable_offsets_at_neutral_seam": 17,
+      "native_pair_checks": 289
+    }
+  ]
+}
