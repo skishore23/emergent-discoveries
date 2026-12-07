@@ -1,6 +1,10 @@
-import Mathlib.Analysis.Real.Sqrt
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.LinearAlgebra.LinearIndependent.Basic
+module
+
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.LinearAlgebra.LinearIndependent.Basic
+
+@[expose] public section
 
 namespace Release
 
