@@ -1,6 +1,6 @@
 # The complexity of universal parity dispatch
 
-Suppose three locations are connected in a triangle with two opposite named arcs of capacity one on each edge. Every location has zero supply. The all-zero dispatch is feasible. To get a different parity report, put a one on each of the three arcs directed *toward* one shore from the other when constructing a cut, then use the original off-cut arcs to correct parity. For a singleton shore in this triangle there are two crossing edges. Both incoming crossing bits can be one and both outgoing crossing bits zero. A single off-cut bit makes the parity report locally consistent. Those rounded bounds force two incoming units and zero outgoing units at the singleton. Its exact cut margin is −2, so the report has no integer dispatch.
+Suppose three locations are connected in a triangle with two opposite named arcs of capacity one on each edge. Every location has zero supply. The all-zero dispatch is feasible. Choose the cut consisting of A alone. Put a one on both incoming arcs B→A and C→A and a zero on both outgoing arcs from A. Set the bit on B→C to one and the bit on C→B to zero. Each location now has even net disclosed bits. Those rounded bounds force two incoming units and zero outgoing units at the singleton. Its exact cut margin is −2, so the report has no integer dispatch.
 
 An optimizer sees the original arc bounds and zero supplies. The verifier receives the named bits and cut, checks conservation modulo two and recomputes the rounded cut margin. The broader comparison also checks capacities of three.
 
