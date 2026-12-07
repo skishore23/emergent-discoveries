@@ -1,0 +1,41 @@
+{
+  "round": 1,
+  "number": 2,
+  "decision": "ACCEPT_FREEZE",
+  "status": "FROZEN",
+  "time_utc": "2026-12-07T03:21:43.727797+00:00",
+  "reviewer_role": "Codex independent mathematical and original decision coordinator",
+  "heldout_opened": false,
+  "freeze_sha256": "0ab5cc3884b3ea4a947adb57f7728557a5a79d984160fcdae0d58da496dd2bc8",
+  "seed": 22054667,
+  "independent_sha256": {
+    "development.py": "ccf7ec2ae2a239f242edaac5bd52991e582245b44dbd5c3cc7db4cbd5dce193a",
+    "handoff_cases.py": "dc769bd2bd0e33db6b80b6508d2004c1043fc9f52fc6557751c1ad261ef1385e",
+    "handoff_reference.py": "2016ac55dad1ef8a78c8623f35ad2a02f6f7863acd9d8f3b815b018aba36bab6",
+    "handoff_score.py": "e456882a3c8cd51a7825007426ffe9e5c2479030665050d19ccade3d0aa21e70",
+    "local_guard.py": "00110db0583efb4ed508caeec7d1f76c213196bce82fe3a7d9eb0439d019652a"
+  },
+  "registered_groups": [
+    "odd excess including positive partial and all-or-none loss",
+    "odd tight or subcritical",
+    "even topology with nontrivial state monodromy",
+    "simultaneous distinct first-lap deadlines",
+    "original name relabeling",
+    "zero capacity and expanded originals",
+    "long-fragment outside-guard refusals"
+  ],
+  "budget": {
+    "fixtures_max": 40,
+    "state_positions_max": 24,
+    "original_names_max": 200,
+    "capacity_max": 12,
+    "independent_native_permutation_capacity_max": 5,
+    "independent_native_composition_work_max": 2000000,
+    "solver_timeout_milliseconds": 3500,
+    "independent_wall_seconds": 120,
+    "sampled_rss_limit_kib": 524288
+  },
+  "controls": "Independent native named permutation DP and Z3 original named trajectory packing in registered small cases. Original degree and odd matching upper certificate with full named successor replay in larger cases. The worker also attempts exact fragment packing with a fixed operation cap.",
+  "decision_rule": "Match exact original names, locks, both deadlines and optimal score on each admitted case. Only certificate-construction orbits must have the predicted one- and two-lap census. Refuse both arbitrary longer-fragment inputs and check their original optimal scores independently. Separate caps and no novelty or causal inference.",
+  "worker_suite_after_freeze": "../control/heldout-packet.json"
+}

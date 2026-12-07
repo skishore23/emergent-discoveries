@@ -1,0 +1,67 @@
+{
+  "number": 3,
+  "round": 1,
+  "version": 1,
+  "status": "VERIFIED",
+  "decision": "CERTIFIED_DISJOINT_LOCKED_HANDOFFS",
+  "freeze_sha256": "0ab5cc3884b3ea4a947adb57f7728557a5a79d984160fcdae0d58da496dd2bc8",
+  "packet_sha256": "1f7151a223e755691cb06954dfa791ee819973df8aaa2ed5834808635d22c539",
+  "researcher_packet_sha256": "2936265824d5e5256836dff3350364de3274939174cffe93bf4fb8cdb38591cf",
+  "configurations": 33,
+  "fixed_name_score_total": 144,
+  "guarded_configurations": 31,
+  "independent_original_controls": 33,
+  "native_links": 1000,
+  "outside_guard_refusals": 2,
+  "tampered_wires_rejected": 31,
+  "descriptive_examples": {
+    "partly-short-pentagon": {
+      "score": 2,
+      "status": "verified",
+      "native_orbits": [
+        {
+          "1": 2,
+          "2": 1
+        }
+      ]
+    },
+    "three-state-circuit": {
+      "score": 3,
+      "status": "verified",
+      "native_orbits": [
+        {
+          "1": 1,
+          "2": 1
+        }
+      ]
+    },
+    "mixed-native-deadlines": {
+      "score": 14,
+      "status": "verified",
+      "native_orbits": [
+        {
+          "1": 3
+        },
+        {
+          "1": 4
+        },
+        {
+          "1": 1,
+          "2": 1
+        }
+      ]
+    },
+    "even-conflict-pentagon": {
+      "score": 0,
+      "status": "outside-guard",
+      "native_orbits": null
+    },
+    "positive-long-replay": {
+      "score": 2,
+      "status": "outside-guard",
+      "native_orbits": null
+    }
+  },
+  "scope": "Exact first-lap original return with disjoint locked names and deterministic state circuits. Controls use the original locks, selectors and positions. Two longer-fragment cases are outside the theorem. No strongest-control advantage or novelty claim.",
+  "actual_account_charges": null
+}

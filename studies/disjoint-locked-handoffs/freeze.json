@@ -1,0 +1,59 @@
+{
+  "cycle": 22,
+  "number": 2,
+  "round": 1,
+  "version": 1,
+  "status": "FROZEN",
+  "nomination_sha256": "ddfbc7db27d4fc03d20bb2bab2482b42e77382af0448eb6eeefaf1d132073bd2",
+  "contract_sha256": "3f06bf15034fada0653e44748c95944b827e4c607a2676985e0bc35c0756df22",
+  "development_review_sha256": "b6024a80170997248dc402bfccd7241738bbb1561f0f1bfdad462409c14d50af",
+  "artifacts": {
+    "return_lift.py": "a3c432c6f8eea3e0b1a5dc5d35838ef19149121d1bdd9a90e30e11c0ea683b8d",
+    "replay.py": "4cd8c1044487849ce1757502416cecf4028777440a0f070041c50962f5e5a2bd",
+    "fixture-format.md": "e49f4b65c491dd508f32d82e4c2ccef4fcea16320e4af470f009e1d2c82b06ab",
+    "proof.md": "3f2fd1524abffbc9111e15991721105b0911eed21213236d2596a58e38b1c757",
+    "development-replay.json": "bfa96f146e4ceb7f5147fea6786e1fbc620efc6221a16bc535a6500d1980e717",
+    "contract-v1.md": "3f06bf15034fada0653e44748c95944b827e4c607a2676985e0bc35c0756df22",
+    "nomination.json": "ddfbc7db27d4fc03d20bb2bab2482b42e77382af0448eb6eeefaf1d132073bd2"
+  },
+  "command": "/opt/homebrew/bin/python3.13 -B replay.py --input PACKET --output heldout-replay.json",
+  "development": "/opt/homebrew/bin/python3.13 -B replay.py --output development-replay.json",
+  "interpreter": {
+    "path": "/opt/homebrew/bin/python3.13",
+    "version": "3.13.12"
+  },
+  "resource_bounds": {
+    "cpu_seconds": 120,
+    "wall_seconds": 180,
+    "rss_bytes_sampled_per_fixture": 268435456,
+    "positions": 24,
+    "names_per_position": 12,
+    "names_per_fixture": 200,
+    "control_operations_per_method_per_fixture": 250000,
+    "named_control_max_width": 5,
+    "packet_bytes": 524288,
+    "fixtures": 128
+  },
+  "checker": "return_lift.check recomputes native name bijection, original locks, state deadline, actual orbit census, score, independently counted upper bound, and canonical witness profile. For ordinary witnesses require the same native link validation and exact score, with arbitrary optimal orbit profile.",
+  "controls": [
+    "original named permutation compositions",
+    "full named frozen-fragment exact-cover plus maximum set packing",
+    "ordinary multicycle edge coloring and odd capacity structural comparator, allowed the identical construction"
+  ],
+  "groups": [
+    "even",
+    "odd-subcritical",
+    "odd-excess",
+    "multiple",
+    "relabel-seam",
+    "outside-guard",
+    "empty",
+    "expanded"
+  ],
+  "decision_rules": {
+    "falsified": "Any valid disagreement with a native exact control, invalid canonical named lift, or unexpected guard result refutes the registered computational prediction. Record and retain the failing fixture.",
+    "exploratory_pass": "Each registered substantive guarded group even, odd-subcritical, odd-excess, multiple, relabel-seam contains at least one checked unseen witness and an agreeing exact ordinary control. Group outside-guard requires theorem refusal and separate exact native agreement with expected score. Empty and expanded are supplemental. Any out-of-guard input is excluded from in-guard statistics.",
+    "partial": "Missing groups, malformed inputs, unbound packet, or resource caps are partial coverage. UNKNOWN_RESOURCE_CAP is distinct from infeasibility. Do not declare independent verification prior to matching signed final review.",
+    "comparison": "No procedure advantage claim; ordinary structural comparator may use exactly the same witness construction. Report exact agreement and bounded control unknowns separately."
+  }
+}

@@ -1,0 +1,5 @@
+# Frozen fixture format
+
+The input is a JSON array or an object with a fixtures array. Each fixture has a distinct string id, a group string, an integer checkpoints (at least 3), a positions array, and a locks array. Each position object has id, checkpoint (zero-based), next (the next position's id), and names (globally unique explicit strings). A locked link is [source_name,target_name]. A deliberately out-of-guard fixture also supplies outside_guard=true and expected_native_score so exact ordinary replay can falsify its proposed boundary. Every fixture can use arbitrary order and original IDs. Ordinary search returns UNKNOWN_RESOURCE_CAP if it cannot certify a score within the frozen deterministic cap.
+
+Groups: even, odd-subcritical, odd-excess, multiple, relabel-seam, outside-guard, empty, expanded. Labels do not alter the optimization. Mixed-width small controls are eligible when each circuit width is at most five; larger cases still attempt fragment control. Expanded candidate-only replay is reported with ordinary-control coverage explicitly unknown. Match both SHA-256-bound source files and the exact input hash when reporting replay.
