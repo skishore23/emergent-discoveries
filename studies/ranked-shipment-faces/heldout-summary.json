@@ -1,0 +1,28 @@
+{
+  "decision": "VERIFIED",
+  "status": "VERIFIED",
+  "verdict": "VERIFIED",
+  "certification_decision": "VERIFIED",
+  "freeze_sha256": "c68c3512ee76bc5f550f83a7fcc290e014cd675b75e7239e5d38b55a76eb3d09",
+  "solver_sha256": "ee5ed5a4c39c1078a706c350f830af7e003bae7232d2f06a37f7989d06697f62",
+  "packet_sha256": "e45696360742198eb8bcc3932694b712f6f407fefe72a838c6d4080fd362f054",
+  "original_domain_configurations": 20,
+  "certified_cases": 17,
+  "structural_refusals": 2,
+  "native_infeasibility_confirmations": 1,
+  "native_price_winner_checks": 1178,
+  "weighted_retention_winner_checks": 1178,
+  "exact_original_exposure_certificates": 89,
+  "mutation_rejections": 69,
+  "malformed_or_limit_guards": 7,
+  "native_station_transfer": {
+    "searched": 100,
+    "qualified": 7,
+    "scenarios": 13,
+    "winners": 5
+  },
+  "original_flow_control": "Exact network-simplex native identity agrees on every admitted original scenario.",
+  "freeze_scope_correction": "The pinned human note counted 19. Its unchanged generator defines 20 configurations, all scored.",
+  "mathematical_priority": "OPEN",
+  "speed_or_architecture_advantage": "UNTESTED"
+}

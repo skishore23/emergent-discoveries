@@ -1,0 +1,5 @@
+# Round 1 revision history
+
+1. Registered the face-restricted shipment prediction in contract-v1.md and nomination-v1.json. The supplied shell rejected temporary here-documents, so the contract was written with relative patching and the nomination with the isolated Homebrew Python. The coordinator admitted the resulting exact hashes before any solver implementation.
+2. Added the coordinator's original triangle counterexample to the proof and development guards. Replaced the planned general Cohen–Macaulay invocation with an elementary polynomial division proof on the same relative polar support sets. The theorem and registered prediction did not change. The proof also shows why shipment support-point minors are unimodular and supplies an original one-round map replay.
+3. During development, the direct test harness passed internal tuple vectors to an interface requiring JSON-style arrays. It now supplies lists. The scenario-limit fixture first chose a budget below the actual limit, then extended the lane array without extending prices. Both fixture errors were corrected. The frozen run passes.

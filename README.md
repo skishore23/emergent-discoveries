@@ -18,6 +18,7 @@ This repository publishes mathematical results and algorithms developed with Eme
 | Can two alternative swap rounds share one exact placement? | [Simultaneous-round reconstruction](studies/simultaneous-round-reconstruction/README.md) shows how the second round changes the problem from integral flow to arbitrary tripartite quotas. |
 | How many ranked backup trees can be first to survive a set of failed links? | [Spanning-tree failure capacity](studies/spanning-tree-failure-capacity/README.md) gives the exact cographic h-vector bound and preserves the original weighted winner. |
 | Can quotas that each preserve whole-unit dispatch force fractional units together? | [Dispatch quota refinement](studies/dispatch-quota-refinement/README.md) identifies the least exact denominator and the two-cycle obstruction. |
+| How many whole-unit shipment plans can become cheapest when a few lanes are fixed? | [Ranked shipment faces](studies/ranked-shipment-faces/README.md) combines an exact h-vector capacity law with native integral reconstruction. |
 
 ## Try a check
 
