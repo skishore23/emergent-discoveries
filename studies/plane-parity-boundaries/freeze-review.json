@@ -1,0 +1,30 @@
+{
+  "number": 2,
+  "round": 1,
+  "decision": "ACCEPT_FREEZE",
+  "status": "FROZEN",
+  "review_at_utc": "2026-12-07T02:35:02.037739+00:00",
+  "heldout_opened": false,
+  "seed": 2986428240,
+  "freeze_sha256": "8ff287aafcb324c1bb4964cacf629f9b12752610f0ebcd1fd1f57c25f62cf07b",
+  "proof_sha256": "8bd1af8daa296bbd94faef0317291a56ee54e833e547e0f2dbe31b1d441b825e",
+  "independent_sha256": {
+    "parity_reference.py": "a3c0b1b31e2bd5ead1f234564b362443a4d851c1c8764fa274d55f7e11f999a4",
+    "plane_reference.py": "892d6f3a7180cddf4e05c19c1e445784799abcbc2332f45bf5b37bfe2e405622",
+    "plane_cases.py": "71163dd36f61ced4403f3d8c3df4b356eec27d9f18848f22e51e1034b7a7689a",
+    "plane_score.py": "a50f1c9dffa63072482ec05fd306c45f588d0cc955b9a005e15cdcfaa32e75e3",
+    "local_guard.py": "4ba392a4323dbe5d136ca15818d0d96651fe8e027cf41583c41837fd63b8dc1a"
+  },
+  "controls": "Direct original-arc enumeration, independent facial walk and all dual bipartitions, native bond test, directed circuit enumeration, and original verification of every rendered bit/cut pair.",
+  "budget": {
+    "max_configurations": 13,
+    "max_edges": 8,
+    "max_primal_vertices": 5,
+    "cpu_seconds_per_call": 60,
+    "wall_seconds_per_call": 60,
+    "sampled_rss_kib": 262144,
+    "candidate_in_process_peak_stop_kib": 131072,
+    "evaluation_invocations_total_limit": 20
+  },
+  "rule": "All original fixed-shore margins, circuit orientations and witnesses, bond decisions, genuine exterior graph exclusion, matched signed counterexample and strict joint correction must agree. No optimum claim from the lowest simple circuit and no relative algorithm or research-procedure conclusion."
+}

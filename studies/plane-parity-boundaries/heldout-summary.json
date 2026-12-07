@@ -1,0 +1,87 @@
+{
+  "number": 2,
+  "round": 1,
+  "decision": "VERIFIED",
+  "status": "VERIFIED",
+  "freeze_sha256": "8ff287aafcb324c1bb4964cacf629f9b12752610f0ebcd1fd1f57c25f62cf07b",
+  "proof_sha256": "8bd1af8daa296bbd94faef0317291a56ee54e833e547e0f2dbe31b1d441b825e",
+  "packet_sha256": "164446cf973730b84eb0cfa9091e0f180edab41fafac634b5c582f9acd8896ce",
+  "configurations": 13,
+  "exact_original_shores": 200,
+  "joint_correction_example": {
+    "boundary": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        4,
+        3,
+        5
+      ],
+      [
+        2,
+        1,
+        7
+      ],
+      [
+        5,
+        2,
+        8
+      ],
+      [
+        0,
+        4,
+        10
+      ],
+      [
+        3,
+        5,
+        12
+      ],
+      [
+        2,
+        0,
+        14
+      ]
+    ],
+    "correction": 2,
+    "expected": -6,
+    "original_minimum": -6,
+    "shore": 6,
+    "signed": -8
+  },
+  "matched_signed_pair": [
+    {
+      "id": "signed-three-edge-tree",
+      "original": 0,
+      "signed": -2
+    },
+    {
+      "id": "signed-triangle-tie",
+      "original": -2,
+      "signed": -2
+    }
+  ],
+  "native_oriented_bonds": 154,
+  "original_admissible_labels": 22096,
+  "outcomes": {
+    "negative": 5,
+    "nonspherical": 1,
+    "saturated": 7
+  },
+  "seed": 2986428240,
+  "simple_circuit_lifts": 154,
+  "tamper_rejections": 1,
+  "valid_plane_instances": 12,
+  "ordinary_bond_decision_matches": 12,
+  "ordinary_signed_false_alarms": 5,
+  "simple_circuit_minimum_misses_exact_global_margin": 0,
+  "scope": "The exact plane-dual bipartization correction on specified original shores, simple-circuit decision with named lift, and ordinary native bond equality. No polynomial-time or procedure advantage claim."
+}

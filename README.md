@@ -29,6 +29,7 @@ This repository publishes mathematical results and algorithms developed with Eme
 | When can cyclic blocks save exactly two swaps in a prescribed station-ring repair? | [Separated-cycle repair](studies/separated-cycle-ring-repair/README.md) gives a linear algorithm and proves that tail placement matters even at fixed graph and cycle counts. |
 | When can every locally consistent parity report lift to an integer dispatch? | [Parity-disclosure saturation](studies/parity-dispatch-saturation/README.md) gives an exact cut-and-parity-join test with original dispatch and obstruction witnesses. |
 | Can universal parity lift be hard even when each cut's worst disclosure is easy? | [Parity-dispatch hardness](studies/parity-dispatch-hardness/README.md) proves coNP-completeness on simple bipartite networks and lifts a MAX-CUT obstruction to original arc bits. |
+| What does a plane embedding reveal about parity lift when vertex degrees are odd? | [Plane parity boundaries](studies/plane-parity-boundaries/README.md) gives the exact joint dual correction and reconstructs native witnesses from directed dual circuits. |
 
 ## Try a check
 

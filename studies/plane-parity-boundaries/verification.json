@@ -1,0 +1,6031 @@
+{
+  "configurations": 13,
+  "exact_original_shores": 200,
+  "joint_correction_example": {
+    "boundary": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        4,
+        3,
+        5
+      ],
+      [
+        2,
+        1,
+        7
+      ],
+      [
+        5,
+        2,
+        8
+      ],
+      [
+        0,
+        4,
+        10
+      ],
+      [
+        3,
+        5,
+        12
+      ],
+      [
+        2,
+        0,
+        14
+      ]
+    ],
+    "correction": 2,
+    "expected": -6,
+    "original_minimum": -6,
+    "shore": 6,
+    "signed": -8
+  },
+  "matched_signed_pair": [
+    {
+      "id": "signed-three-edge-tree",
+      "original": 0,
+      "signed": -2
+    },
+    {
+      "id": "signed-triangle-tie",
+      "original": -2,
+      "signed": -2
+    }
+  ],
+  "native_oriented_bonds": 154,
+  "original_admissible_labels": 22096,
+  "outcomes": {
+    "negative": 5,
+    "nonspherical": 1,
+    "saturated": 7
+  },
+  "rows": [
+    {
+      "id": "signed-three-edge-tree",
+      "result": {
+        "admissible_disclosures": 8,
+        "bond_minimum": 0,
+        "circuit_minimum_including_empty": 0,
+        "circuits": [
+          {
+            "darts": [
+              0
+            ],
+            "lifted_disclosure_mask": 0,
+            "margin": 0,
+            "shore_mask": 13
+          },
+          {
+            "darts": [
+              1
+            ],
+            "lifted_disclosure_mask": 0,
+            "margin": 0,
+            "shore_mask": 2
+          },
+          {
+            "darts": [
+              2
+            ],
+            "lifted_disclosure_mask": 0,
+            "margin": 2,
+            "shore_mask": 14
+          },
+          {
+            "darts": [
+              3
+            ],
+            "lifted_disclosure_mask": 0,
+            "margin": 2,
+            "shore_mask": 1
+          },
+          {
+            "darts": [
+              4
+            ],
+            "lifted_disclosure_mask": 0,
+            "margin": 0,
+            "shore_mask": 11
+          },
+          {
+            "darts": [
+              5
+            ],
+            "lifted_disclosure_mask": 0,
+            "margin": 0,
+            "shore_mask": 4
+          }
+        ],
+        "dual_faces_of_darts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "name": "signed-three-edge-tree",
+        "named_arcs": [
+          {
+            "arc": "a0",
+            "head": 1,
+            "lower": 0,
+            "tail": 3,
+            "upper": 1
+          },
+          {
+            "arc": "a1",
+            "head": 3,
+            "lower": 0,
+            "tail": 1,
+            "upper": 1
+          },
+          {
+            "arc": "a2",
+            "head": 0,
+            "lower": 0,
+            "tail": 3,
+            "upper": 3
+          },
+          {
+            "arc": "a3",
+            "head": 3,
+            "lower": 0,
+            "tail": 0,
+            "upper": 3
+          },
+          {
+            "arc": "a4",
+            "head": 2,
+            "lower": 0,
+            "tail": 3,
+            "upper": 1
+          },
+          {
+            "arc": "a5",
+            "head": 3,
+            "lower": 0,
+            "tail": 2,
+            "upper": 1
+          }
+        ],
+        "native_minimum": 0,
+        "rotation": [
+          [
+            3
+          ],
+          [
+            1
+          ],
+          [
+            5
+          ],
+          [
+            4,
+            2,
+            0
+          ]
+        ],
+        "shores": [
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 0,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 0,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              3
+            ],
+            "lifted_disclosure_mask": 0,
+            "native": 2,
+            "shore_mask": 1,
+            "signed": 1
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 0,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1
+            ],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 2,
+            "signed": -1
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              1,
+              3
+            ],
+            "lifted_disclosure_mask": 0,
+            "native": 2,
+            "shore_mask": 3,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 0,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              5
+            ],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 4,
+            "signed": -1
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              3,
+              5
+            ],
+            "lifted_disclosure_mask": 0,
+            "native": 2,
+            "shore_mask": 5,
+            "signed": 0
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              1,
+              5
+            ],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 6,
+            "signed": -2
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 3,
+            "crossing_outgoing_darts": [
+              1,
+              3,
+              5
+            ],
+            "lifted_disclosure_mask": 0,
+            "native": 2,
+            "shore_mask": 7,
+            "signed": -1
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 3,
+            "crossing_outgoing_darts": [
+              0,
+              2,
+              4
+            ],
+            "lifted_disclosure_mask": 0,
+            "native": 2,
+            "shore_mask": 8,
+            "signed": -1
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              0,
+              4
+            ],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 9,
+            "signed": -2
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              2,
+              4
+            ],
+            "lifted_disclosure_mask": 0,
+            "native": 2,
+            "shore_mask": 10,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 0,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              4
+            ],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 11,
+            "signed": -1
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              0,
+              2
+            ],
+            "lifted_disclosure_mask": 0,
+            "native": 2,
+            "shore_mask": 12,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 0,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0
+            ],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 13,
+            "signed": -1
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 0,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              2
+            ],
+            "lifted_disclosure_mask": 0,
+            "native": 2,
+            "shore_mask": 14,
+            "signed": 1
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 15,
+            "signed": 0
+          }
+        ],
+        "signed_minimum": -2
+      },
+      "status": "saturated"
+    },
+    {
+      "id": "signed-triangle-tie",
+      "result": {
+        "admissible_disclosures": 16,
+        "bond_minimum": -2,
+        "circuit_minimum_including_empty": -2,
+        "circuits": [
+          {
+            "darts": [
+              0,
+              2
+            ],
+            "lifted_disclosure_mask": 26,
+            "margin": -2,
+            "shore_mask": 4
+          },
+          {
+            "darts": [
+              0,
+              5
+            ],
+            "lifted_disclosure_mask": 22,
+            "margin": -2,
+            "shore_mask": 5
+          },
+          {
+            "darts": [
+              3,
+              1
+            ],
+            "lifted_disclosure_mask": 21,
+            "margin": -2,
+            "shore_mask": 3
+          },
+          {
+            "darts": [
+              3,
+              5
+            ],
+            "lifted_disclosure_mask": 21,
+            "margin": -2,
+            "shore_mask": 1
+          },
+          {
+            "darts": [
+              4,
+              1
+            ],
+            "lifted_disclosure_mask": 37,
+            "margin": -2,
+            "shore_mask": 2
+          },
+          {
+            "darts": [
+              4,
+              2
+            ],
+            "lifted_disclosure_mask": 41,
+            "margin": -2,
+            "shore_mask": 6
+          }
+        ],
+        "dual_faces_of_darts": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "name": "signed-triangle-tie",
+        "named_arcs": [
+          {
+            "arc": "a0",
+            "head": 1,
+            "lower": 0,
+            "tail": 2,
+            "upper": 1
+          },
+          {
+            "arc": "a1",
+            "head": 2,
+            "lower": 0,
+            "tail": 1,
+            "upper": 1
+          },
+          {
+            "arc": "a2",
+            "head": 0,
+            "lower": 0,
+            "tail": 2,
+            "upper": 1
+          },
+          {
+            "arc": "a3",
+            "head": 2,
+            "lower": 0,
+            "tail": 0,
+            "upper": 1
+          },
+          {
+            "arc": "a4",
+            "head": 0,
+            "lower": 0,
+            "tail": 1,
+            "upper": 1
+          },
+          {
+            "arc": "a5",
+            "head": 1,
+            "lower": 0,
+            "tail": 0,
+            "upper": 1
+          }
+        ],
+        "native_minimum": -2,
+        "rotation": [
+          [
+            3,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "shores": [
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 0,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 21,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              3,
+              5
+            ],
+            "lifted_disclosure_mask": 21,
+            "native": -2,
+            "shore_mask": 1,
+            "signed": -2
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 37,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              1,
+              4
+            ],
+            "lifted_disclosure_mask": 37,
+            "native": -2,
+            "shore_mask": 2,
+            "signed": -2
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 21,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              1,
+              3
+            ],
+            "lifted_disclosure_mask": 21,
+            "native": -2,
+            "shore_mask": 3,
+            "signed": -2
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 26,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              0,
+              2
+            ],
+            "lifted_disclosure_mask": 26,
+            "native": -2,
+            "shore_mask": 4,
+            "signed": -2
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 22,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              0,
+              5
+            ],
+            "lifted_disclosure_mask": 22,
+            "native": -2,
+            "shore_mask": 5,
+            "signed": -2
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 41,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              2,
+              4
+            ],
+            "lifted_disclosure_mask": 41,
+            "native": -2,
+            "shore_mask": 6,
+            "signed": -2
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 7,
+            "signed": 0
+          }
+        ],
+        "signed_minimum": -2
+      },
+      "status": "negative"
+    },
+    {
+      "id": "asymmetric-triangle",
+      "result": {
+        "admissible_disclosures": 16,
+        "bond_minimum": -2,
+        "circuit_minimum_including_empty": -2,
+        "circuits": [
+          {
+            "darts": [
+              0,
+              2
+            ],
+            "lifted_disclosure_mask": 26,
+            "margin": 0,
+            "shore_mask": 3
+          },
+          {
+            "darts": [
+              0,
+              4
+            ],
+            "lifted_disclosure_mask": 38,
+            "margin": 4,
+            "shore_mask": 2
+          },
+          {
+            "darts": [
+              3,
+              1
+            ],
+            "lifted_disclosure_mask": 21,
+            "margin": 2,
+            "shore_mask": 4
+          },
+          {
+            "darts": [
+              3,
+              4
+            ],
+            "lifted_disclosure_mask": 37,
+            "margin": 6,
+            "shore_mask": 6
+          },
+          {
+            "darts": [
+              5,
+              1
+            ],
+            "lifted_disclosure_mask": 21,
+            "margin": -2,
+            "shore_mask": 5
+          },
+          {
+            "darts": [
+              5,
+              2
+            ],
+            "lifted_disclosure_mask": 25,
+            "margin": -2,
+            "shore_mask": 1
+          }
+        ],
+        "dual_faces_of_darts": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "name": "asymmetric-triangle",
+        "named_arcs": [
+          {
+            "arc": "a0",
+            "head": 2,
+            "lower": 0,
+            "tail": 1,
+            "upper": 3
+          },
+          {
+            "arc": "a1",
+            "head": 1,
+            "lower": 0,
+            "tail": 2,
+            "upper": 1
+          },
+          {
+            "arc": "a2",
+            "head": 2,
+            "lower": 0,
+            "tail": 0,
+            "upper": 1
+          },
+          {
+            "arc": "a3",
+            "head": 0,
+            "lower": 0,
+            "tail": 2,
+            "upper": 5
+          },
+          {
+            "arc": "a4",
+            "head": 0,
+            "lower": 0,
+            "tail": 1,
+            "upper": 5
+          },
+          {
+            "arc": "a5",
+            "head": 1,
+            "lower": 0,
+            "tail": 0,
+            "upper": 1
+          }
+        ],
+        "native_minimum": -2,
+        "rotation": [
+          [
+            5,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "shores": [
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 0,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 25,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              2,
+              5
+            ],
+            "lifted_disclosure_mask": 25,
+            "native": -2,
+            "shore_mask": 1,
+            "signed": -2
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 38,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              0,
+              4
+            ],
+            "lifted_disclosure_mask": 38,
+            "native": 4,
+            "shore_mask": 2,
+            "signed": 4
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 26,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              0,
+              2
+            ],
+            "lifted_disclosure_mask": 26,
+            "native": 0,
+            "shore_mask": 3,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 21,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              1,
+              3
+            ],
+            "lifted_disclosure_mask": 21,
+            "native": 2,
+            "shore_mask": 4,
+            "signed": 2
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 21,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              1,
+              5
+            ],
+            "lifted_disclosure_mask": 21,
+            "native": -2,
+            "shore_mask": 5,
+            "signed": -2
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 37,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              3,
+              4
+            ],
+            "lifted_disclosure_mask": 37,
+            "native": 6,
+            "shore_mask": 6,
+            "signed": 6
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 7,
+            "signed": 0
+          }
+        ],
+        "signed_minimum": -2
+      },
+      "status": "negative"
+    },
+    {
+      "id": "primal-parallel",
+      "result": {
+        "admissible_disclosures": 32,
+        "bond_minimum": 0,
+        "circuit_minimum_including_empty": 0,
+        "circuits": [
+          {
+            "darts": [
+              0,
+              2,
+              4
+            ],
+            "lifted_disclosure_mask": 34,
+            "margin": 2,
+            "shore_mask": 2
+          },
+          {
+            "darts": [
+              5,
+              3,
+              1
+            ],
+            "lifted_disclosure_mask": 17,
+            "margin": 4,
+            "shore_mask": 1
+          }
+        ],
+        "dual_faces_of_darts": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        "name": "primal-parallel",
+        "named_arcs": [
+          {
+            "arc": "a0",
+            "head": 0,
+            "lower": 0,
+            "tail": 1,
+            "upper": 3
+          },
+          {
+            "arc": "a1",
+            "head": 1,
+            "lower": 0,
+            "tail": 0,
+            "upper": 5
+          },
+          {
+            "arc": "a2",
+            "head": 0,
+            "lower": 0,
+            "tail": 1,
+            "upper": 1
+          },
+          {
+            "arc": "a3",
+            "head": 1,
+            "lower": 0,
+            "tail": 0,
+            "upper": 3
+          },
+          {
+            "arc": "a4",
+            "head": 0,
+            "lower": 0,
+            "tail": 1,
+            "upper": 3
+          },
+          {
+            "arc": "a5",
+            "head": 1,
+            "lower": 0,
+            "tail": 0,
+            "upper": 1
+          }
+        ],
+        "native_minimum": 0,
+        "rotation": [
+          [
+            5,
+            3,
+            1
+          ],
+          [
+            2,
+            4,
+            0
+          ]
+        ],
+        "shores": [
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 0,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 5,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              3,
+              5
+            ],
+            "lifted_disclosure_mask": 17,
+            "native": 4,
+            "shore_mask": 1,
+            "signed": 3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 10,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              2,
+              4
+            ],
+            "lifted_disclosure_mask": 34,
+            "native": 2,
+            "shore_mask": 2,
+            "signed": 1
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 3,
+            "signed": 0
+          }
+        ],
+        "signed_minimum": 0
+      },
+      "status": "saturated"
+    },
+    {
+      "id": "primal-loop-and-bridge",
+      "result": {
+        "admissible_disclosures": 8,
+        "bond_minimum": 0,
+        "circuit_minimum_including_empty": 0,
+        "circuits": [
+          {
+            "darts": [
+              2
+            ],
+            "lifted_disclosure_mask": 0,
+            "margin": 0,
+            "shore_mask": 2
+          },
+          {
+            "darts": [
+              3
+            ],
+            "lifted_disclosure_mask": 0,
+            "margin": 0,
+            "shore_mask": 1
+          }
+        ],
+        "dual_faces_of_darts": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "name": "primal-loop-and-bridge",
+        "named_arcs": [
+          {
+            "arc": "a0",
+            "head": 0,
+            "lower": 0,
+            "tail": 0,
+            "upper": 5
+          },
+          {
+            "arc": "a1",
+            "head": 0,
+            "lower": 0,
+            "tail": 0,
+            "upper": 1
+          },
+          {
+            "arc": "a2",
+            "head": 0,
+            "lower": 0,
+            "tail": 1,
+            "upper": 1
+          },
+          {
+            "arc": "a3",
+            "head": 1,
+            "lower": 0,
+            "tail": 0,
+            "upper": 1
+          }
+        ],
+        "native_minimum": 0,
+        "rotation": [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            2
+          ]
+        ],
+        "shores": [
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 0,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 0,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              3
+            ],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 1,
+            "signed": -1
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 0,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              2
+            ],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 2,
+            "signed": -1
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 3,
+            "signed": 0
+          }
+        ],
+        "signed_minimum": -1
+      },
+      "status": "saturated"
+    },
+    {
+      "id": "dual-digon-and-six-cycle",
+      "result": {
+        "admissible_disclosures": 8192,
+        "bond_minimum": -6,
+        "circuit_minimum_including_empty": -6,
+        "circuits": [
+          {
+            "darts": [
+              0,
+              6,
+              2
+            ],
+            "lifted_disclosure_mask": 17418,
+            "margin": -2,
+            "shore_mask": 13
+          },
+          {
+            "darts": [
+              0,
+              6,
+              9,
+              13,
+              4,
+              11
+            ],
+            "lifted_disclosure_mask": 5538,
+            "margin": -6,
+            "shore_mask": 8
+          },
+          {
+            "darts": [
+              0,
+              6,
+              14
+            ],
+            "lifted_disclosure_mask": 33798,
+            "margin": -2,
+            "shore_mask": 12
+          },
+          {
+            "darts": [
+              3,
+              7,
+              1
+            ],
+            "lifted_disclosure_mask": 17413,
+            "margin": -2,
+            "shore_mask": 2
+          },
+          {
+            "darts": [
+              3,
+              9,
+              13,
+              4,
+              11
+            ],
+            "lifted_disclosure_mask": 21541,
+            "margin": -4,
+            "shore_mask": 10
+          },
+          {
+            "darts": [
+              3,
+              14
+            ],
+            "lifted_disclosure_mask": 33797,
+            "margin": -2,
+            "shore_mask": 14
+          },
+          {
+            "darts": [
+              10,
+              5,
+              12,
+              8,
+              2
+            ],
+            "lifted_disclosure_mask": 26649,
+            "margin": -4,
+            "shore_mask": 5
+          },
+          {
+            "darts": [
+              10,
+              5,
+              12,
+              8,
+              7,
+              1
+            ],
+            "lifted_disclosure_mask": 10833,
+            "margin": -6,
+            "shore_mask": 7
+          },
+          {
+            "darts": [
+              10,
+              5,
+              12,
+              8,
+              14
+            ],
+            "lifted_disclosure_mask": 43029,
+            "margin": -4,
+            "shore_mask": 4
+          },
+          {
+            "darts": [
+              15,
+              2
+            ],
+            "lifted_disclosure_mask": 17417,
+            "margin": -2,
+            "shore_mask": 1
+          },
+          {
+            "darts": [
+              15,
+              7,
+              1
+            ],
+            "lifted_disclosure_mask": 17413,
+            "margin": -2,
+            "shore_mask": 3
+          },
+          {
+            "darts": [
+              15,
+              9,
+              13,
+              4,
+              11
+            ],
+            "lifted_disclosure_mask": 21541,
+            "margin": -4,
+            "shore_mask": 11
+          }
+        ],
+        "dual_faces_of_darts": [
+          0,
+          1,
+          2,
+          0,
+          3,
+          4,
+          1,
+          2,
+          5,
+          2,
+          0,
+          4,
+          3,
+          5,
+          2,
+          0
+        ],
+        "name": "dual-digon-and-six-cycle",
+        "named_arcs": [
+          {
+            "arc": "a0",
+            "head": 1,
+            "lower": 0,
+            "tail": 3,
+            "upper": 1
+          },
+          {
+            "arc": "a1",
+            "head": 3,
+            "lower": 0,
+            "tail": 1,
+            "upper": 1
+          },
+          {
+            "arc": "a2",
+            "head": 1,
+            "lower": 0,
+            "tail": 0,
+            "upper": 1
+          },
+          {
+            "arc": "a3",
+            "head": 0,
+            "lower": 0,
+            "tail": 1,
+            "upper": 1
+          },
+          {
+            "arc": "a4",
+            "head": 2,
+            "lower": 0,
+            "tail": 3,
+            "upper": 1
+          },
+          {
+            "arc": "a5",
+            "head": 3,
+            "lower": 0,
+            "tail": 2,
+            "upper": 1
+          },
+          {
+            "arc": "a6",
+            "head": 1,
+            "lower": 0,
+            "tail": 3,
+            "upper": 1
+          },
+          {
+            "arc": "a7",
+            "head": 3,
+            "lower": 0,
+            "tail": 1,
+            "upper": 1
+          },
+          {
+            "arc": "a8",
+            "head": 3,
+            "lower": 0,
+            "tail": 2,
+            "upper": 1
+          },
+          {
+            "arc": "a9",
+            "head": 2,
+            "lower": 0,
+            "tail": 3,
+            "upper": 1
+          },
+          {
+            "arc": "a10",
+            "head": 3,
+            "lower": 0,
+            "tail": 2,
+            "upper": 1
+          },
+          {
+            "arc": "a11",
+            "head": 2,
+            "lower": 0,
+            "tail": 3,
+            "upper": 1
+          },
+          {
+            "arc": "a12",
+            "head": 3,
+            "lower": 0,
+            "tail": 2,
+            "upper": 1
+          },
+          {
+            "arc": "a13",
+            "head": 2,
+            "lower": 0,
+            "tail": 3,
+            "upper": 1
+          },
+          {
+            "arc": "a14",
+            "head": 0,
+            "lower": 0,
+            "tail": 2,
+            "upper": 1
+          },
+          {
+            "arc": "a15",
+            "head": 2,
+            "lower": 0,
+            "tail": 0,
+            "upper": 1
+          }
+        ],
+        "native_minimum": -6,
+        "rotation": [
+          [
+            15,
+            2
+          ],
+          [
+            7,
+            1,
+            3
+          ],
+          [
+            5,
+            12,
+            8,
+            14,
+            10
+          ],
+          [
+            0,
+            6,
+            9,
+            13,
+            4,
+            11
+          ]
+        ],
+        "shores": [
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 0,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 16409,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              2,
+              15
+            ],
+            "lifted_disclosure_mask": 17417,
+            "native": -2,
+            "shore_mask": 1,
+            "signed": -2
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 65,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              3,
+              7
+            ],
+            "lifted_disclosure_mask": 17413,
+            "native": -2,
+            "shore_mask": 2,
+            "signed": -3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 65,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              7,
+              15
+            ],
+            "lifted_disclosure_mask": 17413,
+            "native": -2,
+            "shore_mask": 3,
+            "signed": -3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 10768,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              5,
+              8,
+              10,
+              12,
+              14
+            ],
+            "lifted_disclosure_mask": 43029,
+            "native": -4,
+            "shore_mask": 4,
+            "signed": -5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 10768,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              2,
+              5,
+              8,
+              10,
+              12
+            ],
+            "lifted_disclosure_mask": 26649,
+            "native": -4,
+            "shore_mask": 5,
+            "signed": -5
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 10833,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              1,
+              3,
+              5,
+              7,
+              8,
+              10,
+              12,
+              14
+            ],
+            "lifted_disclosure_mask": 43029,
+            "native": -6,
+            "shore_mask": 6,
+            "signed": -8
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 10833,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              1,
+              5,
+              7,
+              8,
+              10,
+              12
+            ],
+            "lifted_disclosure_mask": 10833,
+            "native": -6,
+            "shore_mask": 7,
+            "signed": -6
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 5538,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              0,
+              4,
+              6,
+              9,
+              11,
+              13
+            ],
+            "lifted_disclosure_mask": 5538,
+            "native": -6,
+            "shore_mask": 8,
+            "signed": -6
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 5538,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              0,
+              2,
+              4,
+              6,
+              9,
+              11,
+              13,
+              15
+            ],
+            "lifted_disclosure_mask": 21546,
+            "native": -6,
+            "shore_mask": 9,
+            "signed": -8
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 5408,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              3,
+              4,
+              9,
+              11,
+              13
+            ],
+            "lifted_disclosure_mask": 21541,
+            "native": -4,
+            "shore_mask": 10,
+            "signed": -5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 5408,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              4,
+              9,
+              11,
+              13,
+              15
+            ],
+            "lifted_disclosure_mask": 21541,
+            "native": -4,
+            "shore_mask": 11,
+            "signed": -5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 130,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              6,
+              14
+            ],
+            "lifted_disclosure_mask": 33798,
+            "native": -2,
+            "shore_mask": 12,
+            "signed": -3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 130,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              2,
+              6
+            ],
+            "lifted_disclosure_mask": 17418,
+            "native": -2,
+            "shore_mask": 13,
+            "signed": -3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 32789,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              3,
+              14
+            ],
+            "lifted_disclosure_mask": 33797,
+            "native": -2,
+            "shore_mask": 14,
+            "signed": -2
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 15,
+            "signed": 0
+          }
+        ],
+        "signed_minimum": -8
+      },
+      "status": "negative"
+    },
+    {
+      "id": "nonplane-bouquet",
+      "status": "nonspherical"
+    },
+    {
+      "id": "wheel-0",
+      "result": {
+        "admissible_disclosures": 4096,
+        "bond_minimum": 0,
+        "circuit_minimum_including_empty": 0,
+        "circuits": [
+          {
+            "darts": [
+              0,
+              2,
+              4,
+              7,
+              8
+            ],
+            "lifted_disclosure_mask": 554,
+            "margin": 12,
+            "shore_mask": 20
+          },
+          {
+            "darts": [
+              0,
+              2,
+              13
+            ],
+            "lifted_disclosure_mask": 4354,
+            "margin": 6,
+            "shore_mask": 16
+          },
+          {
+            "darts": [
+              0,
+              11,
+              6,
+              5,
+              13
+            ],
+            "lifted_disclosure_mask": 21522,
+            "margin": 4,
+            "shore_mask": 26
+          },
+          {
+            "darts": [
+              0,
+              11,
+              8
+            ],
+            "lifted_disclosure_mask": 4610,
+            "margin": 2,
+            "shore_mask": 30
+          },
+          {
+            "darts": [
+              0,
+              15,
+              5,
+              13
+            ],
+            "lifted_disclosure_mask": 21522,
+            "margin": 6,
+            "shore_mask": 24
+          },
+          {
+            "darts": [
+              0,
+              15,
+              7,
+              8
+            ],
+            "lifted_disclosure_mask": 21074,
+            "margin": 6,
+            "shore_mask": 28
+          },
+          {
+            "darts": [
+              9,
+              6,
+              5,
+              3,
+              1
+            ],
+            "lifted_disclosure_mask": 277,
+            "margin": 6,
+            "shore_mask": 11
+          },
+          {
+            "darts": [
+              9,
+              6,
+              5,
+              13
+            ],
+            "lifted_disclosure_mask": 20881,
+            "margin": 4,
+            "shore_mask": 27
+          },
+          {
+            "darts": [
+              9,
+              6,
+              14,
+              1
+            ],
+            "lifted_disclosure_mask": 37265,
+            "margin": 4,
+            "shore_mask": 3
+          },
+          {
+            "darts": [
+              9,
+              6,
+              14,
+              2,
+              13
+            ],
+            "lifted_disclosure_mask": 38152,
+            "margin": 6,
+            "shore_mask": 19
+          },
+          {
+            "darts": [
+              9,
+              10,
+              1
+            ],
+            "lifted_disclosure_mask": 4353,
+            "margin": 6,
+            "shore_mask": 1
+          },
+          {
+            "darts": [
+              9,
+              10,
+              2,
+              13
+            ],
+            "lifted_disclosure_mask": 22792,
+            "margin": 6,
+            "shore_mask": 17
+          },
+          {
+            "darts": [
+              9,
+              10,
+              15,
+              5,
+              13
+            ],
+            "lifted_disclosure_mask": 22788,
+            "margin": 8,
+            "shore_mask": 25
+          },
+          {
+            "darts": [
+              12,
+              3,
+              1
+            ],
+            "lifted_disclosure_mask": 8449,
+            "margin": 4,
+            "shore_mask": 15
+          },
+          {
+            "darts": [
+              12,
+              3,
+              11,
+              8
+            ],
+            "lifted_disclosure_mask": 26116,
+            "margin": 0,
+            "shore_mask": 14
+          },
+          {
+            "darts": [
+              12,
+              3,
+              15,
+              7,
+              8
+            ],
+            "lifted_disclosure_mask": 26116,
+            "margin": 6,
+            "shore_mask": 12
+          },
+          {
+            "darts": [
+              12,
+              4,
+              7,
+              8
+            ],
+            "lifted_disclosure_mask": 25185,
+            "margin": 8,
+            "shore_mask": 4
+          },
+          {
+            "darts": [
+              12,
+              4,
+              7,
+              10,
+              1
+            ],
+            "lifted_disclosure_mask": 26657,
+            "margin": 12,
+            "shore_mask": 5
+          },
+          {
+            "darts": [
+              12,
+              4,
+              14,
+              1
+            ],
+            "lifted_disclosure_mask": 42017,
+            "margin": 8,
+            "shore_mask": 7
+          },
+          {
+            "darts": [
+              12,
+              4,
+              14,
+              11,
+              8
+            ],
+            "lifted_disclosure_mask": 42500,
+            "margin": 6,
+            "shore_mask": 6
+          },
+          {
+            "darts": [
+              2,
+              4,
+              7,
+              10
+            ],
+            "lifted_disclosure_mask": 2153,
+            "margin": 10,
+            "shore_mask": 21
+          },
+          {
+            "darts": [
+              2,
+              4,
+              14
+            ],
+            "lifted_disclosure_mask": 33801,
+            "margin": 8,
+            "shore_mask": 23
+          },
+          {
+            "darts": [
+              11,
+              6,
+              5,
+              3
+            ],
+            "lifted_disclosure_mask": 1173,
+            "margin": 0,
+            "shore_mask": 10
+          },
+          {
+            "darts": [
+              11,
+              6,
+              14
+            ],
+            "lifted_disclosure_mask": 33797,
+            "margin": 0,
+            "shore_mask": 2
+          },
+          {
+            "darts": [
+              15,
+              5,
+              3
+            ],
+            "lifted_disclosure_mask": 17413,
+            "margin": 4,
+            "shore_mask": 8
+          },
+          {
+            "darts": [
+              15,
+              7,
+              10
+            ],
+            "lifted_disclosure_mask": 18437,
+            "margin": 6,
+            "shore_mask": 29
+          }
+        ],
+        "dual_faces_of_darts": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          3,
+          4,
+          3,
+          4,
+          0,
+          4,
+          1,
+          0,
+          2,
+          3,
+          1
+        ],
+        "name": "wheel-0",
+        "named_arcs": [
+          {
+            "arc": "a0",
+            "head": 0,
+            "lower": 0,
+            "tail": 4,
+            "upper": 3
+          },
+          {
+            "arc": "a1",
+            "head": 4,
+            "lower": 0,
+            "tail": 0,
+            "upper": 5
+          },
+          {
+            "arc": "a2",
+            "head": 3,
+            "lower": 0,
+            "tail": 4,
+            "upper": 5
+          },
+          {
+            "arc": "a3",
+            "head": 4,
+            "lower": 0,
+            "tail": 3,
+            "upper": 1
+          },
+          {
+            "arc": "a4",
+            "head": 3,
+            "lower": 0,
+            "tail": 2,
+            "upper": 5
+          },
+          {
+            "arc": "a5",
+            "head": 2,
+            "lower": 0,
+            "tail": 3,
+            "upper": 5
+          },
+          {
+            "arc": "a6",
+            "head": 2,
+            "lower": 0,
+            "tail": 1,
+            "upper": 1
+          },
+          {
+            "arc": "a7",
+            "head": 1,
+            "lower": 0,
+            "tail": 2,
+            "upper": 5
+          },
+          {
+            "arc": "a8",
+            "head": 0,
+            "lower": 0,
+            "tail": 2,
+            "upper": 3
+          },
+          {
+            "arc": "a9",
+            "head": 2,
+            "lower": 0,
+            "tail": 0,
+            "upper": 3
+          },
+          {
+            "arc": "a10",
+            "head": 1,
+            "lower": 0,
+            "tail": 0,
+            "upper": 3
+          },
+          {
+            "arc": "a11",
+            "head": 0,
+            "lower": 0,
+            "tail": 1,
+            "upper": 1
+          },
+          {
+            "arc": "a12",
+            "head": 4,
+            "lower": 0,
+            "tail": 2,
+            "upper": 3
+          },
+          {
+            "arc": "a13",
+            "head": 2,
+            "lower": 0,
+            "tail": 4,
+            "upper": 3
+          },
+          {
+            "arc": "a14",
+            "head": 3,
+            "lower": 0,
+            "tail": 1,
+            "upper": 3
+          },
+          {
+            "arc": "a15",
+            "head": 1,
+            "lower": 0,
+            "tail": 3,
+            "upper": 3
+          }
+        ],
+        "native_minimum": 0,
+        "rotation": [
+          [
+            9,
+            10,
+            1
+          ],
+          [
+            11,
+            6,
+            14
+          ],
+          [
+            8,
+            12,
+            4,
+            7
+          ],
+          [
+            15,
+            5,
+            3
+          ],
+          [
+            13,
+            0,
+            2
+          ]
+        ],
+        "shores": [
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 0,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 277,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              9,
+              10
+            ],
+            "lifted_disclosure_mask": 4353,
+            "native": 6,
+            "shore_mask": 1,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1173,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              6,
+              11,
+              14
+            ],
+            "lifted_disclosure_mask": 33797,
+            "native": 0,
+            "shore_mask": 2,
+            "signed": -1
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 33157,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              1,
+              6,
+              9,
+              14
+            ],
+            "lifted_disclosure_mask": 37265,
+            "native": 4,
+            "shore_mask": 3,
+            "signed": 4
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 9828,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              4,
+              7,
+              8,
+              12
+            ],
+            "lifted_disclosure_mask": 25185,
+            "native": 8,
+            "shore_mask": 4,
+            "signed": 8
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 2149,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              4,
+              7,
+              10,
+              12
+            ],
+            "lifted_disclosure_mask": 26657,
+            "native": 12,
+            "shore_mask": 5,
+            "signed": 11
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 9828,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              4,
+              8,
+              11,
+              12,
+              14
+            ],
+            "lifted_disclosure_mask": 42500,
+            "native": 6,
+            "shore_mask": 6,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 41313,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              1,
+              4,
+              12,
+              14
+            ],
+            "lifted_disclosure_mask": 42017,
+            "native": 8,
+            "shore_mask": 7,
+            "signed": 8
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 277,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              3,
+              5,
+              15
+            ],
+            "lifted_disclosure_mask": 17413,
+            "native": 4,
+            "shore_mask": 8,
+            "signed": 3
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 277,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              1,
+              3,
+              5,
+              9,
+              10,
+              15
+            ],
+            "lifted_disclosure_mask": 18437,
+            "native": 10,
+            "shore_mask": 9,
+            "signed": 8
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1173,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              3,
+              5,
+              6,
+              11
+            ],
+            "lifted_disclosure_mask": 1173,
+            "native": 0,
+            "shore_mask": 10,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 277,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              3,
+              5,
+              6,
+              9
+            ],
+            "lifted_disclosure_mask": 277,
+            "native": 6,
+            "shore_mask": 11,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 9812,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              3,
+              7,
+              8,
+              12,
+              15
+            ],
+            "lifted_disclosure_mask": 26116,
+            "native": 6,
+            "shore_mask": 12,
+            "signed": 5
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 2133,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              1,
+              3,
+              7,
+              10,
+              12,
+              15
+            ],
+            "lifted_disclosure_mask": 18437,
+            "native": 10,
+            "shore_mask": 13,
+            "signed": 8
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 9812,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              3,
+              8,
+              11,
+              12
+            ],
+            "lifted_disclosure_mask": 26116,
+            "native": 0,
+            "shore_mask": 14,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 277,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              3,
+              12
+            ],
+            "lifted_disclosure_mask": 8449,
+            "native": 4,
+            "shore_mask": 15,
+            "signed": 3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 282,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              2,
+              13
+            ],
+            "lifted_disclosure_mask": 4354,
+            "native": 6,
+            "shore_mask": 16,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 6488,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              2,
+              9,
+              10,
+              13
+            ],
+            "lifted_disclosure_mask": 22792,
+            "native": 6,
+            "shore_mask": 17,
+            "signed": 6
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 1178,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              0,
+              2,
+              6,
+              11,
+              13,
+              14
+            ],
+            "lifted_disclosure_mask": 33802,
+            "native": 6,
+            "shore_mask": 18,
+            "signed": 4
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 5528,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              2,
+              6,
+              9,
+              13,
+              14
+            ],
+            "lifted_disclosure_mask": 38152,
+            "native": 6,
+            "shore_mask": 19,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 554,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              2,
+              4,
+              7,
+              8
+            ],
+            "lifted_disclosure_mask": 554,
+            "native": 12,
+            "shore_mask": 20,
+            "signed": 11
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 2153,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              2,
+              4,
+              7,
+              10
+            ],
+            "lifted_disclosure_mask": 2153,
+            "native": 10,
+            "shore_mask": 21,
+            "signed": 10
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 554,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              0,
+              2,
+              4,
+              8,
+              11,
+              14
+            ],
+            "lifted_disclosure_mask": 33802,
+            "native": 10,
+            "shore_mask": 22,
+            "signed": 8
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 297,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              2,
+              4,
+              14
+            ],
+            "lifted_disclosure_mask": 33801,
+            "native": 8,
+            "shore_mask": 23,
+            "signed": 7
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 20818,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              0,
+              5,
+              13,
+              15
+            ],
+            "lifted_disclosure_mask": 21522,
+            "native": 6,
+            "shore_mask": 24,
+            "signed": 6
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 6484,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              5,
+              9,
+              10,
+              13,
+              15
+            ],
+            "lifted_disclosure_mask": 22788,
+            "native": 8,
+            "shore_mask": 25,
+            "signed": 7
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1174,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              5,
+              6,
+              11,
+              13
+            ],
+            "lifted_disclosure_mask": 21522,
+            "native": 4,
+            "shore_mask": 26,
+            "signed": 3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 5524,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              5,
+              6,
+              9,
+              13
+            ],
+            "lifted_disclosure_mask": 20881,
+            "native": 4,
+            "shore_mask": 27,
+            "signed": 4
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 16966,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              0,
+              7,
+              8,
+              15
+            ],
+            "lifted_disclosure_mask": 21074,
+            "native": 6,
+            "shore_mask": 28,
+            "signed": 6
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 2133,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              7,
+              10,
+              15
+            ],
+            "lifted_disclosure_mask": 18437,
+            "native": 6,
+            "shore_mask": 29,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 534,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              8,
+              11
+            ],
+            "lifted_disclosure_mask": 4610,
+            "native": 2,
+            "shore_mask": 30,
+            "signed": 1
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 31,
+            "signed": 0
+          }
+        ],
+        "signed_minimum": -1
+      },
+      "status": "saturated"
+    },
+    {
+      "id": "wheel-1",
+      "result": {
+        "admissible_disclosures": 4096,
+        "bond_minimum": 0,
+        "circuit_minimum_including_empty": 0,
+        "circuits": [
+          {
+            "darts": [
+              0,
+              4,
+              3,
+              13
+            ],
+            "lifted_disclosure_mask": 5158,
+            "margin": 6,
+            "shore_mask": 9
+          },
+          {
+            "darts": [
+              0,
+              4,
+              8,
+              15
+            ],
+            "lifted_disclosure_mask": 21030,
+            "margin": 4,
+            "shore_mask": 11
+          },
+          {
+            "darts": [
+              0,
+              7,
+              2,
+              8,
+              15
+            ],
+            "lifted_disclosure_mask": 16458,
+            "margin": 12,
+            "shore_mask": 3
+          },
+          {
+            "darts": [
+              0,
+              7,
+              13
+            ],
+            "lifted_disclosure_mask": 20482,
+            "margin": 8,
+            "shore_mask": 1
+          },
+          {
+            "darts": [
+              0,
+              11,
+              9,
+              3,
+              13
+            ],
+            "lifted_disclosure_mask": 5142,
+            "margin": 8,
+            "shore_mask": 25
+          },
+          {
+            "darts": [
+              0,
+              11,
+              15
+            ],
+            "lifted_disclosure_mask": 20482,
+            "margin": 2,
+            "shore_mask": 27
+          },
+          {
+            "darts": [
+              12,
+              2,
+              5,
+              1
+            ],
+            "lifted_disclosure_mask": 9241,
+            "margin": 6,
+            "shore_mask": 22
+          },
+          {
+            "darts": [
+              12,
+              2,
+              5,
+              11,
+              15
+            ],
+            "lifted_disclosure_mask": 25680,
+            "margin": 6,
+            "shore_mask": 18
+          },
+          {
+            "darts": [
+              12,
+              2,
+              8,
+              10,
+              1
+            ],
+            "lifted_disclosure_mask": 10265,
+            "margin": 8,
+            "shore_mask": 6
+          },
+          {
+            "darts": [
+              12,
+              2,
+              8,
+              15
+            ],
+            "lifted_disclosure_mask": 25113,
+            "margin": 8,
+            "shore_mask": 2
+          },
+          {
+            "darts": [
+              12,
+              6,
+              1
+            ],
+            "lifted_disclosure_mask": 24577,
+            "margin": 6,
+            "shore_mask": 30
+          },
+          {
+            "darts": [
+              12,
+              6,
+              4,
+              8,
+              15
+            ],
+            "lifted_disclosure_mask": 25760,
+            "margin": 8,
+            "shore_mask": 10
+          },
+          {
+            "darts": [
+              12,
+              6,
+              11,
+              15
+            ],
+            "lifted_disclosure_mask": 25744,
+            "margin": 4,
+            "shore_mask": 26
+          },
+          {
+            "darts": [
+              14,
+              9,
+              3,
+              6,
+              1
+            ],
+            "lifted_disclosure_mask": 32901,
+            "margin": 8,
+            "shore_mask": 28
+          },
+          {
+            "darts": [
+              14,
+              9,
+              3,
+              13
+            ],
+            "lifted_disclosure_mask": 37141,
+            "margin": 6,
+            "shore_mask": 29
+          },
+          {
+            "darts": [
+              14,
+              9,
+              5,
+              1
+            ],
+            "lifted_disclosure_mask": 37141,
+            "margin": 2,
+            "shore_mask": 20
+          },
+          {
+            "darts": [
+              14,
+              9,
+              5,
+              7,
+              13
+            ],
+            "lifted_disclosure_mask": 37968,
+            "margin": 8,
+            "shore_mask": 21
+          },
+          {
+            "darts": [
+              14,
+              10,
+              1
+            ],
+            "lifted_disclosure_mask": 36865,
+            "margin": 0,
+            "shore_mask": 4
+          },
+          {
+            "darts": [
+              14,
+              10,
+              4,
+              3,
+              13
+            ],
+            "lifted_disclosure_mask": 39008,
+            "margin": 4,
+            "shore_mask": 13
+          },
+          {
+            "darts": [
+              14,
+              10,
+              7,
+              13
+            ],
+            "lifted_disclosure_mask": 38992,
+            "margin": 4,
+            "shore_mask": 5
+          },
+          {
+            "darts": [
+              4,
+              3,
+              6
+            ],
+            "lifted_disclosure_mask": 1185,
+            "margin": 6,
+            "shore_mask": 8
+          },
+          {
+            "darts": [
+              4,
+              8,
+              10
+            ],
+            "lifted_disclosure_mask": 2145,
+            "margin": 2,
+            "shore_mask": 15
+          },
+          {
+            "darts": [
+              7,
+              2,
+              5
+            ],
+            "lifted_disclosure_mask": 1105,
+            "margin": 8,
+            "shore_mask": 23
+          },
+          {
+            "darts": [
+              7,
+              2,
+              8,
+              10
+            ],
+            "lifted_disclosure_mask": 2633,
+            "margin": 8,
+            "shore_mask": 7
+          },
+          {
+            "darts": [
+              11,
+              9,
+              3,
+              6
+            ],
+            "lifted_disclosure_mask": 1413,
+            "margin": 6,
+            "shore_mask": 24
+          },
+          {
+            "darts": [
+              11,
+              9,
+              5
+            ],
+            "lifted_disclosure_mask": 1105,
+            "margin": 2,
+            "shore_mask": 16
+          }
+        ],
+        "dual_faces_of_darts": [
+          0,
+          1,
+          2,
+          3,
+          1,
+          3,
+          2,
+          1,
+          3,
+          4,
+          4,
+          1,
+          0,
+          2,
+          0,
+          4
+        ],
+        "name": "wheel-1",
+        "named_arcs": [
+          {
+            "arc": "a0",
+            "head": 2,
+            "lower": 0,
+            "tail": 0,
+            "upper": 3
+          },
+          {
+            "arc": "a1",
+            "head": 0,
+            "lower": 0,
+            "tail": 2,
+            "upper": 3
+          },
+          {
+            "arc": "a2",
+            "head": 3,
+            "lower": 0,
+            "tail": 1,
+            "upper": 5
+          },
+          {
+            "arc": "a3",
+            "head": 1,
+            "lower": 0,
+            "tail": 3,
+            "upper": 5
+          },
+          {
+            "arc": "a4",
+            "head": 4,
+            "lower": 0,
+            "tail": 3,
+            "upper": 1
+          },
+          {
+            "arc": "a5",
+            "head": 3,
+            "lower": 0,
+            "tail": 4,
+            "upper": 3
+          },
+          {
+            "arc": "a6",
+            "head": 0,
+            "lower": 0,
+            "tail": 3,
+            "upper": 5
+          },
+          {
+            "arc": "a7",
+            "head": 3,
+            "lower": 0,
+            "tail": 0,
+            "upper": 5
+          },
+          {
+            "arc": "a8",
+            "head": 4,
+            "lower": 0,
+            "tail": 1,
+            "upper": 5
+          },
+          {
+            "arc": "a9",
+            "head": 1,
+            "lower": 0,
+            "tail": 4,
+            "upper": 3
+          },
+          {
+            "arc": "a10",
+            "head": 4,
+            "lower": 0,
+            "tail": 2,
+            "upper": 1
+          },
+          {
+            "arc": "a11",
+            "head": 2,
+            "lower": 0,
+            "tail": 4,
+            "upper": 1
+          },
+          {
+            "arc": "a12",
+            "head": 0,
+            "lower": 0,
+            "tail": 1,
+            "upper": 3
+          },
+          {
+            "arc": "a13",
+            "head": 1,
+            "lower": 0,
+            "tail": 0,
+            "upper": 5
+          },
+          {
+            "arc": "a14",
+            "head": 1,
+            "lower": 0,
+            "tail": 2,
+            "upper": 1
+          },
+          {
+            "arc": "a15",
+            "head": 2,
+            "lower": 0,
+            "tail": 1,
+            "upper": 3
+          }
+        ],
+        "native_minimum": 0,
+        "rotation": [
+          [
+            13,
+            0,
+            7
+          ],
+          [
+            2,
+            8,
+            15,
+            12
+          ],
+          [
+            14,
+            10,
+            1
+          ],
+          [
+            4,
+            3,
+            6
+          ],
+          [
+            9,
+            5,
+            11
+          ]
+        ],
+        "shores": [
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 0,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1106,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              7,
+              13
+            ],
+            "lifted_disclosure_mask": 20482,
+            "native": 8,
+            "shore_mask": 1,
+            "signed": 7
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 25113,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              2,
+              8,
+              12,
+              15
+            ],
+            "lifted_disclosure_mask": 25113,
+            "native": 8,
+            "shore_mask": 2,
+            "signed": 8
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1610,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              2,
+              7,
+              8,
+              15
+            ],
+            "lifted_disclosure_mask": 16458,
+            "native": 12,
+            "shore_mask": 3,
+            "signed": 11
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 2129,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              10,
+              14
+            ],
+            "lifted_disclosure_mask": 36865,
+            "native": 0,
+            "shore_mask": 4,
+            "signed": -1
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 38992,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              7,
+              10,
+              13,
+              14
+            ],
+            "lifted_disclosure_mask": 38992,
+            "native": 4,
+            "shore_mask": 5,
+            "signed": 4
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 2633,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              2,
+              8,
+              10,
+              12
+            ],
+            "lifted_disclosure_mask": 10265,
+            "native": 8,
+            "shore_mask": 6,
+            "signed": 7
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 2633,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              2,
+              7,
+              8,
+              10
+            ],
+            "lifted_disclosure_mask": 2633,
+            "native": 8,
+            "shore_mask": 7,
+            "signed": 8
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 292,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              3,
+              4,
+              6
+            ],
+            "lifted_disclosure_mask": 1185,
+            "native": 6,
+            "shore_mask": 8,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 5158,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              0,
+              3,
+              4,
+              13
+            ],
+            "lifted_disclosure_mask": 5158,
+            "native": 6,
+            "shore_mask": 9,
+            "signed": 6
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 8864,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              4,
+              6,
+              8,
+              12,
+              15
+            ],
+            "lifted_disclosure_mask": 25760,
+            "native": 8,
+            "shore_mask": 10,
+            "signed": 7
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 16994,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              0,
+              4,
+              8,
+              15
+            ],
+            "lifted_disclosure_mask": 21030,
+            "native": 4,
+            "shore_mask": 11,
+            "signed": 4
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 2209,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              1,
+              3,
+              4,
+              6,
+              10,
+              14
+            ],
+            "lifted_disclosure_mask": 2209,
+            "native": 6,
+            "shore_mask": 12,
+            "signed": 4
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 6181,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              3,
+              4,
+              10,
+              13,
+              14
+            ],
+            "lifted_disclosure_mask": 39008,
+            "native": 4,
+            "shore_mask": 13,
+            "signed": 3
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 2209,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              1,
+              4,
+              6,
+              8,
+              10,
+              12
+            ],
+            "lifted_disclosure_mask": 2209,
+            "native": 8,
+            "shore_mask": 14,
+            "signed": 6
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 548,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              4,
+              8,
+              10
+            ],
+            "lifted_disclosure_mask": 2145,
+            "native": 2,
+            "shore_mask": 15,
+            "signed": 1
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 276,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              5,
+              9,
+              11
+            ],
+            "lifted_disclosure_mask": 1105,
+            "native": 2,
+            "shore_mask": 16,
+            "signed": 1
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 1106,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              0,
+              5,
+              7,
+              9,
+              11,
+              13
+            ],
+            "lifted_disclosure_mask": 1106,
+            "native": 10,
+            "shore_mask": 17,
+            "signed": 8
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 9241,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              2,
+              5,
+              11,
+              12,
+              15
+            ],
+            "lifted_disclosure_mask": 25680,
+            "native": 6,
+            "shore_mask": 18,
+            "signed": 5
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 1106,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              0,
+              2,
+              5,
+              7,
+              11,
+              15
+            ],
+            "lifted_disclosure_mask": 1106,
+            "native": 10,
+            "shore_mask": 19,
+            "signed": 8
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 33105,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              1,
+              5,
+              9,
+              14
+            ],
+            "lifted_disclosure_mask": 37141,
+            "native": 2,
+            "shore_mask": 20,
+            "signed": 2
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 4432,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              5,
+              7,
+              9,
+              13,
+              14
+            ],
+            "lifted_disclosure_mask": 37968,
+            "native": 8,
+            "shore_mask": 21,
+            "signed": 7
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 9241,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              1,
+              2,
+              5,
+              12
+            ],
+            "lifted_disclosure_mask": 9241,
+            "native": 6,
+            "shore_mask": 22,
+            "signed": 6
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 280,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              2,
+              5,
+              7
+            ],
+            "lifted_disclosure_mask": 1105,
+            "native": 8,
+            "shore_mask": 23,
+            "signed": 7
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1413,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              3,
+              6,
+              9,
+              11
+            ],
+            "lifted_disclosure_mask": 1413,
+            "native": 6,
+            "shore_mask": 24,
+            "signed": 6
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1350,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              3,
+              9,
+              11,
+              13
+            ],
+            "lifted_disclosure_mask": 5142,
+            "native": 8,
+            "shore_mask": 25,
+            "signed": 7
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 25744,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              6,
+              11,
+              12,
+              15
+            ],
+            "lifted_disclosure_mask": 25744,
+            "native": 4,
+            "shore_mask": 26,
+            "signed": 4
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1106,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              11,
+              15
+            ],
+            "lifted_disclosure_mask": 20482,
+            "native": 2,
+            "shore_mask": 27,
+            "signed": 1
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1413,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              3,
+              6,
+              9,
+              14
+            ],
+            "lifted_disclosure_mask": 32901,
+            "native": 8,
+            "shore_mask": 28,
+            "signed": 7
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 37141,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              3,
+              9,
+              13,
+              14
+            ],
+            "lifted_disclosure_mask": 37141,
+            "native": 6,
+            "shore_mask": 29,
+            "signed": 6
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1169,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              6,
+              12
+            ],
+            "lifted_disclosure_mask": 24577,
+            "native": 6,
+            "shore_mask": 30,
+            "signed": 5
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 31,
+            "signed": 0
+          }
+        ],
+        "signed_minimum": -1
+      },
+      "status": "saturated"
+    },
+    {
+      "id": "wheel-2",
+      "result": {
+        "admissible_disclosures": 4096,
+        "bond_minimum": 0,
+        "circuit_minimum_including_empty": 0,
+        "circuits": [
+          {
+            "darts": [
+              0,
+              3,
+              4
+            ],
+            "lifted_disclosure_mask": 16418,
+            "margin": 6,
+            "shore_mask": 29
+          },
+          {
+            "darts": [
+              0,
+              3,
+              7,
+              13,
+              15
+            ],
+            "lifted_disclosure_mask": 17478,
+            "margin": 10,
+            "shore_mask": 24
+          },
+          {
+            "darts": [
+              0,
+              3,
+              10,
+              15
+            ],
+            "lifted_disclosure_mask": 18502,
+            "margin": 10,
+            "shore_mask": 28
+          },
+          {
+            "darts": [
+              0,
+              9,
+              6,
+              4
+            ],
+            "lifted_disclosure_mask": 1442,
+            "margin": 2,
+            "shore_mask": 13
+          },
+          {
+            "darts": [
+              0,
+              9,
+              6,
+              10,
+              15
+            ],
+            "lifted_disclosure_mask": 18566,
+            "margin": 8,
+            "shore_mask": 12
+          },
+          {
+            "darts": [
+              0,
+              9,
+              13,
+              11,
+              4
+            ],
+            "lifted_disclosure_mask": 1378,
+            "margin": 4,
+            "shore_mask": 9
+          },
+          {
+            "darts": [
+              0,
+              9,
+              13,
+              15
+            ],
+            "lifted_disclosure_mask": 20818,
+            "margin": 6,
+            "shore_mask": 8
+          },
+          {
+            "darts": [
+              5,
+              2,
+              1
+            ],
+            "lifted_disclosure_mask": 16401,
+            "margin": 4,
+            "shore_mask": 2
+          },
+          {
+            "darts": [
+              5,
+              2,
+              9,
+              13,
+              15
+            ],
+            "lifted_disclosure_mask": 16664,
+            "margin": 6,
+            "shore_mask": 10
+          },
+          {
+            "darts": [
+              5,
+              7,
+              8,
+              1
+            ],
+            "lifted_disclosure_mask": 1617,
+            "margin": 4,
+            "shore_mask": 18
+          },
+          {
+            "darts": [
+              5,
+              7,
+              13,
+              15
+            ],
+            "lifted_disclosure_mask": 20817,
+            "margin": 6,
+            "shore_mask": 26
+          },
+          {
+            "darts": [
+              5,
+              10,
+              12,
+              8,
+              1
+            ],
+            "lifted_disclosure_mask": 2641,
+            "margin": 8,
+            "shore_mask": 22
+          },
+          {
+            "darts": [
+              5,
+              10,
+              15
+            ],
+            "lifted_disclosure_mask": 16401,
+            "margin": 8,
+            "shore_mask": 30
+          },
+          {
+            "darts": [
+              14,
+              11,
+              2,
+              1
+            ],
+            "lifted_disclosure_mask": 33865,
+            "margin": 2,
+            "shore_mask": 3
+          },
+          {
+            "darts": [
+              14,
+              11,
+              4
+            ],
+            "lifted_disclosure_mask": 32801,
+            "margin": 2,
+            "shore_mask": 1
+          },
+          {
+            "darts": [
+              14,
+              11,
+              7,
+              8,
+              1
+            ],
+            "lifted_disclosure_mask": 33861,
+            "margin": 4,
+            "shore_mask": 19
+          },
+          {
+            "darts": [
+              14,
+              12,
+              6,
+              2,
+              1
+            ],
+            "lifted_disclosure_mask": 33929,
+            "margin": 4,
+            "shore_mask": 7
+          },
+          {
+            "darts": [
+              14,
+              12,
+              6,
+              4
+            ],
+            "lifted_disclosure_mask": 41377,
+            "margin": 2,
+            "shore_mask": 5
+          },
+          {
+            "darts": [
+              14,
+              12,
+              8,
+              1
+            ],
+            "lifted_disclosure_mask": 41553,
+            "margin": 4,
+            "shore_mask": 23
+          },
+          {
+            "darts": [
+              14,
+              12,
+              8,
+              3,
+              4
+            ],
+            "lifted_disclosure_mask": 33316,
+            "margin": 6,
+            "shore_mask": 21
+          },
+          {
+            "darts": [
+              3,
+              7,
+              8
+            ],
+            "lifted_disclosure_mask": 517,
+            "margin": 4,
+            "shore_mask": 16
+          },
+          {
+            "darts": [
+              3,
+              10,
+              12,
+              8
+            ],
+            "lifted_disclosure_mask": 10772,
+            "margin": 6,
+            "shore_mask": 20
+          },
+          {
+            "darts": [
+              9,
+              6,
+              2
+            ],
+            "lifted_disclosure_mask": 265,
+            "margin": 0,
+            "shore_mask": 15
+          },
+          {
+            "darts": [
+              9,
+              13,
+              11,
+              2
+            ],
+            "lifted_disclosure_mask": 5400,
+            "margin": 0,
+            "shore_mask": 11
+          },
+          {
+            "darts": [
+              7,
+              13,
+              11
+            ],
+            "lifted_disclosure_mask": 1108,
+            "margin": 2,
+            "shore_mask": 27
+          },
+          {
+            "darts": [
+              10,
+              12,
+              6
+            ],
+            "lifted_disclosure_mask": 2196,
+            "margin": 4,
+            "shore_mask": 4
+          }
+        ],
+        "dual_faces_of_darts": [
+          0,
+          1,
+          2,
+          1,
+          2,
+          0,
+          3,
+          2,
+          3,
+          1,
+          2,
+          4,
+          4,
+          3,
+          0,
+          4
+        ],
+        "name": "wheel-2",
+        "named_arcs": [
+          {
+            "arc": "a0",
+            "head": 1,
+            "lower": 0,
+            "tail": 3,
+            "upper": 3
+          },
+          {
+            "arc": "a1",
+            "head": 3,
+            "lower": 0,
+            "tail": 1,
+            "upper": 5
+          },
+          {
+            "arc": "a2",
+            "head": 4,
+            "lower": 0,
+            "tail": 1,
+            "upper": 1
+          },
+          {
+            "arc": "a3",
+            "head": 1,
+            "lower": 0,
+            "tail": 4,
+            "upper": 5
+          },
+          {
+            "arc": "a4",
+            "head": 1,
+            "lower": 0,
+            "tail": 0,
+            "upper": 3
+          },
+          {
+            "arc": "a5",
+            "head": 0,
+            "lower": 0,
+            "tail": 1,
+            "upper": 3
+          },
+          {
+            "arc": "a6",
+            "head": 4,
+            "lower": 0,
+            "tail": 2,
+            "upper": 3
+          },
+          {
+            "arc": "a7",
+            "head": 2,
+            "lower": 0,
+            "tail": 4,
+            "upper": 1
+          },
+          {
+            "arc": "a8",
+            "head": 3,
+            "lower": 0,
+            "tail": 4,
+            "upper": 3
+          },
+          {
+            "arc": "a9",
+            "head": 4,
+            "lower": 0,
+            "tail": 3,
+            "upper": 1
+          },
+          {
+            "arc": "a10",
+            "head": 0,
+            "lower": 0,
+            "tail": 2,
+            "upper": 5
+          },
+          {
+            "arc": "a11",
+            "head": 2,
+            "lower": 0,
+            "tail": 0,
+            "upper": 1
+          },
+          {
+            "arc": "a12",
+            "head": 3,
+            "lower": 0,
+            "tail": 2,
+            "upper": 1
+          },
+          {
+            "arc": "a13",
+            "head": 2,
+            "lower": 0,
+            "tail": 3,
+            "upper": 5
+          },
+          {
+            "arc": "a14",
+            "head": 3,
+            "lower": 0,
+            "tail": 0,
+            "upper": 3
+          },
+          {
+            "arc": "a15",
+            "head": 0,
+            "lower": 0,
+            "tail": 3,
+            "upper": 5
+          }
+        ],
+        "native_minimum": 0,
+        "rotation": [
+          [
+            14,
+            11,
+            4
+          ],
+          [
+            2,
+            1,
+            5
+          ],
+          [
+            12,
+            6,
+            10
+          ],
+          [
+            15,
+            0,
+            9,
+            13
+          ],
+          [
+            7,
+            8,
+            3
+          ]
+        ],
+        "shores": [
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 0,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1124,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              4,
+              11,
+              14
+            ],
+            "lifted_disclosure_mask": 32801,
+            "native": 2,
+            "shore_mask": 1,
+            "signed": 1
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 265,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              2,
+              5
+            ],
+            "lifted_disclosure_mask": 16401,
+            "native": 4,
+            "shore_mask": 2,
+            "signed": 3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 33865,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              1,
+              2,
+              11,
+              14
+            ],
+            "lifted_disclosure_mask": 33865,
+            "native": 2,
+            "shore_mask": 3,
+            "signed": 2
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 2196,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              6,
+              10,
+              12
+            ],
+            "lifted_disclosure_mask": 2196,
+            "native": 4,
+            "shore_mask": 4,
+            "signed": 3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 41124,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              4,
+              6,
+              12,
+              14
+            ],
+            "lifted_disclosure_mask": 41377,
+            "native": 2,
+            "shore_mask": 5,
+            "signed": 2
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 2200,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              1,
+              2,
+              5,
+              6,
+              10,
+              12
+            ],
+            "lifted_disclosure_mask": 2200,
+            "native": 8,
+            "shore_mask": 6,
+            "signed": 6
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 8329,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              2,
+              6,
+              12,
+              14
+            ],
+            "lifted_disclosure_mask": 33929,
+            "native": 4,
+            "shore_mask": 7,
+            "signed": 3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 20818,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              0,
+              9,
+              13,
+              15
+            ],
+            "lifted_disclosure_mask": 20818,
+            "native": 6,
+            "shore_mask": 8,
+            "signed": 6
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1378,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              4,
+              9,
+              11,
+              13
+            ],
+            "lifted_disclosure_mask": 1378,
+            "native": 4,
+            "shore_mask": 9,
+            "signed": 3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 5400,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              2,
+              5,
+              9,
+              13,
+              15
+            ],
+            "lifted_disclosure_mask": 16664,
+            "native": 6,
+            "shore_mask": 10,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 5400,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              2,
+              9,
+              11,
+              13
+            ],
+            "lifted_disclosure_mask": 5400,
+            "native": 0,
+            "shore_mask": 11,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 2450,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              6,
+              9,
+              10,
+              15
+            ],
+            "lifted_disclosure_mask": 18566,
+            "native": 8,
+            "shore_mask": 12,
+            "signed": 7
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1442,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              0,
+              4,
+              6,
+              9
+            ],
+            "lifted_disclosure_mask": 1442,
+            "native": 2,
+            "shore_mask": 13,
+            "signed": 2
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 2200,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              2,
+              5,
+              6,
+              9,
+              10,
+              15
+            ],
+            "lifted_disclosure_mask": 16664,
+            "native": 8,
+            "shore_mask": 14,
+            "signed": 6
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 265,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              2,
+              6,
+              9
+            ],
+            "lifted_disclosure_mask": 265,
+            "native": 0,
+            "shore_mask": 15,
+            "signed": -1
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 517,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              3,
+              7,
+              8
+            ],
+            "lifted_disclosure_mask": 517,
+            "native": 4,
+            "shore_mask": 16,
+            "signed": 3
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 1124,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              3,
+              4,
+              7,
+              8,
+              11,
+              14
+            ],
+            "lifted_disclosure_mask": 33316,
+            "native": 6,
+            "shore_mask": 17,
+            "signed": 4
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1617,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              1,
+              5,
+              7,
+              8
+            ],
+            "lifted_disclosure_mask": 1617,
+            "native": 4,
+            "shore_mask": 18,
+            "signed": 4
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1617,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              7,
+              8,
+              11,
+              14
+            ],
+            "lifted_disclosure_mask": 33861,
+            "native": 4,
+            "shore_mask": 19,
+            "signed": 3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 10772,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              3,
+              8,
+              10,
+              12
+            ],
+            "lifted_disclosure_mask": 10772,
+            "native": 6,
+            "shore_mask": 20,
+            "signed": 6
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 9764,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              3,
+              4,
+              8,
+              12,
+              14
+            ],
+            "lifted_disclosure_mask": 33316,
+            "native": 6,
+            "shore_mask": 21,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 2641,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              5,
+              8,
+              10,
+              12
+            ],
+            "lifted_disclosure_mask": 2641,
+            "native": 8,
+            "shore_mask": 22,
+            "signed": 7
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 41553,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              1,
+              8,
+              12,
+              14
+            ],
+            "lifted_disclosure_mask": 41553,
+            "native": 4,
+            "shore_mask": 23,
+            "signed": 4
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 4166,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              3,
+              7,
+              13,
+              15
+            ],
+            "lifted_disclosure_mask": 17478,
+            "native": 10,
+            "shore_mask": 24,
+            "signed": 9
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 1124,
+            "correction": 2,
+            "crossing_outgoing_darts": [
+              0,
+              3,
+              4,
+              7,
+              11,
+              13
+            ],
+            "lifted_disclosure_mask": 1124,
+            "native": 8,
+            "shore_mask": 25,
+            "signed": 6
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 20564,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              5,
+              7,
+              13,
+              15
+            ],
+            "lifted_disclosure_mask": 20817,
+            "native": 6,
+            "shore_mask": 26,
+            "signed": 6
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1108,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              7,
+              11,
+              13
+            ],
+            "lifted_disclosure_mask": 1108,
+            "native": 2,
+            "shore_mask": 27,
+            "signed": 1
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 18502,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              0,
+              3,
+              10,
+              15
+            ],
+            "lifted_disclosure_mask": 18502,
+            "native": 10,
+            "shore_mask": 28,
+            "signed": 10
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 262,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              3,
+              4
+            ],
+            "lifted_disclosure_mask": 16418,
+            "native": 6,
+            "shore_mask": 29,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 2132,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              5,
+              10,
+              15
+            ],
+            "lifted_disclosure_mask": 16401,
+            "native": 8,
+            "shore_mask": 30,
+            "signed": 7
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 31,
+            "signed": 0
+          }
+        ],
+        "signed_minimum": -1
+      },
+      "status": "saturated"
+    },
+    {
+      "id": "tetrahedron-0",
+      "result": {
+        "admissible_disclosures": 512,
+        "bond_minimum": -2,
+        "circuit_minimum_including_empty": -2,
+        "circuits": [
+          {
+            "darts": [
+              0,
+              2,
+              7
+            ],
+            "lifted_disclosure_mask": 1090,
+            "margin": 0,
+            "shore_mask": 8
+          },
+          {
+            "darts": [
+              0,
+              2,
+              8,
+              11
+            ],
+            "lifted_disclosure_mask": 1546,
+            "margin": 2,
+            "shore_mask": 10
+          },
+          {
+            "darts": [
+              0,
+              4,
+              9,
+              7
+            ],
+            "lifted_disclosure_mask": 354,
+            "margin": 0,
+            "shore_mask": 12
+          },
+          {
+            "darts": [
+              0,
+              4,
+              11
+            ],
+            "lifted_disclosure_mask": 1090,
+            "margin": 4,
+            "shore_mask": 14
+          },
+          {
+            "darts": [
+              6,
+              3,
+              1
+            ],
+            "lifted_disclosure_mask": 1153,
+            "margin": 4,
+            "shore_mask": 7
+          },
+          {
+            "darts": [
+              6,
+              3,
+              4,
+              11
+            ],
+            "lifted_disclosure_mask": 1188,
+            "margin": 2,
+            "shore_mask": 6
+          },
+          {
+            "darts": [
+              6,
+              8,
+              5,
+              1
+            ],
+            "lifted_disclosure_mask": 657,
+            "margin": 2,
+            "shore_mask": 3
+          },
+          {
+            "darts": [
+              6,
+              8,
+              11
+            ],
+            "lifted_disclosure_mask": 1153,
+            "margin": 4,
+            "shore_mask": 2
+          },
+          {
+            "darts": [
+              10,
+              5,
+              1
+            ],
+            "lifted_disclosure_mask": 2113,
+            "margin": 6,
+            "shore_mask": 1
+          },
+          {
+            "darts": [
+              10,
+              5,
+              2,
+              7
+            ],
+            "lifted_disclosure_mask": 2136,
+            "margin": 0,
+            "shore_mask": 9
+          },
+          {
+            "darts": [
+              10,
+              9,
+              3,
+              1
+            ],
+            "lifted_disclosure_mask": 2309,
+            "margin": 6,
+            "shore_mask": 5
+          },
+          {
+            "darts": [
+              10,
+              9,
+              7
+            ],
+            "lifted_disclosure_mask": 2113,
+            "margin": 4,
+            "shore_mask": 13
+          },
+          {
+            "darts": [
+              2,
+              8,
+              5
+            ],
+            "lifted_disclosure_mask": 25,
+            "margin": -2,
+            "shore_mask": 11
+          },
+          {
+            "darts": [
+              4,
+              9,
+              3
+            ],
+            "lifted_disclosure_mask": 37,
+            "margin": 0,
+            "shore_mask": 4
+          }
+        ],
+        "dual_faces_of_darts": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          3,
+          0,
+          2,
+          2,
+          3,
+          0,
+          3
+        ],
+        "name": "tetrahedron-0",
+        "named_arcs": [
+          {
+            "arc": "a0",
+            "head": 0,
+            "lower": 0,
+            "tail": 3,
+            "upper": 3
+          },
+          {
+            "arc": "a1",
+            "head": 3,
+            "lower": 0,
+            "tail": 0,
+            "upper": 5
+          },
+          {
+            "arc": "a2",
+            "head": 2,
+            "lower": 0,
+            "tail": 3,
+            "upper": 1
+          },
+          {
+            "arc": "a3",
+            "head": 3,
+            "lower": 0,
+            "tail": 2,
+            "upper": 1
+          },
+          {
+            "arc": "a4",
+            "head": 0,
+            "lower": 0,
+            "tail": 2,
+            "upper": 1
+          },
+          {
+            "arc": "a5",
+            "head": 2,
+            "lower": 0,
+            "tail": 0,
+            "upper": 1
+          },
+          {
+            "arc": "a6",
+            "head": 3,
+            "lower": 0,
+            "tail": 1,
+            "upper": 3
+          },
+          {
+            "arc": "a7",
+            "head": 1,
+            "lower": 0,
+            "tail": 3,
+            "upper": 1
+          },
+          {
+            "arc": "a8",
+            "head": 2,
+            "lower": 0,
+            "tail": 1,
+            "upper": 1
+          },
+          {
+            "arc": "a9",
+            "head": 1,
+            "lower": 0,
+            "tail": 2,
+            "upper": 3
+          },
+          {
+            "arc": "a10",
+            "head": 1,
+            "lower": 0,
+            "tail": 0,
+            "upper": 5
+          },
+          {
+            "arc": "a11",
+            "head": 0,
+            "lower": 0,
+            "tail": 1,
+            "upper": 5
+          }
+        ],
+        "native_minimum": -2,
+        "rotation": [
+          [
+            10,
+            5,
+            1
+          ],
+          [
+            6,
+            8,
+            11
+          ],
+          [
+            4,
+            9,
+            3
+          ],
+          [
+            7,
+            0,
+            2
+          ]
+        ],
+        "shores": [
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 0,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 21,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              5,
+              10
+            ],
+            "lifted_disclosure_mask": 2113,
+            "native": 6,
+            "shore_mask": 1,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 644,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              6,
+              8,
+              11
+            ],
+            "lifted_disclosure_mask": 1153,
+            "native": 4,
+            "shore_mask": 2,
+            "signed": 3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 657,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              1,
+              5,
+              6,
+              8
+            ],
+            "lifted_disclosure_mask": 657,
+            "native": 2,
+            "shore_mask": 3,
+            "signed": 2
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 37,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              3,
+              4,
+              9
+            ],
+            "lifted_disclosure_mask": 37,
+            "native": 0,
+            "shore_mask": 4,
+            "signed": -1
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 2309,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              1,
+              3,
+              9,
+              10
+            ],
+            "lifted_disclosure_mask": 2309,
+            "native": 6,
+            "shore_mask": 5,
+            "signed": 6
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1188,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              3,
+              4,
+              6,
+              11
+            ],
+            "lifted_disclosure_mask": 1188,
+            "native": 2,
+            "shore_mask": 6,
+            "signed": 2
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 21,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              3,
+              6
+            ],
+            "lifted_disclosure_mask": 1153,
+            "native": 4,
+            "shore_mask": 7,
+            "signed": 3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 26,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              2,
+              7
+            ],
+            "lifted_disclosure_mask": 1090,
+            "native": 0,
+            "shore_mask": 8,
+            "signed": -1
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 2136,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              2,
+              5,
+              7,
+              10
+            ],
+            "lifted_disclosure_mask": 2136,
+            "native": 0,
+            "shore_mask": 9,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1546,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              0,
+              2,
+              8,
+              11
+            ],
+            "lifted_disclosure_mask": 1546,
+            "native": 2,
+            "shore_mask": 10,
+            "signed": 2
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 25,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              2,
+              5,
+              8
+            ],
+            "lifted_disclosure_mask": 25,
+            "native": -2,
+            "shore_mask": 11,
+            "signed": -3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 354,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              0,
+              4,
+              7,
+              9
+            ],
+            "lifted_disclosure_mask": 354,
+            "native": 0,
+            "shore_mask": 12,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 324,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              7,
+              9,
+              10
+            ],
+            "lifted_disclosure_mask": 2113,
+            "native": 4,
+            "shore_mask": 13,
+            "signed": 3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 38,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              4,
+              11
+            ],
+            "lifted_disclosure_mask": 1090,
+            "native": 4,
+            "shore_mask": 14,
+            "signed": 3
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 15,
+            "signed": 0
+          }
+        ],
+        "signed_minimum": -3
+      },
+      "status": "negative"
+    },
+    {
+      "id": "tetrahedron-1",
+      "result": {
+        "admissible_disclosures": 512,
+        "bond_minimum": 0,
+        "circuit_minimum_including_empty": 0,
+        "circuits": [
+          {
+            "darts": [
+              0,
+              6,
+              3
+            ],
+            "lifted_disclosure_mask": 22,
+            "margin": 4,
+            "shore_mask": 1
+          },
+          {
+            "darts": [
+              0,
+              6,
+              8,
+              5
+            ],
+            "lifted_disclosure_mask": 658,
+            "margin": 4,
+            "shore_mask": 9
+          },
+          {
+            "darts": [
+              0,
+              10,
+              5
+            ],
+            "lifted_disclosure_mask": 22,
+            "margin": 6,
+            "shore_mask": 13
+          },
+          {
+            "darts": [
+              0,
+              10,
+              9,
+              3
+            ],
+            "lifted_disclosure_mask": 2310,
+            "margin": 6,
+            "shore_mask": 5
+          },
+          {
+            "darts": [
+              2,
+              7,
+              1
+            ],
+            "lifted_disclosure_mask": 25,
+            "margin": 8,
+            "shore_mask": 14
+          },
+          {
+            "darts": [
+              2,
+              7,
+              10,
+              5
+            ],
+            "lifted_disclosure_mask": 2136,
+            "margin": 8,
+            "shore_mask": 12
+          },
+          {
+            "darts": [
+              2,
+              8,
+              5
+            ],
+            "lifted_disclosure_mask": 25,
+            "margin": 6,
+            "shore_mask": 8
+          },
+          {
+            "darts": [
+              2,
+              8,
+              11,
+              1
+            ],
+            "lifted_disclosure_mask": 1545,
+            "margin": 6,
+            "shore_mask": 10
+          },
+          {
+            "darts": [
+              4,
+              9,
+              3
+            ],
+            "lifted_disclosure_mask": 37,
+            "margin": 6,
+            "shore_mask": 7
+          },
+          {
+            "darts": [
+              4,
+              9,
+              7,
+              1
+            ],
+            "lifted_disclosure_mask": 353,
+            "margin": 8,
+            "shore_mask": 6
+          },
+          {
+            "darts": [
+              4,
+              11,
+              1
+            ],
+            "lifted_disclosure_mask": 37,
+            "margin": 6,
+            "shore_mask": 2
+          },
+          {
+            "darts": [
+              4,
+              11,
+              6,
+              3
+            ],
+            "lifted_disclosure_mask": 1188,
+            "margin": 4,
+            "shore_mask": 3
+          },
+          {
+            "darts": [
+              6,
+              8,
+              11
+            ],
+            "lifted_disclosure_mask": 1153,
+            "margin": 2,
+            "shore_mask": 11
+          },
+          {
+            "darts": [
+              10,
+              9,
+              7
+            ],
+            "lifted_disclosure_mask": 2113,
+            "margin": 6,
+            "shore_mask": 4
+          }
+        ],
+        "dual_faces_of_darts": [
+          0,
+          1,
+          0,
+          2,
+          0,
+          3,
+          1,
+          2,
+          2,
+          3,
+          1,
+          3
+        ],
+        "name": "tetrahedron-1",
+        "named_arcs": [
+          {
+            "arc": "a0",
+            "head": 1,
+            "lower": 0,
+            "tail": 0,
+            "upper": 3
+          },
+          {
+            "arc": "a1",
+            "head": 0,
+            "lower": 0,
+            "tail": 1,
+            "upper": 5
+          },
+          {
+            "arc": "a2",
+            "head": 0,
+            "lower": 0,
+            "tail": 3,
+            "upper": 5
+          },
+          {
+            "arc": "a3",
+            "head": 3,
+            "lower": 0,
+            "tail": 0,
+            "upper": 3
+          },
+          {
+            "arc": "a4",
+            "head": 3,
+            "lower": 0,
+            "tail": 1,
+            "upper": 5
+          },
+          {
+            "arc": "a5",
+            "head": 1,
+            "lower": 0,
+            "tail": 3,
+            "upper": 3
+          },
+          {
+            "arc": "a6",
+            "head": 2,
+            "lower": 0,
+            "tail": 0,
+            "upper": 3
+          },
+          {
+            "arc": "a7",
+            "head": 0,
+            "lower": 0,
+            "tail": 2,
+            "upper": 3
+          },
+          {
+            "arc": "a8",
+            "head": 2,
+            "lower": 0,
+            "tail": 3,
+            "upper": 3
+          },
+          {
+            "arc": "a9",
+            "head": 3,
+            "lower": 0,
+            "tail": 2,
+            "upper": 3
+          },
+          {
+            "arc": "a10",
+            "head": 1,
+            "lower": 0,
+            "tail": 2,
+            "upper": 5
+          },
+          {
+            "arc": "a11",
+            "head": 2,
+            "lower": 0,
+            "tail": 1,
+            "upper": 1
+          }
+        ],
+        "native_minimum": 0,
+        "rotation": [
+          [
+            3,
+            0,
+            6
+          ],
+          [
+            4,
+            11,
+            1
+          ],
+          [
+            10,
+            9,
+            7
+          ],
+          [
+            8,
+            5,
+            2
+          ]
+        ],
+        "shores": [
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 0,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 22,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              3,
+              6
+            ],
+            "lifted_disclosure_mask": 22,
+            "native": 4,
+            "shore_mask": 1,
+            "signed": 3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 37,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              4,
+              11
+            ],
+            "lifted_disclosure_mask": 37,
+            "native": 6,
+            "shore_mask": 2,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1188,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              3,
+              4,
+              6,
+              11
+            ],
+            "lifted_disclosure_mask": 1188,
+            "native": 4,
+            "shore_mask": 3,
+            "signed": 4
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 324,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              7,
+              9,
+              10
+            ],
+            "lifted_disclosure_mask": 2113,
+            "native": 6,
+            "shore_mask": 4,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 2310,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              0,
+              3,
+              9,
+              10
+            ],
+            "lifted_disclosure_mask": 2310,
+            "native": 6,
+            "shore_mask": 5,
+            "signed": 6
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 353,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              1,
+              4,
+              7,
+              9
+            ],
+            "lifted_disclosure_mask": 353,
+            "native": 8,
+            "shore_mask": 6,
+            "signed": 8
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 37,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              3,
+              4,
+              9
+            ],
+            "lifted_disclosure_mask": 37,
+            "native": 6,
+            "shore_mask": 7,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 25,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              2,
+              5,
+              8
+            ],
+            "lifted_disclosure_mask": 25,
+            "native": 6,
+            "shore_mask": 8,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 658,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              0,
+              5,
+              6,
+              8
+            ],
+            "lifted_disclosure_mask": 658,
+            "native": 4,
+            "shore_mask": 9,
+            "signed": 4
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1545,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              1,
+              2,
+              8,
+              11
+            ],
+            "lifted_disclosure_mask": 1545,
+            "native": 6,
+            "shore_mask": 10,
+            "signed": 6
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 644,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              6,
+              8,
+              11
+            ],
+            "lifted_disclosure_mask": 1153,
+            "native": 2,
+            "shore_mask": 11,
+            "signed": 1
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 2136,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              2,
+              5,
+              7,
+              10
+            ],
+            "lifted_disclosure_mask": 2136,
+            "native": 8,
+            "shore_mask": 12,
+            "signed": 8
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 22,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              5,
+              10
+            ],
+            "lifted_disclosure_mask": 22,
+            "native": 6,
+            "shore_mask": 13,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 25,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              2,
+              7
+            ],
+            "lifted_disclosure_mask": 25,
+            "native": 8,
+            "shore_mask": 14,
+            "signed": 7
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 15,
+            "signed": 0
+          }
+        ],
+        "signed_minimum": 0
+      },
+      "status": "saturated"
+    },
+    {
+      "id": "tetrahedron-2",
+      "result": {
+        "admissible_disclosures": 512,
+        "bond_minimum": -4,
+        "circuit_minimum_including_empty": -4,
+        "circuits": [
+          {
+            "darts": [
+              0,
+              5,
+              2,
+              6
+            ],
+            "lifted_disclosure_mask": 154,
+            "margin": 4,
+            "shore_mask": 10
+          },
+          {
+            "darts": [
+              0,
+              5,
+              9
+            ],
+            "lifted_disclosure_mask": 322,
+            "margin": 2,
+            "shore_mask": 14
+          },
+          {
+            "darts": [
+              0,
+              10,
+              3,
+              9
+            ],
+            "lifted_disclosure_mask": 2310,
+            "margin": 2,
+            "shore_mask": 12
+          },
+          {
+            "darts": [
+              0,
+              10,
+              6
+            ],
+            "lifted_disclosure_mask": 386,
+            "margin": 6,
+            "shore_mask": 8
+          },
+          {
+            "darts": [
+              7,
+              3,
+              4,
+              1
+            ],
+            "lifted_disclosure_mask": 101,
+            "margin": 0,
+            "shore_mask": 5
+          },
+          {
+            "darts": [
+              7,
+              3,
+              9
+            ],
+            "lifted_disclosure_mask": 321,
+            "margin": -2,
+            "shore_mask": 4
+          },
+          {
+            "darts": [
+              7,
+              11,
+              1
+            ],
+            "lifted_disclosure_mask": 321,
+            "margin": -2,
+            "shore_mask": 7
+          },
+          {
+            "darts": [
+              7,
+              11,
+              5,
+              9
+            ],
+            "lifted_disclosure_mask": 1360,
+            "margin": -4,
+            "shore_mask": 6
+          },
+          {
+            "darts": [
+              8,
+              2,
+              6
+            ],
+            "lifted_disclosure_mask": 641,
+            "margin": 6,
+            "shore_mask": 11
+          },
+          {
+            "darts": [
+              8,
+              2,
+              11,
+              1
+            ],
+            "lifted_disclosure_mask": 1545,
+            "margin": 2,
+            "shore_mask": 3
+          },
+          {
+            "darts": [
+              8,
+              4,
+              1
+            ],
+            "lifted_disclosure_mask": 577,
+            "margin": 6,
+            "shore_mask": 1
+          },
+          {
+            "darts": [
+              8,
+              4,
+              10,
+              6
+            ],
+            "lifted_disclosure_mask": 2720,
+            "margin": 8,
+            "shore_mask": 9
+          },
+          {
+            "darts": [
+              5,
+              2,
+              11
+            ],
+            "lifted_disclosure_mask": 1041,
+            "margin": 0,
+            "shore_mask": 2
+          },
+          {
+            "darts": [
+              10,
+              3,
+              4
+            ],
+            "lifted_disclosure_mask": 2081,
+            "margin": 4,
+            "shore_mask": 13
+          }
+        ],
+        "dual_faces_of_darts": [
+          0,
+          1,
+          2,
+          3,
+          2,
+          1,
+          3,
+          0,
+          0,
+          2,
+          1,
+          3
+        ],
+        "name": "tetrahedron-2",
+        "named_arcs": [
+          {
+            "arc": "a0",
+            "head": 0,
+            "lower": 0,
+            "tail": 3,
+            "upper": 5
+          },
+          {
+            "arc": "a1",
+            "head": 3,
+            "lower": 0,
+            "tail": 0,
+            "upper": 1
+          },
+          {
+            "arc": "a2",
+            "head": 2,
+            "lower": 0,
+            "tail": 1,
+            "upper": 3
+          },
+          {
+            "arc": "a3",
+            "head": 1,
+            "lower": 0,
+            "tail": 2,
+            "upper": 1
+          },
+          {
+            "arc": "a4",
+            "head": 1,
+            "lower": 0,
+            "tail": 0,
+            "upper": 5
+          },
+          {
+            "arc": "a5",
+            "head": 0,
+            "lower": 0,
+            "tail": 1,
+            "upper": 1
+          },
+          {
+            "arc": "a6",
+            "head": 2,
+            "lower": 0,
+            "tail": 3,
+            "upper": 3
+          },
+          {
+            "arc": "a7",
+            "head": 3,
+            "lower": 0,
+            "tail": 2,
+            "upper": 1
+          },
+          {
+            "arc": "a8",
+            "head": 2,
+            "lower": 0,
+            "tail": 0,
+            "upper": 5
+          },
+          {
+            "arc": "a9",
+            "head": 0,
+            "lower": 0,
+            "tail": 2,
+            "upper": 1
+          },
+          {
+            "arc": "a10",
+            "head": 1,
+            "lower": 0,
+            "tail": 3,
+            "upper": 3
+          },
+          {
+            "arc": "a11",
+            "head": 3,
+            "lower": 0,
+            "tail": 1,
+            "upper": 1
+          }
+        ],
+        "native_minimum": -4,
+        "rotation": [
+          [
+            1,
+            8,
+            4
+          ],
+          [
+            5,
+            2,
+            11
+          ],
+          [
+            7,
+            3,
+            9
+          ],
+          [
+            10,
+            6,
+            0
+          ]
+        ],
+        "shores": [
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 0,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 101,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              4,
+              8
+            ],
+            "lifted_disclosure_mask": 577,
+            "native": 6,
+            "shore_mask": 1,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 89,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              2,
+              5,
+              11
+            ],
+            "lifted_disclosure_mask": 1041,
+            "native": 0,
+            "shore_mask": 2,
+            "signed": -1
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1545,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              1,
+              2,
+              8,
+              11
+            ],
+            "lifted_disclosure_mask": 1545,
+            "native": 2,
+            "shore_mask": 3,
+            "signed": 2
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 85,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              3,
+              7,
+              9
+            ],
+            "lifted_disclosure_mask": 321,
+            "native": -2,
+            "shore_mask": 4,
+            "signed": -3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 101,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              1,
+              3,
+              4,
+              7
+            ],
+            "lifted_disclosure_mask": 101,
+            "native": 0,
+            "shore_mask": 5,
+            "signed": 0
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 1360,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              5,
+              7,
+              9,
+              11
+            ],
+            "lifted_disclosure_mask": 1360,
+            "native": -4,
+            "shore_mask": 6,
+            "signed": -4
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 85,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              1,
+              7,
+              11
+            ],
+            "lifted_disclosure_mask": 321,
+            "native": -2,
+            "shore_mask": 7,
+            "signed": -3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 150,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              6,
+              10
+            ],
+            "lifted_disclosure_mask": 386,
+            "native": 6,
+            "shore_mask": 8,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 2720,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              4,
+              6,
+              8,
+              10
+            ],
+            "lifted_disclosure_mask": 2720,
+            "native": 8,
+            "shore_mask": 9,
+            "signed": 8
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 154,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              0,
+              2,
+              5,
+              6
+            ],
+            "lifted_disclosure_mask": 154,
+            "native": 4,
+            "shore_mask": 10,
+            "signed": 4
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 153,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              2,
+              6,
+              8
+            ],
+            "lifted_disclosure_mask": 641,
+            "native": 6,
+            "shore_mask": 11,
+            "signed": 5
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 2310,
+            "correction": 0,
+            "crossing_outgoing_darts": [
+              0,
+              3,
+              9,
+              10
+            ],
+            "lifted_disclosure_mask": 2310,
+            "native": 2,
+            "shore_mask": 12,
+            "signed": 2
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 101,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              3,
+              4,
+              10
+            ],
+            "lifted_disclosure_mask": 2081,
+            "native": 4,
+            "shore_mask": 13,
+            "signed": 3
+          },
+          {
+            "bond": true,
+            "control_disclosure_mask": 86,
+            "correction": 1,
+            "crossing_outgoing_darts": [
+              0,
+              5,
+              9
+            ],
+            "lifted_disclosure_mask": 322,
+            "native": 2,
+            "shore_mask": 14,
+            "signed": 1
+          },
+          {
+            "bond": false,
+            "control_disclosure_mask": 0,
+            "correction": 0,
+            "crossing_outgoing_darts": [],
+            "lifted_disclosure_mask": 0,
+            "native": 0,
+            "shore_mask": 15,
+            "signed": 0
+          }
+        ],
+        "signed_minimum": -4
+      },
+      "status": "negative"
+    }
+  ],
+  "seed": 2986428240,
+  "simple_circuit_lifts": 154,
+  "tamper_rejections": 1
+}

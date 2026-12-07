@@ -1,0 +1,1042 @@
+{
+  "negative_margin_witnesses": [
+    {
+      "instance": "triangle",
+      "rotation": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "shore": [
+        0
+      ],
+      "arcs": [
+        {
+          "arc": "a0",
+          "tail": 0,
+          "head": 1,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a1",
+          "tail": 1,
+          "head": 0,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 1,
+          "parity_lower": 1,
+          "parity_upper": 1
+        },
+        {
+          "arc": "a2",
+          "tail": 1,
+          "head": 2,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 1,
+          "parity_lower": 1,
+          "parity_upper": 1
+        },
+        {
+          "arc": "a3",
+          "tail": 2,
+          "head": 1,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a4",
+          "tail": 2,
+          "head": 0,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 1,
+          "parity_lower": 1,
+          "parity_upper": 1
+        },
+        {
+          "arc": "a5",
+          "tail": 0,
+          "head": 2,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        }
+      ],
+      "bit_balance": [
+        -2,
+        2,
+        0
+      ],
+      "outgoing_upper_sum": 0,
+      "incoming_lower_sum": 2,
+      "original_margin": -2
+    },
+    {
+      "instance": "asymmetric",
+      "rotation": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "shore": [
+        2
+      ],
+      "arcs": [
+        {
+          "arc": "a0",
+          "tail": 0,
+          "head": 1,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 1,
+          "parity_lower": 1,
+          "parity_upper": 1
+        },
+        {
+          "arc": "a1",
+          "tail": 1,
+          "head": 0,
+          "lower": 0,
+          "upper": 3,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 2
+        },
+        {
+          "arc": "a2",
+          "tail": 1,
+          "head": 2,
+          "lower": 0,
+          "upper": 3,
+          "disclosed_bit": 1,
+          "parity_lower": 1,
+          "parity_upper": 3
+        },
+        {
+          "arc": "a3",
+          "tail": 2,
+          "head": 1,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a4",
+          "tail": 2,
+          "head": 0,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a5",
+          "tail": 0,
+          "head": 2,
+          "lower": 0,
+          "upper": 5,
+          "disclosed_bit": 1,
+          "parity_lower": 1,
+          "parity_upper": 5
+        }
+      ],
+      "bit_balance": [
+        2,
+        0,
+        -2
+      ],
+      "outgoing_upper_sum": 0,
+      "incoming_lower_sum": 2,
+      "original_margin": -2
+    },
+    {
+      "instance": "unsafe-bundles",
+      "rotation": [
+        [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          11,
+          9,
+          7
+        ],
+        [
+          19,
+          17,
+          15,
+          13
+        ]
+      ],
+      "shore": [
+        0,
+        1,
+        2
+      ],
+      "arcs": [
+        {
+          "arc": "a0",
+          "tail": 0,
+          "head": 1,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a1",
+          "tail": 1,
+          "head": 0,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a2",
+          "tail": 0,
+          "head": 1,
+          "lower": 0,
+          "upper": 3,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 2
+        },
+        {
+          "arc": "a3",
+          "tail": 1,
+          "head": 0,
+          "lower": 0,
+          "upper": 3,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 2
+        },
+        {
+          "arc": "a4",
+          "tail": 0,
+          "head": 1,
+          "lower": 0,
+          "upper": 3,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 2
+        },
+        {
+          "arc": "a5",
+          "tail": 1,
+          "head": 0,
+          "lower": 0,
+          "upper": 3,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 2
+        },
+        {
+          "arc": "a6",
+          "tail": 0,
+          "head": 2,
+          "lower": 0,
+          "upper": 3,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 2
+        },
+        {
+          "arc": "a7",
+          "tail": 2,
+          "head": 0,
+          "lower": 0,
+          "upper": 3,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 2
+        },
+        {
+          "arc": "a8",
+          "tail": 0,
+          "head": 2,
+          "lower": 0,
+          "upper": 3,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 2
+        },
+        {
+          "arc": "a9",
+          "tail": 2,
+          "head": 0,
+          "lower": 0,
+          "upper": 3,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 2
+        },
+        {
+          "arc": "a10",
+          "tail": 0,
+          "head": 2,
+          "lower": 0,
+          "upper": 3,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 2
+        },
+        {
+          "arc": "a11",
+          "tail": 2,
+          "head": 0,
+          "lower": 0,
+          "upper": 3,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 2
+        },
+        {
+          "arc": "a12",
+          "tail": 0,
+          "head": 3,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a13",
+          "tail": 3,
+          "head": 0,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 1,
+          "parity_lower": 1,
+          "parity_upper": 1
+        },
+        {
+          "arc": "a14",
+          "tail": 0,
+          "head": 3,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a15",
+          "tail": 3,
+          "head": 0,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 1,
+          "parity_lower": 1,
+          "parity_upper": 1
+        },
+        {
+          "arc": "a16",
+          "tail": 0,
+          "head": 3,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a17",
+          "tail": 3,
+          "head": 0,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 1,
+          "parity_lower": 1,
+          "parity_upper": 1
+        },
+        {
+          "arc": "a18",
+          "tail": 0,
+          "head": 3,
+          "lower": 0,
+          "upper": 3,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 2
+        },
+        {
+          "arc": "a19",
+          "tail": 3,
+          "head": 0,
+          "lower": 0,
+          "upper": 3,
+          "disclosed_bit": 1,
+          "parity_lower": 1,
+          "parity_upper": 3
+        }
+      ],
+      "bit_balance": [
+        -4,
+        0,
+        0,
+        4
+      ],
+      "outgoing_upper_sum": 2,
+      "incoming_lower_sum": 4,
+      "original_margin": -2
+    },
+    {
+      "instance": "theta",
+      "rotation": [
+        [
+          0,
+          4,
+          8
+        ],
+        [
+          11,
+          7,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "shore": [
+        0,
+        1
+      ],
+      "arcs": [
+        {
+          "arc": "a0",
+          "tail": 0,
+          "head": 2,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a1",
+          "tail": 2,
+          "head": 0,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 1,
+          "parity_lower": 1,
+          "parity_upper": 1
+        },
+        {
+          "arc": "a2",
+          "tail": 2,
+          "head": 1,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 1,
+          "parity_lower": 1,
+          "parity_upper": 1
+        },
+        {
+          "arc": "a3",
+          "tail": 1,
+          "head": 2,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a4",
+          "tail": 0,
+          "head": 3,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a5",
+          "tail": 3,
+          "head": 0,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a6",
+          "tail": 3,
+          "head": 1,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a7",
+          "tail": 1,
+          "head": 3,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a8",
+          "tail": 0,
+          "head": 4,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a9",
+          "tail": 4,
+          "head": 0,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 1,
+          "parity_lower": 1,
+          "parity_upper": 1
+        },
+        {
+          "arc": "a10",
+          "tail": 4,
+          "head": 1,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 1,
+          "parity_lower": 1,
+          "parity_upper": 1
+        },
+        {
+          "arc": "a11",
+          "tail": 1,
+          "head": 4,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        }
+      ],
+      "bit_balance": [
+        -2,
+        -2,
+        2,
+        0,
+        2
+      ],
+      "outgoing_upper_sum": 0,
+      "incoming_lower_sum": 4,
+      "original_margin": -4
+    },
+    {
+      "instance": "review-mixed-circuits",
+      "rotation": [
+        [
+          0,
+          11,
+          9
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          5,
+          8,
+          10,
+          7
+        ]
+      ],
+      "shore": [
+        0,
+        2
+      ],
+      "arcs": [
+        {
+          "arc": "a0",
+          "tail": 0,
+          "head": 1,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a1",
+          "tail": 1,
+          "head": 0,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 1,
+          "parity_lower": 1,
+          "parity_upper": 1
+        },
+        {
+          "arc": "a2",
+          "tail": 1,
+          "head": 2,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 1,
+          "parity_lower": 1,
+          "parity_upper": 1
+        },
+        {
+          "arc": "a3",
+          "tail": 2,
+          "head": 1,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a4",
+          "tail": 2,
+          "head": 3,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a5",
+          "tail": 3,
+          "head": 2,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 1,
+          "parity_lower": 1,
+          "parity_upper": 1
+        },
+        {
+          "arc": "a6",
+          "tail": 2,
+          "head": 3,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a7",
+          "tail": 3,
+          "head": 2,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a8",
+          "tail": 3,
+          "head": 0,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 1,
+          "parity_lower": 1,
+          "parity_upper": 1
+        },
+        {
+          "arc": "a9",
+          "tail": 0,
+          "head": 3,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a10",
+          "tail": 3,
+          "head": 0,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        },
+        {
+          "arc": "a11",
+          "tail": 0,
+          "head": 3,
+          "lower": 0,
+          "upper": 1,
+          "disclosed_bit": 0,
+          "parity_lower": 0,
+          "parity_upper": 0
+        }
+      ],
+      "bit_balance": [
+        -2,
+        2,
+        -2,
+        2
+      ],
+      "outgoing_upper_sum": 0,
+      "incoming_lower_sum": 4,
+      "original_margin": -4
+    }
+  ],
+  "feasible_dispatch": {
+    "instance": "safe-bundles",
+    "bits": {
+      "a0": 1,
+      "a1": 0,
+      "a2": 1,
+      "a3": 0,
+      "a4": 0,
+      "a5": 0,
+      "a6": 0,
+      "a7": 0,
+      "a8": 0,
+      "a9": 0,
+      "a10": 0,
+      "a11": 0,
+      "a12": 0,
+      "a13": 0,
+      "a14": 0,
+      "a15": 0,
+      "a16": 0,
+      "a17": 0,
+      "a18": 0,
+      "a19": 0
+    },
+    "amounts": {
+      "a0": 1,
+      "a1": 0,
+      "a2": 1,
+      "a3": 0,
+      "a4": 0,
+      "a5": 2,
+      "a6": 0,
+      "a7": 0,
+      "a8": 0,
+      "a9": 0,
+      "a10": 0,
+      "a11": 0,
+      "a12": 0,
+      "a13": 0,
+      "a14": 0,
+      "a15": 0,
+      "a16": 0,
+      "a17": 0,
+      "a18": 0,
+      "a19": 0
+    },
+    "original_arcs": [
+      {
+        "arc": "a0",
+        "tail": 0,
+        "head": 1,
+        "lower": 0,
+        "upper": 1
+      },
+      {
+        "arc": "a1",
+        "tail": 1,
+        "head": 0,
+        "lower": 0,
+        "upper": 1
+      },
+      {
+        "arc": "a2",
+        "tail": 0,
+        "head": 1,
+        "lower": 0,
+        "upper": 1
+      },
+      {
+        "arc": "a3",
+        "tail": 1,
+        "head": 0,
+        "lower": 0,
+        "upper": 1
+      },
+      {
+        "arc": "a4",
+        "tail": 0,
+        "head": 1,
+        "lower": 0,
+        "upper": 3
+      },
+      {
+        "arc": "a5",
+        "tail": 1,
+        "head": 0,
+        "lower": 0,
+        "upper": 3
+      },
+      {
+        "arc": "a6",
+        "tail": 0,
+        "head": 2,
+        "lower": 0,
+        "upper": 1
+      },
+      {
+        "arc": "a7",
+        "tail": 2,
+        "head": 0,
+        "lower": 0,
+        "upper": 1
+      },
+      {
+        "arc": "a8",
+        "tail": 0,
+        "head": 2,
+        "lower": 0,
+        "upper": 1
+      },
+      {
+        "arc": "a9",
+        "tail": 2,
+        "head": 0,
+        "lower": 0,
+        "upper": 1
+      },
+      {
+        "arc": "a10",
+        "tail": 0,
+        "head": 2,
+        "lower": 0,
+        "upper": 3
+      },
+      {
+        "arc": "a11",
+        "tail": 2,
+        "head": 0,
+        "lower": 0,
+        "upper": 3
+      },
+      {
+        "arc": "a12",
+        "tail": 0,
+        "head": 3,
+        "lower": 0,
+        "upper": 3
+      },
+      {
+        "arc": "a13",
+        "tail": 3,
+        "head": 0,
+        "lower": 0,
+        "upper": 3
+      },
+      {
+        "arc": "a14",
+        "tail": 0,
+        "head": 3,
+        "lower": 0,
+        "upper": 3
+      },
+      {
+        "arc": "a15",
+        "tail": 3,
+        "head": 0,
+        "lower": 0,
+        "upper": 3
+      },
+      {
+        "arc": "a16",
+        "tail": 0,
+        "head": 3,
+        "lower": 0,
+        "upper": 3
+      },
+      {
+        "arc": "a17",
+        "tail": 3,
+        "head": 0,
+        "lower": 0,
+        "upper": 3
+      },
+      {
+        "arc": "a18",
+        "tail": 0,
+        "head": 3,
+        "lower": 0,
+        "upper": 3
+      },
+      {
+        "arc": "a19",
+        "tail": 3,
+        "head": 0,
+        "lower": 0,
+        "upper": 3
+      }
+    ]
+  },
+  "strict_decompositions": [
+    {
+      "instance": "theta",
+      "shore_mask": 3,
+      "parts": [
+        {
+          "darts": [
+            0,
+            3
+          ],
+          "shore_mask": 27,
+          "margin": -2,
+          "lifted_disclosure_mask": 1286
+        },
+        {
+          "darts": [
+            11,
+            8
+          ],
+          "shore_mask": 15,
+          "margin": -2,
+          "lifted_disclosure_mask": 1541
+        },
+        {
+          "darts": [
+            4,
+            7
+          ],
+          "shore_mask": 23,
+          "margin": -2,
+          "lifted_disclosure_mask": 101
+        }
+      ],
+      "parts_sum": -6,
+      "joint": {
+        "shore_mask": 3,
+        "crossing_outgoing_darts": [
+          0,
+          3,
+          4,
+          7,
+          8,
+          11
+        ],
+        "signed": -6,
+        "correction": 2,
+        "native": -4,
+        "lifted_disclosure_mask": 1542,
+        "control_disclosure_mask": 102,
+        "bond": false
+      }
+    },
+    {
+      "instance": "review-mixed-circuits",
+      "shore_mask": 5,
+      "parts": [
+        {
+          "darts": [
+            0,
+            3
+          ],
+          "shore_mask": 13,
+          "margin": -2,
+          "lifted_disclosure_mask": 278
+        },
+        {
+          "darts": [
+            4,
+            6,
+            11,
+            9
+          ],
+          "shore_mask": 7,
+          "margin": -4,
+          "lifted_disclosure_mask": 1440
+        }
+      ],
+      "parts_sum": -6,
+      "joint": {
+        "shore_mask": 5,
+        "crossing_outgoing_darts": [
+          0,
+          3,
+          4,
+          6,
+          9,
+          11
+        ],
+        "signed": -6,
+        "correction": 2,
+        "native": -4,
+        "lifted_disclosure_mask": 294,
+        "control_disclosure_mask": 294,
+        "bond": false
+      }
+    }
+  ]
+}
