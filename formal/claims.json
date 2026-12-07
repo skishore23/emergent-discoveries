@@ -7,5 +7,17 @@
     "proof": "formal/Publication/LatinProof.lean",
     "theorem": "latinCapacity",
     "review": "formal/reviews/latin-capacity.json"
+  },
+  {
+    "title": "Exact repair for two assigned rings",
+    "study": "studies/two-assigned-ring-repair/README.md",
+    "spec": "formal/Publication/RingSpec.lean",
+    "statement": "RingSpec.statement",
+    "proof": "formal/Publication/RingProof.lean",
+    "theorem": "twoRingRepair",
+    "support": [
+      "formal/Publication/RingReturn.lean"
+    ],
+    "review": "formal/reviews/two-ring-repair.json"
   }
 ]

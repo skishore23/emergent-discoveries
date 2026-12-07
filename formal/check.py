@@ -63,6 +63,7 @@ def review_claim(claim, render):
     lean_path = r"formal/Publication/[A-Za-z_][A-Za-z0-9_]*(/[A-Za-z_][A-Za-z0-9_]*)*\.lean"
     spec = path_in_repo(claim["spec"], lean_path)
     proof = path_in_repo(claim["proof"], lean_path)
+    support = [path_in_repo(path, lean_path) for path in claim.get("support", [])]
     study = path_in_repo(claim["study"], r"studies/[a-z0-9-]+/README\.md")
     review = json.loads(path_in_repo(claim["review"], r"formal/reviews/[a-z0-9-]+\.json").read_bytes())
     require(spec != proof, "statement and proof need separate modules")
@@ -80,13 +81,23 @@ def review_claim(claim, render):
     body = body_without_claim(study.read_text(encoding="utf-8"))
     for name, data in (("spec", spec_bytes), ("proof", proof_bytes), ("readme", body.encode())):
         require(review.get(f"{name}_sha256") == digest(data), f"review does not cover current {name}")
+    require(
+        review.get("support_sha256", {}) == {
+            path.relative_to(ROOT).as_posix(): digest(path.read_bytes()) for path in support
+        },
+        "review does not cover current supporting proof modules",
+    )
 
     commit = review["approved_statement_commit"]
     require(re.fullmatch(r"[0-9a-f]{40}", commit), "pin the approved statement commit")
     require(git("merge-base", "--is-ancestor", commit, "HEAD").returncode == 0, "statement approval must precede publication")
     old_spec = git("show", f"{commit}:{claim['spec']}")
     require(old_spec.returncode == 0 and old_spec.stdout == spec_bytes, "the approved statement was changed")
-    require(git("cat-file", "-e", f"{commit}:{claim['proof']}").returncode != 0, "proof was already present at statement approval")
+    for path in [proof, *support]:
+        require(
+            git("cat-file", "-e", f"{commit}:{path.relative_to(ROOT).as_posix()}").returncode != 0,
+            "proof was already present at statement approval",
+        )
     require(not re.search(rb"(?m)^\s*(?:public\s+)?import\s+Publication\b", spec_bytes), "keep the approved statement and its local definitions together")
 
     title = claim["title"]
