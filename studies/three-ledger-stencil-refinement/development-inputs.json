@@ -1,0 +1,3677 @@
+{
+  "groups": [
+    {
+      "id": "dyadic-development",
+      "cases": [
+        {
+          "id": "dyadic-1",
+          "stencil": {
+            "rows": {
+              "v0.main.r0": 1,
+              "v0.main.r1": 1,
+              "v0.mirror.r0": 1,
+              "v0.mirror.r1": 1
+            },
+            "columns": {
+              "v0.main.c0": 1,
+              "v0.main.c1": 1,
+              "v0.mirror.c0": 1,
+              "v0.mirror.c1": 1
+            },
+            "bins": {
+              "eq0.main": 1,
+              "eq0.mirror": 1,
+              "link.v0.main.neg0": 1,
+              "link.v0.main.neg1": 1
+            },
+            "cells": {
+              "v0.main.pos0": [
+                "v0.main.r0",
+                "v0.main.c0",
+                "eq0.main"
+              ],
+              "v0.main.neg0": [
+                "v0.main.r0",
+                "v0.main.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.main.pos1": [
+                "v0.main.r1",
+                "v0.main.c1",
+                "eq0.main"
+              ],
+              "v0.main.neg1": [
+                "v0.main.r1",
+                "v0.main.c0",
+                "link.v0.main.neg1"
+              ],
+              "v0.mirror.pos0": [
+                "v0.mirror.r0",
+                "v0.mirror.c0",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg0": [
+                "v0.mirror.r0",
+                "v0.mirror.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.mirror.pos1": [
+                "v0.mirror.r1",
+                "v0.mirror.c1",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg1": [
+                "v0.mirror.r1",
+                "v0.mirror.c0",
+                "link.v0.main.neg1"
+              ]
+            }
+          },
+          "scales": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "factor": 2,
+          "feasible": [
+            false,
+            true,
+            false,
+            true
+          ],
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": "dyadic-2",
+          "stencil": {
+            "rows": {
+              "v0.main.r0": 1,
+              "v0.main.r1": 1,
+              "v0.mirror.r0": 1,
+              "v0.mirror.r1": 1,
+              "v1.main.r0": 1,
+              "v1.main.r1": 1,
+              "v1.mirror.r0": 1,
+              "v1.mirror.r1": 1
+            },
+            "columns": {
+              "v0.main.c0": 1,
+              "v0.main.c1": 1,
+              "v0.mirror.c0": 1,
+              "v0.mirror.c1": 1,
+              "v1.main.c0": 1,
+              "v1.main.c1": 1,
+              "v1.mirror.c0": 1,
+              "v1.mirror.c1": 1
+            },
+            "bins": {
+              "eq0.main": 1,
+              "eq0.mirror": 2,
+              "eq1.main": 1,
+              "eq1.mirror": 1,
+              "link.v0.main.neg0": 1,
+              "link.v0.main.neg1": 1,
+              "link.v1.main.neg0": 1
+            },
+            "cells": {
+              "v0.main.pos0": [
+                "v0.main.r0",
+                "v0.main.c0",
+                "eq0.main"
+              ],
+              "v0.main.neg0": [
+                "v0.main.r0",
+                "v0.main.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.main.pos1": [
+                "v0.main.r1",
+                "v0.main.c1",
+                "eq0.main"
+              ],
+              "v0.main.neg1": [
+                "v0.main.r1",
+                "v0.main.c0",
+                "link.v0.main.neg1"
+              ],
+              "v0.mirror.pos0": [
+                "v0.mirror.r0",
+                "v0.mirror.c0",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg0": [
+                "v0.mirror.r0",
+                "v0.mirror.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.mirror.pos1": [
+                "v0.mirror.r1",
+                "v0.mirror.c1",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg1": [
+                "v0.mirror.r1",
+                "v0.mirror.c0",
+                "link.v0.main.neg1"
+              ],
+              "v1.main.pos0": [
+                "v1.main.r0",
+                "v1.main.c0",
+                "eq1.main"
+              ],
+              "v1.main.neg0": [
+                "v1.main.r0",
+                "v1.main.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.main.pos1": [
+                "v1.main.r1",
+                "v1.main.c1",
+                "eq1.main"
+              ],
+              "v1.main.neg1": [
+                "v1.main.r1",
+                "v1.main.c0",
+                "eq0.main"
+              ],
+              "v1.mirror.pos0": [
+                "v1.mirror.r0",
+                "v1.mirror.c0",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg0": [
+                "v1.mirror.r0",
+                "v1.mirror.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.mirror.pos1": [
+                "v1.mirror.r1",
+                "v1.mirror.c1",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg1": [
+                "v1.mirror.r1",
+                "v1.mirror.c0",
+                "eq0.mirror"
+              ]
+            }
+          },
+          "scales": [
+            1,
+            3,
+            4,
+            5,
+            8
+          ],
+          "factor": 4,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": "dyadic-4",
+          "stencil": {
+            "rows": {
+              "v0.main.r0": 1,
+              "v0.main.r1": 1,
+              "v0.mirror.r0": 1,
+              "v0.mirror.r1": 1,
+              "v1.main.r0": 1,
+              "v1.main.r1": 1,
+              "v1.mirror.r0": 1,
+              "v1.mirror.r1": 1,
+              "v2.main.r0": 1,
+              "v2.main.r1": 1,
+              "v2.mirror.r0": 1,
+              "v2.mirror.r1": 1,
+              "v3.main.r0": 1,
+              "v3.main.r1": 1,
+              "v3.mirror.r0": 1,
+              "v3.mirror.r1": 1
+            },
+            "columns": {
+              "v0.main.c0": 1,
+              "v0.main.c1": 1,
+              "v0.mirror.c0": 1,
+              "v0.mirror.c1": 1,
+              "v1.main.c0": 1,
+              "v1.main.c1": 1,
+              "v1.mirror.c0": 1,
+              "v1.mirror.c1": 1,
+              "v2.main.c0": 1,
+              "v2.main.c1": 1,
+              "v2.mirror.c0": 1,
+              "v2.mirror.c1": 1,
+              "v3.main.c0": 1,
+              "v3.main.c1": 1,
+              "v3.mirror.c0": 1,
+              "v3.mirror.c1": 1
+            },
+            "bins": {
+              "eq0.main": 1,
+              "eq0.mirror": 2,
+              "eq1.main": 1,
+              "eq1.mirror": 2,
+              "eq2.main": 1,
+              "eq2.mirror": 2,
+              "eq3.main": 1,
+              "eq3.mirror": 1,
+              "link.v0.main.neg0": 1,
+              "link.v0.main.neg1": 1,
+              "link.v1.main.neg0": 1,
+              "link.v2.main.neg0": 1,
+              "link.v3.main.neg0": 1
+            },
+            "cells": {
+              "v0.main.pos0": [
+                "v0.main.r0",
+                "v0.main.c0",
+                "eq0.main"
+              ],
+              "v0.main.neg0": [
+                "v0.main.r0",
+                "v0.main.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.main.pos1": [
+                "v0.main.r1",
+                "v0.main.c1",
+                "eq0.main"
+              ],
+              "v0.main.neg1": [
+                "v0.main.r1",
+                "v0.main.c0",
+                "link.v0.main.neg1"
+              ],
+              "v0.mirror.pos0": [
+                "v0.mirror.r0",
+                "v0.mirror.c0",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg0": [
+                "v0.mirror.r0",
+                "v0.mirror.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.mirror.pos1": [
+                "v0.mirror.r1",
+                "v0.mirror.c1",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg1": [
+                "v0.mirror.r1",
+                "v0.mirror.c0",
+                "link.v0.main.neg1"
+              ],
+              "v1.main.pos0": [
+                "v1.main.r0",
+                "v1.main.c0",
+                "eq1.main"
+              ],
+              "v1.main.neg0": [
+                "v1.main.r0",
+                "v1.main.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.main.pos1": [
+                "v1.main.r1",
+                "v1.main.c1",
+                "eq1.main"
+              ],
+              "v1.main.neg1": [
+                "v1.main.r1",
+                "v1.main.c0",
+                "eq0.main"
+              ],
+              "v1.mirror.pos0": [
+                "v1.mirror.r0",
+                "v1.mirror.c0",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg0": [
+                "v1.mirror.r0",
+                "v1.mirror.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.mirror.pos1": [
+                "v1.mirror.r1",
+                "v1.mirror.c1",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg1": [
+                "v1.mirror.r1",
+                "v1.mirror.c0",
+                "eq0.mirror"
+              ],
+              "v2.main.pos0": [
+                "v2.main.r0",
+                "v2.main.c0",
+                "eq2.main"
+              ],
+              "v2.main.neg0": [
+                "v2.main.r0",
+                "v2.main.c1",
+                "link.v2.main.neg0"
+              ],
+              "v2.main.pos1": [
+                "v2.main.r1",
+                "v2.main.c1",
+                "eq2.main"
+              ],
+              "v2.main.neg1": [
+                "v2.main.r1",
+                "v2.main.c0",
+                "eq1.main"
+              ],
+              "v2.mirror.pos0": [
+                "v2.mirror.r0",
+                "v2.mirror.c0",
+                "eq2.mirror"
+              ],
+              "v2.mirror.neg0": [
+                "v2.mirror.r0",
+                "v2.mirror.c1",
+                "link.v2.main.neg0"
+              ],
+              "v2.mirror.pos1": [
+                "v2.mirror.r1",
+                "v2.mirror.c1",
+                "eq2.mirror"
+              ],
+              "v2.mirror.neg1": [
+                "v2.mirror.r1",
+                "v2.mirror.c0",
+                "eq1.mirror"
+              ],
+              "v3.main.pos0": [
+                "v3.main.r0",
+                "v3.main.c0",
+                "eq3.main"
+              ],
+              "v3.main.neg0": [
+                "v3.main.r0",
+                "v3.main.c1",
+                "link.v3.main.neg0"
+              ],
+              "v3.main.pos1": [
+                "v3.main.r1",
+                "v3.main.c1",
+                "eq3.main"
+              ],
+              "v3.main.neg1": [
+                "v3.main.r1",
+                "v3.main.c0",
+                "eq2.main"
+              ],
+              "v3.mirror.pos0": [
+                "v3.mirror.r0",
+                "v3.mirror.c0",
+                "eq3.mirror"
+              ],
+              "v3.mirror.neg0": [
+                "v3.mirror.r0",
+                "v3.mirror.c1",
+                "link.v3.main.neg0"
+              ],
+              "v3.mirror.pos1": [
+                "v3.mirror.r1",
+                "v3.mirror.c1",
+                "eq3.mirror"
+              ],
+              "v3.mirror.neg1": [
+                "v3.mirror.r1",
+                "v3.mirror.c0",
+                "eq2.mirror"
+              ]
+            }
+          },
+          "scales": [
+            1,
+            15,
+            16,
+            17,
+            32
+          ],
+          "factor": 16,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": "dyadic-7",
+          "stencil": {
+            "rows": {
+              "v0.main.r0": 1,
+              "v0.main.r1": 1,
+              "v0.mirror.r0": 1,
+              "v0.mirror.r1": 1,
+              "v1.main.r0": 1,
+              "v1.main.r1": 1,
+              "v1.mirror.r0": 1,
+              "v1.mirror.r1": 1,
+              "v2.main.r0": 1,
+              "v2.main.r1": 1,
+              "v2.mirror.r0": 1,
+              "v2.mirror.r1": 1,
+              "v3.main.r0": 1,
+              "v3.main.r1": 1,
+              "v3.mirror.r0": 1,
+              "v3.mirror.r1": 1,
+              "v4.main.r0": 1,
+              "v4.main.r1": 1,
+              "v4.mirror.r0": 1,
+              "v4.mirror.r1": 1,
+              "v5.main.r0": 1,
+              "v5.main.r1": 1,
+              "v5.mirror.r0": 1,
+              "v5.mirror.r1": 1,
+              "v6.main.r0": 1,
+              "v6.main.r1": 1,
+              "v6.mirror.r0": 1,
+              "v6.mirror.r1": 1
+            },
+            "columns": {
+              "v0.main.c0": 1,
+              "v0.main.c1": 1,
+              "v0.mirror.c0": 1,
+              "v0.mirror.c1": 1,
+              "v1.main.c0": 1,
+              "v1.main.c1": 1,
+              "v1.mirror.c0": 1,
+              "v1.mirror.c1": 1,
+              "v2.main.c0": 1,
+              "v2.main.c1": 1,
+              "v2.mirror.c0": 1,
+              "v2.mirror.c1": 1,
+              "v3.main.c0": 1,
+              "v3.main.c1": 1,
+              "v3.mirror.c0": 1,
+              "v3.mirror.c1": 1,
+              "v4.main.c0": 1,
+              "v4.main.c1": 1,
+              "v4.mirror.c0": 1,
+              "v4.mirror.c1": 1,
+              "v5.main.c0": 1,
+              "v5.main.c1": 1,
+              "v5.mirror.c0": 1,
+              "v5.mirror.c1": 1,
+              "v6.main.c0": 1,
+              "v6.main.c1": 1,
+              "v6.mirror.c0": 1,
+              "v6.mirror.c1": 1
+            },
+            "bins": {
+              "eq0.main": 1,
+              "eq0.mirror": 2,
+              "eq1.main": 1,
+              "eq1.mirror": 2,
+              "eq2.main": 1,
+              "eq2.mirror": 2,
+              "eq3.main": 1,
+              "eq3.mirror": 2,
+              "eq4.main": 1,
+              "eq4.mirror": 2,
+              "eq5.main": 1,
+              "eq5.mirror": 2,
+              "eq6.main": 1,
+              "eq6.mirror": 1,
+              "link.v0.main.neg0": 1,
+              "link.v0.main.neg1": 1,
+              "link.v1.main.neg0": 1,
+              "link.v2.main.neg0": 1,
+              "link.v3.main.neg0": 1,
+              "link.v4.main.neg0": 1,
+              "link.v5.main.neg0": 1,
+              "link.v6.main.neg0": 1
+            },
+            "cells": {
+              "v0.main.pos0": [
+                "v0.main.r0",
+                "v0.main.c0",
+                "eq0.main"
+              ],
+              "v0.main.neg0": [
+                "v0.main.r0",
+                "v0.main.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.main.pos1": [
+                "v0.main.r1",
+                "v0.main.c1",
+                "eq0.main"
+              ],
+              "v0.main.neg1": [
+                "v0.main.r1",
+                "v0.main.c0",
+                "link.v0.main.neg1"
+              ],
+              "v0.mirror.pos0": [
+                "v0.mirror.r0",
+                "v0.mirror.c0",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg0": [
+                "v0.mirror.r0",
+                "v0.mirror.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.mirror.pos1": [
+                "v0.mirror.r1",
+                "v0.mirror.c1",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg1": [
+                "v0.mirror.r1",
+                "v0.mirror.c0",
+                "link.v0.main.neg1"
+              ],
+              "v1.main.pos0": [
+                "v1.main.r0",
+                "v1.main.c0",
+                "eq1.main"
+              ],
+              "v1.main.neg0": [
+                "v1.main.r0",
+                "v1.main.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.main.pos1": [
+                "v1.main.r1",
+                "v1.main.c1",
+                "eq1.main"
+              ],
+              "v1.main.neg1": [
+                "v1.main.r1",
+                "v1.main.c0",
+                "eq0.main"
+              ],
+              "v1.mirror.pos0": [
+                "v1.mirror.r0",
+                "v1.mirror.c0",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg0": [
+                "v1.mirror.r0",
+                "v1.mirror.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.mirror.pos1": [
+                "v1.mirror.r1",
+                "v1.mirror.c1",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg1": [
+                "v1.mirror.r1",
+                "v1.mirror.c0",
+                "eq0.mirror"
+              ],
+              "v2.main.pos0": [
+                "v2.main.r0",
+                "v2.main.c0",
+                "eq2.main"
+              ],
+              "v2.main.neg0": [
+                "v2.main.r0",
+                "v2.main.c1",
+                "link.v2.main.neg0"
+              ],
+              "v2.main.pos1": [
+                "v2.main.r1",
+                "v2.main.c1",
+                "eq2.main"
+              ],
+              "v2.main.neg1": [
+                "v2.main.r1",
+                "v2.main.c0",
+                "eq1.main"
+              ],
+              "v2.mirror.pos0": [
+                "v2.mirror.r0",
+                "v2.mirror.c0",
+                "eq2.mirror"
+              ],
+              "v2.mirror.neg0": [
+                "v2.mirror.r0",
+                "v2.mirror.c1",
+                "link.v2.main.neg0"
+              ],
+              "v2.mirror.pos1": [
+                "v2.mirror.r1",
+                "v2.mirror.c1",
+                "eq2.mirror"
+              ],
+              "v2.mirror.neg1": [
+                "v2.mirror.r1",
+                "v2.mirror.c0",
+                "eq1.mirror"
+              ],
+              "v3.main.pos0": [
+                "v3.main.r0",
+                "v3.main.c0",
+                "eq3.main"
+              ],
+              "v3.main.neg0": [
+                "v3.main.r0",
+                "v3.main.c1",
+                "link.v3.main.neg0"
+              ],
+              "v3.main.pos1": [
+                "v3.main.r1",
+                "v3.main.c1",
+                "eq3.main"
+              ],
+              "v3.main.neg1": [
+                "v3.main.r1",
+                "v3.main.c0",
+                "eq2.main"
+              ],
+              "v3.mirror.pos0": [
+                "v3.mirror.r0",
+                "v3.mirror.c0",
+                "eq3.mirror"
+              ],
+              "v3.mirror.neg0": [
+                "v3.mirror.r0",
+                "v3.mirror.c1",
+                "link.v3.main.neg0"
+              ],
+              "v3.mirror.pos1": [
+                "v3.mirror.r1",
+                "v3.mirror.c1",
+                "eq3.mirror"
+              ],
+              "v3.mirror.neg1": [
+                "v3.mirror.r1",
+                "v3.mirror.c0",
+                "eq2.mirror"
+              ],
+              "v4.main.pos0": [
+                "v4.main.r0",
+                "v4.main.c0",
+                "eq4.main"
+              ],
+              "v4.main.neg0": [
+                "v4.main.r0",
+                "v4.main.c1",
+                "link.v4.main.neg0"
+              ],
+              "v4.main.pos1": [
+                "v4.main.r1",
+                "v4.main.c1",
+                "eq4.main"
+              ],
+              "v4.main.neg1": [
+                "v4.main.r1",
+                "v4.main.c0",
+                "eq3.main"
+              ],
+              "v4.mirror.pos0": [
+                "v4.mirror.r0",
+                "v4.mirror.c0",
+                "eq4.mirror"
+              ],
+              "v4.mirror.neg0": [
+                "v4.mirror.r0",
+                "v4.mirror.c1",
+                "link.v4.main.neg0"
+              ],
+              "v4.mirror.pos1": [
+                "v4.mirror.r1",
+                "v4.mirror.c1",
+                "eq4.mirror"
+              ],
+              "v4.mirror.neg1": [
+                "v4.mirror.r1",
+                "v4.mirror.c0",
+                "eq3.mirror"
+              ],
+              "v5.main.pos0": [
+                "v5.main.r0",
+                "v5.main.c0",
+                "eq5.main"
+              ],
+              "v5.main.neg0": [
+                "v5.main.r0",
+                "v5.main.c1",
+                "link.v5.main.neg0"
+              ],
+              "v5.main.pos1": [
+                "v5.main.r1",
+                "v5.main.c1",
+                "eq5.main"
+              ],
+              "v5.main.neg1": [
+                "v5.main.r1",
+                "v5.main.c0",
+                "eq4.main"
+              ],
+              "v5.mirror.pos0": [
+                "v5.mirror.r0",
+                "v5.mirror.c0",
+                "eq5.mirror"
+              ],
+              "v5.mirror.neg0": [
+                "v5.mirror.r0",
+                "v5.mirror.c1",
+                "link.v5.main.neg0"
+              ],
+              "v5.mirror.pos1": [
+                "v5.mirror.r1",
+                "v5.mirror.c1",
+                "eq5.mirror"
+              ],
+              "v5.mirror.neg1": [
+                "v5.mirror.r1",
+                "v5.mirror.c0",
+                "eq4.mirror"
+              ],
+              "v6.main.pos0": [
+                "v6.main.r0",
+                "v6.main.c0",
+                "eq6.main"
+              ],
+              "v6.main.neg0": [
+                "v6.main.r0",
+                "v6.main.c1",
+                "link.v6.main.neg0"
+              ],
+              "v6.main.pos1": [
+                "v6.main.r1",
+                "v6.main.c1",
+                "eq6.main"
+              ],
+              "v6.main.neg1": [
+                "v6.main.r1",
+                "v6.main.c0",
+                "eq5.main"
+              ],
+              "v6.mirror.pos0": [
+                "v6.mirror.r0",
+                "v6.mirror.c0",
+                "eq6.mirror"
+              ],
+              "v6.mirror.neg0": [
+                "v6.mirror.r0",
+                "v6.mirror.c1",
+                "link.v6.main.neg0"
+              ],
+              "v6.mirror.pos1": [
+                "v6.mirror.r1",
+                "v6.mirror.c1",
+                "eq6.mirror"
+              ],
+              "v6.mirror.neg1": [
+                "v6.mirror.r1",
+                "v6.mirror.c0",
+                "eq5.mirror"
+              ]
+            }
+          },
+          "scales": [
+            1,
+            127,
+            128,
+            129,
+            256
+          ],
+          "factor": 128,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": "dyadic-14",
+          "stencil": {
+            "rows": {
+              "v0.main.r0": 1,
+              "v0.main.r1": 1,
+              "v0.mirror.r0": 1,
+              "v0.mirror.r1": 1,
+              "v1.main.r0": 1,
+              "v1.main.r1": 1,
+              "v1.mirror.r0": 1,
+              "v1.mirror.r1": 1,
+              "v2.main.r0": 1,
+              "v2.main.r1": 1,
+              "v2.mirror.r0": 1,
+              "v2.mirror.r1": 1,
+              "v3.main.r0": 1,
+              "v3.main.r1": 1,
+              "v3.mirror.r0": 1,
+              "v3.mirror.r1": 1,
+              "v4.main.r0": 1,
+              "v4.main.r1": 1,
+              "v4.mirror.r0": 1,
+              "v4.mirror.r1": 1,
+              "v5.main.r0": 1,
+              "v5.main.r1": 1,
+              "v5.mirror.r0": 1,
+              "v5.mirror.r1": 1,
+              "v6.main.r0": 1,
+              "v6.main.r1": 1,
+              "v6.mirror.r0": 1,
+              "v6.mirror.r1": 1,
+              "v7.main.r0": 1,
+              "v7.main.r1": 1,
+              "v7.mirror.r0": 1,
+              "v7.mirror.r1": 1,
+              "v8.main.r0": 1,
+              "v8.main.r1": 1,
+              "v8.mirror.r0": 1,
+              "v8.mirror.r1": 1,
+              "v9.main.r0": 1,
+              "v9.main.r1": 1,
+              "v9.mirror.r0": 1,
+              "v9.mirror.r1": 1,
+              "v10.main.r0": 1,
+              "v10.main.r1": 1,
+              "v10.mirror.r0": 1,
+              "v10.mirror.r1": 1,
+              "v11.main.r0": 1,
+              "v11.main.r1": 1,
+              "v11.mirror.r0": 1,
+              "v11.mirror.r1": 1,
+              "v12.main.r0": 1,
+              "v12.main.r1": 1,
+              "v12.mirror.r0": 1,
+              "v12.mirror.r1": 1,
+              "v13.main.r0": 1,
+              "v13.main.r1": 1,
+              "v13.mirror.r0": 1,
+              "v13.mirror.r1": 1
+            },
+            "columns": {
+              "v0.main.c0": 1,
+              "v0.main.c1": 1,
+              "v0.mirror.c0": 1,
+              "v0.mirror.c1": 1,
+              "v1.main.c0": 1,
+              "v1.main.c1": 1,
+              "v1.mirror.c0": 1,
+              "v1.mirror.c1": 1,
+              "v2.main.c0": 1,
+              "v2.main.c1": 1,
+              "v2.mirror.c0": 1,
+              "v2.mirror.c1": 1,
+              "v3.main.c0": 1,
+              "v3.main.c1": 1,
+              "v3.mirror.c0": 1,
+              "v3.mirror.c1": 1,
+              "v4.main.c0": 1,
+              "v4.main.c1": 1,
+              "v4.mirror.c0": 1,
+              "v4.mirror.c1": 1,
+              "v5.main.c0": 1,
+              "v5.main.c1": 1,
+              "v5.mirror.c0": 1,
+              "v5.mirror.c1": 1,
+              "v6.main.c0": 1,
+              "v6.main.c1": 1,
+              "v6.mirror.c0": 1,
+              "v6.mirror.c1": 1,
+              "v7.main.c0": 1,
+              "v7.main.c1": 1,
+              "v7.mirror.c0": 1,
+              "v7.mirror.c1": 1,
+              "v8.main.c0": 1,
+              "v8.main.c1": 1,
+              "v8.mirror.c0": 1,
+              "v8.mirror.c1": 1,
+              "v9.main.c0": 1,
+              "v9.main.c1": 1,
+              "v9.mirror.c0": 1,
+              "v9.mirror.c1": 1,
+              "v10.main.c0": 1,
+              "v10.main.c1": 1,
+              "v10.mirror.c0": 1,
+              "v10.mirror.c1": 1,
+              "v11.main.c0": 1,
+              "v11.main.c1": 1,
+              "v11.mirror.c0": 1,
+              "v11.mirror.c1": 1,
+              "v12.main.c0": 1,
+              "v12.main.c1": 1,
+              "v12.mirror.c0": 1,
+              "v12.mirror.c1": 1,
+              "v13.main.c0": 1,
+              "v13.main.c1": 1,
+              "v13.mirror.c0": 1,
+              "v13.mirror.c1": 1
+            },
+            "bins": {
+              "eq0.main": 1,
+              "eq0.mirror": 2,
+              "eq1.main": 1,
+              "eq1.mirror": 2,
+              "eq2.main": 1,
+              "eq2.mirror": 2,
+              "eq3.main": 1,
+              "eq3.mirror": 2,
+              "eq4.main": 1,
+              "eq4.mirror": 2,
+              "eq5.main": 1,
+              "eq5.mirror": 2,
+              "eq6.main": 1,
+              "eq6.mirror": 2,
+              "eq7.main": 1,
+              "eq7.mirror": 2,
+              "eq8.main": 1,
+              "eq8.mirror": 2,
+              "eq9.main": 1,
+              "eq9.mirror": 2,
+              "eq10.main": 1,
+              "eq10.mirror": 2,
+              "eq11.main": 1,
+              "eq11.mirror": 2,
+              "eq12.main": 1,
+              "eq12.mirror": 2,
+              "eq13.main": 1,
+              "eq13.mirror": 1,
+              "link.v0.main.neg0": 1,
+              "link.v0.main.neg1": 1,
+              "link.v1.main.neg0": 1,
+              "link.v2.main.neg0": 1,
+              "link.v3.main.neg0": 1,
+              "link.v4.main.neg0": 1,
+              "link.v5.main.neg0": 1,
+              "link.v6.main.neg0": 1,
+              "link.v7.main.neg0": 1,
+              "link.v8.main.neg0": 1,
+              "link.v9.main.neg0": 1,
+              "link.v10.main.neg0": 1,
+              "link.v11.main.neg0": 1,
+              "link.v12.main.neg0": 1,
+              "link.v13.main.neg0": 1
+            },
+            "cells": {
+              "v0.main.pos0": [
+                "v0.main.r0",
+                "v0.main.c0",
+                "eq0.main"
+              ],
+              "v0.main.neg0": [
+                "v0.main.r0",
+                "v0.main.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.main.pos1": [
+                "v0.main.r1",
+                "v0.main.c1",
+                "eq0.main"
+              ],
+              "v0.main.neg1": [
+                "v0.main.r1",
+                "v0.main.c0",
+                "link.v0.main.neg1"
+              ],
+              "v0.mirror.pos0": [
+                "v0.mirror.r0",
+                "v0.mirror.c0",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg0": [
+                "v0.mirror.r0",
+                "v0.mirror.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.mirror.pos1": [
+                "v0.mirror.r1",
+                "v0.mirror.c1",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg1": [
+                "v0.mirror.r1",
+                "v0.mirror.c0",
+                "link.v0.main.neg1"
+              ],
+              "v1.main.pos0": [
+                "v1.main.r0",
+                "v1.main.c0",
+                "eq1.main"
+              ],
+              "v1.main.neg0": [
+                "v1.main.r0",
+                "v1.main.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.main.pos1": [
+                "v1.main.r1",
+                "v1.main.c1",
+                "eq1.main"
+              ],
+              "v1.main.neg1": [
+                "v1.main.r1",
+                "v1.main.c0",
+                "eq0.main"
+              ],
+              "v1.mirror.pos0": [
+                "v1.mirror.r0",
+                "v1.mirror.c0",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg0": [
+                "v1.mirror.r0",
+                "v1.mirror.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.mirror.pos1": [
+                "v1.mirror.r1",
+                "v1.mirror.c1",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg1": [
+                "v1.mirror.r1",
+                "v1.mirror.c0",
+                "eq0.mirror"
+              ],
+              "v2.main.pos0": [
+                "v2.main.r0",
+                "v2.main.c0",
+                "eq2.main"
+              ],
+              "v2.main.neg0": [
+                "v2.main.r0",
+                "v2.main.c1",
+                "link.v2.main.neg0"
+              ],
+              "v2.main.pos1": [
+                "v2.main.r1",
+                "v2.main.c1",
+                "eq2.main"
+              ],
+              "v2.main.neg1": [
+                "v2.main.r1",
+                "v2.main.c0",
+                "eq1.main"
+              ],
+              "v2.mirror.pos0": [
+                "v2.mirror.r0",
+                "v2.mirror.c0",
+                "eq2.mirror"
+              ],
+              "v2.mirror.neg0": [
+                "v2.mirror.r0",
+                "v2.mirror.c1",
+                "link.v2.main.neg0"
+              ],
+              "v2.mirror.pos1": [
+                "v2.mirror.r1",
+                "v2.mirror.c1",
+                "eq2.mirror"
+              ],
+              "v2.mirror.neg1": [
+                "v2.mirror.r1",
+                "v2.mirror.c0",
+                "eq1.mirror"
+              ],
+              "v3.main.pos0": [
+                "v3.main.r0",
+                "v3.main.c0",
+                "eq3.main"
+              ],
+              "v3.main.neg0": [
+                "v3.main.r0",
+                "v3.main.c1",
+                "link.v3.main.neg0"
+              ],
+              "v3.main.pos1": [
+                "v3.main.r1",
+                "v3.main.c1",
+                "eq3.main"
+              ],
+              "v3.main.neg1": [
+                "v3.main.r1",
+                "v3.main.c0",
+                "eq2.main"
+              ],
+              "v3.mirror.pos0": [
+                "v3.mirror.r0",
+                "v3.mirror.c0",
+                "eq3.mirror"
+              ],
+              "v3.mirror.neg0": [
+                "v3.mirror.r0",
+                "v3.mirror.c1",
+                "link.v3.main.neg0"
+              ],
+              "v3.mirror.pos1": [
+                "v3.mirror.r1",
+                "v3.mirror.c1",
+                "eq3.mirror"
+              ],
+              "v3.mirror.neg1": [
+                "v3.mirror.r1",
+                "v3.mirror.c0",
+                "eq2.mirror"
+              ],
+              "v4.main.pos0": [
+                "v4.main.r0",
+                "v4.main.c0",
+                "eq4.main"
+              ],
+              "v4.main.neg0": [
+                "v4.main.r0",
+                "v4.main.c1",
+                "link.v4.main.neg0"
+              ],
+              "v4.main.pos1": [
+                "v4.main.r1",
+                "v4.main.c1",
+                "eq4.main"
+              ],
+              "v4.main.neg1": [
+                "v4.main.r1",
+                "v4.main.c0",
+                "eq3.main"
+              ],
+              "v4.mirror.pos0": [
+                "v4.mirror.r0",
+                "v4.mirror.c0",
+                "eq4.mirror"
+              ],
+              "v4.mirror.neg0": [
+                "v4.mirror.r0",
+                "v4.mirror.c1",
+                "link.v4.main.neg0"
+              ],
+              "v4.mirror.pos1": [
+                "v4.mirror.r1",
+                "v4.mirror.c1",
+                "eq4.mirror"
+              ],
+              "v4.mirror.neg1": [
+                "v4.mirror.r1",
+                "v4.mirror.c0",
+                "eq3.mirror"
+              ],
+              "v5.main.pos0": [
+                "v5.main.r0",
+                "v5.main.c0",
+                "eq5.main"
+              ],
+              "v5.main.neg0": [
+                "v5.main.r0",
+                "v5.main.c1",
+                "link.v5.main.neg0"
+              ],
+              "v5.main.pos1": [
+                "v5.main.r1",
+                "v5.main.c1",
+                "eq5.main"
+              ],
+              "v5.main.neg1": [
+                "v5.main.r1",
+                "v5.main.c0",
+                "eq4.main"
+              ],
+              "v5.mirror.pos0": [
+                "v5.mirror.r0",
+                "v5.mirror.c0",
+                "eq5.mirror"
+              ],
+              "v5.mirror.neg0": [
+                "v5.mirror.r0",
+                "v5.mirror.c1",
+                "link.v5.main.neg0"
+              ],
+              "v5.mirror.pos1": [
+                "v5.mirror.r1",
+                "v5.mirror.c1",
+                "eq5.mirror"
+              ],
+              "v5.mirror.neg1": [
+                "v5.mirror.r1",
+                "v5.mirror.c0",
+                "eq4.mirror"
+              ],
+              "v6.main.pos0": [
+                "v6.main.r0",
+                "v6.main.c0",
+                "eq6.main"
+              ],
+              "v6.main.neg0": [
+                "v6.main.r0",
+                "v6.main.c1",
+                "link.v6.main.neg0"
+              ],
+              "v6.main.pos1": [
+                "v6.main.r1",
+                "v6.main.c1",
+                "eq6.main"
+              ],
+              "v6.main.neg1": [
+                "v6.main.r1",
+                "v6.main.c0",
+                "eq5.main"
+              ],
+              "v6.mirror.pos0": [
+                "v6.mirror.r0",
+                "v6.mirror.c0",
+                "eq6.mirror"
+              ],
+              "v6.mirror.neg0": [
+                "v6.mirror.r0",
+                "v6.mirror.c1",
+                "link.v6.main.neg0"
+              ],
+              "v6.mirror.pos1": [
+                "v6.mirror.r1",
+                "v6.mirror.c1",
+                "eq6.mirror"
+              ],
+              "v6.mirror.neg1": [
+                "v6.mirror.r1",
+                "v6.mirror.c0",
+                "eq5.mirror"
+              ],
+              "v7.main.pos0": [
+                "v7.main.r0",
+                "v7.main.c0",
+                "eq7.main"
+              ],
+              "v7.main.neg0": [
+                "v7.main.r0",
+                "v7.main.c1",
+                "link.v7.main.neg0"
+              ],
+              "v7.main.pos1": [
+                "v7.main.r1",
+                "v7.main.c1",
+                "eq7.main"
+              ],
+              "v7.main.neg1": [
+                "v7.main.r1",
+                "v7.main.c0",
+                "eq6.main"
+              ],
+              "v7.mirror.pos0": [
+                "v7.mirror.r0",
+                "v7.mirror.c0",
+                "eq7.mirror"
+              ],
+              "v7.mirror.neg0": [
+                "v7.mirror.r0",
+                "v7.mirror.c1",
+                "link.v7.main.neg0"
+              ],
+              "v7.mirror.pos1": [
+                "v7.mirror.r1",
+                "v7.mirror.c1",
+                "eq7.mirror"
+              ],
+              "v7.mirror.neg1": [
+                "v7.mirror.r1",
+                "v7.mirror.c0",
+                "eq6.mirror"
+              ],
+              "v8.main.pos0": [
+                "v8.main.r0",
+                "v8.main.c0",
+                "eq8.main"
+              ],
+              "v8.main.neg0": [
+                "v8.main.r0",
+                "v8.main.c1",
+                "link.v8.main.neg0"
+              ],
+              "v8.main.pos1": [
+                "v8.main.r1",
+                "v8.main.c1",
+                "eq8.main"
+              ],
+              "v8.main.neg1": [
+                "v8.main.r1",
+                "v8.main.c0",
+                "eq7.main"
+              ],
+              "v8.mirror.pos0": [
+                "v8.mirror.r0",
+                "v8.mirror.c0",
+                "eq8.mirror"
+              ],
+              "v8.mirror.neg0": [
+                "v8.mirror.r0",
+                "v8.mirror.c1",
+                "link.v8.main.neg0"
+              ],
+              "v8.mirror.pos1": [
+                "v8.mirror.r1",
+                "v8.mirror.c1",
+                "eq8.mirror"
+              ],
+              "v8.mirror.neg1": [
+                "v8.mirror.r1",
+                "v8.mirror.c0",
+                "eq7.mirror"
+              ],
+              "v9.main.pos0": [
+                "v9.main.r0",
+                "v9.main.c0",
+                "eq9.main"
+              ],
+              "v9.main.neg0": [
+                "v9.main.r0",
+                "v9.main.c1",
+                "link.v9.main.neg0"
+              ],
+              "v9.main.pos1": [
+                "v9.main.r1",
+                "v9.main.c1",
+                "eq9.main"
+              ],
+              "v9.main.neg1": [
+                "v9.main.r1",
+                "v9.main.c0",
+                "eq8.main"
+              ],
+              "v9.mirror.pos0": [
+                "v9.mirror.r0",
+                "v9.mirror.c0",
+                "eq9.mirror"
+              ],
+              "v9.mirror.neg0": [
+                "v9.mirror.r0",
+                "v9.mirror.c1",
+                "link.v9.main.neg0"
+              ],
+              "v9.mirror.pos1": [
+                "v9.mirror.r1",
+                "v9.mirror.c1",
+                "eq9.mirror"
+              ],
+              "v9.mirror.neg1": [
+                "v9.mirror.r1",
+                "v9.mirror.c0",
+                "eq8.mirror"
+              ],
+              "v10.main.pos0": [
+                "v10.main.r0",
+                "v10.main.c0",
+                "eq10.main"
+              ],
+              "v10.main.neg0": [
+                "v10.main.r0",
+                "v10.main.c1",
+                "link.v10.main.neg0"
+              ],
+              "v10.main.pos1": [
+                "v10.main.r1",
+                "v10.main.c1",
+                "eq10.main"
+              ],
+              "v10.main.neg1": [
+                "v10.main.r1",
+                "v10.main.c0",
+                "eq9.main"
+              ],
+              "v10.mirror.pos0": [
+                "v10.mirror.r0",
+                "v10.mirror.c0",
+                "eq10.mirror"
+              ],
+              "v10.mirror.neg0": [
+                "v10.mirror.r0",
+                "v10.mirror.c1",
+                "link.v10.main.neg0"
+              ],
+              "v10.mirror.pos1": [
+                "v10.mirror.r1",
+                "v10.mirror.c1",
+                "eq10.mirror"
+              ],
+              "v10.mirror.neg1": [
+                "v10.mirror.r1",
+                "v10.mirror.c0",
+                "eq9.mirror"
+              ],
+              "v11.main.pos0": [
+                "v11.main.r0",
+                "v11.main.c0",
+                "eq11.main"
+              ],
+              "v11.main.neg0": [
+                "v11.main.r0",
+                "v11.main.c1",
+                "link.v11.main.neg0"
+              ],
+              "v11.main.pos1": [
+                "v11.main.r1",
+                "v11.main.c1",
+                "eq11.main"
+              ],
+              "v11.main.neg1": [
+                "v11.main.r1",
+                "v11.main.c0",
+                "eq10.main"
+              ],
+              "v11.mirror.pos0": [
+                "v11.mirror.r0",
+                "v11.mirror.c0",
+                "eq11.mirror"
+              ],
+              "v11.mirror.neg0": [
+                "v11.mirror.r0",
+                "v11.mirror.c1",
+                "link.v11.main.neg0"
+              ],
+              "v11.mirror.pos1": [
+                "v11.mirror.r1",
+                "v11.mirror.c1",
+                "eq11.mirror"
+              ],
+              "v11.mirror.neg1": [
+                "v11.mirror.r1",
+                "v11.mirror.c0",
+                "eq10.mirror"
+              ],
+              "v12.main.pos0": [
+                "v12.main.r0",
+                "v12.main.c0",
+                "eq12.main"
+              ],
+              "v12.main.neg0": [
+                "v12.main.r0",
+                "v12.main.c1",
+                "link.v12.main.neg0"
+              ],
+              "v12.main.pos1": [
+                "v12.main.r1",
+                "v12.main.c1",
+                "eq12.main"
+              ],
+              "v12.main.neg1": [
+                "v12.main.r1",
+                "v12.main.c0",
+                "eq11.main"
+              ],
+              "v12.mirror.pos0": [
+                "v12.mirror.r0",
+                "v12.mirror.c0",
+                "eq12.mirror"
+              ],
+              "v12.mirror.neg0": [
+                "v12.mirror.r0",
+                "v12.mirror.c1",
+                "link.v12.main.neg0"
+              ],
+              "v12.mirror.pos1": [
+                "v12.mirror.r1",
+                "v12.mirror.c1",
+                "eq12.mirror"
+              ],
+              "v12.mirror.neg1": [
+                "v12.mirror.r1",
+                "v12.mirror.c0",
+                "eq11.mirror"
+              ],
+              "v13.main.pos0": [
+                "v13.main.r0",
+                "v13.main.c0",
+                "eq13.main"
+              ],
+              "v13.main.neg0": [
+                "v13.main.r0",
+                "v13.main.c1",
+                "link.v13.main.neg0"
+              ],
+              "v13.main.pos1": [
+                "v13.main.r1",
+                "v13.main.c1",
+                "eq13.main"
+              ],
+              "v13.main.neg1": [
+                "v13.main.r1",
+                "v13.main.c0",
+                "eq12.main"
+              ],
+              "v13.mirror.pos0": [
+                "v13.mirror.r0",
+                "v13.mirror.c0",
+                "eq13.mirror"
+              ],
+              "v13.mirror.neg0": [
+                "v13.mirror.r0",
+                "v13.mirror.c1",
+                "link.v13.main.neg0"
+              ],
+              "v13.mirror.pos1": [
+                "v13.mirror.r1",
+                "v13.mirror.c1",
+                "eq13.mirror"
+              ],
+              "v13.mirror.neg1": [
+                "v13.mirror.r1",
+                "v13.mirror.c0",
+                "eq12.mirror"
+              ]
+            }
+          },
+          "scales": [
+            1,
+            16383,
+            16384,
+            16385,
+            32768
+          ],
+          "factor": 16384,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "digits-development",
+      "cases": [
+        {
+          "id": "digits-1",
+          "stencil": {
+            "rows": {
+              "v0.main.r0": 1,
+              "v0.main.r1": 1,
+              "v0.mirror.r0": 1,
+              "v0.mirror.r1": 1
+            },
+            "columns": {
+              "v0.main.c0": 1,
+              "v0.main.c1": 1,
+              "v0.mirror.c0": 1,
+              "v0.mirror.c1": 1
+            },
+            "bins": {
+              "eq0.main": 1,
+              "eq0.mirror": 0,
+              "link.v0.main.pos0": 1,
+              "link.v0.main.neg0": 1,
+              "link.v0.main.neg1": 1
+            },
+            "cells": {
+              "v0.main.pos0": [
+                "v0.main.r0",
+                "v0.main.c0",
+                "link.v0.main.pos0"
+              ],
+              "v0.main.neg0": [
+                "v0.main.r0",
+                "v0.main.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.main.pos1": [
+                "v0.main.r1",
+                "v0.main.c1",
+                "eq0.main"
+              ],
+              "v0.main.neg1": [
+                "v0.main.r1",
+                "v0.main.c0",
+                "link.v0.main.neg1"
+              ],
+              "v0.mirror.pos0": [
+                "v0.mirror.r0",
+                "v0.mirror.c0",
+                "link.v0.main.pos0"
+              ],
+              "v0.mirror.neg0": [
+                "v0.mirror.r0",
+                "v0.mirror.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.mirror.pos1": [
+                "v0.mirror.r1",
+                "v0.mirror.c1",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg1": [
+                "v0.mirror.r1",
+                "v0.mirror.c0",
+                "link.v0.main.neg1"
+              ]
+            }
+          },
+          "scales": [
+            1,
+            2
+          ],
+          "factor": 1,
+          "feasible": [
+            true,
+            true
+          ],
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": "digits-3",
+          "stencil": {
+            "rows": {
+              "v0.main.r0": 1,
+              "v0.main.r1": 1,
+              "v0.main.r2": 1,
+              "v0.mirror.r0": 1,
+              "v0.mirror.r1": 1,
+              "v0.mirror.r2": 1,
+              "v1.main.r0": 1,
+              "v1.main.r1": 1,
+              "v1.mirror.r0": 1,
+              "v1.mirror.r1": 1
+            },
+            "columns": {
+              "v0.main.c0": 1,
+              "v0.main.c1": 1,
+              "v0.main.c2": 1,
+              "v0.mirror.c0": 1,
+              "v0.mirror.c1": 1,
+              "v0.mirror.c2": 1,
+              "v1.main.c0": 1,
+              "v1.main.c1": 1,
+              "v1.mirror.c0": 1,
+              "v1.mirror.c1": 1
+            },
+            "bins": {
+              "eq0.main": 1,
+              "eq0.mirror": 3,
+              "eq1.main": 1,
+              "eq1.mirror": 0,
+              "link.v0.main.neg0": 1,
+              "link.v0.main.neg1": 1,
+              "link.v0.main.neg2": 1,
+              "link.v1.main.pos0": 1,
+              "link.v1.main.neg0": 1
+            },
+            "cells": {
+              "v0.main.pos0": [
+                "v0.main.r0",
+                "v0.main.c0",
+                "eq0.main"
+              ],
+              "v0.main.neg0": [
+                "v0.main.r0",
+                "v0.main.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.main.pos1": [
+                "v0.main.r1",
+                "v0.main.c1",
+                "eq0.main"
+              ],
+              "v0.main.neg1": [
+                "v0.main.r1",
+                "v0.main.c2",
+                "link.v0.main.neg1"
+              ],
+              "v0.main.pos2": [
+                "v0.main.r2",
+                "v0.main.c2",
+                "eq0.main"
+              ],
+              "v0.main.neg2": [
+                "v0.main.r2",
+                "v0.main.c0",
+                "link.v0.main.neg2"
+              ],
+              "v0.mirror.pos0": [
+                "v0.mirror.r0",
+                "v0.mirror.c0",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg0": [
+                "v0.mirror.r0",
+                "v0.mirror.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.mirror.pos1": [
+                "v0.mirror.r1",
+                "v0.mirror.c1",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg1": [
+                "v0.mirror.r1",
+                "v0.mirror.c2",
+                "link.v0.main.neg1"
+              ],
+              "v0.mirror.pos2": [
+                "v0.mirror.r2",
+                "v0.mirror.c2",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg2": [
+                "v0.mirror.r2",
+                "v0.mirror.c0",
+                "link.v0.main.neg2"
+              ],
+              "v1.main.pos0": [
+                "v1.main.r0",
+                "v1.main.c0",
+                "link.v1.main.pos0"
+              ],
+              "v1.main.neg0": [
+                "v1.main.r0",
+                "v1.main.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.main.pos1": [
+                "v1.main.r1",
+                "v1.main.c1",
+                "eq1.main"
+              ],
+              "v1.main.neg1": [
+                "v1.main.r1",
+                "v1.main.c0",
+                "eq0.main"
+              ],
+              "v1.mirror.pos0": [
+                "v1.mirror.r0",
+                "v1.mirror.c0",
+                "link.v1.main.pos0"
+              ],
+              "v1.mirror.neg0": [
+                "v1.mirror.r0",
+                "v1.mirror.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.mirror.pos1": [
+                "v1.mirror.r1",
+                "v1.mirror.c1",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg1": [
+                "v1.mirror.r1",
+                "v1.mirror.c0",
+                "eq0.mirror"
+              ]
+            }
+          },
+          "scales": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "factor": 3,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": "digits-5",
+          "stencil": {
+            "rows": {
+              "v0.main.r0": 1,
+              "v0.main.r1": 1,
+              "v0.main.r2": 1,
+              "v0.mirror.r0": 1,
+              "v0.mirror.r1": 1,
+              "v0.mirror.r2": 1,
+              "v1.main.r0": 1,
+              "v1.main.r1": 1,
+              "v1.mirror.r0": 1,
+              "v1.mirror.r1": 1,
+              "v2.main.r0": 1,
+              "v2.main.r1": 1,
+              "v2.mirror.r0": 1,
+              "v2.mirror.r1": 1
+            },
+            "columns": {
+              "v0.main.c0": 1,
+              "v0.main.c1": 1,
+              "v0.main.c2": 1,
+              "v0.mirror.c0": 1,
+              "v0.mirror.c1": 1,
+              "v0.mirror.c2": 1,
+              "v1.main.c0": 1,
+              "v1.main.c1": 1,
+              "v1.mirror.c0": 1,
+              "v1.mirror.c1": 1,
+              "v2.main.c0": 1,
+              "v2.main.c1": 1,
+              "v2.mirror.c0": 1,
+              "v2.mirror.c1": 1
+            },
+            "bins": {
+              "eq0.main": 1,
+              "eq0.mirror": 2,
+              "eq1.main": 1,
+              "eq1.mirror": 3,
+              "eq2.main": 1,
+              "eq2.mirror": 0,
+              "link.v0.main.neg0": 1,
+              "link.v0.main.neg1": 1,
+              "link.v0.main.neg2": 1,
+              "link.v1.main.neg0": 1,
+              "link.v2.main.pos0": 1,
+              "link.v2.main.neg0": 1
+            },
+            "cells": {
+              "v0.main.pos0": [
+                "v0.main.r0",
+                "v0.main.c0",
+                "eq1.main"
+              ],
+              "v0.main.neg0": [
+                "v0.main.r0",
+                "v0.main.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.main.pos1": [
+                "v0.main.r1",
+                "v0.main.c1",
+                "eq0.main"
+              ],
+              "v0.main.neg1": [
+                "v0.main.r1",
+                "v0.main.c2",
+                "link.v0.main.neg1"
+              ],
+              "v0.main.pos2": [
+                "v0.main.r2",
+                "v0.main.c2",
+                "eq0.main"
+              ],
+              "v0.main.neg2": [
+                "v0.main.r2",
+                "v0.main.c0",
+                "link.v0.main.neg2"
+              ],
+              "v0.mirror.pos0": [
+                "v0.mirror.r0",
+                "v0.mirror.c0",
+                "eq1.mirror"
+              ],
+              "v0.mirror.neg0": [
+                "v0.mirror.r0",
+                "v0.mirror.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.mirror.pos1": [
+                "v0.mirror.r1",
+                "v0.mirror.c1",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg1": [
+                "v0.mirror.r1",
+                "v0.mirror.c2",
+                "link.v0.main.neg1"
+              ],
+              "v0.mirror.pos2": [
+                "v0.mirror.r2",
+                "v0.mirror.c2",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg2": [
+                "v0.mirror.r2",
+                "v0.mirror.c0",
+                "link.v0.main.neg2"
+              ],
+              "v1.main.pos0": [
+                "v1.main.r0",
+                "v1.main.c0",
+                "eq1.main"
+              ],
+              "v1.main.neg0": [
+                "v1.main.r0",
+                "v1.main.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.main.pos1": [
+                "v1.main.r1",
+                "v1.main.c1",
+                "eq1.main"
+              ],
+              "v1.main.neg1": [
+                "v1.main.r1",
+                "v1.main.c0",
+                "eq0.main"
+              ],
+              "v1.mirror.pos0": [
+                "v1.mirror.r0",
+                "v1.mirror.c0",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg0": [
+                "v1.mirror.r0",
+                "v1.mirror.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.mirror.pos1": [
+                "v1.mirror.r1",
+                "v1.mirror.c1",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg1": [
+                "v1.mirror.r1",
+                "v1.mirror.c0",
+                "eq0.mirror"
+              ],
+              "v2.main.pos0": [
+                "v2.main.r0",
+                "v2.main.c0",
+                "link.v2.main.pos0"
+              ],
+              "v2.main.neg0": [
+                "v2.main.r0",
+                "v2.main.c1",
+                "link.v2.main.neg0"
+              ],
+              "v2.main.pos1": [
+                "v2.main.r1",
+                "v2.main.c1",
+                "eq2.main"
+              ],
+              "v2.main.neg1": [
+                "v2.main.r1",
+                "v2.main.c0",
+                "eq1.main"
+              ],
+              "v2.mirror.pos0": [
+                "v2.mirror.r0",
+                "v2.mirror.c0",
+                "link.v2.main.pos0"
+              ],
+              "v2.mirror.neg0": [
+                "v2.mirror.r0",
+                "v2.mirror.c1",
+                "link.v2.main.neg0"
+              ],
+              "v2.mirror.pos1": [
+                "v2.mirror.r1",
+                "v2.mirror.c1",
+                "eq2.mirror"
+              ],
+              "v2.mirror.neg1": [
+                "v2.mirror.r1",
+                "v2.mirror.c0",
+                "eq1.mirror"
+              ]
+            }
+          },
+          "scales": [
+            1,
+            4,
+            5,
+            6,
+            10
+          ],
+          "factor": 5,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": "digits-11",
+          "stencil": {
+            "rows": {
+              "v0.main.r0": 1,
+              "v0.main.r1": 1,
+              "v0.main.r2": 1,
+              "v0.main.r3": 1,
+              "v0.mirror.r0": 1,
+              "v0.mirror.r1": 1,
+              "v0.mirror.r2": 1,
+              "v0.mirror.r3": 1,
+              "v1.main.r0": 1,
+              "v1.main.r1": 1,
+              "v1.mirror.r0": 1,
+              "v1.mirror.r1": 1,
+              "v2.main.r0": 1,
+              "v2.main.r1": 1,
+              "v2.mirror.r0": 1,
+              "v2.mirror.r1": 1,
+              "v3.main.r0": 1,
+              "v3.main.r1": 1,
+              "v3.mirror.r0": 1,
+              "v3.mirror.r1": 1
+            },
+            "columns": {
+              "v0.main.c0": 1,
+              "v0.main.c1": 1,
+              "v0.main.c2": 1,
+              "v0.main.c3": 1,
+              "v0.mirror.c0": 1,
+              "v0.mirror.c1": 1,
+              "v0.mirror.c2": 1,
+              "v0.mirror.c3": 1,
+              "v1.main.c0": 1,
+              "v1.main.c1": 1,
+              "v1.mirror.c0": 1,
+              "v1.mirror.c1": 1,
+              "v2.main.c0": 1,
+              "v2.main.c1": 1,
+              "v2.mirror.c0": 1,
+              "v2.mirror.c1": 1,
+              "v3.main.c0": 1,
+              "v3.main.c1": 1,
+              "v3.mirror.c0": 1,
+              "v3.mirror.c1": 1
+            },
+            "bins": {
+              "eq0.main": 1,
+              "eq0.mirror": 2,
+              "eq1.main": 1,
+              "eq1.mirror": 3,
+              "eq2.main": 1,
+              "eq2.mirror": 3,
+              "eq3.main": 1,
+              "eq3.mirror": 0,
+              "link.v0.main.neg0": 1,
+              "link.v0.main.neg1": 1,
+              "link.v0.main.neg2": 1,
+              "link.v0.main.neg3": 1,
+              "link.v1.main.neg0": 1,
+              "link.v2.main.neg0": 1,
+              "link.v3.main.pos0": 1,
+              "link.v3.main.neg0": 1
+            },
+            "cells": {
+              "v0.main.pos0": [
+                "v0.main.r0",
+                "v0.main.c0",
+                "eq2.main"
+              ],
+              "v0.main.neg0": [
+                "v0.main.r0",
+                "v0.main.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.main.pos1": [
+                "v0.main.r1",
+                "v0.main.c1",
+                "eq1.main"
+              ],
+              "v0.main.neg1": [
+                "v0.main.r1",
+                "v0.main.c2",
+                "link.v0.main.neg1"
+              ],
+              "v0.main.pos2": [
+                "v0.main.r2",
+                "v0.main.c2",
+                "eq0.main"
+              ],
+              "v0.main.neg2": [
+                "v0.main.r2",
+                "v0.main.c3",
+                "link.v0.main.neg2"
+              ],
+              "v0.main.pos3": [
+                "v0.main.r3",
+                "v0.main.c3",
+                "eq0.main"
+              ],
+              "v0.main.neg3": [
+                "v0.main.r3",
+                "v0.main.c0",
+                "link.v0.main.neg3"
+              ],
+              "v0.mirror.pos0": [
+                "v0.mirror.r0",
+                "v0.mirror.c0",
+                "eq2.mirror"
+              ],
+              "v0.mirror.neg0": [
+                "v0.mirror.r0",
+                "v0.mirror.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.mirror.pos1": [
+                "v0.mirror.r1",
+                "v0.mirror.c1",
+                "eq1.mirror"
+              ],
+              "v0.mirror.neg1": [
+                "v0.mirror.r1",
+                "v0.mirror.c2",
+                "link.v0.main.neg1"
+              ],
+              "v0.mirror.pos2": [
+                "v0.mirror.r2",
+                "v0.mirror.c2",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg2": [
+                "v0.mirror.r2",
+                "v0.mirror.c3",
+                "link.v0.main.neg2"
+              ],
+              "v0.mirror.pos3": [
+                "v0.mirror.r3",
+                "v0.mirror.c3",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg3": [
+                "v0.mirror.r3",
+                "v0.mirror.c0",
+                "link.v0.main.neg3"
+              ],
+              "v1.main.pos0": [
+                "v1.main.r0",
+                "v1.main.c0",
+                "eq1.main"
+              ],
+              "v1.main.neg0": [
+                "v1.main.r0",
+                "v1.main.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.main.pos1": [
+                "v1.main.r1",
+                "v1.main.c1",
+                "eq1.main"
+              ],
+              "v1.main.neg1": [
+                "v1.main.r1",
+                "v1.main.c0",
+                "eq0.main"
+              ],
+              "v1.mirror.pos0": [
+                "v1.mirror.r0",
+                "v1.mirror.c0",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg0": [
+                "v1.mirror.r0",
+                "v1.mirror.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.mirror.pos1": [
+                "v1.mirror.r1",
+                "v1.mirror.c1",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg1": [
+                "v1.mirror.r1",
+                "v1.mirror.c0",
+                "eq0.mirror"
+              ],
+              "v2.main.pos0": [
+                "v2.main.r0",
+                "v2.main.c0",
+                "eq2.main"
+              ],
+              "v2.main.neg0": [
+                "v2.main.r0",
+                "v2.main.c1",
+                "link.v2.main.neg0"
+              ],
+              "v2.main.pos1": [
+                "v2.main.r1",
+                "v2.main.c1",
+                "eq2.main"
+              ],
+              "v2.main.neg1": [
+                "v2.main.r1",
+                "v2.main.c0",
+                "eq1.main"
+              ],
+              "v2.mirror.pos0": [
+                "v2.mirror.r0",
+                "v2.mirror.c0",
+                "eq2.mirror"
+              ],
+              "v2.mirror.neg0": [
+                "v2.mirror.r0",
+                "v2.mirror.c1",
+                "link.v2.main.neg0"
+              ],
+              "v2.mirror.pos1": [
+                "v2.mirror.r1",
+                "v2.mirror.c1",
+                "eq2.mirror"
+              ],
+              "v2.mirror.neg1": [
+                "v2.mirror.r1",
+                "v2.mirror.c0",
+                "eq1.mirror"
+              ],
+              "v3.main.pos0": [
+                "v3.main.r0",
+                "v3.main.c0",
+                "link.v3.main.pos0"
+              ],
+              "v3.main.neg0": [
+                "v3.main.r0",
+                "v3.main.c1",
+                "link.v3.main.neg0"
+              ],
+              "v3.main.pos1": [
+                "v3.main.r1",
+                "v3.main.c1",
+                "eq3.main"
+              ],
+              "v3.main.neg1": [
+                "v3.main.r1",
+                "v3.main.c0",
+                "eq2.main"
+              ],
+              "v3.mirror.pos0": [
+                "v3.mirror.r0",
+                "v3.mirror.c0",
+                "link.v3.main.pos0"
+              ],
+              "v3.mirror.neg0": [
+                "v3.mirror.r0",
+                "v3.mirror.c1",
+                "link.v3.main.neg0"
+              ],
+              "v3.mirror.pos1": [
+                "v3.mirror.r1",
+                "v3.mirror.c1",
+                "eq3.mirror"
+              ],
+              "v3.mirror.neg1": [
+                "v3.mirror.r1",
+                "v3.mirror.c0",
+                "eq2.mirror"
+              ]
+            }
+          },
+          "scales": [
+            1,
+            10,
+            11,
+            12,
+            22
+          ],
+          "factor": 11,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": "digits-37",
+          "stencil": {
+            "rows": {
+              "v0.main.r0": 1,
+              "v0.main.r1": 1,
+              "v0.main.r2": 1,
+              "v0.main.r3": 1,
+              "v0.mirror.r0": 1,
+              "v0.mirror.r1": 1,
+              "v0.mirror.r2": 1,
+              "v0.mirror.r3": 1,
+              "v1.main.r0": 1,
+              "v1.main.r1": 1,
+              "v1.mirror.r0": 1,
+              "v1.mirror.r1": 1,
+              "v2.main.r0": 1,
+              "v2.main.r1": 1,
+              "v2.mirror.r0": 1,
+              "v2.mirror.r1": 1,
+              "v3.main.r0": 1,
+              "v3.main.r1": 1,
+              "v3.mirror.r0": 1,
+              "v3.mirror.r1": 1,
+              "v4.main.r0": 1,
+              "v4.main.r1": 1,
+              "v4.mirror.r0": 1,
+              "v4.mirror.r1": 1,
+              "v5.main.r0": 1,
+              "v5.main.r1": 1,
+              "v5.mirror.r0": 1,
+              "v5.mirror.r1": 1
+            },
+            "columns": {
+              "v0.main.c0": 1,
+              "v0.main.c1": 1,
+              "v0.main.c2": 1,
+              "v0.main.c3": 1,
+              "v0.mirror.c0": 1,
+              "v0.mirror.c1": 1,
+              "v0.mirror.c2": 1,
+              "v0.mirror.c3": 1,
+              "v1.main.c0": 1,
+              "v1.main.c1": 1,
+              "v1.mirror.c0": 1,
+              "v1.mirror.c1": 1,
+              "v2.main.c0": 1,
+              "v2.main.c1": 1,
+              "v2.mirror.c0": 1,
+              "v2.mirror.c1": 1,
+              "v3.main.c0": 1,
+              "v3.main.c1": 1,
+              "v3.mirror.c0": 1,
+              "v3.mirror.c1": 1,
+              "v4.main.c0": 1,
+              "v4.main.c1": 1,
+              "v4.mirror.c0": 1,
+              "v4.mirror.c1": 1,
+              "v5.main.c0": 1,
+              "v5.main.c1": 1,
+              "v5.mirror.c0": 1,
+              "v5.mirror.c1": 1
+            },
+            "bins": {
+              "eq0.main": 1,
+              "eq0.mirror": 2,
+              "eq1.main": 1,
+              "eq1.mirror": 2,
+              "eq2.main": 1,
+              "eq2.mirror": 3,
+              "eq3.main": 1,
+              "eq3.mirror": 2,
+              "eq4.main": 1,
+              "eq4.mirror": 3,
+              "eq5.main": 1,
+              "eq5.mirror": 0,
+              "link.v0.main.neg0": 1,
+              "link.v0.main.neg1": 1,
+              "link.v0.main.neg2": 1,
+              "link.v0.main.neg3": 1,
+              "link.v1.main.neg0": 1,
+              "link.v2.main.neg0": 1,
+              "link.v3.main.neg0": 1,
+              "link.v4.main.neg0": 1,
+              "link.v5.main.pos0": 1,
+              "link.v5.main.neg0": 1
+            },
+            "cells": {
+              "v0.main.pos0": [
+                "v0.main.r0",
+                "v0.main.c0",
+                "eq4.main"
+              ],
+              "v0.main.neg0": [
+                "v0.main.r0",
+                "v0.main.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.main.pos1": [
+                "v0.main.r1",
+                "v0.main.c1",
+                "eq2.main"
+              ],
+              "v0.main.neg1": [
+                "v0.main.r1",
+                "v0.main.c2",
+                "link.v0.main.neg1"
+              ],
+              "v0.main.pos2": [
+                "v0.main.r2",
+                "v0.main.c2",
+                "eq0.main"
+              ],
+              "v0.main.neg2": [
+                "v0.main.r2",
+                "v0.main.c3",
+                "link.v0.main.neg2"
+              ],
+              "v0.main.pos3": [
+                "v0.main.r3",
+                "v0.main.c3",
+                "eq0.main"
+              ],
+              "v0.main.neg3": [
+                "v0.main.r3",
+                "v0.main.c0",
+                "link.v0.main.neg3"
+              ],
+              "v0.mirror.pos0": [
+                "v0.mirror.r0",
+                "v0.mirror.c0",
+                "eq4.mirror"
+              ],
+              "v0.mirror.neg0": [
+                "v0.mirror.r0",
+                "v0.mirror.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.mirror.pos1": [
+                "v0.mirror.r1",
+                "v0.mirror.c1",
+                "eq2.mirror"
+              ],
+              "v0.mirror.neg1": [
+                "v0.mirror.r1",
+                "v0.mirror.c2",
+                "link.v0.main.neg1"
+              ],
+              "v0.mirror.pos2": [
+                "v0.mirror.r2",
+                "v0.mirror.c2",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg2": [
+                "v0.mirror.r2",
+                "v0.mirror.c3",
+                "link.v0.main.neg2"
+              ],
+              "v0.mirror.pos3": [
+                "v0.mirror.r3",
+                "v0.mirror.c3",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg3": [
+                "v0.mirror.r3",
+                "v0.mirror.c0",
+                "link.v0.main.neg3"
+              ],
+              "v1.main.pos0": [
+                "v1.main.r0",
+                "v1.main.c0",
+                "eq1.main"
+              ],
+              "v1.main.neg0": [
+                "v1.main.r0",
+                "v1.main.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.main.pos1": [
+                "v1.main.r1",
+                "v1.main.c1",
+                "eq1.main"
+              ],
+              "v1.main.neg1": [
+                "v1.main.r1",
+                "v1.main.c0",
+                "eq0.main"
+              ],
+              "v1.mirror.pos0": [
+                "v1.mirror.r0",
+                "v1.mirror.c0",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg0": [
+                "v1.mirror.r0",
+                "v1.mirror.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.mirror.pos1": [
+                "v1.mirror.r1",
+                "v1.mirror.c1",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg1": [
+                "v1.mirror.r1",
+                "v1.mirror.c0",
+                "eq0.mirror"
+              ],
+              "v2.main.pos0": [
+                "v2.main.r0",
+                "v2.main.c0",
+                "eq2.main"
+              ],
+              "v2.main.neg0": [
+                "v2.main.r0",
+                "v2.main.c1",
+                "link.v2.main.neg0"
+              ],
+              "v2.main.pos1": [
+                "v2.main.r1",
+                "v2.main.c1",
+                "eq2.main"
+              ],
+              "v2.main.neg1": [
+                "v2.main.r1",
+                "v2.main.c0",
+                "eq1.main"
+              ],
+              "v2.mirror.pos0": [
+                "v2.mirror.r0",
+                "v2.mirror.c0",
+                "eq2.mirror"
+              ],
+              "v2.mirror.neg0": [
+                "v2.mirror.r0",
+                "v2.mirror.c1",
+                "link.v2.main.neg0"
+              ],
+              "v2.mirror.pos1": [
+                "v2.mirror.r1",
+                "v2.mirror.c1",
+                "eq2.mirror"
+              ],
+              "v2.mirror.neg1": [
+                "v2.mirror.r1",
+                "v2.mirror.c0",
+                "eq1.mirror"
+              ],
+              "v3.main.pos0": [
+                "v3.main.r0",
+                "v3.main.c0",
+                "eq3.main"
+              ],
+              "v3.main.neg0": [
+                "v3.main.r0",
+                "v3.main.c1",
+                "link.v3.main.neg0"
+              ],
+              "v3.main.pos1": [
+                "v3.main.r1",
+                "v3.main.c1",
+                "eq3.main"
+              ],
+              "v3.main.neg1": [
+                "v3.main.r1",
+                "v3.main.c0",
+                "eq2.main"
+              ],
+              "v3.mirror.pos0": [
+                "v3.mirror.r0",
+                "v3.mirror.c0",
+                "eq3.mirror"
+              ],
+              "v3.mirror.neg0": [
+                "v3.mirror.r0",
+                "v3.mirror.c1",
+                "link.v3.main.neg0"
+              ],
+              "v3.mirror.pos1": [
+                "v3.mirror.r1",
+                "v3.mirror.c1",
+                "eq3.mirror"
+              ],
+              "v3.mirror.neg1": [
+                "v3.mirror.r1",
+                "v3.mirror.c0",
+                "eq2.mirror"
+              ],
+              "v4.main.pos0": [
+                "v4.main.r0",
+                "v4.main.c0",
+                "eq4.main"
+              ],
+              "v4.main.neg0": [
+                "v4.main.r0",
+                "v4.main.c1",
+                "link.v4.main.neg0"
+              ],
+              "v4.main.pos1": [
+                "v4.main.r1",
+                "v4.main.c1",
+                "eq4.main"
+              ],
+              "v4.main.neg1": [
+                "v4.main.r1",
+                "v4.main.c0",
+                "eq3.main"
+              ],
+              "v4.mirror.pos0": [
+                "v4.mirror.r0",
+                "v4.mirror.c0",
+                "eq4.mirror"
+              ],
+              "v4.mirror.neg0": [
+                "v4.mirror.r0",
+                "v4.mirror.c1",
+                "link.v4.main.neg0"
+              ],
+              "v4.mirror.pos1": [
+                "v4.mirror.r1",
+                "v4.mirror.c1",
+                "eq4.mirror"
+              ],
+              "v4.mirror.neg1": [
+                "v4.mirror.r1",
+                "v4.mirror.c0",
+                "eq3.mirror"
+              ],
+              "v5.main.pos0": [
+                "v5.main.r0",
+                "v5.main.c0",
+                "link.v5.main.pos0"
+              ],
+              "v5.main.neg0": [
+                "v5.main.r0",
+                "v5.main.c1",
+                "link.v5.main.neg0"
+              ],
+              "v5.main.pos1": [
+                "v5.main.r1",
+                "v5.main.c1",
+                "eq5.main"
+              ],
+              "v5.main.neg1": [
+                "v5.main.r1",
+                "v5.main.c0",
+                "eq4.main"
+              ],
+              "v5.mirror.pos0": [
+                "v5.mirror.r0",
+                "v5.mirror.c0",
+                "link.v5.main.pos0"
+              ],
+              "v5.mirror.neg0": [
+                "v5.mirror.r0",
+                "v5.mirror.c1",
+                "link.v5.main.neg0"
+              ],
+              "v5.mirror.pos1": [
+                "v5.mirror.r1",
+                "v5.mirror.c1",
+                "eq5.mirror"
+              ],
+              "v5.mirror.neg1": [
+                "v5.mirror.r1",
+                "v5.mirror.c0",
+                "eq4.mirror"
+              ]
+            }
+          },
+          "scales": [
+            1,
+            36,
+            37,
+            38,
+            74
+          ],
+          "factor": 37,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": "digits-129",
+          "stencil": {
+            "rows": {
+              "v0.main.r0": 1,
+              "v0.main.r1": 1,
+              "v0.main.r2": 1,
+              "v0.mirror.r0": 1,
+              "v0.mirror.r1": 1,
+              "v0.mirror.r2": 1,
+              "v1.main.r0": 1,
+              "v1.main.r1": 1,
+              "v1.mirror.r0": 1,
+              "v1.mirror.r1": 1,
+              "v2.main.r0": 1,
+              "v2.main.r1": 1,
+              "v2.mirror.r0": 1,
+              "v2.mirror.r1": 1,
+              "v3.main.r0": 1,
+              "v3.main.r1": 1,
+              "v3.mirror.r0": 1,
+              "v3.mirror.r1": 1,
+              "v4.main.r0": 1,
+              "v4.main.r1": 1,
+              "v4.mirror.r0": 1,
+              "v4.mirror.r1": 1,
+              "v5.main.r0": 1,
+              "v5.main.r1": 1,
+              "v5.mirror.r0": 1,
+              "v5.mirror.r1": 1,
+              "v6.main.r0": 1,
+              "v6.main.r1": 1,
+              "v6.mirror.r0": 1,
+              "v6.mirror.r1": 1,
+              "v7.main.r0": 1,
+              "v7.main.r1": 1,
+              "v7.mirror.r0": 1,
+              "v7.mirror.r1": 1
+            },
+            "columns": {
+              "v0.main.c0": 1,
+              "v0.main.c1": 1,
+              "v0.main.c2": 1,
+              "v0.mirror.c0": 1,
+              "v0.mirror.c1": 1,
+              "v0.mirror.c2": 1,
+              "v1.main.c0": 1,
+              "v1.main.c1": 1,
+              "v1.mirror.c0": 1,
+              "v1.mirror.c1": 1,
+              "v2.main.c0": 1,
+              "v2.main.c1": 1,
+              "v2.mirror.c0": 1,
+              "v2.mirror.c1": 1,
+              "v3.main.c0": 1,
+              "v3.main.c1": 1,
+              "v3.mirror.c0": 1,
+              "v3.mirror.c1": 1,
+              "v4.main.c0": 1,
+              "v4.main.c1": 1,
+              "v4.mirror.c0": 1,
+              "v4.mirror.c1": 1,
+              "v5.main.c0": 1,
+              "v5.main.c1": 1,
+              "v5.mirror.c0": 1,
+              "v5.mirror.c1": 1,
+              "v6.main.c0": 1,
+              "v6.main.c1": 1,
+              "v6.mirror.c0": 1,
+              "v6.mirror.c1": 1,
+              "v7.main.c0": 1,
+              "v7.main.c1": 1,
+              "v7.mirror.c0": 1,
+              "v7.mirror.c1": 1
+            },
+            "bins": {
+              "eq0.main": 1,
+              "eq0.mirror": 2,
+              "eq1.main": 1,
+              "eq1.mirror": 2,
+              "eq2.main": 1,
+              "eq2.mirror": 2,
+              "eq3.main": 1,
+              "eq3.mirror": 2,
+              "eq4.main": 1,
+              "eq4.mirror": 2,
+              "eq5.main": 1,
+              "eq5.mirror": 2,
+              "eq6.main": 1,
+              "eq6.mirror": 3,
+              "eq7.main": 1,
+              "eq7.mirror": 0,
+              "link.v0.main.neg0": 1,
+              "link.v0.main.neg1": 1,
+              "link.v0.main.neg2": 1,
+              "link.v1.main.neg0": 1,
+              "link.v2.main.neg0": 1,
+              "link.v3.main.neg0": 1,
+              "link.v4.main.neg0": 1,
+              "link.v5.main.neg0": 1,
+              "link.v6.main.neg0": 1,
+              "link.v7.main.pos0": 1,
+              "link.v7.main.neg0": 1
+            },
+            "cells": {
+              "v0.main.pos0": [
+                "v0.main.r0",
+                "v0.main.c0",
+                "eq6.main"
+              ],
+              "v0.main.neg0": [
+                "v0.main.r0",
+                "v0.main.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.main.pos1": [
+                "v0.main.r1",
+                "v0.main.c1",
+                "eq0.main"
+              ],
+              "v0.main.neg1": [
+                "v0.main.r1",
+                "v0.main.c2",
+                "link.v0.main.neg1"
+              ],
+              "v0.main.pos2": [
+                "v0.main.r2",
+                "v0.main.c2",
+                "eq0.main"
+              ],
+              "v0.main.neg2": [
+                "v0.main.r2",
+                "v0.main.c0",
+                "link.v0.main.neg2"
+              ],
+              "v0.mirror.pos0": [
+                "v0.mirror.r0",
+                "v0.mirror.c0",
+                "eq6.mirror"
+              ],
+              "v0.mirror.neg0": [
+                "v0.mirror.r0",
+                "v0.mirror.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.mirror.pos1": [
+                "v0.mirror.r1",
+                "v0.mirror.c1",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg1": [
+                "v0.mirror.r1",
+                "v0.mirror.c2",
+                "link.v0.main.neg1"
+              ],
+              "v0.mirror.pos2": [
+                "v0.mirror.r2",
+                "v0.mirror.c2",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg2": [
+                "v0.mirror.r2",
+                "v0.mirror.c0",
+                "link.v0.main.neg2"
+              ],
+              "v1.main.pos0": [
+                "v1.main.r0",
+                "v1.main.c0",
+                "eq1.main"
+              ],
+              "v1.main.neg0": [
+                "v1.main.r0",
+                "v1.main.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.main.pos1": [
+                "v1.main.r1",
+                "v1.main.c1",
+                "eq1.main"
+              ],
+              "v1.main.neg1": [
+                "v1.main.r1",
+                "v1.main.c0",
+                "eq0.main"
+              ],
+              "v1.mirror.pos0": [
+                "v1.mirror.r0",
+                "v1.mirror.c0",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg0": [
+                "v1.mirror.r0",
+                "v1.mirror.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.mirror.pos1": [
+                "v1.mirror.r1",
+                "v1.mirror.c1",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg1": [
+                "v1.mirror.r1",
+                "v1.mirror.c0",
+                "eq0.mirror"
+              ],
+              "v2.main.pos0": [
+                "v2.main.r0",
+                "v2.main.c0",
+                "eq2.main"
+              ],
+              "v2.main.neg0": [
+                "v2.main.r0",
+                "v2.main.c1",
+                "link.v2.main.neg0"
+              ],
+              "v2.main.pos1": [
+                "v2.main.r1",
+                "v2.main.c1",
+                "eq2.main"
+              ],
+              "v2.main.neg1": [
+                "v2.main.r1",
+                "v2.main.c0",
+                "eq1.main"
+              ],
+              "v2.mirror.pos0": [
+                "v2.mirror.r0",
+                "v2.mirror.c0",
+                "eq2.mirror"
+              ],
+              "v2.mirror.neg0": [
+                "v2.mirror.r0",
+                "v2.mirror.c1",
+                "link.v2.main.neg0"
+              ],
+              "v2.mirror.pos1": [
+                "v2.mirror.r1",
+                "v2.mirror.c1",
+                "eq2.mirror"
+              ],
+              "v2.mirror.neg1": [
+                "v2.mirror.r1",
+                "v2.mirror.c0",
+                "eq1.mirror"
+              ],
+              "v3.main.pos0": [
+                "v3.main.r0",
+                "v3.main.c0",
+                "eq3.main"
+              ],
+              "v3.main.neg0": [
+                "v3.main.r0",
+                "v3.main.c1",
+                "link.v3.main.neg0"
+              ],
+              "v3.main.pos1": [
+                "v3.main.r1",
+                "v3.main.c1",
+                "eq3.main"
+              ],
+              "v3.main.neg1": [
+                "v3.main.r1",
+                "v3.main.c0",
+                "eq2.main"
+              ],
+              "v3.mirror.pos0": [
+                "v3.mirror.r0",
+                "v3.mirror.c0",
+                "eq3.mirror"
+              ],
+              "v3.mirror.neg0": [
+                "v3.mirror.r0",
+                "v3.mirror.c1",
+                "link.v3.main.neg0"
+              ],
+              "v3.mirror.pos1": [
+                "v3.mirror.r1",
+                "v3.mirror.c1",
+                "eq3.mirror"
+              ],
+              "v3.mirror.neg1": [
+                "v3.mirror.r1",
+                "v3.mirror.c0",
+                "eq2.mirror"
+              ],
+              "v4.main.pos0": [
+                "v4.main.r0",
+                "v4.main.c0",
+                "eq4.main"
+              ],
+              "v4.main.neg0": [
+                "v4.main.r0",
+                "v4.main.c1",
+                "link.v4.main.neg0"
+              ],
+              "v4.main.pos1": [
+                "v4.main.r1",
+                "v4.main.c1",
+                "eq4.main"
+              ],
+              "v4.main.neg1": [
+                "v4.main.r1",
+                "v4.main.c0",
+                "eq3.main"
+              ],
+              "v4.mirror.pos0": [
+                "v4.mirror.r0",
+                "v4.mirror.c0",
+                "eq4.mirror"
+              ],
+              "v4.mirror.neg0": [
+                "v4.mirror.r0",
+                "v4.mirror.c1",
+                "link.v4.main.neg0"
+              ],
+              "v4.mirror.pos1": [
+                "v4.mirror.r1",
+                "v4.mirror.c1",
+                "eq4.mirror"
+              ],
+              "v4.mirror.neg1": [
+                "v4.mirror.r1",
+                "v4.mirror.c0",
+                "eq3.mirror"
+              ],
+              "v5.main.pos0": [
+                "v5.main.r0",
+                "v5.main.c0",
+                "eq5.main"
+              ],
+              "v5.main.neg0": [
+                "v5.main.r0",
+                "v5.main.c1",
+                "link.v5.main.neg0"
+              ],
+              "v5.main.pos1": [
+                "v5.main.r1",
+                "v5.main.c1",
+                "eq5.main"
+              ],
+              "v5.main.neg1": [
+                "v5.main.r1",
+                "v5.main.c0",
+                "eq4.main"
+              ],
+              "v5.mirror.pos0": [
+                "v5.mirror.r0",
+                "v5.mirror.c0",
+                "eq5.mirror"
+              ],
+              "v5.mirror.neg0": [
+                "v5.mirror.r0",
+                "v5.mirror.c1",
+                "link.v5.main.neg0"
+              ],
+              "v5.mirror.pos1": [
+                "v5.mirror.r1",
+                "v5.mirror.c1",
+                "eq5.mirror"
+              ],
+              "v5.mirror.neg1": [
+                "v5.mirror.r1",
+                "v5.mirror.c0",
+                "eq4.mirror"
+              ],
+              "v6.main.pos0": [
+                "v6.main.r0",
+                "v6.main.c0",
+                "eq6.main"
+              ],
+              "v6.main.neg0": [
+                "v6.main.r0",
+                "v6.main.c1",
+                "link.v6.main.neg0"
+              ],
+              "v6.main.pos1": [
+                "v6.main.r1",
+                "v6.main.c1",
+                "eq6.main"
+              ],
+              "v6.main.neg1": [
+                "v6.main.r1",
+                "v6.main.c0",
+                "eq5.main"
+              ],
+              "v6.mirror.pos0": [
+                "v6.mirror.r0",
+                "v6.mirror.c0",
+                "eq6.mirror"
+              ],
+              "v6.mirror.neg0": [
+                "v6.mirror.r0",
+                "v6.mirror.c1",
+                "link.v6.main.neg0"
+              ],
+              "v6.mirror.pos1": [
+                "v6.mirror.r1",
+                "v6.mirror.c1",
+                "eq6.mirror"
+              ],
+              "v6.mirror.neg1": [
+                "v6.mirror.r1",
+                "v6.mirror.c0",
+                "eq5.mirror"
+              ],
+              "v7.main.pos0": [
+                "v7.main.r0",
+                "v7.main.c0",
+                "link.v7.main.pos0"
+              ],
+              "v7.main.neg0": [
+                "v7.main.r0",
+                "v7.main.c1",
+                "link.v7.main.neg0"
+              ],
+              "v7.main.pos1": [
+                "v7.main.r1",
+                "v7.main.c1",
+                "eq7.main"
+              ],
+              "v7.main.neg1": [
+                "v7.main.r1",
+                "v7.main.c0",
+                "eq6.main"
+              ],
+              "v7.mirror.pos0": [
+                "v7.mirror.r0",
+                "v7.mirror.c0",
+                "link.v7.main.pos0"
+              ],
+              "v7.mirror.neg0": [
+                "v7.mirror.r0",
+                "v7.mirror.c1",
+                "link.v7.main.neg0"
+              ],
+              "v7.mirror.pos1": [
+                "v7.mirror.r1",
+                "v7.mirror.c1",
+                "eq7.mirror"
+              ],
+              "v7.mirror.neg1": [
+                "v7.mirror.r1",
+                "v7.mirror.c0",
+                "eq6.mirror"
+              ]
+            }
+          },
+          "scales": [
+            1,
+            128,
+            129,
+            130,
+            258
+          ],
+          "factor": 129,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guard-and-nonunique-development",
+      "cases": [
+        {
+          "id": "zero-variables",
+          "stencil": {
+            "rows": {},
+            "columns": {},
+            "bins": {},
+            "cells": {}
+          },
+          "scales": [
+            1,
+            2
+          ],
+          "factor": 1,
+          "feasible": [
+            true,
+            true
+          ],
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": "mixed-signs-and-inactive",
+          "stencil": {
+            "rows": {
+              "v0.main.r0": 1,
+              "v0.main.r1": 1,
+              "v0.main.r2": 1,
+              "v0.mirror.r0": 1,
+              "v0.mirror.r1": 1,
+              "v0.mirror.r2": 1,
+              "v1.main.r0": 1,
+              "v1.main.r1": 1,
+              "v1.main.r2": 1,
+              "v1.mirror.r0": 1,
+              "v1.mirror.r1": 1,
+              "v1.mirror.r2": 1,
+              "v2.main.r0": 1,
+              "v2.main.r1": 1,
+              "v2.mirror.r0": 1,
+              "v2.mirror.r1": 1
+            },
+            "columns": {
+              "v0.main.c0": 1,
+              "v0.main.c1": 1,
+              "v0.main.c2": 1,
+              "v0.mirror.c0": 1,
+              "v0.mirror.c1": 1,
+              "v0.mirror.c2": 1,
+              "v1.main.c0": 1,
+              "v1.main.c1": 1,
+              "v1.main.c2": 1,
+              "v1.mirror.c0": 1,
+              "v1.mirror.c1": 1,
+              "v1.mirror.c2": 1,
+              "v2.main.c0": 1,
+              "v2.main.c1": 1,
+              "v2.mirror.c0": 1,
+              "v2.mirror.c1": 1
+            },
+            "bins": {
+              "eq0.main": 2,
+              "eq0.mirror": 2,
+              "eq1.main": 2,
+              "eq1.mirror": 2,
+              "link.v0.main.pos0": 1,
+              "link.v0.main.neg0": 1,
+              "link.v1.main.pos0": 1,
+              "link.v1.main.neg0": 1,
+              "link.v2.main.pos0": 1,
+              "link.v2.main.pos1": 1,
+              "link.v2.main.neg0": 1,
+              "link.v2.main.neg1": 1
+            },
+            "cells": {
+              "v0.main.pos0": [
+                "v0.main.r0",
+                "v0.main.c0",
+                "link.v0.main.pos0"
+              ],
+              "v0.main.neg0": [
+                "v0.main.r0",
+                "v0.main.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.main.pos1": [
+                "v0.main.r1",
+                "v0.main.c1",
+                "eq0.main"
+              ],
+              "v0.main.neg1": [
+                "v0.main.r1",
+                "v0.main.c2",
+                "eq1.main"
+              ],
+              "v0.main.pos2": [
+                "v0.main.r2",
+                "v0.main.c2",
+                "eq0.main"
+              ],
+              "v0.main.neg2": [
+                "v0.main.r2",
+                "v0.main.c0",
+                "eq1.main"
+              ],
+              "v0.mirror.pos0": [
+                "v0.mirror.r0",
+                "v0.mirror.c0",
+                "link.v0.main.pos0"
+              ],
+              "v0.mirror.neg0": [
+                "v0.mirror.r0",
+                "v0.mirror.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.mirror.pos1": [
+                "v0.mirror.r1",
+                "v0.mirror.c1",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg1": [
+                "v0.mirror.r1",
+                "v0.mirror.c2",
+                "eq1.mirror"
+              ],
+              "v0.mirror.pos2": [
+                "v0.mirror.r2",
+                "v0.mirror.c2",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg2": [
+                "v0.mirror.r2",
+                "v0.mirror.c0",
+                "eq1.mirror"
+              ],
+              "v1.main.pos0": [
+                "v1.main.r0",
+                "v1.main.c0",
+                "link.v1.main.pos0"
+              ],
+              "v1.main.neg0": [
+                "v1.main.r0",
+                "v1.main.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.main.pos1": [
+                "v1.main.r1",
+                "v1.main.c1",
+                "eq1.main"
+              ],
+              "v1.main.neg1": [
+                "v1.main.r1",
+                "v1.main.c2",
+                "eq0.main"
+              ],
+              "v1.main.pos2": [
+                "v1.main.r2",
+                "v1.main.c2",
+                "eq1.main"
+              ],
+              "v1.main.neg2": [
+                "v1.main.r2",
+                "v1.main.c0",
+                "eq0.main"
+              ],
+              "v1.mirror.pos0": [
+                "v1.mirror.r0",
+                "v1.mirror.c0",
+                "link.v1.main.pos0"
+              ],
+              "v1.mirror.neg0": [
+                "v1.mirror.r0",
+                "v1.mirror.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.mirror.pos1": [
+                "v1.mirror.r1",
+                "v1.mirror.c1",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg1": [
+                "v1.mirror.r1",
+                "v1.mirror.c2",
+                "eq0.mirror"
+              ],
+              "v1.mirror.pos2": [
+                "v1.mirror.r2",
+                "v1.mirror.c2",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg2": [
+                "v1.mirror.r2",
+                "v1.mirror.c0",
+                "eq0.mirror"
+              ],
+              "v2.main.pos0": [
+                "v2.main.r0",
+                "v2.main.c0",
+                "link.v2.main.pos0"
+              ],
+              "v2.main.neg0": [
+                "v2.main.r0",
+                "v2.main.c1",
+                "link.v2.main.neg0"
+              ],
+              "v2.main.pos1": [
+                "v2.main.r1",
+                "v2.main.c1",
+                "link.v2.main.pos1"
+              ],
+              "v2.main.neg1": [
+                "v2.main.r1",
+                "v2.main.c0",
+                "link.v2.main.neg1"
+              ],
+              "v2.mirror.pos0": [
+                "v2.mirror.r0",
+                "v2.mirror.c0",
+                "link.v2.main.pos0"
+              ],
+              "v2.mirror.neg0": [
+                "v2.mirror.r0",
+                "v2.mirror.c1",
+                "link.v2.main.neg0"
+              ],
+              "v2.mirror.pos1": [
+                "v2.mirror.r1",
+                "v2.mirror.c1",
+                "link.v2.main.pos1"
+              ],
+              "v2.mirror.neg1": [
+                "v2.mirror.r1",
+                "v2.mirror.c0",
+                "link.v2.main.neg1"
+              ]
+            }
+          },
+          "scales": [
+            1,
+            2,
+            3
+          ],
+          "factor": null,
+          "feasible": [
+            true,
+            true,
+            true
+          ],
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": "inconsistent",
+          "stencil": {
+            "rows": {
+              "v0.main.r0": 1,
+              "v0.main.r1": 1,
+              "v0.mirror.r0": 1,
+              "v0.mirror.r1": 1
+            },
+            "columns": {
+              "v0.main.c0": 1,
+              "v0.main.c1": 1,
+              "v0.mirror.c0": 1,
+              "v0.mirror.c1": 1
+            },
+            "bins": {
+              "eq0.main": 0,
+              "eq0.mirror": 1,
+              "eq1.main": 1,
+              "eq1.mirror": 0,
+              "link.v0.main.neg0": 1,
+              "link.v0.main.neg1": 1
+            },
+            "cells": {
+              "v0.main.pos0": [
+                "v0.main.r0",
+                "v0.main.c0",
+                "eq1.main"
+              ],
+              "v0.main.neg0": [
+                "v0.main.r0",
+                "v0.main.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.main.pos1": [
+                "v0.main.r1",
+                "v0.main.c1",
+                "eq0.main"
+              ],
+              "v0.main.neg1": [
+                "v0.main.r1",
+                "v0.main.c0",
+                "link.v0.main.neg1"
+              ],
+              "v0.mirror.pos0": [
+                "v0.mirror.r0",
+                "v0.mirror.c0",
+                "eq1.mirror"
+              ],
+              "v0.mirror.neg0": [
+                "v0.mirror.r0",
+                "v0.mirror.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.mirror.pos1": [
+                "v0.mirror.r1",
+                "v0.mirror.c1",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg1": [
+                "v0.mirror.r1",
+                "v0.mirror.c0",
+                "link.v0.main.neg1"
+              ]
+            }
+          },
+          "scales": [
+            1,
+            2
+          ],
+          "factor": null,
+          "feasible": [
+            false,
+            false
+          ]
+        },
+        {
+          "id": "outside-box",
+          "stencil": {
+            "rows": {
+              "v0.main.r0": 1,
+              "v0.main.r1": 1,
+              "v0.mirror.r0": 1,
+              "v0.mirror.r1": 1,
+              "v1.main.r0": 1,
+              "v1.main.r1": 1,
+              "v1.mirror.r0": 1,
+              "v1.mirror.r1": 1
+            },
+            "columns": {
+              "v0.main.c0": 1,
+              "v0.main.c1": 1,
+              "v0.mirror.c0": 1,
+              "v0.mirror.c1": 1,
+              "v1.main.c0": 1,
+              "v1.main.c1": 1,
+              "v1.mirror.c0": 1,
+              "v1.mirror.c1": 1
+            },
+            "bins": {
+              "eq0.main": 2,
+              "eq0.mirror": 0,
+              "eq1.main": 1,
+              "eq1.mirror": 0,
+              "link.v0.main.pos0": 1,
+              "link.v0.main.neg0": 1,
+              "link.v0.main.neg1": 1,
+              "link.v1.main.pos0": 1,
+              "link.v1.main.neg0": 1
+            },
+            "cells": {
+              "v0.main.pos0": [
+                "v0.main.r0",
+                "v0.main.c0",
+                "link.v0.main.pos0"
+              ],
+              "v0.main.neg0": [
+                "v0.main.r0",
+                "v0.main.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.main.pos1": [
+                "v0.main.r1",
+                "v0.main.c1",
+                "eq0.main"
+              ],
+              "v0.main.neg1": [
+                "v0.main.r1",
+                "v0.main.c0",
+                "link.v0.main.neg1"
+              ],
+              "v0.mirror.pos0": [
+                "v0.mirror.r0",
+                "v0.mirror.c0",
+                "link.v0.main.pos0"
+              ],
+              "v0.mirror.neg0": [
+                "v0.mirror.r0",
+                "v0.mirror.c1",
+                "link.v0.main.neg0"
+              ],
+              "v0.mirror.pos1": [
+                "v0.mirror.r1",
+                "v0.mirror.c1",
+                "eq0.mirror"
+              ],
+              "v0.mirror.neg1": [
+                "v0.mirror.r1",
+                "v0.mirror.c0",
+                "link.v0.main.neg1"
+              ],
+              "v1.main.pos0": [
+                "v1.main.r0",
+                "v1.main.c0",
+                "link.v1.main.pos0"
+              ],
+              "v1.main.neg0": [
+                "v1.main.r0",
+                "v1.main.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.main.pos1": [
+                "v1.main.r1",
+                "v1.main.c1",
+                "eq1.main"
+              ],
+              "v1.main.neg1": [
+                "v1.main.r1",
+                "v1.main.c0",
+                "eq0.main"
+              ],
+              "v1.mirror.pos0": [
+                "v1.mirror.r0",
+                "v1.mirror.c0",
+                "link.v1.main.pos0"
+              ],
+              "v1.mirror.neg0": [
+                "v1.mirror.r0",
+                "v1.mirror.c1",
+                "link.v1.main.neg0"
+              ],
+              "v1.mirror.pos1": [
+                "v1.mirror.r1",
+                "v1.mirror.c1",
+                "eq1.mirror"
+              ],
+              "v1.mirror.neg1": [
+                "v1.mirror.r1",
+                "v1.mirror.c0",
+                "eq0.mirror"
+              ]
+            }
+          },
+          "scales": [
+            1,
+            2
+          ],
+          "factor": null,
+          "feasible": [
+            false,
+            false
+          ]
+        }
+      ]
+    }
+  ]
+}

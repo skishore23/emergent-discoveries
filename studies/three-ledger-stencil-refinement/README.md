@@ -12,7 +12,7 @@ A chain whose equations double one coordinate to produce the next forces exactly
 
 ## Independent verification
 
-The frozen packet has 20 source equation configurations, 18 exact checks of both real affine directions, 51 original scale-one pair witnesses, 85 exact joint scale decisions and 37 native layered reconstructions. It refuses two contradictory single equations and rejects 37 corrupted witnesses. Tests recover the cycle representation after relabeling the original stencil.
+The frozen packet has 20 source equation configurations, 18 exact checks of both real affine directions, 51 original scale-one pair witnesses, 85 exact joint scale decisions and 37 native layered reconstructions. It refuses two contradictory single equations and rejects 37 corrupted witnesses. Tests recover the cycle representation after relabeling the original stencil. An exact incidence-isomorphism audit found that four compiled sources repeat development stencils under new names. They are retained as regressions. The remaining 14 compiled configurations give 69 independently new scale decisions, 42 pair witnesses and 30 layered witnesses. The least scale 8,192 and the non-dyadic 1,021 case are among the new inputs. [Overlap audit](overlap-audit.json)
 
 A 104-cell stencil requires exactly 8,192 layers and tests the adjacent infeasible scales. Its named interval witness also certifies (q=2^{95}), while (2^{95}+1) fails. A separately checked 112-cell stencil requires exactly 1,021 layers. Native elimination and equal-information integer solving agree within the checked scope.
 

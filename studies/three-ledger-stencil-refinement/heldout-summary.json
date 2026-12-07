@@ -106,5 +106,24 @@
     }
   },
   "scope": "Sparse named three axial ledgers with per-cell binary occupancy and aggregate original quotas across layers. Complete pairwise scale-one witnesses do not determine joint refinement. Original native integer checks and real affine directions agree, with no strongest-control advantage or mathematical priority established.",
-  "actual_account_charges": null
+  "actual_account_charges": null,
+  "overlap_regressions": {
+    "degenerate-one": [
+      "digits-1"
+    ],
+    "dyadic-chain-1": [
+      "dyadic-1"
+    ],
+    "inside-quota-conflict": [
+      "inconsistent"
+    ],
+    "ordinary-binary-digit-3": [
+      "digits-3"
+    ]
+  },
+  "independently_new_compiled_configurations": 14,
+  "independently_new_scale_decisions": 69,
+  "independently_new_pair_witnesses": 42,
+  "independently_new_native_layered_witnesses": 30,
+  "final_submission_sha256": "23d1bfff8efee987869db0bbd662a1498f9014d5708ba43593f241f572484218"
 }

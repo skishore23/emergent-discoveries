@@ -1,0 +1,14 @@
+{
+  "degenerate-one": [
+    "digits-1"
+  ],
+  "dyadic-chain-1": [
+    "dyadic-1"
+  ],
+  "inside-quota-conflict": [
+    "inconsistent"
+  ],
+  "ordinary-binary-digit-3": [
+    "digits-3"
+  ]
+}
