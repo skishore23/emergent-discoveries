@@ -1,0 +1,42 @@
+{
+  "number": 2,
+  "round": 1,
+  "status": "VERIFIED",
+  "decision": "VERIFIED",
+  "freeze_sha256": "ffaff610f12b3b1621e3d5bf022b2754b8aa52cd0efa78e910303bd8fc785f85",
+  "packet_sha256": "16f0ffb2b7fbf70e3e8a7d522dc91ead52fae1d3a4445838634903b69998c493",
+  "native_configurations": 13,
+  "native_outcomes": {
+    "negative": 5,
+    "outside": 2,
+    "saturated": 6
+  },
+  "verified_native_cut_minima": 444,
+  "corrupted_cut_certificate_rejections": 1,
+  "evaluated_source_thresholds": 14,
+  "certified_reductions": 11,
+  "certified_reduction_outcomes": {
+    "negative": 6,
+    "saturated": 5
+  },
+  "outside_trivial_source_thresholds": 1,
+  "verified_gadget_local_assignments": 43904,
+  "verified_original_obstruction_replays": 10,
+  "source_core_cuts_checked": 1920,
+  "max_certified_vertices": 1214,
+  "excluded_by_frozen_vertex_limit": [
+    {
+      "id": "seeded-maxcut-2:11",
+      "vertices": 2055,
+      "limit": 2000,
+      "raw_diagnostic_status": "negative"
+    },
+    {
+      "id": "seeded-maxcut-2:12",
+      "vertices": 2049,
+      "limit": 2000,
+      "raw_diagnostic_status": "saturated"
+    }
+  ],
+  "scope": "Exact parity-neutral signed-cut transport and coNP-completeness on the stated original bipartite subclass. The coordinator runner evaluated two expansions beyond the frozen 2,000-vertex cutoff because the generator did not enforce the cap. Their raw outputs are preserved and excluded from certification totals. No runtime or research-procedure advantage inferred."
+}

@@ -28,6 +28,7 @@ This repository publishes mathematical results and algorithms developed with Eme
 | When does minimum station-ring repair become a graph-embedding problem? | [Ring repair and graph genus](studies/ring-repair-and-graph-genus/README.md) gives exact minimum-support projection, a linear forest algorithm and a native equivalence to orientable genus. |
 | When can cyclic blocks save exactly two swaps in a prescribed station-ring repair? | [Separated-cycle repair](studies/separated-cycle-ring-repair/README.md) gives a linear algorithm and proves that tail placement matters even at fixed graph and cycle counts. |
 | When can every locally consistent parity report lift to an integer dispatch? | [Parity-disclosure saturation](studies/parity-dispatch-saturation/README.md) gives an exact cut-and-parity-join test with original dispatch and obstruction witnesses. |
+| Can universal parity lift be hard even when each cut's worst disclosure is easy? | [Parity-dispatch hardness](studies/parity-dispatch-hardness/README.md) proves coNP-completeness on simple bipartite networks and lifts a MAX-CUT obstruction to original arc bits. |
 
 ## Try a check
 

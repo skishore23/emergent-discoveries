@@ -1,0 +1,2068 @@
+{
+  "networks": [
+    {
+      "all_degrees_even": true,
+      "arcs": [],
+      "exact_original": {
+        "counterexample": null,
+        "minimum": 0,
+        "solver_queries": 1
+      },
+      "exhaustive_original": {
+        "lifted": 1,
+        "local": 1
+      },
+      "id": "isolated-even",
+      "nodes": 2,
+      "ordinary_signed_minimum": 0,
+      "signed_edges": [],
+      "supply": [
+        0,
+        0
+      ]
+    },
+    {
+      "all_degrees_even": false,
+      "arcs": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "exact_original": {
+        "counterexample": null,
+        "minimum": 0,
+        "solver_queries": 3
+      },
+      "exhaustive_original": {
+        "lifted": 2,
+        "local": 2
+      },
+      "id": "odd-degree-unit-pair",
+      "nodes": 2,
+      "ordinary_signed_minimum": -1,
+      "signed_edges": [
+        [
+          1,
+          0,
+          -1
+        ]
+      ],
+      "supply": [
+        0,
+        0
+      ]
+    },
+    {
+      "all_degrees_even": false,
+      "arcs": [
+        [
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          0,
+          2,
+          0,
+          3
+        ],
+        [
+          2,
+          0,
+          0,
+          3
+        ]
+      ],
+      "exact_original": {
+        "counterexample": null,
+        "minimum": 0,
+        "solver_queries": 5
+      },
+      "exhaustive_original": {
+        "lifted": 4,
+        "local": 4
+      },
+      "id": "odd-degree-positive-path",
+      "nodes": 3,
+      "ordinary_signed_minimum": 0,
+      "signed_edges": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "supply": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "all_degrees_even": true,
+      "arcs": [
+        [
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          3
+        ]
+      ],
+      "exact_original": {
+        "counterexample": null,
+        "minimum": 0,
+        "solver_queries": 5
+      },
+      "exhaustive_original": {
+        "lifted": 16,
+        "local": 16
+      },
+      "id": "triangle-zero-tie",
+      "nodes": 3,
+      "ordinary_signed_minimum": 0,
+      "signed_edges": [
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "supply": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "all_degrees_even": true,
+      "arcs": [
+        [
+          2,
+          4,
+          0,
+          3
+        ],
+        [
+          4,
+          2,
+          0,
+          3
+        ],
+        [
+          1,
+          4,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          3,
+          0,
+          3
+        ],
+        [
+          3,
+          0,
+          0,
+          3
+        ],
+        [
+          4,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          3
+        ]
+      ],
+      "exact_original": {
+        "counterexample": {
+          "bits": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "cut": 11
+        },
+        "minimum": -2,
+        "solver_queries": 6
+      },
+      "exhaustive_original": null,
+      "id": "odd-cycle-obstruction",
+      "nodes": 5,
+      "ordinary_signed_minimum": -2,
+      "signed_edges": [
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          -1
+        ],
+        [
+          2,
+          0,
+          -1
+        ],
+        [
+          0,
+          3,
+          1
+        ]
+      ],
+      "supply": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "all_degrees_even": true,
+      "arcs": [
+        [
+          3,
+          4,
+          0,
+          3
+        ],
+        [
+          4,
+          2,
+          0,
+          1
+        ],
+        [
+          4,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          3,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          3
+        ],
+        [
+          2,
+          4,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          2,
+          0,
+          3
+        ],
+        [
+          3,
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          3,
+          0,
+          3
+        ],
+        [
+          1,
+          4,
+          0,
+          1
+        ]
+      ],
+      "exact_original": {
+        "counterexample": {
+          "bits": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "cut": 6
+        },
+        "minimum": -2,
+        "solver_queries": 6
+      },
+      "exhaustive_original": null,
+      "id": "bow-tie-vertex-even",
+      "nodes": 5,
+      "ordinary_signed_minimum": -2,
+      "signed_edges": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          4,
+          1,
+          -1
+        ],
+        [
+          4,
+          2,
+          -1
+        ],
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          1,
+          3,
+          -1
+        ]
+      ],
+      "supply": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "all_degrees_even": true,
+      "arcs": [
+        [
+          1,
+          4,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0,
+          3
+        ],
+        [
+          4,
+          2,
+          0,
+          3
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          3
+        ],
+        [
+          4,
+          3,
+          0,
+          3
+        ],
+        [
+          0,
+          2,
+          0,
+          3
+        ],
+        [
+          4,
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          0,
+          3
+        ],
+        [
+          3,
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          4,
+          0,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          2,
+          4,
+          0,
+          3
+        ],
+        [
+          1,
+          3,
+          0,
+          3
+        ],
+        [
+          2,
+          0,
+          0,
+          3
+        ],
+        [
+          3,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          0,
+          3
+        ]
+      ],
+      "exact_original": {
+        "counterexample": null,
+        "minimum": 0,
+        "solver_queries": 7
+      },
+      "exhaustive_original": null,
+      "id": "complete-graph-signed",
+      "nodes": 5,
+      "ordinary_signed_minimum": 0,
+      "signed_edges": [
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          1,
+          4,
+          -1
+        ],
+        [
+          3,
+          2,
+          -1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "supply": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "all_degrees_even": true,
+      "arcs": [
+        [
+          4,
+          3,
+          0,
+          3
+        ],
+        [
+          1,
+          3,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          0,
+          3
+        ],
+        [
+          0,
+          4,
+          0,
+          3
+        ],
+        [
+          4,
+          0,
+          0,
+          3
+        ],
+        [
+          4,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0,
+          3
+        ],
+        [
+          4,
+          2,
+          0,
+          3
+        ],
+        [
+          2,
+          0,
+          0,
+          3
+        ],
+        [
+          3,
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          0,
+          3
+        ],
+        [
+          3,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          1,
+          4,
+          0,
+          3
+        ],
+        [
+          3,
+          2,
+          0,
+          3
+        ],
+        [
+          3,
+          4,
+          0,
+          3
+        ],
+        [
+          0,
+          2,
+          0,
+          3
+        ],
+        [
+          2,
+          4,
+          0,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          2,
+          3,
+          0,
+          3
+        ]
+      ],
+      "exact_original": {
+        "counterexample": null,
+        "minimum": 0,
+        "solver_queries": 7
+      },
+      "exhaustive_original": null,
+      "id": "complete-graph-positive",
+      "nodes": 5,
+      "ordinary_signed_minimum": 0,
+      "signed_edges": [
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          4,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          1
+        ]
+      ],
+      "supply": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "all_degrees_even": true,
+      "arcs": [
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          4,
+          3,
+          0,
+          1
+        ],
+        [
+          5,
+          1,
+          0,
+          1
+        ],
+        [
+          5,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          5,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          0,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          2,
+          5,
+          0,
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          3
+        ],
+        [
+          4,
+          0,
+          0,
+          3
+        ],
+        [
+          3,
+          4,
+          0,
+          1
+        ]
+      ],
+      "exact_original": {
+        "counterexample": {
+          "bits": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "cut": 49
+        },
+        "minimum": -2,
+        "solver_queries": 6
+      },
+      "exhaustive_original": null,
+      "id": "disconnected-cycles",
+      "nodes": 6,
+      "ordinary_signed_minimum": -2,
+      "signed_edges": [
+        [
+          5,
+          1,
+          -1
+        ],
+        [
+          2,
+          5,
+          -1
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          4,
+          3,
+          -1
+        ],
+        [
+          0,
+          4,
+          1
+        ]
+      ],
+      "supply": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "all_degrees_even": true,
+      "arcs": [
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          3,
+          0,
+          0,
+          3
+        ],
+        [
+          3,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          3,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          3
+        ],
+        [
+          2,
+          0,
+          0,
+          3
+        ]
+      ],
+      "exact_original": {
+        "counterexample": null,
+        "minimum": 0,
+        "solver_queries": 5
+      },
+      "exhaustive_original": {
+        "lifted": 32,
+        "local": 32
+      },
+      "id": "seeded-cycle-0",
+      "nodes": 4,
+      "ordinary_signed_minimum": 0,
+      "signed_edges": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          3,
+          -1
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "supply": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "all_degrees_even": true,
+      "arcs": [
+        [
+          4,
+          3,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          3,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          3
+        ],
+        [
+          3,
+          4,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          1
+        ],
+        [
+          4,
+          2,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          0,
+          3
+        ],
+        [
+          2,
+          4,
+          0,
+          3
+        ]
+      ],
+      "exact_original": {
+        "counterexample": {
+          "bits": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "cut": 23
+        },
+        "minimum": -2,
+        "solver_queries": 6
+      },
+      "exhaustive_original": null,
+      "id": "seeded-cycle-1",
+      "nodes": 5,
+      "ordinary_signed_minimum": -2,
+      "signed_edges": [
+        [
+          4,
+          3,
+          -1
+        ],
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          3,
+          0,
+          -1
+        ]
+      ],
+      "supply": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "all_degrees_even": true,
+      "arcs": [
+        [
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          4,
+          0,
+          0,
+          3
+        ],
+        [
+          5,
+          3,
+          0,
+          3
+        ],
+        [
+          3,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          5,
+          2,
+          0,
+          3
+        ],
+        [
+          0,
+          4,
+          0,
+          3
+        ],
+        [
+          4,
+          1,
+          0,
+          3
+        ],
+        [
+          3,
+          5,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          0,
+          3
+        ],
+        [
+          1,
+          4,
+          0,
+          3
+        ],
+        [
+          2,
+          5,
+          0,
+          3
+        ]
+      ],
+      "exact_original": {
+        "counterexample": null,
+        "minimum": 0,
+        "solver_queries": 6
+      },
+      "exhaustive_original": null,
+      "id": "seeded-cycle-2",
+      "nodes": 6,
+      "ordinary_signed_minimum": 0,
+      "signed_edges": [
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          3,
+          1
+        ],
+        [
+          2,
+          5,
+          1
+        ]
+      ],
+      "supply": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "all_degrees_even": true,
+      "arcs": [
+        [
+          3,
+          4,
+          0,
+          1
+        ],
+        [
+          4,
+          6,
+          0,
+          1
+        ],
+        [
+          5,
+          0,
+          0,
+          3
+        ],
+        [
+          6,
+          2,
+          0,
+          1
+        ],
+        [
+          4,
+          3,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          3,
+          5,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          5,
+          3,
+          0,
+          1
+        ],
+        [
+          2,
+          6,
+          0,
+          1
+        ],
+        [
+          0,
+          5,
+          0,
+          3
+        ],
+        [
+          6,
+          4,
+          0,
+          1
+        ]
+      ],
+      "exact_original": {
+        "counterexample": {
+          "bits": [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "cut": 22
+        },
+        "minimum": -4,
+        "solver_queries": 6
+      },
+      "exhaustive_original": null,
+      "id": "seeded-cycle-3",
+      "nodes": 7,
+      "ordinary_signed_minimum": -4,
+      "signed_edges": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          6,
+          2,
+          -1
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          5,
+          3,
+          -1
+        ],
+        [
+          3,
+          4,
+          -1
+        ],
+        [
+          4,
+          6,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ]
+      ],
+      "supply": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "reductions": [
+    {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "exact_maxcut": 4,
+      "expected_negative": true,
+      "id": "complete-four:4",
+      "maxcut_witness": 9,
+      "nodes": 4,
+      "threshold": 4
+    },
+    {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "exact_maxcut": 4,
+      "expected_negative": false,
+      "id": "complete-four:5",
+      "maxcut_witness": 9,
+      "nodes": 4,
+      "threshold": 5
+    },
+    {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "exact_maxcut": 4,
+      "expected_negative": true,
+      "id": "pentagon:4",
+      "maxcut_witness": 18,
+      "nodes": 5,
+      "threshold": 4
+    },
+    {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "exact_maxcut": 4,
+      "expected_negative": false,
+      "id": "pentagon:5",
+      "maxcut_witness": 18,
+      "nodes": 5,
+      "threshold": 5
+    },
+    {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "exact_maxcut": 5,
+      "expected_negative": true,
+      "id": "five-spoke-star:5",
+      "maxcut_witness": 1,
+      "nodes": 6,
+      "threshold": 5
+    },
+    {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "exact_maxcut": 5,
+      "expected_negative": false,
+      "id": "five-spoke-star:6",
+      "maxcut_witness": 1,
+      "nodes": 6,
+      "threshold": 6
+    },
+    {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "exact_maxcut": 5,
+      "expected_negative": true,
+      "id": "two-joined-triangles:5",
+      "maxcut_witness": 26,
+      "nodes": 6,
+      "threshold": 5
+    },
+    {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "exact_maxcut": 5,
+      "expected_negative": false,
+      "id": "two-joined-triangles:6",
+      "maxcut_witness": 26,
+      "nodes": 6,
+      "threshold": 6
+    },
+    {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "exact_maxcut": 5,
+      "expected_negative": true,
+      "id": "seeded-maxcut-0:5",
+      "maxcut_witness": 26,
+      "nodes": 5,
+      "threshold": 5
+    },
+    {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "exact_maxcut": 5,
+      "expected_negative": false,
+      "id": "seeded-maxcut-0:6",
+      "maxcut_witness": 26,
+      "nodes": 5,
+      "threshold": 6
+    },
+    {
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "exact_maxcut": 8,
+      "expected_negative": true,
+      "id": "seeded-maxcut-1:8",
+      "maxcut_witness": 7,
+      "nodes": 6,
+      "threshold": 8
+    },
+    {
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "exact_maxcut": 8,
+      "expected_negative": false,
+      "id": "seeded-maxcut-1:9",
+      "maxcut_witness": 7,
+      "nodes": 6,
+      "threshold": 9
+    },
+    {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "exact_maxcut": 11,
+      "expected_negative": true,
+      "id": "seeded-maxcut-2:11",
+      "maxcut_witness": 108,
+      "nodes": 7,
+      "threshold": 11
+    },
+    {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "exact_maxcut": 11,
+      "expected_negative": false,
+      "id": "seeded-maxcut-2:12",
+      "maxcut_witness": 108,
+      "nodes": 7,
+      "threshold": 12
+    }
+  ],
+  "seed": 962652361,
+  "z3_version": "4.16.0"
+}
