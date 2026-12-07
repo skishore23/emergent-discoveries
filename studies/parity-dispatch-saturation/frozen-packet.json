@@ -1,0 +1,6822 @@
+{
+  "configurations": [
+    {
+      "arcs": [
+        [
+          0,
+          1,
+          -1,
+          3
+        ],
+        [
+          1,
+          0,
+          -1,
+          3
+        ],
+        [
+          0,
+          0,
+          -5,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "family": "same signed-capacity network",
+      "id": "shared-negative-0",
+      "nodes": 2,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "named_flow": [
+              2,
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "named_flow": [
+              2,
+              2,
+              -1,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "named_flow": [
+              3,
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "named_flow": [
+              3,
+              3,
+              -1,
+              1
+            ]
+          }
+        ],
+        "enumerated_original_dispatches": 150
+      },
+      "supply": [
+        0,
+        0
+      ]
+    },
+    {
+      "arcs": [
+        [
+          0,
+          1,
+          -1,
+          3
+        ],
+        [
+          1,
+          0,
+          -1,
+          3
+        ],
+        [
+          0,
+          0,
+          -5,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "family": "same signed-capacity network",
+      "id": "shared-negative-1",
+      "nodes": 2,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "named_flow": [
+              2,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "named_flow": [
+              2,
+              0,
+              -1,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "named_flow": [
+              3,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "named_flow": [
+              3,
+              1,
+              -1,
+              1
+            ]
+          }
+        ],
+        "enumerated_original_dispatches": 150
+      },
+      "supply": [
+        2,
+        -2
+      ]
+    },
+    {
+      "arcs": [
+        [
+          0,
+          1,
+          -1,
+          3
+        ],
+        [
+          1,
+          0,
+          -1,
+          3
+        ],
+        [
+          0,
+          0,
+          -5,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "family": "same signed-capacity network",
+      "id": "shared-negative-2",
+      "nodes": 2,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 6
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "named_flow": [
+              3,
+              -1,
+              0,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "named_flow": [
+              3,
+              -1,
+              -1,
+              1
+            ]
+          }
+        ],
+        "enumerated_original_dispatches": 150
+      },
+      "supply": [
+        4,
+        -4
+      ]
+    },
+    {
+      "arcs": [
+        [
+          0,
+          1,
+          -1,
+          3
+        ],
+        [
+          1,
+          0,
+          -1,
+          3
+        ],
+        [
+          0,
+          0,
+          -5,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "family": "same signed-capacity network",
+      "id": "shared-negative-3",
+      "nodes": 2,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 6
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "named_flow": [
+              -1,
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "named_flow": [
+              -1,
+              3,
+              -1,
+              1
+            ]
+          }
+        ],
+        "enumerated_original_dispatches": 150
+      },
+      "supply": [
+        -4,
+        4
+      ]
+    },
+    {
+      "arcs": [
+        [
+          0,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          -1,
+          2
+        ]
+      ],
+      "family": "parallel turns",
+      "id": "parallel turns",
+      "nodes": 3,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "named_flow": [
+              2,
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "named_flow": [
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "named_flow": [
+              1,
+              1,
+              1,
+              2
+            ]
+          }
+        ],
+        "enumerated_original_dispatches": 48
+      },
+      "supply": [
+        1,
+        -1,
+        0
+      ]
+    },
+    {
+      "arcs": [
+        [
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "family": "modular obstruction",
+      "id": "modular obstruction",
+      "nodes": 3,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0
+            ],
+            "named_flow": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1
+            ],
+            "named_flow": null
+          }
+        ],
+        "enumerated_original_dispatches": 8
+      },
+      "supply": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "arcs": [
+        [
+          1,
+          2,
+          -1,
+          1
+        ],
+        [
+          0,
+          0,
+          -3,
+          -1
+        ]
+      ],
+      "family": "positive even total",
+      "id": "positive even total",
+      "nodes": 3,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": -2
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              1
+            ],
+            "named_flow": null
+          }
+        ],
+        "enumerated_original_dispatches": 9
+      },
+      "supply": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "arcs": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          2
+        ]
+      ],
+      "family": "negative even total",
+      "id": "negative even total",
+      "nodes": 2,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 2
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              1
+            ],
+            "named_flow": null
+          }
+        ],
+        "enumerated_original_dispatches": 4
+      },
+      "supply": [
+        -2,
+        0
+      ]
+    },
+    {
+      "arcs": [
+        [
+          3,
+          2,
+          -1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          3
+        ]
+      ],
+      "family": "empty affine despite circulation balance",
+      "id": "empty affine despite circulation balance",
+      "nodes": 4,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": null
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": null
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": null
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": null
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": null
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": null
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": null
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": null
+          },
+          {
+            "cut": [
+              3
+            ],
+            "expected_margin": null
+          },
+          {
+            "cut": [
+              0,
+              3
+            ],
+            "expected_margin": null
+          },
+          {
+            "cut": [
+              1,
+              3
+            ],
+            "expected_margin": null
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3
+            ],
+            "expected_margin": null
+          },
+          {
+            "cut": [
+              2,
+              3
+            ],
+            "expected_margin": null
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3
+            ],
+            "expected_margin": null
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3
+            ],
+            "expected_margin": null
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "expected_margin": null
+          }
+        ],
+        "disclosures": [],
+        "enumerated_original_dispatches": 18
+      },
+      "supply": [
+        0,
+        1,
+        -1,
+        0
+      ]
+    },
+    {
+      "arcs": [
+        [
+          0,
+          3,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          -1,
+          2
+        ],
+        [
+          3,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          0,
+          1
+        ]
+      ],
+      "family": "nonzero isolated pair signed",
+      "id": "nonzero isolated pair signed",
+      "nodes": 4,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "named_flow": null
+          }
+        ],
+        "enumerated_original_dispatches": 72
+      },
+      "supply": [
+        0,
+        -2,
+        0,
+        2
+      ]
+    },
+    {
+      "arcs": [
+        [
+          2,
+          2,
+          -2,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          -2,
+          -2
+        ]
+      ],
+      "family": "only compulsory signed arcs",
+      "id": "only compulsory signed arcs",
+      "nodes": 3,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              1,
+              0
+            ],
+            "named_flow": [
+              0,
+              1,
+              -2
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0
+            ],
+            "named_flow": [
+              1,
+              1,
+              -2
+            ]
+          }
+        ],
+        "enumerated_original_dispatches": 4
+      },
+      "supply": [
+        3,
+        -2,
+        -1
+      ]
+    },
+    {
+      "arcs": [
+        [
+          0,
+          0,
+          -1,
+          -1
+        ]
+      ],
+      "family": "nonempty budgetless fixed loop",
+      "id": "nonempty budgetless fixed loop",
+      "nodes": 1,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              1
+            ],
+            "named_flow": [
+              -1
+            ]
+          }
+        ],
+        "enumerated_original_dispatches": 1
+      },
+      "supply": [
+        0
+      ]
+    },
+    {
+      "arcs": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          1
+        ],
+        [
+          1,
+          3,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          1
+        ]
+      ],
+      "family": "unit-width structural tests",
+      "id": "directed bow admits every disclosure",
+      "nodes": 5,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "named_flow": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            "named_flow": [
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "named_flow": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "named_flow": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "enumerated_original_dispatches": 64
+      },
+      "structural_prediction": true,
+      "supply": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "arcs": [
+        [
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          0,
+          1
+        ],
+        [
+          4,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          4,
+          0,
+          1
+        ],
+        [
+          1,
+          3,
+          0,
+          1
+        ]
+      ],
+      "family": "unit-width structural tests",
+      "id": "turning one bow arc loses a disclosure",
+      "nodes": 5,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              4
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              4
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2,
+              4
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "named_flow": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              0,
+              1,
+              1,
+              1,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "named_flow": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "named_flow": null
+          }
+        ],
+        "enumerated_original_dispatches": 64
+      },
+      "structural_prediction": false,
+      "supply": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "arcs": [
+        [
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          0,
+          1
+        ],
+        [
+          4,
+          2,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          4,
+          3,
+          0,
+          1
+        ]
+      ],
+      "family": "unit-width structural tests",
+      "id": "theta from zero dispatch",
+      "nodes": 5,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "named_flow": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              1,
+              1,
+              1,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1,
+              0,
+              0,
+              1
+            ],
+            "named_flow": null
+          }
+        ],
+        "enumerated_original_dispatches": 64
+      },
+      "structural_prediction": false,
+      "supply": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "arcs": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          4,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          0,
+          1
+        ]
+      ],
+      "family": "unit-width structural tests",
+      "id": "theta from positive dispatch",
+      "nodes": 5,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              3,
+              4
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              3,
+              4
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2,
+              3,
+              4
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              1,
+              1,
+              0,
+              1
+            ],
+            "named_flow": [
+              0,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "named_flow": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            "named_flow": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        ],
+        "enumerated_original_dispatches": 64
+      },
+      "structural_prediction": false,
+      "supply": [
+        0,
+        -2,
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "arcs": [
+        [
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          -3,
+          -1
+        ],
+        [
+          2,
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          -3,
+          0
+        ],
+        [
+          0,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "family": "random signed dispatch",
+      "id": "seeded-network-0",
+      "nodes": 3,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": -4
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              0,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            "named_flow": null
+          }
+        ],
+        "enumerated_original_dispatches": 144
+      },
+      "supply": [
+        -3,
+        -1,
+        4
+      ]
+    },
+    {
+      "arcs": [
+        [
+          0,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          -3,
+          -2
+        ],
+        [
+          3,
+          0,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          0,
+          1
+        ]
+      ],
+      "family": "random signed dispatch",
+      "id": "seeded-network-1",
+      "nodes": 4,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              3
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "named_flow": [
+              3,
+              2,
+              0,
+              -2,
+              4,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "named_flow": [
+              3,
+              3,
+              0,
+              -2,
+              4,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "named_flow": null
+          }
+        ],
+        "enumerated_original_dispatches": 96
+      },
+      "supply": [
+        -1,
+        -1,
+        -2,
+        4
+      ]
+    },
+    {
+      "arcs": [
+        [
+          0,
+          4,
+          -2,
+          0
+        ],
+        [
+          2,
+          0,
+          -3,
+          -2
+        ],
+        [
+          3,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          1,
+          3
+        ],
+        [
+          3,
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          3,
+          1,
+          4
+        ],
+        [
+          2,
+          0,
+          -1,
+          2
+        ]
+      ],
+      "family": "random signed dispatch",
+      "id": "seeded-network-2",
+      "nodes": 5,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              4
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              4
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              1,
+              4
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              4
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              2,
+              4
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              2,
+              4
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              1,
+              2,
+              4
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              3,
+              4
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              3,
+              4
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2,
+              3,
+              4
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0
+            ],
+            "named_flow": [
+              -2,
+              -2,
+              3,
+              1,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "named_flow": [
+              -2,
+              -2,
+              3,
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            "named_flow": [
+              -2,
+              -3,
+              3,
+              1,
+              2,
+              1,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "named_flow": [
+              -2,
+              -3,
+              3,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "named_flow": null
+          }
+        ],
+        "enumerated_original_dispatches": 1152
+      },
+      "supply": [
+        1,
+        -3,
+        -2,
+        1,
+        3
+      ]
+    },
+    {
+      "arcs": [
+        [
+          0,
+          1,
+          -1,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          -2,
+          -2
+        ],
+        [
+          0,
+          1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          2,
+          -2,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "family": "random signed dispatch",
+      "id": "seeded-network-3",
+      "nodes": 3,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "named_flow": [
+              0,
+              2,
+              1,
+              -2,
+              -1,
+              -2,
+              1,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "named_flow": [
+              0,
+              2,
+              1,
+              -2,
+              -1,
+              -1,
+              2,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "named_flow": [
+              0,
+              3,
+              1,
+              -2,
+              -1,
+              -2,
+              2,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "named_flow": [
+              1,
+              2,
+              0,
+              -2,
+              -1,
+              -2,
+              1,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "named_flow": [
+              1,
+              2,
+              0,
+              -2,
+              -1,
+              -1,
+              2,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "named_flow": [
+              1,
+              2,
+              1,
+              -2,
+              -1,
+              -2,
+              1,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "named_flow": [
+              1,
+              2,
+              1,
+              -2,
+              -1,
+              -1,
+              2,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "named_flow": [
+              1,
+              3,
+              0,
+              -2,
+              -1,
+              -2,
+              2,
+              1
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "named_flow": [
+              1,
+              3,
+              1,
+              -2,
+              -1,
+              -2,
+              2,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0
+            ],
+            "named_flow": null
+          }
+        ],
+        "enumerated_original_dispatches": 288
+      },
+      "supply": [
+        2,
+        -1,
+        -1
+      ]
+    },
+    {
+      "arcs": [
+        [
+          0,
+          2,
+          -3,
+          -2
+        ],
+        [
+          2,
+          3,
+          -2,
+          0
+        ],
+        [
+          3,
+          1,
+          -3,
+          -1
+        ],
+        [
+          3,
+          1,
+          -2,
+          -1
+        ],
+        [
+          3,
+          0,
+          -3,
+          -1
+        ]
+      ],
+      "family": "random signed dispatch",
+      "id": "seeded-network-4",
+      "nodes": 4,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              2,
+              3
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "named_flow": [
+              -2,
+              -2,
+              -2,
+              -2,
+              -3
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "named_flow": [
+              -2,
+              -2,
+              -3,
+              -1,
+              -3
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "named_flow": null
+          }
+        ],
+        "enumerated_original_dispatches": 108
+      },
+      "supply": [
+        1,
+        4,
+        0,
+        -5
+      ]
+    },
+    {
+      "arcs": [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          4,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          -2,
+          -2
+        ],
+        [
+          1,
+          2,
+          -1,
+          0
+        ]
+      ],
+      "family": "random signed dispatch",
+      "id": "seeded-network-5",
+      "nodes": 5,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "named_flow": [
+              0,
+              2,
+              2,
+              3,
+              -2,
+              -1
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            "named_flow": [
+              0,
+              1,
+              2,
+              3,
+              -2,
+              0
+            ]
+          }
+        ],
+        "enumerated_original_dispatches": 12
+      },
+      "supply": [
+        1,
+        1,
+        -1,
+        1,
+        -2
+      ]
+    },
+    {
+      "arcs": [
+        [
+          0,
+          1,
+          -2,
+          -2
+        ],
+        [
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          -2,
+          -1
+        ],
+        [
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          -1,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          2
+        ]
+      ],
+      "family": "random signed dispatch",
+      "id": "seeded-network-6",
+      "nodes": 3,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0
+            ],
+            "named_flow": null
+          }
+        ],
+        "enumerated_original_dispatches": 72
+      },
+      "supply": [
+        -10,
+        5,
+        5
+      ]
+    },
+    {
+      "arcs": [
+        [
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          -2,
+          -2
+        ],
+        [
+          3,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          -2,
+          -2
+        ],
+        [
+          1,
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          3
+        ],
+        [
+          1,
+          0,
+          -2,
+          0
+        ]
+      ],
+      "family": "random signed dispatch",
+      "id": "seeded-network-7",
+      "nodes": 4,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              3
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              0,
+              3
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              2,
+              3
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "named_flow": [
+              2,
+              -2,
+              0,
+              -2,
+              2,
+              0,
+              3,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "named_flow": null
+          }
+        ],
+        "enumerated_original_dispatches": 216
+      },
+      "supply": [
+        -1,
+        4,
+        0,
+        -3
+      ]
+    },
+    {
+      "arcs": [
+        [
+          0,
+          2,
+          -1,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          0,
+          3
+        ],
+        [
+          1,
+          4,
+          -3,
+          -1
+        ],
+        [
+          2,
+          3,
+          1,
+          3
+        ]
+      ],
+      "family": "random signed dispatch",
+      "id": "seeded-network-8",
+      "nodes": 5,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              3
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              3
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              1,
+              3
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3
+            ],
+            "expected_margin": 6
+          },
+          {
+            "cut": [
+              2,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              4
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              4
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              2,
+              4
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              4
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              3,
+              4
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              3,
+              4
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              1,
+              3,
+              4
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              2,
+              3,
+              4
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "named_flow": [
+              0,
+              2,
+              0,
+              -3,
+              3
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "named_flow": [
+              -1,
+              2,
+              1,
+              -3,
+              3
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            "named_flow": [
+              -1,
+              3,
+              0,
+              -3,
+              3
+            ]
+          }
+        ],
+        "enumerated_original_dispatches": 144
+      },
+      "supply": [
+        2,
+        -3,
+        1,
+        -3,
+        3
+      ]
+    },
+    {
+      "arcs": [
+        [
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          -3,
+          -3
+        ],
+        [
+          1,
+          1,
+          -3,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          -1,
+          -1
+        ]
+      ],
+      "family": "random signed dispatch",
+      "id": "seeded-network-9",
+      "nodes": 3,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "named_flow": null
+          }
+        ],
+        "enumerated_original_dispatches": 48
+      },
+      "supply": [
+        -5,
+        2,
+        3
+      ]
+    },
+    {
+      "arcs": [
+        [
+          3,
+          2,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          0,
+          3
+        ],
+        [
+          3,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          0,
+          3
+        ],
+        [
+          1,
+          3,
+          -3,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          0,
+          2,
+          2
+        ]
+      ],
+      "family": "random signed dispatch",
+      "id": "seeded-network-10",
+      "nodes": 4,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              3
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "named_flow": [
+              -1,
+              2,
+              2,
+              0,
+              -2,
+              4,
+              2
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "named_flow": [
+              -1,
+              2,
+              2,
+              1,
+              -3,
+              4,
+              2
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "named_flow": [
+              -1,
+              3,
+              2,
+              0,
+              -2,
+              4,
+              2
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "named_flow": [
+              -1,
+              3,
+              2,
+              1,
+              -3,
+              4,
+              2
+            ]
+          }
+        ],
+        "enumerated_original_dispatches": 192
+      },
+      "supply": [
+        -6,
+        4,
+        -1,
+        3
+      ]
+    },
+    {
+      "arcs": [
+        [
+          4,
+          3,
+          -3,
+          -2
+        ],
+        [
+          4,
+          4,
+          -2,
+          -1
+        ],
+        [
+          4,
+          3,
+          -3,
+          0
+        ],
+        [
+          2,
+          0,
+          -3,
+          0
+        ],
+        [
+          4,
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          2,
+          5
+        ],
+        [
+          0,
+          2,
+          -2,
+          1
+        ],
+        [
+          3,
+          2,
+          -1,
+          1
+        ]
+      ],
+      "family": "random signed dispatch",
+      "id": "seeded-network-11",
+      "nodes": 5,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              3
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              4
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              4
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              1,
+              4
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              4
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              2,
+              4
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              2,
+              4
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1,
+              2,
+              4
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              4
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              3,
+              4
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "named_flow": [
+              -2,
+              -2,
+              -2,
+              0,
+              2,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "named_flow": [
+              -2,
+              -2,
+              -2,
+              -1,
+              2,
+              2,
+              -1,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "named_flow": [
+              -2,
+              -2,
+              -3,
+              0,
+              2,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            "named_flow": [
+              -2,
+              -2,
+              -3,
+              -1,
+              2,
+              3,
+              -1,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "named_flow": [
+              -2,
+              -1,
+              -2,
+              0,
+              2,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "named_flow": [
+              -2,
+              -1,
+              -2,
+              -1,
+              2,
+              2,
+              -1,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "named_flow": [
+              -2,
+              -1,
+              -3,
+              0,
+              2,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            "named_flow": [
+              -2,
+              -1,
+              -3,
+              -1,
+              2,
+              3,
+              -1,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "named_flow": [
+              -3,
+              -2,
+              -2,
+              0,
+              2,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            "named_flow": [
+              -3,
+              -2,
+              -2,
+              -1,
+              2,
+              3,
+              -1,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "named_flow": [
+              -3,
+              -2,
+              -1,
+              0,
+              2,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "named_flow": [
+              -3,
+              -2,
+              -1,
+              -1,
+              2,
+              2,
+              -1,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "named_flow": [
+              -3,
+              -1,
+              -2,
+              0,
+              2,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            "named_flow": [
+              -3,
+              -1,
+              -2,
+              -1,
+              2,
+              3,
+              -1,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "named_flow": [
+              -3,
+              -1,
+              -1,
+              0,
+              2,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "named_flow": [
+              -3,
+              -1,
+              -1,
+              -1,
+              2,
+              2,
+              -1,
+              0
+            ]
+          }
+        ],
+        "enumerated_original_dispatches": 3072
+      },
+      "supply": [
+        0,
+        0,
+        -2,
+        2,
+        0
+      ]
+    },
+    {
+      "arcs": [
+        [
+          2,
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          -1,
+          0
+        ],
+        [
+          2,
+          0,
+          -2,
+          -2
+        ],
+        [
+          0,
+          2,
+          2,
+          5
+        ],
+        [
+          2,
+          1,
+          1,
+          3
+        ]
+      ],
+      "family": "random signed dispatch",
+      "id": "seeded-network-12",
+      "nodes": 3,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 4
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              1,
+              0,
+              0,
+              1
+            ],
+            "named_flow": null
+          }
+        ],
+        "enumerated_original_dispatches": 48
+      },
+      "supply": [
+        8,
+        -5,
+        -3
+      ]
+    },
+    {
+      "arcs": [
+        [
+          0,
+          3,
+          2,
+          5
+        ],
+        [
+          3,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          -3,
+          -1
+        ],
+        [
+          0,
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          -2,
+          -2
+        ]
+      ],
+      "family": "random signed dispatch",
+      "id": "seeded-network-13",
+      "nodes": 4,
+      "oracle": {
+        "cut_minima": [
+          {
+            "cut": [],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              1,
+              2
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2
+            ],
+            "expected_margin": 2
+          },
+          {
+            "cut": [
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              1,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              3
+            ],
+            "expected_margin": -2
+          },
+          {
+            "cut": [
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          },
+          {
+            "cut": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "expected_margin": 0
+          }
+        ],
+        "disclosures": [
+          {
+            "disclosure": [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "named_flow": [
+              2,
+              1,
+              2,
+              -2,
+              3,
+              -2
+            ]
+          },
+          {
+            "disclosure": [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "named_flow": null
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "named_flow": [
+              3,
+              2,
+              2,
+              -2,
+              3,
+              -2
+            ]
+          },
+          {
+            "disclosure": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "named_flow": null
+          }
+        ],
+        "enumerated_original_dispatches": 144
+      },
+      "supply": [
+        6,
+        4,
+        -7,
+        -3
+      ]
+    }
+  ],
+  "seed": 4077621408
+}

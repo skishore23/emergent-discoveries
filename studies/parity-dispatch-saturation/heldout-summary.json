@@ -1,0 +1,40 @@
+{
+  "number": 2,
+  "round": 1,
+  "admission": 1,
+  "decision": "VERIFIED",
+  "status": "VERIFIED",
+  "freeze_sha256": "c6483e069e3c5bc3b2cd19cfc8275a360a6a80d366d82a75f25f2422359d1dee",
+  "packet_sha256": "43bd716ba7ee07a2fb42d7ff01a6eb3d812901821c6562210bda03d6b39c63a7",
+  "configurations": 30,
+  "cut_checks": 462,
+  "feasible_original_missing_disclosures": 14,
+  "independent_named_assignments": 6756,
+  "individual_disclosures": 139,
+  "original_witnesses": 74,
+  "outcomes": {
+    "cut": 19,
+    "empty": 1,
+    "saturated": 8,
+    "total": 2
+  },
+  "seed": 4077621408,
+  "dense_controls": [
+    {
+      "nodes": 6,
+      "arc_count": 30,
+      "affine_dimension": 25,
+      "disclosures_in_affine_space": 33554432,
+      "sampled_original_lifts": 8
+    },
+    {
+      "nodes": 8,
+      "arc_count": 56,
+      "affine_dimension": 49,
+      "disclosures_in_affine_space": 562949953421312,
+      "sampled_original_lifts": 8
+    }
+  ],
+  "unit_width_structural_cases": 4,
+  "scope": "Universal parity lift and exact worst cut T-join. Explicit unit-width cactus and theta checks, signed bounds, total and empty cases, and dense ordinary Euler construction. No operational headroom, discovery superiority or priority claim."
+}
