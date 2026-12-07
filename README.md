@@ -23,6 +23,7 @@ This repository publishes mathematical results and algorithms developed with Eme
 | Can a different coefficient field preserve affine continuation decisions using much less rank? | [Affine continuation minimum rank](studies/affine-continuation-minimum-rank/README.md) gives a sharp field separation and exact native retention under record withdrawals. |
 | Which affine dimension predicates admit low-rank representations, and when does the coefficient field matter? | [Dimension-invariant affine kernels](studies/dimension-invariant-affine-kernels/README.md) classifies the periods and gives the exact optimal exponential base. |
 | Can arbitrary coefficients avoid the affine growth boundary? | [Unrestricted affine support growth](studies/unrestricted-affine-support-growth/README.md) proves the same periodic boundary without invariant entries in any fixed odd finite field. |
+| How many named slots must change when degree moves between vertices in a fixed map? | [Minimum-slot map revision](studies/fixed-map-minimum-slot-revision/README.md) gives an exact shortest path for one unit and an exact Set Cover reduction for bulk transfers. |
 
 ## Try a check
 

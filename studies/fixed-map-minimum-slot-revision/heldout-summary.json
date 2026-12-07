@@ -1,0 +1,33 @@
+{
+  "round": 1,
+  "decision": "VERIFIED",
+  "status": "VERIFIED",
+  "freeze_sha256": "626f5b82ed0387dbc03f436c9f41cb1c886061377a61b23ecb6301fc731edb5e",
+  "packet_sha256": "8a62e5bb6128fa28b6e4e8e180cbaf83a38ac6463697b99ca13e94a478451308",
+  "configurations": 26,
+  "families": {
+    "direct rotation": 12,
+    "parallel residual": 6,
+    "cover": 8
+  },
+  "original_statuses": {
+    "optimal": 17,
+    "infeasible": 9
+  },
+  "unit_distance_exact": 2,
+  "unit_reachability_exact": 3,
+  "bulk_capacity_cuts": 7,
+  "reduction_cover_lifts": 8,
+  "explicit_native_candidate_witnesses": 17,
+  "candidate_support_queries": 83016,
+  "max_support_queries": 31617,
+  "ordinary_smt_queries": 93,
+  "strict_support_gap": {
+    "feasible_support": 10,
+    "minimum_support": 8,
+    "ordinary_queries": 4
+  },
+  "tamper_rejections": 4,
+  "guard_rejections": 3,
+  "scope": "Strong bulk complexity and exact unit theorem in fixed native maps, with hypermap and fixed-charge prior work credited. Ordinary exact controls match. No discovery advantage or runtime claim."
+}

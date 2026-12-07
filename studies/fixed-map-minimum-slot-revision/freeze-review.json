@@ -1,0 +1,41 @@
+{
+  "round": 1,
+  "decision": "ACCEPT_FREEZE",
+  "status": "FROZEN",
+  "timestamp_utc": "2026-12-07T01:33:59.438611+00:00",
+  "heldout_opened": false,
+  "freeze_sha256": "626f5b82ed0387dbc03f436c9f41cb1c886061377a61b23ecb6301fc731edb5e",
+  "sha256": {
+    "native_cases.py": "efdd1148bbc77dfc959354807356893feec7536fcd3b03a5bba6515a0e9eb8eb",
+    "native_oracle.py": "a77b9df9eefa733640d0f26c9c8fe49927d63f467468aae0ff74995f49cb5733",
+    "native_score.py": "606f19c7a300d3287a1209ac8ed57e24f5be8a213ddc17483f19043f71285654",
+    "local_guard.py": "00110db0583efb4ed508caeec7d1f76c213196bce82fe3a7d9eb0439d019652a"
+  },
+  "seed": 3905749908,
+  "groups": {
+    "direct new ordinary rotations": 12,
+    "fixed named parallel map, incumbent reused": 6,
+    "different layered Set Cover families and independent rotations": 8
+  },
+  "supplemental": [
+    "uncovered native and cut",
+    "feasible support gap 10 versus 8",
+    "three structural guard refusals",
+    "four lower-certificate mutations"
+  ],
+  "budget": {
+    "max_candidate_support_queries_per_call": 150000,
+    "timeout_seconds_per_invocation": 120,
+    "rss_max_kib_sampled_at_10hz": 524288,
+    "smt_timeout_ms_per_call": 2500,
+    "max_full_case_evaluations": 64,
+    "max_candidate_input_bytes_per_call": 131072
+  },
+  "controls": {
+    "exact": "Z3 4.16 signed original vertex and face integer margins with binary change cost and exact status; explicit original rotation expansion.",
+    "unit": "Distance labels and an independent native integer lower optimum.",
+    "cover": "Independent subset enumeration and both theorem transport directions.",
+    "claims": "Neither exact control nor specialized cover solver is expected to lose. No runtime, discovery ability or lifetime savings inference."
+  },
+  "decision_rule": "All admitted literal original feasibility/optimality/witness decisions and signed replay certificates must agree. Every failed guard, tamper acceptance, timeout or limit is retained. A bounded resource stop is unresolved, not agreement."
+}
