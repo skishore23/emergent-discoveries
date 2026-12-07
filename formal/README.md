@@ -2,4 +2,4 @@
 
 This list is generated from the [publication manifest](claims.json). The archived notes and inputs live in the [research archive](../archive/README.md).
 
-No research result has passed the Lean publication gate yet.
+- [Exact Latin-square query capacity from order three](../studies/latin-witness-capacity/README.md#lean-checked-claim)

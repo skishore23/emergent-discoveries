@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "title": "Exact Latin-square query capacity from order three",
+    "study": "studies/latin-witness-capacity/README.md",
+    "spec": "formal/Publication/LatinSpec.lean",
+    "statement": "LatinSpec.statement",
+    "proof": "formal/Publication/LatinProof.lean",
+    "theorem": "latinCapacity",
+    "review": "formal/reviews/latin-capacity.json"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "claim": {
+    "title": "Exact Latin-square query capacity from order three",
+    "study": "studies/latin-witness-capacity/README.md",
+    "spec": "formal/Publication/LatinSpec.lean",
+    "statement": "LatinSpec.statement",
+    "proof": "formal/Publication/LatinProof.lean",
+    "theorem": "latinCapacity",
+    "review": "formal/reviews/latin-capacity.json"
+  },
+  "decision": "APPROVED",
+  "proposer": "Emergent",
+  "statement_reviewer": "Codex independent scope review",
+  "final_reviewer": "Codex independent strict rebuild and scope review",
+  "approved_statement_commit": "990647494e6275b3307ad7a08f27e6c56e2a2ec2",
+  "reviewed_at_utc": "2026-12-07T04:47:04+00:00",
+  "scope": "All finite Latin squares of order at least three; literal abelian group isotope iff exact maximum is seven, and otherwise exact maximum is eight. The proof covers the original typed menu and private witnesses.",
+  "significance": "Exact classification with a general identity-row construction eliminates the historical order-six requirement and gives a formally verified abelian upper bound.",
+  "spec_sha256": "bd892200baac8ca98ca2ac2df8f005c5a5d23846ec57796d77fada759a206990",
+  "proof_sha256": "5b5b606834f2905e97ae4efa4be4414d876f6c74183fdbed4c81d2f99c365631",
+  "readme_sha256": "e532ffe00547de59d3cbe9e8bfd7869bd4c1a083a0c96ee79657548960296e94",
+  "checked_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "excluded_from_formal_scope": [
+    "masked-square results",
+    "RAM bounds",
+    "mathematical priority",
+    "research-procedure advantage"
+  ]
+}
