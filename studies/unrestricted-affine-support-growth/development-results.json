@@ -1,0 +1,18 @@
+{
+  "unique_original_assignment": {
+    "width": 4,
+    "boolean_rank": 307,
+    "smallest_dim_diagonal": 16,
+    "certified_unrestricted_lower": 25
+  },
+  "point_encoding": {
+    "width": 3,
+    "actual_rank": 8,
+    "raised_rank": 36
+  },
+  "asymmetric_extension": {
+    "field_size": 9,
+    "candidate_rank": 11,
+    "recovered_boolean_rank": 10
+  }
+}
