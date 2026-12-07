@@ -1,0 +1,70 @@
+{
+  "number": 3,
+  "round": 1,
+  "version": 1,
+  "status": "VERIFIED",
+  "decision": "CERTIFIED_NAMED_PRECEDENCE_AND_FRONTIER_INTERFACE",
+  "freeze_sha256": "fb1dcb3e12d9180884a3ae35c33085ec5ac71d69dfa91694a1625a15aadae55f",
+  "packet_sha256": "a9b319e65137067ff3722986b58d8ea2d9fb26a162adbf117fc50ad3c9dd70fd",
+  "researcher_transfer_sha256": "93d4078646d0fdc5f40417311dc7b656a3a62b4419efaf9f3d957470ef7a0954",
+  "configurations": 35,
+  "exact_native_solver_calls": 87,
+  "formula_transfers": 6,
+  "largest_frontier_width": 15,
+  "mutations_rejected": 26,
+  "named_cycles": 26,
+  "named_safe_orders": 59,
+  "native_exhaustive_configurations": 29,
+  "native_exhaustive_settings": 6065,
+  "original_prefix_suffix_continuations": 272,
+  "researcher_replay_status": {
+    "candidate": {
+      "exact": 20,
+      "source_failure": 4
+    },
+    "z3": {
+      "exact": 24
+    },
+    "bdd": {
+      "exact": 24
+    }
+  },
+  "width_refusals": [
+    {
+      "name": "formula-0-0",
+      "width": 24
+    },
+    {
+      "name": "formula-0-8",
+      "width": 24
+    },
+    {
+      "name": "formula-3-0",
+      "width": 18
+    },
+    {
+      "name": "formula-3-6",
+      "width": 18
+    }
+  ],
+  "descriptive_examples": {
+    "separated-frontier-12": {
+      "width": 12,
+      "peak_states": 4096,
+      "minimum": 0
+    },
+    "interleaved-frontier-12": {
+      "width": 1,
+      "peak_states": 2,
+      "minimum": 0
+    },
+    "three-native-changes": {
+      "width": 0,
+      "peak_states": 1,
+      "minimum": 3
+    }
+  },
+  "scope": "Exact original distance and witness under the guarded route, identity and width interface. The independent 35-case packet is all within the frozen width bound. Four worker comparison cases exceeded the bound and were logged by the worker harness as source failures; they are separately preserved as out-of-scope refusals. Strong warm native exact and BDD controls solved all 24. No SOTA, cost or discovery advantage inferred.",
+  "cost_scope": "The worker replay charges a 20-second budget reserve for failed subprocesses, distinct from actual host consumption. Actual account and lifetime costs are unavailable.",
+  "actual_account_charges": null
+}

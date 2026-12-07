@@ -34,6 +34,7 @@ This repository publishes mathematical results and algorithms developed with Eme
 | Which exact penalties can occur above the best named assignment? | [Assignment penalty levels](studies/assignment-penalty-levels/README.md) uses capped terminal cut profiles for exact cost decisions and returns original assignments. |
 | How many named units can return to themselves after a periodic sequence of exact two-state transfers? | [Binary periodic transportation](studies/binary-periodic-transport/README.md) derives a sharp odd-cycle bound, forced aggregate routes and grouped named reconstruction. |
 | How many named slots can still meet their first-lap deadline after some handoffs are locked? | [Disjoint locked handoffs](studies/disjoint-locked-handoffs/README.md) gives exact loss, an optimal native wiring and a longer-fragment obstruction. |
+| How many simultaneous control changes can make a legal order of named steps impossible? | [Grouped precedence continuations](studies/grouped-precedence-continuations/README.md) gives exact minimum changes, native cycles and a sharp frontier bound. |
 
 ## Try a check
 

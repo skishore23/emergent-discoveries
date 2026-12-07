@@ -1,0 +1,146 @@
+{
+  "cycle": 23,
+  "version": 1,
+  "status": "FROZEN_BEFORE_TRANSFER",
+  "timestamp_utc": "2026-12-07T03:32:39.862101+00:00",
+  "candidate": "candidate.py",
+  "exact_native_comparator": "ordinary.py:native_smt",
+  "ordinary_compiled_comparator": "ordinary.py:compiled_bdd",
+  "independent_verifier": "verifier.py",
+  "transfer": {
+    "generator": "cases.py:transfer",
+    "seed": 23120719,
+    "planned_cases": 24,
+    "grouping": "complete random parent, formula parent, or frontier width",
+    "heldout_supplied_at_development_review": false,
+    "command": [
+      "replay.py",
+      "transfer",
+      "results/transfer.json",
+      "23120719"
+    ]
+  },
+  "resource_limits": {
+    "per_case_wall_seconds": 20,
+    "cpu_soft_seconds": 19,
+    "cpu_hard_seconds": 20,
+    "smt_per_probe_timeout_ms": 12000,
+    "phase_cpu_budget_seconds": 180,
+    "phase_wall_seconds": 240,
+    "max_child_rss_bytes_post_check": 536870912,
+    "max_input_bytes": 1000000,
+    "max_native_vertices": 2000,
+    "max_native_records": 6000,
+    "max_controls": 256,
+    "max_width": 16,
+    "max_exhaustive_controls": 12,
+    "bdd_nodes_cap": 60000,
+    "bdd_cache_cap": 240000,
+    "sequential_solver_processes": 1
+  },
+  "environment": {
+    "python": "3.13.12",
+    "interpreter": "/opt/homebrew/opt/python@3.13/bin/python3.13",
+    "host": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "z3": "4.16.0",
+    "blake3": "1.0.9"
+  },
+  "files": {
+    "AGENTS.md": {
+      "sha256": "32bb2793ae691ba737e1cd3a62d3133c74742e51063ad5f14b3b3579fdd74652",
+      "blake3": "fb3bf13968aae2a6e4f9f84147e43855ddcd9846b58a48cd0fcc77d7556b17f2"
+    },
+    "nomination.json": {
+      "sha256": "ed71eaf61619ffa997c63e3406b6b74c9c101fd34e7508fc25efc7ee22e949f1",
+      "blake3": "d03f7c614a7929f81d00f02cbdb40e62ba0390240ee08306839a5b9cceb547a8"
+    },
+    "contract-v1.md": {
+      "sha256": "1ffa4d12c6d0123dd1e37edd90eb845ae129f61c03008f80f8f9f14ce5f429fc",
+      "blake3": "9554aa6fcc12ba423f5269b6cf564b85a34acf8ec88f634c757b96aee729d49f"
+    },
+    "theorem.md": {
+      "sha256": "1349a20791b0fc245cd4c6c89d32efe1ab03ad329113fa4f4d2493559055df51",
+      "blake3": "6e8673760a740609127bc5e4851e5bcc60c7188b730a824a5212959f108c2362"
+    },
+    "README.md": {
+      "sha256": "416d77855836a387538c5c654a78d1e6654062d8e04af821f979f63132d0a68d",
+      "blake3": "3021294d40c576dcb6948491b4b0095eff2fd8968d4346825444fe69198ff369"
+    },
+    "origins/search.py": {
+      "sha256": "5622bdfb6a0951cc05a56abb0592b92f5f5d5e54310c0b1a752ed17adbd07a2a",
+      "blake3": "ce75b0656654dd775a9ec654a49dc976aa7086bba3dd192a532af00a615afc12"
+    },
+    "origins/search.txt": {
+      "sha256": "754005e18646556e58958b21830e32f513158a05008e730d86c24af03527101c",
+      "blake3": "96ff4684e430218b8e3e866d2ad44f8efe42a4ae0b40b457ea838e560c8f08d4"
+    },
+    "model.py": {
+      "sha256": "36a8d1904211d80cc3e868849ab90488a66304cba22fb2e514ccae3289a96871",
+      "blake3": "8f605b68d8caca7c95baf0f67612979e2f90f87a2ad9f33a8bfe4dc3e456c6bf"
+    },
+    "candidate.py": {
+      "sha256": "90a0a6470c52b04a4cc6f9a9aca29a2da404a72c4f3901320f0853535a001625",
+      "blake3": "b3eda55dbc681aca4650001d8ad4ddbf4c985d09efb9e9d77e29ab32fd964127"
+    },
+    "ordinary.py": {
+      "sha256": "fe473bca7ef83c22d76b98daee1a34ce27865c4e7bc2eb81b2ea5d242ca52d71",
+      "blake3": "d7b326fa1b79be2ea6d9a0e85e12df1ff4c94e179f6c9a47c3219fbceb74fa9d"
+    },
+    "verifier.py": {
+      "sha256": "dd363a2bba6eff1d57d87a029a60abfa28d38666cb99c978892746330b2b92fe",
+      "blake3": "51730eea9f0f75716b2043ddc28d0d3abd875aa2bc3bb3869b43ded9ce3b8aac"
+    },
+    "cases.py": {
+      "sha256": "393e5ab8d84370974ce37cf9681409792cf51a8d8314fc6dda2f6ff1cd797d7b",
+      "blake3": "844c4611085439ba91ccec01c425ecef456a5ac6fd02774270ff44785e71a3bb"
+    },
+    "solve.py": {
+      "sha256": "8e17a9baf9c3745a740b2f52f94ce30031947f6b4ec11f84eadec5f6854f3aad",
+      "blake3": "3be44a080b033787e5ab71b026e1c4649c9ff075288a2a1c118a750a279dbf8f"
+    },
+    "replay.py": {
+      "sha256": "f6a3b39d8e3375dd6f0b1cde6465684a8cb64740d39af33d7b1a0e79fd935980",
+      "blake3": "1dbd8f6604904d3692b4d7180cf6b9479f315d49f7b7a769963677f8841d2b09"
+    },
+    "freeze_tools.py": {
+      "sha256": "e7923737853d331041875383d05dc4d2f8ed5817793983ecbe1e02a4eeb7f6e2",
+      "blake3": "6577958f5da86e055bcf7debeb1e32df03b5263ac74a5e656aefea0dac025791"
+    },
+    "results/development.json": {
+      "sha256": "39fd335e817a8ca6847f1f2de3a06ac9565d42619ccf643935390bbba2738708",
+      "blake3": "e724d62c628d6751e156dc60fff8713b3360b16a0b86372f428efc3342d74360"
+    },
+    "evidence/periodic-transport-erratum.md": {
+      "sha256": "a4128ced10d3aed3e0eb2966e00a44ff80f1082962b43b76ae3f6bae6aa558cf",
+      "blake3": "11ce696e1c24f093d62522cb9a6efd1ed0cd54e76a5da1a9ea0e79f4017b7137"
+    },
+    "evidence/locked-handoffs-independent.json": {
+      "sha256": "44a62af5275d892418b2f9caaab35f0a29183a8b35cb0270f15c7afed03954c0",
+      "blake3": "a9de566270fcdaa7f28da46b193c3f1ea74a698e6d14e01ae5595be49aa9e191"
+    },
+    "../control/review-01.json": {
+      "sha256": "2e0f16dc9fbb720a18c51564528fe0c93df7db30b589a80436e2537f469ec34f",
+      "blake3": "8deae28fc353609004c2d9e21903815e9b4ceb27709620b9acfeb49cedad26fb"
+    },
+    "../support/z3/z3.py": {
+      "sha256": "4b6130ea4f9f98d1c119e3e854802b11182a6f83c0057a29bb0bd53550299ca1",
+      "blake3": "d02bc1a57327ef1151213dd7d5e674f79224dec2bc1790ff6ac12b264e8256e6"
+    },
+    "../support/z3/z3core.py": {
+      "sha256": "2df439bdbae68feceefe967ac7651134069a09056b0c6739cd487567f5019f1a",
+      "blake3": "7bfcf6040f4c582e054065a5352e166f0f8fda6d1886609d710befe2b86ba287"
+    },
+    "../support/z3/lib/libz3.dylib": {
+      "sha256": "752e7241ea570da619daf1fd4e5974c2638f5e83a2c19977ac2aa622bcc139c2",
+      "blake3": "372578de20bdb62ee547542c8dc6e90469a8af2a948ce21103eba59d2993c533"
+    },
+    "../support/z3/lib/libz3.4.16.dylib": {
+      "sha256": "752e7241ea570da619daf1fd4e5974c2638f5e83a2c19977ac2aa622bcc139c2",
+      "blake3": "372578de20bdb62ee547542c8dc6e90469a8af2a948ce21103eba59d2993c533"
+    },
+    "../support/blake3/blake3.cpython-313-darwin.so": {
+      "sha256": "d7136711c9c10af97708494381722d7d9065e0ccbba3e3550fc2ca263d01b652",
+      "blake3": "e8befc8261614282aeefa453156b4476a583e5e29bbf64c3d303759fccb5d9df"
+    }
+  }
+}

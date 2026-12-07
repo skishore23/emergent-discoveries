@@ -1,0 +1,4 @@
+instances 8992 individual bits feasible but joint universality fails ([(1, 2)], [[((1, 3), 0)], [((2, 3), 0)]], [(0, 0), (0, 1), (1, 1)])
+SAT routing derivation checked on 56 distinct three-clause formulas
+optimistic shortest assumes incompatible route: [{1, -1}, {-1}]
+optimistic forward union has a path but all assignments block it

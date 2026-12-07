@@ -1,0 +1,5506 @@
+[
+  {
+    "formula": null,
+    "group": "same-stage-and-parallel",
+    "id": "only-optimistic-path",
+    "instance": {
+      "baseline": {
+        "h0": 1
+      },
+      "budget": 1,
+      "junctions": [
+        "only-optimistic-path-step-0",
+        "only-optimistic-path-step-1"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              [
+                "h0",
+                1
+              ],
+              [
+                "h0",
+                0
+              ]
+            ],
+            "name": "only-optimistic-path-stage-0-route-0"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "same-stage-and-parallel",
+    "id": "one-condition-free-escape",
+    "instance": {
+      "baseline": {
+        "q": 0,
+        "v": 0,
+        "x": 0
+      },
+      "budget": 3,
+      "junctions": [
+        "one-condition-free-escape-step-0",
+        "one-condition-free-escape-step-1",
+        "one-condition-free-escape-step-2"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              [
+                "x",
+                1
+              ],
+              null
+            ],
+            "name": "one-condition-free-escape-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "x",
+                0
+              ]
+            ],
+            "name": "one-condition-free-escape-stage-0-route-1"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "one-condition-free-escape-stage-0-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              null,
+              [
+                "v",
+                1
+              ]
+            ],
+            "name": "one-condition-free-escape-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "q",
+                1
+              ]
+            ],
+            "name": "one-condition-free-escape-stage-1-route-1"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "budget-boundary",
+    "id": "three-native-changes",
+    "instance": {
+      "baseline": {
+        "a": 0,
+        "b": 0,
+        "c": 0
+      },
+      "budget": 2,
+      "junctions": [
+        "three-native-changes-step-0",
+        "three-native-changes-step-1",
+        "three-native-changes-step-2",
+        "three-native-changes-step-3"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              [
+                "a",
+                1
+              ]
+            ],
+            "name": "three-native-changes-stage-0-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "b",
+                1
+              ]
+            ],
+            "name": "three-native-changes-stage-1-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              null,
+              [
+                "c",
+                1
+              ]
+            ],
+            "name": "three-native-changes-stage-2-route-0"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "same-stage-and-parallel",
+    "id": "distinct-parallel-fixed-records",
+    "instance": {
+      "baseline": {},
+      "budget": 0,
+      "junctions": [
+        "distinct-parallel-fixed-records-step-0",
+        "distinct-parallel-fixed-records-step-1",
+        "distinct-parallel-fixed-records-step-2"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "distinct-parallel-fixed-records-stage-0-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "distinct-parallel-fixed-records-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "distinct-parallel-fixed-records-stage-1-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "distinct-parallel-fixed-records-stage-1-route-1"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "budget-boundary",
+    "id": "one-circuit-deadlock-at-baseline",
+    "instance": {
+      "baseline": {
+        "ready": 1
+      },
+      "budget": 1,
+      "junctions": [
+        "one-circuit-deadlock-at-baseline-step-0",
+        "one-circuit-deadlock-at-baseline-step-1"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              [
+                "ready",
+                1
+              ]
+            ],
+            "name": "one-circuit-deadlock-at-baseline-stage-0-route-0"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "exact-original-same-stage",
+    "id": "private-choice",
+    "instance": {
+      "baseline": {
+        "cfg": 1,
+        "main": 0
+      },
+      "budget": 2,
+      "junctions": [
+        "private-choice-step-0",
+        "private-choice-step-1",
+        "private-choice-step-2"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              [
+                "cfg",
+                1
+              ],
+              [
+                "main",
+                0
+              ]
+            ],
+            "name": "private-choice-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "main",
+                1
+              ]
+            ],
+            "name": "private-choice-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "cfg",
+                0
+              ]
+            ],
+            "name": "private-choice-stage-1-route-0"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "group": "satisfiability-derived",
+    "id": "original-formula-0",
+    "instance": {
+      "baseline": {
+        "clause-0-entry-0": 0,
+        "clause-0-entry-1": 0,
+        "clause-0-entry-2": 0,
+        "clause-1-entry-0": 1,
+        "clause-1-entry-1": 0,
+        "clause-1-entry-2": 0
+      },
+      "budget": 1,
+      "junctions": [
+        "original-formula-0-step-0",
+        "original-formula-0-step-1",
+        "original-formula-0-step-2",
+        "original-formula-0-step-3"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              [
+                "clause-0-entry-0",
+                1
+              ],
+              [
+                "clause-0-entry-1",
+                1
+              ],
+              [
+                "clause-0-entry-2",
+                1
+              ]
+            ],
+            "name": "original-formula-0-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-0",
+                1
+              ],
+              [
+                "clause-1-entry-1",
+                1
+              ],
+              [
+                "clause-1-entry-2",
+                1
+              ]
+            ],
+            "name": "original-formula-0-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-0-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-0-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-0-entry-1",
+                0
+              ],
+              null
+            ],
+            "name": "original-formula-0-stage-1-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-0-entry-2",
+                0
+              ],
+              null
+            ],
+            "name": "original-formula-0-stage-1-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-1-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-0-stage-2-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "clause-1-entry-1",
+                0
+              ]
+            ],
+            "name": "original-formula-0-stage-2-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-0-stage-2-route-2"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        2
+      ],
+      [
+        -2,
+        -2,
+        -2
+      ]
+    ],
+    "group": "satisfiability-derived",
+    "id": "original-formula-1",
+    "instance": {
+      "baseline": {
+        "clause-0-entry-0": 1,
+        "clause-0-entry-1": 1,
+        "clause-0-entry-2": 0,
+        "clause-1-entry-0": 0,
+        "clause-1-entry-1": 1,
+        "clause-1-entry-2": 1,
+        "clause-2-entry-0": 1,
+        "clause-2-entry-1": 1,
+        "clause-2-entry-2": 0
+      },
+      "budget": 0,
+      "junctions": [
+        "original-formula-1-step-0",
+        "original-formula-1-step-1",
+        "original-formula-1-step-2",
+        "original-formula-1-step-3",
+        "original-formula-1-step-4",
+        "original-formula-1-step-5"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              [
+                "clause-0-entry-0",
+                1
+              ],
+              [
+                "clause-0-entry-1",
+                1
+              ],
+              [
+                "clause-0-entry-2",
+                1
+              ]
+            ],
+            "name": "original-formula-1-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-0",
+                1
+              ],
+              [
+                "clause-1-entry-1",
+                1
+              ],
+              null
+            ],
+            "name": "original-formula-1-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-1-entry-2",
+                1
+              ]
+            ],
+            "name": "original-formula-1-stage-1-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "clause-2-entry-0",
+                1
+              ],
+              [
+                "clause-2-entry-1",
+                1
+              ],
+              [
+                "clause-2-entry-2",
+                1
+              ]
+            ],
+            "name": "original-formula-1-stage-1-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-0-entry-0",
+                0
+              ],
+              null
+            ],
+            "name": "original-formula-1-stage-2-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-0-entry-1",
+                0
+              ]
+            ],
+            "name": "original-formula-1-stage-2-route-1"
+          },
+          {
+            "links": [
+              null,
+              [
+                "clause-0-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-1-stage-2-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-1-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-1-stage-3-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-1",
+                0
+              ]
+            ],
+            "name": "original-formula-1-stage-3-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-1-stage-3-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-2-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-1-stage-4-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "clause-2-entry-1",
+                0
+              ]
+            ],
+            "name": "original-formula-1-stage-4-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-2-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-1-stage-4-route-2"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": [
+      [
+        1,
+        -2,
+        3
+      ],
+      [
+        -3,
+        -3,
+        -3
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "group": "satisfiability-derived",
+    "id": "original-formula-2",
+    "instance": {
+      "baseline": {
+        "clause-0-entry-0": 1,
+        "clause-0-entry-1": 1,
+        "clause-0-entry-2": 1,
+        "clause-1-entry-0": 0,
+        "clause-1-entry-1": 1,
+        "clause-1-entry-2": 0,
+        "clause-2-entry-0": 1,
+        "clause-2-entry-1": 0,
+        "clause-2-entry-2": 0,
+        "clause-3-entry-0": 1,
+        "clause-3-entry-1": 1,
+        "clause-3-entry-2": 1
+      },
+      "budget": 0,
+      "junctions": [
+        "original-formula-2-step-0",
+        "original-formula-2-step-1",
+        "original-formula-2-step-2",
+        "original-formula-2-step-3",
+        "original-formula-2-step-4",
+        "original-formula-2-step-5",
+        "original-formula-2-step-6",
+        "original-formula-2-step-7"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              [
+                "clause-0-entry-0",
+                1
+              ],
+              [
+                "clause-3-entry-0",
+                1
+              ],
+              [
+                "clause-3-entry-1",
+                1
+              ],
+              [
+                "clause-3-entry-2",
+                1
+              ]
+            ],
+            "name": "original-formula-2-stage-0-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "original-formula-2-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-2-entry-0",
+                1
+              ],
+              [
+                "clause-2-entry-1",
+                1
+              ],
+              [
+                "clause-2-entry-2",
+                1
+              ]
+            ],
+            "name": "original-formula-2-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-0-entry-1",
+                1
+              ]
+            ],
+            "name": "original-formula-2-stage-1-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-0-entry-2",
+                1
+              ]
+            ],
+            "name": "original-formula-2-stage-2-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-0",
+                1
+              ],
+              [
+                "clause-1-entry-1",
+                1
+              ],
+              null,
+              [
+                "clause-1-entry-2",
+                1
+              ]
+            ],
+            "name": "original-formula-2-stage-2-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null,
+              [
+                "clause-0-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-2-stage-3-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-0-entry-1",
+                0
+              ]
+            ],
+            "name": "original-formula-2-stage-3-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-0-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-2-stage-3-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-1-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-2-stage-4-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-1",
+                0
+              ]
+            ],
+            "name": "original-formula-2-stage-4-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-2-stage-4-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-2-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-2-stage-5-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-2-entry-1",
+                0
+              ]
+            ],
+            "name": "original-formula-2-stage-5-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-2-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-2-stage-5-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-3-entry-0",
+                0
+              ],
+              null
+            ],
+            "name": "original-formula-2-stage-6-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-3-entry-1",
+                0
+              ],
+              null
+            ],
+            "name": "original-formula-2-stage-6-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-3-entry-2",
+                0
+              ],
+              null
+            ],
+            "name": "original-formula-2-stage-6-route-2"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": [
+      [
+        1,
+        -2,
+        -3
+      ],
+      [
+        -1,
+        2,
+        3
+      ],
+      [
+        1,
+        -2,
+        3
+      ],
+      [
+        1,
+        2,
+        -3
+      ]
+    ],
+    "group": "satisfiability-derived",
+    "id": "original-formula-3",
+    "instance": {
+      "baseline": {
+        "clause-0-entry-0": 1,
+        "clause-0-entry-1": 1,
+        "clause-0-entry-2": 1,
+        "clause-1-entry-0": 1,
+        "clause-1-entry-1": 1,
+        "clause-1-entry-2": 1,
+        "clause-2-entry-0": 0,
+        "clause-2-entry-1": 0,
+        "clause-2-entry-2": 0,
+        "clause-3-entry-0": 0,
+        "clause-3-entry-1": 0,
+        "clause-3-entry-2": 1
+      },
+      "budget": 0,
+      "junctions": [
+        "original-formula-3-step-0",
+        "original-formula-3-step-1",
+        "original-formula-3-step-2",
+        "original-formula-3-step-3",
+        "original-formula-3-step-4",
+        "original-formula-3-step-5",
+        "original-formula-3-step-6",
+        "original-formula-3-step-7"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              [
+                "clause-0-entry-0",
+                1
+              ],
+              null,
+              [
+                "clause-2-entry-0",
+                1
+              ],
+              [
+                "clause-3-entry-0",
+                1
+              ]
+            ],
+            "name": "original-formula-3-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-0",
+                1
+              ]
+            ],
+            "name": "original-formula-3-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-1-entry-1",
+                1
+              ],
+              null,
+              [
+                "clause-3-entry-1",
+                1
+              ]
+            ],
+            "name": "original-formula-3-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-0-entry-1",
+                1
+              ],
+              [
+                "clause-2-entry-1",
+                1
+              ]
+            ],
+            "name": "original-formula-3-stage-1-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-1-entry-2",
+                1
+              ],
+              [
+                "clause-2-entry-2",
+                1
+              ]
+            ],
+            "name": "original-formula-3-stage-2-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-0-entry-2",
+                1
+              ],
+              [
+                "clause-3-entry-2",
+                1
+              ],
+              null
+            ],
+            "name": "original-formula-3-stage-2-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-0-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-3-stage-3-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-0-entry-1",
+                0
+              ]
+            ],
+            "name": "original-formula-3-stage-3-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-0-entry-2",
+                0
+              ],
+              null
+            ],
+            "name": "original-formula-3-stage-3-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-1-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-3-stage-4-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-1",
+                0
+              ],
+              null
+            ],
+            "name": "original-formula-3-stage-4-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-3-stage-4-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-2-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-3-stage-5-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-2-entry-1",
+                0
+              ],
+              null
+            ],
+            "name": "original-formula-3-stage-5-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-2-entry-2",
+                0
+              ],
+              null
+            ],
+            "name": "original-formula-3-stage-5-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-3-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-3-stage-6-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-3-entry-1",
+                0
+              ],
+              null
+            ],
+            "name": "original-formula-3-stage-6-route-1"
+          },
+          {
+            "links": [
+              null,
+              [
+                "clause-3-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-3-stage-6-route-2"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        -1,
+        -2,
+        -3
+      ],
+      [
+        1,
+        -2,
+        3
+      ],
+      [
+        -1,
+        2,
+        -3
+      ],
+      [
+        4,
+        4,
+        4
+      ]
+    ],
+    "group": "satisfiability-derived",
+    "id": "original-formula-4",
+    "instance": {
+      "baseline": {
+        "clause-0-entry-0": 1,
+        "clause-0-entry-1": 1,
+        "clause-0-entry-2": 1,
+        "clause-1-entry-0": 1,
+        "clause-1-entry-1": 1,
+        "clause-1-entry-2": 1,
+        "clause-2-entry-0": 0,
+        "clause-2-entry-1": 1,
+        "clause-2-entry-2": 0,
+        "clause-3-entry-0": 0,
+        "clause-3-entry-1": 1,
+        "clause-3-entry-2": 0,
+        "clause-4-entry-0": 1,
+        "clause-4-entry-1": 0,
+        "clause-4-entry-2": 1
+      },
+      "budget": 0,
+      "junctions": [
+        "original-formula-4-step-0",
+        "original-formula-4-step-1",
+        "original-formula-4-step-2",
+        "original-formula-4-step-3",
+        "original-formula-4-step-4",
+        "original-formula-4-step-5",
+        "original-formula-4-step-6",
+        "original-formula-4-step-7",
+        "original-formula-4-step-8",
+        "original-formula-4-step-9"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              null,
+              [
+                "clause-0-entry-0",
+                1
+              ],
+              [
+                "clause-2-entry-0",
+                1
+              ]
+            ],
+            "name": "original-formula-4-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-0",
+                1
+              ],
+              [
+                "clause-3-entry-0",
+                1
+              ],
+              null
+            ],
+            "name": "original-formula-4-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-0-entry-1",
+                1
+              ],
+              [
+                "clause-3-entry-1",
+                1
+              ]
+            ],
+            "name": "original-formula-4-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-1",
+                1
+              ],
+              [
+                "clause-2-entry-1",
+                1
+              ]
+            ],
+            "name": "original-formula-4-stage-1-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-0-entry-2",
+                1
+              ],
+              [
+                "clause-2-entry-2",
+                1
+              ]
+            ],
+            "name": "original-formula-4-stage-2-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-2",
+                1
+              ],
+              [
+                "clause-3-entry-2",
+                1
+              ],
+              null
+            ],
+            "name": "original-formula-4-stage-2-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-4-entry-0",
+                1
+              ],
+              [
+                "clause-4-entry-1",
+                1
+              ],
+              [
+                "clause-4-entry-2",
+                1
+              ]
+            ],
+            "name": "original-formula-4-stage-3-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "original-formula-4-stage-3-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null,
+              [
+                "clause-0-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-4-stage-4-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-0-entry-1",
+                0
+              ]
+            ],
+            "name": "original-formula-4-stage-4-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-0-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-4-stage-4-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-1-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-4-stage-5-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-1",
+                0
+              ]
+            ],
+            "name": "original-formula-4-stage-5-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-4-stage-5-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-2-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-4-stage-6-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-2-entry-1",
+                0
+              ]
+            ],
+            "name": "original-formula-4-stage-6-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-2-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-4-stage-6-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-3-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-4-stage-7-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-3-entry-1",
+                0
+              ]
+            ],
+            "name": "original-formula-4-stage-7-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-3-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-4-stage-7-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              null,
+              [
+                "clause-4-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-4-stage-8-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-4-entry-1",
+                0
+              ]
+            ],
+            "name": "original-formula-4-stage-8-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-4-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-4-stage-8-route-2"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": [
+      [
+        1,
+        -2,
+        2
+      ],
+      [
+        2,
+        -3,
+        -3
+      ],
+      [
+        3,
+        3,
+        -1
+      ],
+      [
+        4,
+        -4,
+        1
+      ],
+      [
+        -4,
+        -4,
+        -4
+      ]
+    ],
+    "group": "satisfiability-derived",
+    "id": "original-formula-5",
+    "instance": {
+      "baseline": {
+        "clause-0-entry-0": 0,
+        "clause-0-entry-1": 1,
+        "clause-0-entry-2": 0,
+        "clause-1-entry-0": 0,
+        "clause-1-entry-1": 1,
+        "clause-1-entry-2": 0,
+        "clause-2-entry-0": 1,
+        "clause-2-entry-1": 0,
+        "clause-2-entry-2": 0,
+        "clause-3-entry-0": 0,
+        "clause-3-entry-1": 1,
+        "clause-3-entry-2": 0,
+        "clause-4-entry-0": 1,
+        "clause-4-entry-1": 1,
+        "clause-4-entry-2": 1
+      },
+      "budget": 1,
+      "junctions": [
+        "original-formula-5-step-0",
+        "original-formula-5-step-1",
+        "original-formula-5-step-2",
+        "original-formula-5-step-3",
+        "original-formula-5-step-4",
+        "original-formula-5-step-5",
+        "original-formula-5-step-6",
+        "original-formula-5-step-7",
+        "original-formula-5-step-8",
+        "original-formula-5-step-9"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              [
+                "clause-0-entry-0",
+                1
+              ],
+              [
+                "clause-3-entry-2",
+                1
+              ]
+            ],
+            "name": "original-formula-5-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-2-entry-2",
+                1
+              ],
+              null
+            ],
+            "name": "original-formula-5-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-0-entry-2",
+                1
+              ],
+              [
+                "clause-1-entry-0",
+                1
+              ]
+            ],
+            "name": "original-formula-5-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-0-entry-1",
+                1
+              ]
+            ],
+            "name": "original-formula-5-stage-1-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-2-entry-0",
+                1
+              ],
+              [
+                "clause-2-entry-1",
+                1
+              ]
+            ],
+            "name": "original-formula-5-stage-2-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-1",
+                1
+              ],
+              [
+                "clause-1-entry-2",
+                1
+              ],
+              null
+            ],
+            "name": "original-formula-5-stage-2-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null,
+              [
+                "clause-3-entry-0",
+                1
+              ]
+            ],
+            "name": "original-formula-5-stage-3-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-3-entry-1",
+                1
+              ],
+              [
+                "clause-4-entry-0",
+                1
+              ],
+              [
+                "clause-4-entry-1",
+                1
+              ],
+              [
+                "clause-4-entry-2",
+                1
+              ]
+            ],
+            "name": "original-formula-5-stage-3-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-0-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-5-stage-4-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-0-entry-1",
+                0
+              ],
+              null
+            ],
+            "name": "original-formula-5-stage-4-route-1"
+          },
+          {
+            "links": [
+              null,
+              [
+                "clause-0-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-5-stage-4-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-1-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-5-stage-5-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-1",
+                0
+              ]
+            ],
+            "name": "original-formula-5-stage-5-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-1-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-5-stage-5-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              null,
+              [
+                "clause-2-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-5-stage-6-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-2-entry-1",
+                0
+              ]
+            ],
+            "name": "original-formula-5-stage-6-route-1"
+          },
+          {
+            "links": [
+              null,
+              [
+                "clause-2-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-5-stage-6-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-3-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-5-stage-7-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "clause-3-entry-1",
+                0
+              ]
+            ],
+            "name": "original-formula-5-stage-7-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-3-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-5-stage-7-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "clause-4-entry-0",
+                0
+              ]
+            ],
+            "name": "original-formula-5-stage-8-route-0"
+          },
+          {
+            "links": [
+              [
+                "clause-4-entry-1",
+                0
+              ]
+            ],
+            "name": "original-formula-5-stage-8-route-1"
+          },
+          {
+            "links": [
+              [
+                "clause-4-entry-2",
+                0
+              ]
+            ],
+            "name": "original-formula-5-stage-8-route-2"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "crossover-frontier",
+    "id": "separated-frontier-2",
+    "instance": {
+      "baseline": {
+        "mate-0": 0,
+        "mate-1": 1
+      },
+      "budget": 2,
+      "junctions": [
+        "separated-frontier-2-step-0",
+        "separated-frontier-2-step-1",
+        "separated-frontier-2-step-2",
+        "separated-frontier-2-step-3",
+        "separated-frontier-2-step-4"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-2-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-0",
+                1
+              ]
+            ],
+            "name": "separated-frontier-2-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-2-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-1",
+                1
+              ]
+            ],
+            "name": "separated-frontier-2-stage-1-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-2-stage-2-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-0",
+                0
+              ]
+            ],
+            "name": "separated-frontier-2-stage-2-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-2-stage-3-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-1",
+                0
+              ]
+            ],
+            "name": "separated-frontier-2-stage-3-route-1"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "crossover-frontier",
+    "id": "interleaved-frontier-2",
+    "instance": {
+      "baseline": {
+        "mate-0": 0,
+        "mate-1": 1
+      },
+      "budget": 2,
+      "junctions": [
+        "interleaved-frontier-2-step-0",
+        "interleaved-frontier-2-step-1",
+        "interleaved-frontier-2-step-2",
+        "interleaved-frontier-2-step-3",
+        "interleaved-frontier-2-step-4"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-2-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-0",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-2-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-2-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-0",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-2-stage-1-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-2-stage-2-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-1",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-2-stage-2-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-2-stage-3-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-1",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-2-stage-3-route-1"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "crossover-frontier",
+    "id": "separated-frontier-4",
+    "instance": {
+      "baseline": {
+        "mate-0": 0,
+        "mate-1": 1,
+        "mate-2": 0,
+        "mate-3": 1
+      },
+      "budget": 3,
+      "junctions": [
+        "separated-frontier-4-step-0",
+        "separated-frontier-4-step-1",
+        "separated-frontier-4-step-2",
+        "separated-frontier-4-step-3",
+        "separated-frontier-4-step-4",
+        "separated-frontier-4-step-5",
+        "separated-frontier-4-step-6",
+        "separated-frontier-4-step-7",
+        "separated-frontier-4-step-8"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-4-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-0",
+                1
+              ]
+            ],
+            "name": "separated-frontier-4-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-4-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-1",
+                1
+              ],
+              null
+            ],
+            "name": "separated-frontier-4-stage-1-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-4-stage-2-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-2",
+                1
+              ]
+            ],
+            "name": "separated-frontier-4-stage-2-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-4-stage-3-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-3",
+                1
+              ]
+            ],
+            "name": "separated-frontier-4-stage-3-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-4-stage-4-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-0",
+                0
+              ]
+            ],
+            "name": "separated-frontier-4-stage-4-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-4-stage-5-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-1",
+                0
+              ]
+            ],
+            "name": "separated-frontier-4-stage-5-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-4-stage-6-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-2",
+                0
+              ]
+            ],
+            "name": "separated-frontier-4-stage-6-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-4-stage-7-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-3",
+                0
+              ],
+              null
+            ],
+            "name": "separated-frontier-4-stage-7-route-1"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "crossover-frontier",
+    "id": "interleaved-frontier-4",
+    "instance": {
+      "baseline": {
+        "mate-0": 0,
+        "mate-1": 1,
+        "mate-2": 0,
+        "mate-3": 1
+      },
+      "budget": 0,
+      "junctions": [
+        "interleaved-frontier-4-step-0",
+        "interleaved-frontier-4-step-1",
+        "interleaved-frontier-4-step-2",
+        "interleaved-frontier-4-step-3",
+        "interleaved-frontier-4-step-4",
+        "interleaved-frontier-4-step-5",
+        "interleaved-frontier-4-step-6",
+        "interleaved-frontier-4-step-7",
+        "interleaved-frontier-4-step-8"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-4-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-0",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-4-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-4-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-0",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-4-stage-1-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-4-stage-2-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-1",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-4-stage-2-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-4-stage-3-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-1",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-4-stage-3-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-4-stage-4-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-2",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-4-stage-4-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-4-stage-5-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-2",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-4-stage-5-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-4-stage-6-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-3",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-4-stage-6-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-4-stage-7-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-3",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-4-stage-7-route-1"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "crossover-frontier",
+    "id": "separated-frontier-7",
+    "instance": {
+      "baseline": {
+        "mate-0": 0,
+        "mate-1": 1,
+        "mate-2": 0,
+        "mate-3": 1,
+        "mate-4": 0,
+        "mate-5": 1,
+        "mate-6": 0
+      },
+      "budget": 0,
+      "junctions": [
+        "separated-frontier-7-step-0",
+        "separated-frontier-7-step-1",
+        "separated-frontier-7-step-2",
+        "separated-frontier-7-step-3",
+        "separated-frontier-7-step-4",
+        "separated-frontier-7-step-5",
+        "separated-frontier-7-step-6",
+        "separated-frontier-7-step-7",
+        "separated-frontier-7-step-8",
+        "separated-frontier-7-step-9",
+        "separated-frontier-7-step-10",
+        "separated-frontier-7-step-11",
+        "separated-frontier-7-step-12",
+        "separated-frontier-7-step-13",
+        "separated-frontier-7-step-14"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-7-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-0",
+                1
+              ]
+            ],
+            "name": "separated-frontier-7-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-7-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-1",
+                1
+              ],
+              null
+            ],
+            "name": "separated-frontier-7-stage-1-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-7-stage-2-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-2",
+                1
+              ],
+              null
+            ],
+            "name": "separated-frontier-7-stage-2-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-7-stage-3-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-3",
+                1
+              ]
+            ],
+            "name": "separated-frontier-7-stage-3-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-7-stage-4-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-4",
+                1
+              ]
+            ],
+            "name": "separated-frontier-7-stage-4-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-7-stage-5-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-5",
+                1
+              ]
+            ],
+            "name": "separated-frontier-7-stage-5-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-7-stage-6-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-6",
+                1
+              ]
+            ],
+            "name": "separated-frontier-7-stage-6-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-7-stage-7-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-0",
+                0
+              ]
+            ],
+            "name": "separated-frontier-7-stage-7-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-7-stage-8-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-1",
+                0
+              ]
+            ],
+            "name": "separated-frontier-7-stage-8-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-7-stage-9-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-2",
+                0
+              ]
+            ],
+            "name": "separated-frontier-7-stage-9-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-7-stage-10-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-3",
+                0
+              ],
+              null
+            ],
+            "name": "separated-frontier-7-stage-10-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-7-stage-11-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-4",
+                0
+              ]
+            ],
+            "name": "separated-frontier-7-stage-11-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-7-stage-12-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-5",
+                0
+              ]
+            ],
+            "name": "separated-frontier-7-stage-12-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-7-stage-13-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-6",
+                0
+              ]
+            ],
+            "name": "separated-frontier-7-stage-13-route-1"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "crossover-frontier",
+    "id": "interleaved-frontier-7",
+    "instance": {
+      "baseline": {
+        "mate-0": 0,
+        "mate-1": 1,
+        "mate-2": 0,
+        "mate-3": 1,
+        "mate-4": 0,
+        "mate-5": 1,
+        "mate-6": 0
+      },
+      "budget": 2,
+      "junctions": [
+        "interleaved-frontier-7-step-0",
+        "interleaved-frontier-7-step-1",
+        "interleaved-frontier-7-step-2",
+        "interleaved-frontier-7-step-3",
+        "interleaved-frontier-7-step-4",
+        "interleaved-frontier-7-step-5",
+        "interleaved-frontier-7-step-6",
+        "interleaved-frontier-7-step-7",
+        "interleaved-frontier-7-step-8",
+        "interleaved-frontier-7-step-9",
+        "interleaved-frontier-7-step-10",
+        "interleaved-frontier-7-step-11",
+        "interleaved-frontier-7-step-12",
+        "interleaved-frontier-7-step-13",
+        "interleaved-frontier-7-step-14"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-7-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-0",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-7-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-7-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-0",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-7-stage-1-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-7-stage-2-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-1",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-7-stage-2-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-7-stage-3-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-1",
+                0
+              ],
+              null
+            ],
+            "name": "interleaved-frontier-7-stage-3-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-7-stage-4-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-2",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-7-stage-4-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-7-stage-5-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-2",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-7-stage-5-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-7-stage-6-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-3",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-7-stage-6-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-7-stage-7-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-3",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-7-stage-7-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-7-stage-8-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-4",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-7-stage-8-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-7-stage-9-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-4",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-7-stage-9-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-7-stage-10-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-5",
+                1
+              ],
+              null
+            ],
+            "name": "interleaved-frontier-7-stage-10-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-7-stage-11-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-5",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-7-stage-11-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-7-stage-12-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-6",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-7-stage-12-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-7-stage-13-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-6",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-7-stage-13-route-1"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "crossover-frontier",
+    "id": "separated-frontier-12",
+    "instance": {
+      "baseline": {
+        "mate-0": 0,
+        "mate-1": 1,
+        "mate-10": 0,
+        "mate-11": 1,
+        "mate-2": 0,
+        "mate-3": 1,
+        "mate-4": 0,
+        "mate-5": 1,
+        "mate-6": 0,
+        "mate-7": 1,
+        "mate-8": 0,
+        "mate-9": 1
+      },
+      "budget": 3,
+      "junctions": [
+        "separated-frontier-12-step-0",
+        "separated-frontier-12-step-1",
+        "separated-frontier-12-step-2",
+        "separated-frontier-12-step-3",
+        "separated-frontier-12-step-4",
+        "separated-frontier-12-step-5",
+        "separated-frontier-12-step-6",
+        "separated-frontier-12-step-7",
+        "separated-frontier-12-step-8",
+        "separated-frontier-12-step-9",
+        "separated-frontier-12-step-10",
+        "separated-frontier-12-step-11",
+        "separated-frontier-12-step-12",
+        "separated-frontier-12-step-13",
+        "separated-frontier-12-step-14",
+        "separated-frontier-12-step-15",
+        "separated-frontier-12-step-16",
+        "separated-frontier-12-step-17",
+        "separated-frontier-12-step-18",
+        "separated-frontier-12-step-19",
+        "separated-frontier-12-step-20",
+        "separated-frontier-12-step-21",
+        "separated-frontier-12-step-22",
+        "separated-frontier-12-step-23",
+        "separated-frontier-12-step-24"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-0",
+                1
+              ]
+            ],
+            "name": "separated-frontier-12-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-1",
+                1
+              ]
+            ],
+            "name": "separated-frontier-12-stage-1-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-2-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-2",
+                1
+              ],
+              null
+            ],
+            "name": "separated-frontier-12-stage-2-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-3-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-3",
+                1
+              ]
+            ],
+            "name": "separated-frontier-12-stage-3-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-4-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-4",
+                1
+              ]
+            ],
+            "name": "separated-frontier-12-stage-4-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-5-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-5",
+                1
+              ]
+            ],
+            "name": "separated-frontier-12-stage-5-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-6-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-6",
+                1
+              ]
+            ],
+            "name": "separated-frontier-12-stage-6-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-7-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-7",
+                1
+              ]
+            ],
+            "name": "separated-frontier-12-stage-7-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-8-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-8",
+                1
+              ],
+              null
+            ],
+            "name": "separated-frontier-12-stage-8-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-9-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-9",
+                1
+              ]
+            ],
+            "name": "separated-frontier-12-stage-9-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-10-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-10",
+                1
+              ]
+            ],
+            "name": "separated-frontier-12-stage-10-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-11-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-11",
+                1
+              ],
+              null
+            ],
+            "name": "separated-frontier-12-stage-11-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-12-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-0",
+                0
+              ],
+              null
+            ],
+            "name": "separated-frontier-12-stage-12-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-13-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-1",
+                0
+              ]
+            ],
+            "name": "separated-frontier-12-stage-13-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-14-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-2",
+                0
+              ]
+            ],
+            "name": "separated-frontier-12-stage-14-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-15-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-3",
+                0
+              ]
+            ],
+            "name": "separated-frontier-12-stage-15-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-16-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-4",
+                0
+              ]
+            ],
+            "name": "separated-frontier-12-stage-16-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-17-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-5",
+                0
+              ],
+              null
+            ],
+            "name": "separated-frontier-12-stage-17-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-18-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-6",
+                0
+              ]
+            ],
+            "name": "separated-frontier-12-stage-18-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-19-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-7",
+                0
+              ]
+            ],
+            "name": "separated-frontier-12-stage-19-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-20-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-8",
+                0
+              ]
+            ],
+            "name": "separated-frontier-12-stage-20-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-21-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-9",
+                0
+              ]
+            ],
+            "name": "separated-frontier-12-stage-21-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-22-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-10",
+                0
+              ]
+            ],
+            "name": "separated-frontier-12-stage-22-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "separated-frontier-12-stage-23-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-11",
+                0
+              ],
+              null
+            ],
+            "name": "separated-frontier-12-stage-23-route-1"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "crossover-frontier",
+    "id": "interleaved-frontier-12",
+    "instance": {
+      "baseline": {
+        "mate-0": 0,
+        "mate-1": 1,
+        "mate-10": 0,
+        "mate-11": 1,
+        "mate-2": 0,
+        "mate-3": 1,
+        "mate-4": 0,
+        "mate-5": 1,
+        "mate-6": 0,
+        "mate-7": 1,
+        "mate-8": 0,
+        "mate-9": 1
+      },
+      "budget": 0,
+      "junctions": [
+        "interleaved-frontier-12-step-0",
+        "interleaved-frontier-12-step-1",
+        "interleaved-frontier-12-step-2",
+        "interleaved-frontier-12-step-3",
+        "interleaved-frontier-12-step-4",
+        "interleaved-frontier-12-step-5",
+        "interleaved-frontier-12-step-6",
+        "interleaved-frontier-12-step-7",
+        "interleaved-frontier-12-step-8",
+        "interleaved-frontier-12-step-9",
+        "interleaved-frontier-12-step-10",
+        "interleaved-frontier-12-step-11",
+        "interleaved-frontier-12-step-12",
+        "interleaved-frontier-12-step-13",
+        "interleaved-frontier-12-step-14",
+        "interleaved-frontier-12-step-15",
+        "interleaved-frontier-12-step-16",
+        "interleaved-frontier-12-step-17",
+        "interleaved-frontier-12-step-18",
+        "interleaved-frontier-12-step-19",
+        "interleaved-frontier-12-step-20",
+        "interleaved-frontier-12-step-21",
+        "interleaved-frontier-12-step-22",
+        "interleaved-frontier-12-step-23",
+        "interleaved-frontier-12-step-24"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-0",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-0",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-1-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-2-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-1",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-2-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-3-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-1",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-3-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-4-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-2",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-4-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-5-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-2",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-5-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-6-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-3",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-6-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-7-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-3",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-7-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-8-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-4",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-8-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-9-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-4",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-9-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-10-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-5",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-10-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-11-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-5",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-11-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-12-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "mate-6",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-12-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-13-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-6",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-13-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-14-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-7",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-14-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-15-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-7",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-15-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-16-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-8",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-16-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-17-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-8",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-17-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-18-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-9",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-18-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-19-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-9",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-19-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-20-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-10",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-20-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-21-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-10",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-21-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-22-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-11",
+                1
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-22-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "interleaved-frontier-12-stage-23-route-0"
+          },
+          {
+            "links": [
+              [
+                "mate-11",
+                0
+              ]
+            ],
+            "name": "interleaved-frontier-12-stage-23-route-1"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "independent-arbitrary-stages",
+    "id": "generated-named-chain-00",
+    "instance": {
+      "baseline": {
+        "control-0": 1,
+        "control-1": 1,
+        "control-10": 1,
+        "control-2": 1,
+        "control-3": 1,
+        "control-4": 0,
+        "control-5": 0,
+        "control-6": 0,
+        "control-7": 0,
+        "control-8": 1,
+        "control-9": 1
+      },
+      "budget": 3,
+      "junctions": [
+        "generated-named-chain-00-step-0",
+        "generated-named-chain-00-step-1",
+        "generated-named-chain-00-step-2"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              null,
+              [
+                "control-7",
+                1
+              ],
+              [
+                "control-10",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-00-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-3",
+                0
+              ],
+              null,
+              [
+                "control-3",
+                1
+              ],
+              [
+                "control-6",
+                0
+              ],
+              [
+                "control-8",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-00-stage-0-route-1"
+          },
+          {
+            "links": [
+              [
+                "control-1",
+                1
+              ],
+              [
+                "control-2",
+                0
+              ],
+              [
+                "control-4",
+                0
+              ],
+              [
+                "control-8",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-00-stage-0-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-1",
+                0
+              ],
+              [
+                "control-9",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-00-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-0",
+                1
+              ],
+              [
+                "control-5",
+                1
+              ],
+              [
+                "control-6",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-00-stage-1-route-1"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "independent-arbitrary-stages",
+    "id": "generated-named-chain-01",
+    "instance": {
+      "baseline": {
+        "control-0": 1,
+        "control-1": 0,
+        "control-2": 1,
+        "control-3": 1,
+        "control-4": 1,
+        "control-5": 0
+      },
+      "budget": 0,
+      "junctions": [
+        "generated-named-chain-01-step-0",
+        "generated-named-chain-01-step-1",
+        "generated-named-chain-01-step-2",
+        "generated-named-chain-01-step-3",
+        "generated-named-chain-01-step-4",
+        "generated-named-chain-01-step-5",
+        "generated-named-chain-01-step-6"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              null,
+              [
+                "control-2",
+                0
+              ],
+              [
+                "control-4",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-01-stage-0-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-01-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-1",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-01-stage-1-route-1"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-01-stage-1-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-01-stage-2-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-3",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-01-stage-2-route-1"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-01-stage-2-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-4",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-01-stage-3-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-01-stage-4-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-0",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-01-stage-4-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-5",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-01-stage-5-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-0",
+                1
+              ],
+              [
+                "control-1",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-01-stage-5-route-1"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-01-stage-5-route-2"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "independent-arbitrary-stages",
+    "id": "generated-named-chain-02",
+    "instance": {
+      "baseline": {
+        "control-0": 1,
+        "control-1": 0,
+        "control-2": 0,
+        "control-3": 0,
+        "control-4": 1,
+        "control-5": 1,
+        "control-6": 0,
+        "control-7": 1,
+        "control-8": 1,
+        "control-9": 0
+      },
+      "budget": 3,
+      "junctions": [
+        "generated-named-chain-02-step-0",
+        "generated-named-chain-02-step-1",
+        "generated-named-chain-02-step-2",
+        "generated-named-chain-02-step-3",
+        "generated-named-chain-02-step-4"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              [
+                "control-5",
+                0
+              ],
+              [
+                "control-9",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-02-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-3",
+                1
+              ],
+              null,
+              [
+                "control-4",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-02-stage-0-route-1"
+          },
+          {
+            "links": [
+              [
+                "control-3",
+                0
+              ],
+              null
+            ],
+            "name": "generated-named-chain-02-stage-0-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-0",
+                1
+              ],
+              [
+                "control-1",
+                0
+              ],
+              [
+                "control-2",
+                1
+              ],
+              [
+                "control-6",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-02-stage-1-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "control-2",
+                0
+              ],
+              [
+                "control-7",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-02-stage-1-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-02-stage-2-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-8",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-02-stage-2-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-6",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-02-stage-3-route-0"
+          },
+          {
+            "links": [
+              null,
+              [
+                "control-0",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-02-stage-3-route-1"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "independent-arbitrary-stages",
+    "id": "generated-named-chain-03",
+    "instance": {
+      "baseline": {
+        "control-0": 0,
+        "control-1": 1,
+        "control-2": 0
+      },
+      "budget": 1,
+      "junctions": [
+        "generated-named-chain-03-step-0",
+        "generated-named-chain-03-step-1",
+        "generated-named-chain-03-step-2",
+        "generated-named-chain-03-step-3",
+        "generated-named-chain-03-step-4"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              [
+                "control-1",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-03-stage-0-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-03-stage-1-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-03-stage-1-route-1"
+          },
+          {
+            "links": [
+              [
+                "control-1",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-03-stage-1-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-0",
+                0
+              ],
+              null
+            ],
+            "name": "generated-named-chain-03-stage-2-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-2",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-03-stage-3-route-0"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "independent-arbitrary-stages",
+    "id": "generated-named-chain-04",
+    "instance": {
+      "baseline": {
+        "control-0": 1,
+        "control-1": 1,
+        "control-2": 1
+      },
+      "budget": 2,
+      "junctions": [
+        "generated-named-chain-04-step-0",
+        "generated-named-chain-04-step-1",
+        "generated-named-chain-04-step-2",
+        "generated-named-chain-04-step-3",
+        "generated-named-chain-04-step-4",
+        "generated-named-chain-04-step-5",
+        "generated-named-chain-04-step-6"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-04-stage-0-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-2",
+                1
+              ],
+              [
+                "control-2",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-04-stage-1-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-04-stage-2-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-04-stage-3-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-04-stage-3-route-1"
+          },
+          {
+            "links": [
+              null,
+              [
+                "control-0",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-04-stage-3-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-1",
+                0
+              ],
+              [
+                "control-1",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-04-stage-4-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-04-stage-5-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-04-stage-5-route-1"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-04-stage-5-route-2"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "independent-arbitrary-stages",
+    "id": "generated-named-chain-05",
+    "instance": {
+      "baseline": {
+        "control-0": 1,
+        "control-1": 1,
+        "control-2": 1,
+        "control-3": 1,
+        "control-4": 1,
+        "control-5": 0,
+        "control-6": 1,
+        "control-7": 1
+      },
+      "budget": 0,
+      "junctions": [
+        "generated-named-chain-05-step-0",
+        "generated-named-chain-05-step-1",
+        "generated-named-chain-05-step-2",
+        "generated-named-chain-05-step-3",
+        "generated-named-chain-05-step-4"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-05-stage-0-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-05-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-0",
+                1
+              ],
+              null
+            ],
+            "name": "generated-named-chain-05-stage-1-route-1"
+          },
+          {
+            "links": [
+              [
+                "control-5",
+                0
+              ],
+              [
+                "control-5",
+                1
+              ],
+              null,
+              [
+                "control-6",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-05-stage-1-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-3",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-05-stage-2-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-2",
+                1
+              ],
+              null,
+              [
+                "control-4",
+                0
+              ],
+              [
+                "control-7",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-05-stage-2-route-1"
+          },
+          {
+            "links": [
+              [
+                "control-0",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-05-stage-2-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              null,
+              [
+                "control-1",
+                1
+              ],
+              [
+                "control-2",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-05-stage-3-route-0"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "independent-arbitrary-stages",
+    "id": "generated-named-chain-06",
+    "instance": {
+      "baseline": {
+        "control-0": 0,
+        "control-1": 1,
+        "control-2": 1
+      },
+      "budget": 0,
+      "junctions": [
+        "generated-named-chain-06-step-0",
+        "generated-named-chain-06-step-1",
+        "generated-named-chain-06-step-2"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-06-stage-0-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-0",
+                0
+              ],
+              [
+                "control-0",
+                1
+              ],
+              [
+                "control-1",
+                0
+              ],
+              [
+                "control-1",
+                1
+              ],
+              [
+                "control-2",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-06-stage-1-route-0"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "independent-arbitrary-stages",
+    "id": "generated-named-chain-07",
+    "instance": {
+      "baseline": {
+        "control-0": 1,
+        "control-1": 1,
+        "control-2": 1,
+        "control-3": 0,
+        "control-4": 0,
+        "control-5": 0,
+        "control-6": 1,
+        "control-7": 0,
+        "control-8": 1,
+        "control-9": 1
+      },
+      "budget": 2,
+      "junctions": [
+        "generated-named-chain-07-step-0",
+        "generated-named-chain-07-step-1",
+        "generated-named-chain-07-step-2",
+        "generated-named-chain-07-step-3",
+        "generated-named-chain-07-step-4",
+        "generated-named-chain-07-step-5",
+        "generated-named-chain-07-step-6",
+        "generated-named-chain-07-step-7"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              [
+                "control-1",
+                1
+              ],
+              null
+            ],
+            "name": "generated-named-chain-07-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-8",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-07-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-0",
+                1
+              ],
+              [
+                "control-7",
+                0
+              ],
+              [
+                "control-8",
+                1
+              ],
+              [
+                "control-9",
+                1
+              ],
+              null
+            ],
+            "name": "generated-named-chain-07-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-4",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-07-stage-1-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-3",
+                0
+              ],
+              [
+                "control-6",
+                1
+              ],
+              null
+            ],
+            "name": "generated-named-chain-07-stage-2-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-07-stage-2-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-4",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-07-stage-3-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-2",
+                1
+              ],
+              [
+                "control-5",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-07-stage-4-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-07-stage-5-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-07-stage-5-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null,
+              [
+                "control-7",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-07-stage-6-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-07-stage-6-route-1"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-07-stage-6-route-2"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "independent-arbitrary-stages",
+    "id": "generated-named-chain-08",
+    "instance": {
+      "baseline": {
+        "control-0": 0,
+        "control-1": 1
+      },
+      "budget": 1,
+      "junctions": [
+        "generated-named-chain-08-step-0",
+        "generated-named-chain-08-step-1",
+        "generated-named-chain-08-step-2"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              [
+                "control-1",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-08-stage-0-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-0",
+                1
+              ],
+              [
+                "control-0",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-08-stage-1-route-0"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "independent-arbitrary-stages",
+    "id": "generated-named-chain-09",
+    "instance": {
+      "baseline": {
+        "control-0": 0,
+        "control-1": 1,
+        "control-2": 1,
+        "control-3": 0,
+        "control-4": 0
+      },
+      "budget": 0,
+      "junctions": [
+        "generated-named-chain-09-step-0",
+        "generated-named-chain-09-step-1",
+        "generated-named-chain-09-step-2",
+        "generated-named-chain-09-step-3",
+        "generated-named-chain-09-step-4",
+        "generated-named-chain-09-step-5",
+        "generated-named-chain-09-step-6",
+        "generated-named-chain-09-step-7"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              [
+                "control-4",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-09-stage-0-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-09-stage-1-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-09-stage-2-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-09-stage-3-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-3",
+                0
+              ],
+              [
+                "control-4",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-09-stage-4-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-09-stage-5-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-09-stage-5-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-0",
+                1
+              ],
+              [
+                "control-2",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-09-stage-6-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-1",
+                0
+              ],
+              [
+                "control-2",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-09-stage-6-route-1"
+          },
+          {
+            "links": [
+              null,
+              [
+                "control-3",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-09-stage-6-route-2"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "independent-arbitrary-stages",
+    "id": "generated-named-chain-10",
+    "instance": {
+      "baseline": {
+        "control-0": 1,
+        "control-1": 1,
+        "control-2": 0,
+        "control-3": 1,
+        "control-4": 1,
+        "control-5": 0,
+        "control-6": 0
+      },
+      "budget": 3,
+      "junctions": [
+        "generated-named-chain-10-step-0",
+        "generated-named-chain-10-step-1",
+        "generated-named-chain-10-step-2",
+        "generated-named-chain-10-step-3",
+        "generated-named-chain-10-step-4",
+        "generated-named-chain-10-step-5"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-10-stage-0-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-3",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-10-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null,
+              [
+                "control-0",
+                0
+              ],
+              [
+                "control-2",
+                0
+              ],
+              [
+                "control-3",
+                1
+              ],
+              [
+                "control-5",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-10-stage-1-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-10-stage-2-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-6",
+                1
+              ],
+              null
+            ],
+            "name": "generated-named-chain-10-stage-3-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-4",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-10-stage-4-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-5",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-10-stage-4-route-1"
+          },
+          {
+            "links": [
+              [
+                "control-1",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-10-stage-4-route-2"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "independent-arbitrary-stages",
+    "id": "generated-named-chain-11",
+    "instance": {
+      "baseline": {
+        "control-0": 0,
+        "control-1": 1
+      },
+      "budget": 2,
+      "junctions": [
+        "generated-named-chain-11-step-0",
+        "generated-named-chain-11-step-1",
+        "generated-named-chain-11-step-2",
+        "generated-named-chain-11-step-3",
+        "generated-named-chain-11-step-4"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-11-stage-0-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-11-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-11-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-1",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-11-stage-1-route-1"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-11-stage-1-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-11-stage-2-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-11-stage-2-route-1"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-11-stage-2-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-11-stage-3-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-11-stage-3-route-1"
+          },
+          {
+            "links": [
+              [
+                "control-0",
+                0
+              ],
+              [
+                "control-1",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-11-stage-3-route-2"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "independent-arbitrary-stages",
+    "id": "generated-named-chain-12",
+    "instance": {
+      "baseline": {
+        "control-0": 1,
+        "control-1": 0,
+        "control-2": 1,
+        "control-3": 0,
+        "control-4": 1,
+        "control-5": 1,
+        "control-6": 1,
+        "control-7": 1,
+        "control-8": 0
+      },
+      "budget": 2,
+      "junctions": [
+        "generated-named-chain-12-step-0",
+        "generated-named-chain-12-step-1",
+        "generated-named-chain-12-step-2",
+        "generated-named-chain-12-step-3",
+        "generated-named-chain-12-step-4",
+        "generated-named-chain-12-step-5",
+        "generated-named-chain-12-step-6",
+        "generated-named-chain-12-step-7"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              [
+                "control-6",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-12-stage-0-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-12-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-5",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-12-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-6",
+                0
+              ],
+              [
+                "control-8",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-12-stage-1-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-0",
+                0
+              ],
+              [
+                "control-2",
+                0
+              ],
+              [
+                "control-7",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-12-stage-2-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-3",
+                0
+              ],
+              [
+                "control-7",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-12-stage-3-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-4",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-12-stage-3-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null,
+              [
+                "control-4",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-12-stage-4-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-12-stage-4-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-3",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-12-stage-5-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-12-stage-5-route-1"
+          },
+          {
+            "links": [
+              null,
+              [
+                "control-0",
+                1
+              ],
+              [
+                "control-1",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-12-stage-5-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-12-stage-6-route-0"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "independent-arbitrary-stages",
+    "id": "generated-named-chain-13",
+    "instance": {
+      "baseline": {
+        "control-0": 1,
+        "control-1": 1,
+        "control-2": 1,
+        "control-3": 0,
+        "control-4": 0
+      },
+      "budget": 2,
+      "junctions": [
+        "generated-named-chain-13-step-0",
+        "generated-named-chain-13-step-1",
+        "generated-named-chain-13-step-2",
+        "generated-named-chain-13-step-3",
+        "generated-named-chain-13-step-4",
+        "generated-named-chain-13-step-5"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-13-stage-0-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-13-stage-0-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-0",
+                1
+              ],
+              [
+                "control-2",
+                0
+              ],
+              null,
+              [
+                "control-3",
+                0
+              ],
+              [
+                "control-4",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-13-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-1",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-13-stage-1-route-1"
+          },
+          {
+            "links": [
+              [
+                "control-0",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-13-stage-1-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-13-stage-2-route-0"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-13-stage-2-route-1"
+          }
+        ],
+        [
+          {
+            "links": [
+              null,
+              [
+                "control-3",
+                1
+              ]
+            ],
+            "name": "generated-named-chain-13-stage-3-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-4",
+                0
+              ],
+              null
+            ],
+            "name": "generated-named-chain-13-stage-3-route-1"
+          },
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-13-stage-3-route-2"
+          }
+        ],
+        [
+          {
+            "links": [
+              null
+            ],
+            "name": "generated-named-chain-13-stage-4-route-0"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "formula": null,
+    "group": "independent-arbitrary-stages",
+    "id": "generated-named-chain-14",
+    "instance": {
+      "baseline": {
+        "control-0": 1,
+        "control-1": 0,
+        "control-2": 0,
+        "control-3": 1
+      },
+      "budget": 3,
+      "junctions": [
+        "generated-named-chain-14-step-0",
+        "generated-named-chain-14-step-1",
+        "generated-named-chain-14-step-2"
+      ],
+      "stages": [
+        [
+          {
+            "links": [
+              [
+                "control-0",
+                1
+              ],
+              [
+                "control-2",
+                1
+              ],
+              [
+                "control-3",
+                1
+              ],
+              [
+                "control-3",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-14-stage-0-route-0"
+          }
+        ],
+        [
+          {
+            "links": [
+              [
+                "control-0",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-14-stage-1-route-0"
+          },
+          {
+            "links": [
+              [
+                "control-1",
+                0
+              ]
+            ],
+            "name": "generated-named-chain-14-stage-1-route-1"
+          }
+        ]
+      ]
+    }
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "round": 1,
+  "number": 2,
+  "decision": "ACCEPT_FREEZE",
+  "status": "FROZEN",
+  "time_utc": "2026-12-07T03:33:21.974908+00:00",
+  "reviewer_role": "Codex independent mathematical and original decision coordinator",
+  "heldout_opened": false,
+  "freeze_sha256": "fb1dcb3e12d9180884a3ae35c33085ec5ac71d69dfa91694a1625a15aadae55f",
+  "seed": 23120719,
+  "independent_seed": 23092627,
+  "independent_sha256": {
+    "development.py": "0731bb51929a0df1c8f4480fc1354ee5fc98f623adaba075163561ee71907fef",
+    "local_guard.py": "00110db0583efb4ed508caeec7d1f76c213196bce82fe3a7d9eb0439d019652a",
+    "precedence_cases.py": "5721480cfd8406e709aca1673e0fd6cb796257b740bf90f49d282266e39264f9",
+    "precedence_reference.py": "b3797d71aeeea50c31854bcf0251b5d2a38e7729be9375d097620ded8aa30c13",
+    "precedence_score.py": "29f3ef76bf6e31b27472ba98bf6c2593b1ffc79bf5f282ba97df55dfbb3f8802"
+  },
+  "registered_groups": [
+    "joint versus optimistic path",
+    "Hamming budget zero through three",
+    "same-stage opposite and parallel names",
+    "native SAT reduction including both directions",
+    "separated vs interleaved crossing pairs",
+    "named private route chains"
+  ],
+  "budget": {
+    "fixtures_max": 45,
+    "native_vertices_max": 2000,
+    "native_records_max": 6000,
+    "independent_exhaustive_controls_max": 11,
+    "independent_exhaustive_work_max": 30000,
+    "z3_timeout_milliseconds": 4000,
+    "independent_wall_seconds": 120,
+    "sampled_rss_limit_kib": 524288
+  },
+  "controls": "Independent original materialized directed edges by setting, named exact incremental SMT and full original settings on small graphs. Known compiled BDD and warm native SMT in the worker replay. The same raw record identities and budgets apply to all comparisons.",
+  "decision_rule": "Agree on minimum and Hamming threshold for every guarded case. Replay every original named failing cycle and supplied safe order; test both SAT directions and full continuation matrices through w=4 on the original route-restricted graphs. Larger explicit continuation bound uses the proof; scalar comparisons do not imply a rank lower bound on solvers.",
+  "implementation_accounting": "The optimized recurrence bound assumes indexed active masks. Retain the current stage-by-control scans in measured construction cost; they add a stage times control preprocessing term.",
+  "worker_transfer_command": [
+    "replay.py",
+    "transfer",
+    "results/transfer.json",
+    "23120719"
+  ]
+}
