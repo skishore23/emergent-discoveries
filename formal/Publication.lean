@@ -5,6 +5,9 @@ import Publication.LatinSpec
 import Publication.LatinProof
 import Publication.RingSpec
 import Publication.RingProof
+import Publication.ReplaySpec
+import Publication.ReplayProof
 
 #publication_check latinCapacity : LatinSpec.statement
 #publication_check twoRingRepair : RingSpec.statement
+#publication_check ReplaySpec.result : ReplaySpec.statement

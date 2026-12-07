@@ -4,3 +4,4 @@ This list is generated from the [publication manifest](claims.json). The archive
 
 - [Exact Latin-square query capacity from order three](../studies/latin-witness-capacity/README.md#lean-checked-claim)
 - [Exact repair for two assigned rings](../studies/two-assigned-ring-repair/README.md#lean-checked-claim)
+- [Exact joint replay with finite shared state](../studies/finite-shared-state-replay/README.md#lean-checked-claim)

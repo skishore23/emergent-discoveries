@@ -19,5 +19,26 @@
       "formal/Publication/RingReturn.lean"
     ],
     "review": "formal/reviews/two-ring-repair.json"
+  },
+  {
+    "title": "Exact joint replay with finite shared state",
+    "study": "studies/finite-shared-state-replay/README.md",
+    "spec": "formal/Publication/ReplaySpec.lean",
+    "statement": "ReplaySpec.statement",
+    "proof": "formal/Publication/ReplayProof.lean",
+    "theorem": "ReplaySpec.result",
+    "support": [
+      "formal/Publication/Replay/Attainment.lean",
+      "formal/Publication/Replay/Bridge.lean",
+      "formal/Publication/Replay/Calibration.lean",
+      "formal/Publication/Replay/Corner.lean",
+      "formal/Publication/Replay/GeometricCost.lean",
+      "formal/Publication/Replay/IntegerBalance.lean",
+      "formal/Publication/Replay/Lemmas.lean",
+      "formal/Publication/Replay/Lower.lean",
+      "formal/Publication/Replay/NormalizedLift.lean",
+      "formal/Publication/Replay/Parameters.lean"
+    ],
+    "review": "formal/reviews/finite-shared-state-replay.json"
   }
 ]
