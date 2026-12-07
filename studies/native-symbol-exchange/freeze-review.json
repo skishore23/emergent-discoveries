@@ -1,0 +1,26 @@
+{
+  "round": 1,
+  "number": 2,
+  "decision": "ACCEPT_FREEZE",
+  "status": "FROZEN",
+  "time_utc": "2026-12-07T02:45:31.725141+00:00",
+  "heldout_opened": false,
+  "freeze_sha256": "9037f361c1ed3e15b34cc82e39630646428486ca6129f24251aca3897573681f",
+  "seed": 1936801061,
+  "independent_sha256": {
+    "symbol_reference.py": "d69bfe25d3a03ac8f8bc25a265a359b90b02a610cd30069d9191c6512abc5b31",
+    "exchange_cases.py": "560a053f8ff1707e296b3331e952073d694179bb31a8c5edc9a089ce01b259fa",
+    "exchange_score.py": "a6f93948aefe89674959ce1de135409be1b1636abd139d3205b8f02f5c52fdfd",
+    "local_guard.py": "00110db0583efb4ed508caeec7d1f76c213196bce82fe3a7d9eb0439d019652a"
+  },
+  "controls": "Original named signed integer and rational equations in Z3 4.16.0. Original rejection-set enumeration on small sparse data. Complete normalized abelian group law, original eight-menu and exchange replay where available, and independent all-pivot translation closure on every symbol pair. Exact original character checks for all least orders.",
+  "budget": {
+    "max_cases": 15,
+    "max_original_records": 81,
+    "max_native_dp_records": 14,
+    "cpu_solver_timeout_milliseconds_per_call": 3500,
+    "wall_seconds_per_invocation": 120,
+    "sampled_rss_limit_kib": 524288
+  },
+  "decision_rule": "Exact positive, torsion, infinite, rational and original witness outcomes must agree. Prescribed least-order lower certificates and algebraic conclusions are tested separately. A timeout is unresolved. No comparative advantage or priority inference."
+}

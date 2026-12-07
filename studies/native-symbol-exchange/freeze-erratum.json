@@ -1,0 +1,8 @@
+{
+  "original_freeze_sha256": "854c4b6affd085982af8dd136df83423b690604d717c3c25e2e6d72a65531743",
+  "original_generator_sha256": "560a053f8ff1707e296b3331e952073d694179bb31a8c5edc9a089ce01b259fa",
+  "new_generator_sha256": "e371841b5091b3ef4608783817cdeecb004357bf0b671b1141724983d8741451",
+  "seed": 1936801061,
+  "change": "Import the already-pinned Z3 package for the incidental version field. The first generator process stopped before serializing any held-out packet. No data or results were exposed.",
+  "decisions": "Original seed, tasks, controls, scorer, limits and worker freeze are unchanged."
+}

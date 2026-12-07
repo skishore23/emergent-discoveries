@@ -1,0 +1,4603 @@
+{
+  "all_pair_unit_closure_checks": 122,
+  "complete_classification_checks": 5,
+  "complete_eight_witnesses": 2,
+  "configurations": 15,
+  "order_histogram": {
+    "1": 8,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 1,
+    "9": 3,
+    "None": 2
+  },
+  "original_finite_witnesses": 24,
+  "original_infinite_obstructions": 2,
+  "queries": 26,
+  "rows": [
+    {
+      "family": "cycles with repeated symbols",
+      "id": "torsion-3",
+      "orders": [
+        {
+          "candidate": {
+            "minus": {
+              "record-000": 1,
+              "record-003": 1,
+              "record-004": 1
+            },
+            "obstruction": [
+              {
+                "modulus": 3,
+                "weights": [
+                  1,
+                  0
+                ]
+              }
+            ],
+            "order": 3,
+            "plus": {
+              "record-001": 1,
+              "record-002": 1,
+              "record-005": 1
+            }
+          },
+          "destination": 408,
+          "order": 3,
+          "rational_unit": true,
+          "source": 402
+        }
+      ],
+      "records": [
+        [
+          "record-000",
+          433,
+          386,
+          402
+        ],
+        [
+          "record-001",
+          433,
+          363,
+          408
+        ],
+        [
+          "record-002",
+          283,
+          386,
+          408
+        ],
+        [
+          "record-003",
+          283,
+          250,
+          402
+        ],
+        [
+          "record-004",
+          392,
+          363,
+          402
+        ],
+        [
+          "record-005",
+          392,
+          250,
+          408
+        ]
+      ],
+      "sparse_menu": [
+        [
+          [
+            283,
+            250,
+            402
+          ],
+          "record-001"
+        ],
+        [
+          [
+            null,
+            250,
+            402
+          ],
+          "record-002"
+        ],
+        [
+          [
+            null,
+            null,
+            402
+          ],
+          "record-005"
+        ],
+        [
+          [
+            283,
+            363,
+            null
+          ],
+          "record-000"
+        ],
+        [
+          [
+            null,
+            250,
+            null
+          ],
+          "record-004"
+        ],
+        [
+          [
+            null,
+            null,
+            null
+          ],
+          "record-003"
+        ]
+      ]
+    },
+    {
+      "family": "cycles with repeated symbols",
+      "id": "torsion-4",
+      "orders": [
+        {
+          "candidate": {
+            "minus": {
+              "record-002": 1,
+              "record-003": 1,
+              "record-006": 1,
+              "record-007": 1
+            },
+            "obstruction": [
+              {
+                "modulus": 4,
+                "weights": [
+                  1,
+                  0
+                ]
+              }
+            ],
+            "order": 4,
+            "plus": {
+              "record-000": 1,
+              "record-001": 1,
+              "record-004": 1,
+              "record-005": 1
+            }
+          },
+          "destination": 407,
+          "order": 4,
+          "rational_unit": true,
+          "source": 232
+        }
+      ],
+      "records": [
+        [
+          "record-000",
+          267,
+          337,
+          407
+        ],
+        [
+          "record-001",
+          447,
+          334,
+          407
+        ],
+        [
+          "record-002",
+          284,
+          337,
+          232
+        ],
+        [
+          "record-003",
+          447,
+          230,
+          232
+        ],
+        [
+          "record-004",
+          284,
+          359,
+          407
+        ],
+        [
+          "record-005",
+          386,
+          230,
+          407
+        ],
+        [
+          "record-006",
+          267,
+          334,
+          232
+        ],
+        [
+          "record-007",
+          386,
+          359,
+          232
+        ]
+      ],
+      "sparse_menu": [
+        [
+          [
+            267,
+            230,
+            232
+          ],
+          "record-001"
+        ],
+        [
+          [
+            null,
+            230,
+            232
+          ],
+          "record-000"
+        ],
+        [
+          [
+            null,
+            null,
+            232
+          ],
+          "record-005"
+        ],
+        [
+          [
+            267,
+            230,
+            null
+          ],
+          "record-002"
+        ],
+        [
+          [
+            null,
+            230,
+            null
+          ],
+          "record-006"
+        ],
+        [
+          [
+            null,
+            null,
+            null
+          ],
+          "record-003"
+        ]
+      ]
+    },
+    {
+      "family": "cycles with repeated symbols",
+      "id": "torsion-5",
+      "orders": [
+        {
+          "candidate": {
+            "minus": {
+              "record-000": 1,
+              "record-002": 1,
+              "record-003": 1,
+              "record-008": 1,
+              "record-009": 1
+            },
+            "obstruction": [
+              {
+                "modulus": 5,
+                "weights": [
+                  1,
+                  0
+                ]
+              }
+            ],
+            "order": 5,
+            "plus": {
+              "record-001": 1,
+              "record-004": 1,
+              "record-005": 1,
+              "record-006": 1,
+              "record-007": 1
+            }
+          },
+          "destination": 304,
+          "order": 5,
+          "rational_unit": true,
+          "source": 223
+        }
+      ],
+      "records": [
+        [
+          "record-000",
+          233,
+          398,
+          223
+        ],
+        [
+          "record-001",
+          421,
+          292,
+          304
+        ],
+        [
+          "record-002",
+          262,
+          292,
+          223
+        ],
+        [
+          "record-003",
+          349,
+          404,
+          223
+        ],
+        [
+          "record-004",
+          405,
+          404,
+          304
+        ],
+        [
+          "record-005",
+          233,
+          249,
+          304
+        ],
+        [
+          "record-006",
+          262,
+          260,
+          304
+        ],
+        [
+          "record-007",
+          349,
+          398,
+          304
+        ],
+        [
+          "record-008",
+          405,
+          260,
+          223
+        ],
+        [
+          "record-009",
+          421,
+          249,
+          223
+        ]
+      ],
+      "sparse_menu": [
+        [
+          [
+            233,
+            249,
+            304
+          ],
+          "record-002"
+        ],
+        [
+          [
+            null,
+            249,
+            304
+          ],
+          "record-000"
+        ],
+        [
+          [
+            null,
+            null,
+            304
+          ],
+          "record-009"
+        ],
+        [
+          [
+            233,
+            260,
+            null
+          ],
+          "record-001"
+        ],
+        [
+          [
+            null,
+            249,
+            null
+          ],
+          "record-006"
+        ],
+        [
+          [
+            null,
+            null,
+            null
+          ],
+          "record-005"
+        ]
+      ]
+    },
+    {
+      "family": "cycles with repeated symbols",
+      "id": "torsion-7",
+      "orders": [
+        {
+          "candidate": {
+            "minus": {
+              "record-000": 1,
+              "record-002": 1,
+              "record-005": 1,
+              "record-007": 1,
+              "record-008": 1,
+              "record-010": 1,
+              "record-011": 1
+            },
+            "obstruction": [
+              {
+                "modulus": 7,
+                "weights": [
+                  1,
+                  0
+                ]
+              }
+            ],
+            "order": 7,
+            "plus": {
+              "record-001": 1,
+              "record-003": 1,
+              "record-004": 1,
+              "record-006": 1,
+              "record-009": 1,
+              "record-012": 1,
+              "record-013": 1
+            }
+          },
+          "destination": 440,
+          "order": 7,
+          "rational_unit": true,
+          "source": 358
+        }
+      ],
+      "records": [
+        [
+          "record-000",
+          396,
+          417,
+          358
+        ],
+        [
+          "record-001",
+          396,
+          422,
+          440
+        ],
+        [
+          "record-002",
+          433,
+          249,
+          358
+        ],
+        [
+          "record-003",
+          331,
+          302,
+          440
+        ],
+        [
+          "record-004",
+          433,
+          356,
+          440
+        ],
+        [
+          "record-005",
+          280,
+          302,
+          358
+        ],
+        [
+          "record-006",
+          245,
+          417,
+          440
+        ],
+        [
+          "record-007",
+          331,
+          306,
+          358
+        ],
+        [
+          "record-008",
+          345,
+          422,
+          358
+        ],
+        [
+          "record-009",
+          345,
+          249,
+          440
+        ],
+        [
+          "record-010",
+          310,
+          356,
+          358
+        ],
+        [
+          "record-011",
+          245,
+          388,
+          358
+        ],
+        [
+          "record-012",
+          280,
+          388,
+          440
+        ],
+        [
+          "record-013",
+          310,
+          306,
+          440
+        ]
+      ],
+      "sparse_menu": [
+        [
+          [
+            245,
+            249,
+            358
+          ],
+          "record-001"
+        ],
+        [
+          [
+            null,
+            249,
+            358
+          ],
+          "record-006"
+        ],
+        [
+          [
+            null,
+            null,
+            358
+          ],
+          "record-009"
+        ],
+        [
+          [
+            245,
+            249,
+            null
+          ],
+          "record-000"
+        ],
+        [
+          [
+            null,
+            249,
+            null
+          ],
+          "record-011"
+        ],
+        [
+          [
+            null,
+            null,
+            null
+          ],
+          "record-002"
+        ]
+      ]
+    },
+    {
+      "family": "composed torsion",
+      "id": "coprime disjoint components",
+      "orders": [
+        {
+          "candidate": {
+            "minus": {
+              "record-000": 2,
+              "record-004": 1,
+              "record-005": 1,
+              "record-006": 2,
+              "record-010": 1,
+              "record-011": 2,
+              "record-012": 1,
+              "record-013": 1
+            },
+            "obstruction": [],
+            "order": 1,
+            "plus": {
+              "record-001": 1,
+              "record-002": 1,
+              "record-003": 2,
+              "record-007": 1,
+              "record-008": 1,
+              "record-009": 2,
+              "record-014": 2,
+              "record-015": 1
+            }
+          },
+          "destination": 223,
+          "order": 1,
+          "rational_unit": true,
+          "source": 226
+        }
+      ],
+      "records": [
+        [
+          "record-000",
+          301,
+          446,
+          226
+        ],
+        [
+          "record-001",
+          415,
+          331,
+          226
+        ],
+        [
+          "record-002",
+          336,
+          294,
+          226
+        ],
+        [
+          "record-003",
+          301,
+          297,
+          223
+        ],
+        [
+          "record-004",
+          220,
+          238,
+          223
+        ],
+        [
+          "record-005",
+          371,
+          294,
+          223
+        ],
+        [
+          "record-006",
+          339,
+          297,
+          226
+        ],
+        [
+          "record-007",
+          220,
+          224,
+          226
+        ],
+        [
+          "record-008",
+          371,
+          295,
+          226
+        ],
+        [
+          "record-009",
+          373,
+          446,
+          223
+        ],
+        [
+          "record-010",
+          415,
+          224,
+          223
+        ],
+        [
+          "record-011",
+          373,
+          216,
+          226
+        ],
+        [
+          "record-012",
+          336,
+          331,
+          223
+        ],
+        [
+          "record-013",
+          279,
+          295,
+          223
+        ],
+        [
+          "record-014",
+          339,
+          216,
+          223
+        ],
+        [
+          "record-015",
+          279,
+          238,
+          226
+        ]
+      ]
+    },
+    {
+      "family": "composed torsion",
+      "id": "common factor disjoint components",
+      "orders": [
+        {
+          "candidate": {
+            "minus": {
+              "record-000": 1,
+              "record-001": 1,
+              "record-004": 1,
+              "record-005": 1,
+              "record-006": 1,
+              "record-007": 1,
+              "record-009": 1,
+              "record-011": 1,
+              "record-016": 1,
+              "record-018": 1
+            },
+            "obstruction": [
+              {
+                "modulus": 2,
+                "weights": [
+                  1,
+                  0
+                ]
+              }
+            ],
+            "order": 2,
+            "plus": {
+              "record-002": 1,
+              "record-003": 1,
+              "record-008": 1,
+              "record-010": 1,
+              "record-012": 1,
+              "record-013": 1,
+              "record-014": 1,
+              "record-015": 1,
+              "record-017": 1,
+              "record-019": 1
+            }
+          },
+          "destination": 324,
+          "order": 2,
+          "rational_unit": true,
+          "source": 211
+        }
+      ],
+      "records": [
+        [
+          "record-000",
+          310,
+          270,
+          324
+        ],
+        [
+          "record-001",
+          381,
+          356,
+          324
+        ],
+        [
+          "record-002",
+          245,
+          356,
+          211
+        ],
+        [
+          "record-003",
+          310,
+          337,
+          211
+        ],
+        [
+          "record-004",
+          414,
+          307,
+          324
+        ],
+        [
+          "record-005",
+          245,
+          337,
+          324
+        ],
+        [
+          "record-006",
+          213,
+          233,
+          211
+        ],
+        [
+          "record-007",
+          383,
+          435,
+          211
+        ],
+        [
+          "record-008",
+          415,
+          286,
+          324
+        ],
+        [
+          "record-009",
+          367,
+          300,
+          211
+        ],
+        [
+          "record-010",
+          213,
+          277,
+          324
+        ],
+        [
+          "record-011",
+          312,
+          220,
+          211
+        ],
+        [
+          "record-012",
+          414,
+          270,
+          211
+        ],
+        [
+          "record-013",
+          246,
+          220,
+          324
+        ],
+        [
+          "record-014",
+          383,
+          233,
+          324
+        ],
+        [
+          "record-015",
+          367,
+          435,
+          324
+        ],
+        [
+          "record-016",
+          246,
+          286,
+          211
+        ],
+        [
+          "record-017",
+          312,
+          300,
+          324
+        ],
+        [
+          "record-018",
+          415,
+          277,
+          211
+        ],
+        [
+          "record-019",
+          381,
+          307,
+          211
+        ]
+      ]
+    },
+    {
+      "family": "unique symbols",
+      "id": "infinite independent symbol direction",
+      "orders": [
+        {
+          "candidate": {
+            "obstruction": [
+              {
+                "modulus": 0,
+                "weights": [
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "order": null
+          },
+          "destination": 263,
+          "order": null,
+          "rational_unit": false,
+          "source": 420
+        },
+        {
+          "candidate": {
+            "obstruction": [
+              {
+                "modulus": 0,
+                "weights": [
+                  -1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "order": null
+          },
+          "destination": 396,
+          "order": null,
+          "rational_unit": false,
+          "source": 378
+        }
+      ],
+      "records": [
+        [
+          "record-000",
+          380,
+          383,
+          420
+        ],
+        [
+          "record-001",
+          395,
+          383,
+          263
+        ],
+        [
+          "record-002",
+          380,
+          379,
+          396
+        ],
+        [
+          "record-003",
+          395,
+          356,
+          363
+        ],
+        [
+          "record-004",
+          261,
+          356,
+          378
+        ],
+        [
+          "record-005",
+          261,
+          379,
+          273
+        ]
+      ],
+      "sparse_menu": [
+        [
+          [
+            261,
+            383,
+            363
+          ],
+          "record-002"
+        ],
+        [
+          [
+            261,
+            356,
+            263
+          ],
+          "record-000"
+        ],
+        [
+          [
+            null,
+            356,
+            263
+          ],
+          "record-005"
+        ],
+        [
+          [
+            null,
+            356,
+            null
+          ],
+          "record-001"
+        ],
+        [
+          [
+            null,
+            null,
+            363
+          ],
+          "record-004"
+        ],
+        [
+          [
+            null,
+            null,
+            null
+          ],
+          "record-003"
+        ]
+      ]
+    },
+    {
+      "family": "long cycle",
+      "id": "long row-column exchange",
+      "orders": [
+        {
+          "candidate": {
+            "minus": {
+              "record-000": 1,
+              "record-004": 1,
+              "record-006": 1,
+              "record-007": 1,
+              "record-008": 1
+            },
+            "obstruction": [],
+            "order": 1,
+            "plus": {
+              "record-001": 1,
+              "record-002": 1,
+              "record-003": 1,
+              "record-005": 1,
+              "record-009": 1
+            }
+          },
+          "destination": 447,
+          "order": 1,
+          "rational_unit": true,
+          "source": 449
+        }
+      ],
+      "records": [
+        [
+          "record-000",
+          350,
+          299,
+          277
+        ],
+        [
+          "record-001",
+          236,
+          213,
+          364
+        ],
+        [
+          "record-002",
+          438,
+          299,
+          243
+        ],
+        [
+          "record-003",
+          251,
+          329,
+          277
+        ],
+        [
+          "record-004",
+          236,
+          319,
+          243
+        ],
+        [
+          "record-005",
+          287,
+          319,
+          447
+        ],
+        [
+          "record-006",
+          438,
+          213,
+          351
+        ],
+        [
+          "record-007",
+          251,
+          416,
+          449
+        ],
+        [
+          "record-008",
+          287,
+          329,
+          364
+        ],
+        [
+          "record-009",
+          350,
+          416,
+          351
+        ]
+      ],
+      "sparse_menu": [
+        [
+          [
+            251,
+            319,
+            364
+          ],
+          "record-000"
+        ],
+        [
+          [
+            236,
+            329,
+            447
+          ],
+          "record-007"
+        ],
+        [
+          [
+            null,
+            319,
+            364
+          ],
+          "record-003"
+        ],
+        [
+          [
+            236,
+            null,
+            364
+          ],
+          "record-005"
+        ],
+        [
+          [
+            null,
+            null,
+            364
+          ],
+          "record-004"
+        ],
+        [
+          [
+            null,
+            213,
+            null
+          ],
+          "record-008"
+        ],
+        [
+          [
+            null,
+            null,
+            null
+          ],
+          "record-001"
+        ]
+      ]
+    },
+    {
+      "family": "incomplete six-cell prefix",
+      "id": "core with isolated records",
+      "orders": [
+        {
+          "candidate": {
+            "minus": {
+              "record-002": 1,
+              "record-003": 1,
+              "record-008": 1
+            },
+            "obstruction": [],
+            "order": 1,
+            "plus": {
+              "record-001": 1,
+              "record-004": 1,
+              "record-005": 1
+            }
+          },
+          "destination": 450,
+          "order": 1,
+          "rational_unit": true,
+          "source": 336
+        }
+      ],
+      "records": [
+        [
+          "record-000",
+          258,
+          253,
+          327
+        ],
+        [
+          "record-001",
+          432,
+          427,
+          303
+        ],
+        [
+          "record-002",
+          432,
+          447,
+          336
+        ],
+        [
+          "record-003",
+          214,
+          372,
+          303
+        ],
+        [
+          "record-004",
+          214,
+          447,
+          326
+        ],
+        [
+          "record-005",
+          293,
+          372,
+          450
+        ],
+        [
+          "record-006",
+          257,
+          293,
+          430
+        ],
+        [
+          "record-007",
+          337,
+          383,
+          342
+        ],
+        [
+          "record-008",
+          293,
+          427,
+          326
+        ]
+      ],
+      "sparse_menu": [
+        [
+          [
+            293,
+            447,
+            303
+          ],
+          "record-000"
+        ],
+        [
+          [
+            214,
+            427,
+            336
+          ],
+          "record-005"
+        ],
+        [
+          [
+            null,
+            447,
+            303
+          ],
+          "record-008"
+        ],
+        [
+          [
+            214,
+            null,
+            303
+          ],
+          "record-002"
+        ],
+        [
+          [
+            null,
+            null,
+            303
+          ],
+          "record-004"
+        ],
+        [
+          [
+            null,
+            372,
+            null
+          ],
+          "record-001"
+        ],
+        [
+          [
+            null,
+            null,
+            null
+          ],
+          "record-003"
+        ]
+      ]
+    },
+    {
+      "family": "complete six-cell prefix",
+      "id": "core with real prefix",
+      "orders": [
+        {
+          "candidate": {
+            "minus": {
+              "record-001": 1,
+              "record-002": 1,
+              "record-003": 1
+            },
+            "obstruction": [],
+            "order": 1,
+            "plus": {
+              "record-005": 1,
+              "record-007": 1,
+              "record-009": 1
+            }
+          },
+          "destination": 267,
+          "order": 1,
+          "rational_unit": true,
+          "source": 306
+        }
+      ],
+      "records": [
+        [
+          "record-000",
+          217,
+          385,
+          394
+        ],
+        [
+          "record-001",
+          329,
+          338,
+          306
+        ],
+        [
+          "record-002",
+          287,
+          232,
+          430
+        ],
+        [
+          "record-003",
+          237,
+          363,
+          352
+        ],
+        [
+          "record-004",
+          287,
+          221,
+          230
+        ],
+        [
+          "record-005",
+          287,
+          363,
+          267
+        ],
+        [
+          "record-006",
+          317,
+          250,
+          428
+        ],
+        [
+          "record-007",
+          237,
+          338,
+          430
+        ],
+        [
+          "record-008",
+          308,
+          227,
+          405
+        ],
+        [
+          "record-009",
+          329,
+          232,
+          352
+        ]
+      ],
+      "sparse_menu": [
+        [
+          [
+            287,
+            338,
+            352
+          ],
+          "record-000"
+        ],
+        [
+          [
+            329,
+            363,
+            430
+          ],
+          "record-004"
+        ],
+        [
+          [
+            237,
+            232,
+            267
+          ],
+          "record-001"
+        ],
+        [
+          [
+            null,
+            363,
+            430
+          ],
+          "record-009"
+        ],
+        [
+          [
+            237,
+            null,
+            267
+          ],
+          "record-002"
+        ],
+        [
+          [
+            null,
+            338,
+            267
+          ],
+          "record-003"
+        ],
+        [
+          [
+            null,
+            null,
+            267
+          ],
+          "record-007"
+        ],
+        [
+          [
+            null,
+            null,
+            null
+          ],
+          "record-005"
+        ]
+      ]
+    },
+    {
+      "complete_capacity": 7,
+      "complete_unit_closure": [
+        {
+          "destination": 233,
+          "order": 6,
+          "source": 223
+        },
+        {
+          "destination": 334,
+          "order": 2,
+          "source": 223
+        },
+        {
+          "destination": 384,
+          "order": 3,
+          "source": 223
+        },
+        {
+          "destination": 403,
+          "order": 3,
+          "source": 223
+        },
+        {
+          "destination": 424,
+          "order": 6,
+          "source": 223
+        },
+        {
+          "destination": 334,
+          "order": 3,
+          "source": 233
+        },
+        {
+          "destination": 384,
+          "order": 2,
+          "source": 233
+        },
+        {
+          "destination": 403,
+          "order": 6,
+          "source": 233
+        },
+        {
+          "destination": 424,
+          "order": 3,
+          "source": 233
+        },
+        {
+          "destination": 384,
+          "order": 6,
+          "source": 334
+        },
+        {
+          "destination": 403,
+          "order": 6,
+          "source": 334
+        },
+        {
+          "destination": 424,
+          "order": 3,
+          "source": 334
+        },
+        {
+          "destination": 403,
+          "order": 3,
+          "source": 384
+        },
+        {
+          "destination": 424,
+          "order": 6,
+          "source": 384
+        },
+        {
+          "destination": 424,
+          "order": 2,
+          "source": 403
+        }
+      ],
+      "family": "abelian groups",
+      "id": "cyclic-6",
+      "orders": [
+        {
+          "candidate": {
+            "minus": {
+              "record-000": 2,
+              "record-004": 2,
+              "record-005": 6,
+              "record-007": 2,
+              "record-009": 3,
+              "record-012": 1,
+              "record-019": 1
+            },
+            "obstruction": [
+              {
+                "modulus": 6,
+                "weights": [
+                  -1,
+                  -2,
+                  -4,
+                  -5,
+                  -3,
+                  0
+                ]
+              }
+            ],
+            "order": 6,
+            "plus": {
+              "record-001": 2,
+              "record-008": 6,
+              "record-010": 2,
+              "record-011": 4,
+              "record-013": 3
+            }
+          },
+          "destination": 233,
+          "order": 6,
+          "rational_unit": true,
+          "source": 403
+        },
+        {
+          "candidate": {
+            "minus": {
+              "record-000": 2,
+              "record-001": 1,
+              "record-010": 1,
+              "record-019": 1
+            },
+            "obstruction": [
+              {
+                "modulus": 6,
+                "weights": [
+                  -1,
+                  -2,
+                  -4,
+                  -5,
+                  -3,
+                  0
+                ]
+              }
+            ],
+            "order": 3,
+            "plus": {
+              "record-004": 1,
+              "record-007": 1,
+              "record-011": 1,
+              "record-012": 2
+            }
+          },
+          "destination": 223,
+          "order": 3,
+          "rational_unit": true,
+          "source": 403
+        },
+        {
+          "candidate": {
+            "minus": {
+              "record-000": 1,
+              "record-001": 2,
+              "record-008": 3,
+              "record-010": 2,
+              "record-011": 1
+            },
+            "obstruction": [
+              {
+                "modulus": 6,
+                "weights": [
+                  -1,
+                  -2,
+                  -4,
+                  -5,
+                  -3,
+                  0
+                ]
+              }
+            ],
+            "order": 3,
+            "plus": {
+              "record-004": 2,
+              "record-005": 3,
+              "record-007": 2,
+              "record-012": 1,
+              "record-019": 1
+            }
+          },
+          "destination": 334,
+          "order": 3,
+          "rational_unit": true,
+          "source": 233
+        }
+      ],
+      "records": [
+        [
+          "record-000",
+          382,
+          356,
+          403
+        ],
+        [
+          "record-001",
+          429,
+          334,
+          424
+        ],
+        [
+          "record-002",
+          400,
+          347,
+          424
+        ],
+        [
+          "record-003",
+          361,
+          289,
+          384
+        ],
+        [
+          "record-004",
+          382,
+          302,
+          424
+        ],
+        [
+          "record-005",
+          255,
+          334,
+          403
+        ],
+        [
+          "record-006",
+          382,
+          289,
+          334
+        ],
+        [
+          "record-007",
+          429,
+          301,
+          334
+        ],
+        [
+          "record-008",
+          255,
+          302,
+          233
+        ],
+        [
+          "record-009",
+          361,
+          302,
+          223
+        ],
+        [
+          "record-010",
+          400,
+          301,
+          403
+        ],
+        [
+          "record-011",
+          382,
+          334,
+          223
+        ],
+        [
+          "record-012",
+          400,
+          356,
+          223
+        ],
+        [
+          "record-013",
+          361,
+          356,
+          334
+        ],
+        [
+          "record-014",
+          429,
+          356,
+          233
+        ],
+        [
+          "record-015",
+          400,
+          289,
+          233
+        ],
+        [
+          "record-016",
+          429,
+          289,
+          403
+        ],
+        [
+          "record-017",
+          291,
+          289,
+          223
+        ],
+        [
+          "record-018",
+          361,
+          347,
+          403
+        ],
+        [
+          "record-019",
+          400,
+          302,
+          334
+        ],
+        [
+          "record-020",
+          291,
+          301,
+          233
+        ],
+        [
+          "record-021",
+          400,
+          334,
+          384
+        ],
+        [
+          "record-022",
+          255,
+          301,
+          223
+        ],
+        [
+          "record-023",
+          382,
+          301,
+          384
+        ],
+        [
+          "record-024",
+          361,
+          334,
+          233
+        ],
+        [
+          "record-025",
+          291,
+          302,
+          403
+        ],
+        [
+          "record-026",
+          291,
+          334,
+          334
+        ],
+        [
+          "record-027",
+          291,
+          347,
+          384
+        ],
+        [
+          "record-028",
+          361,
+          301,
+          424
+        ],
+        [
+          "record-029",
+          382,
+          347,
+          233
+        ],
+        [
+          "record-030",
+          255,
+          356,
+          384
+        ],
+        [
+          "record-031",
+          255,
+          347,
+          334
+        ],
+        [
+          "record-032",
+          429,
+          302,
+          384
+        ],
+        [
+          "record-033",
+          255,
+          289,
+          424
+        ],
+        [
+          "record-034",
+          291,
+          356,
+          424
+        ],
+        [
+          "record-035",
+          429,
+          347,
+          223
+        ]
+      ]
+    },
+    {
+      "complete_capacity": 7,
+      "complete_unit_closure": [
+        {
+          "destination": 218,
+          "order": 4,
+          "source": 213
+        },
+        {
+          "destination": 257,
+          "order": 4,
+          "source": 213
+        },
+        {
+          "destination": 316,
+          "order": 8,
+          "source": 213
+        },
+        {
+          "destination": 346,
+          "order": 8,
+          "source": 213
+        },
+        {
+          "destination": 371,
+          "order": 2,
+          "source": 213
+        },
+        {
+          "destination": 420,
+          "order": 8,
+          "source": 213
+        },
+        {
+          "destination": 434,
+          "order": 8,
+          "source": 213
+        },
+        {
+          "destination": 257,
+          "order": 2,
+          "source": 218
+        },
+        {
+          "destination": 316,
+          "order": 8,
+          "source": 218
+        },
+        {
+          "destination": 346,
+          "order": 8,
+          "source": 218
+        },
+        {
+          "destination": 371,
+          "order": 4,
+          "source": 218
+        },
+        {
+          "destination": 420,
+          "order": 8,
+          "source": 218
+        },
+        {
+          "destination": 434,
+          "order": 8,
+          "source": 218
+        },
+        {
+          "destination": 316,
+          "order": 8,
+          "source": 257
+        },
+        {
+          "destination": 346,
+          "order": 8,
+          "source": 257
+        },
+        {
+          "destination": 371,
+          "order": 4,
+          "source": 257
+        },
+        {
+          "destination": 420,
+          "order": 8,
+          "source": 257
+        },
+        {
+          "destination": 434,
+          "order": 8,
+          "source": 257
+        },
+        {
+          "destination": 346,
+          "order": 4,
+          "source": 316
+        },
+        {
+          "destination": 371,
+          "order": 8,
+          "source": 316
+        },
+        {
+          "destination": 420,
+          "order": 4,
+          "source": 316
+        },
+        {
+          "destination": 434,
+          "order": 2,
+          "source": 316
+        },
+        {
+          "destination": 371,
+          "order": 8,
+          "source": 346
+        },
+        {
+          "destination": 420,
+          "order": 2,
+          "source": 346
+        },
+        {
+          "destination": 434,
+          "order": 4,
+          "source": 346
+        },
+        {
+          "destination": 420,
+          "order": 8,
+          "source": 371
+        },
+        {
+          "destination": 434,
+          "order": 8,
+          "source": 371
+        },
+        {
+          "destination": 434,
+          "order": 4,
+          "source": 420
+        }
+      ],
+      "family": "abelian groups",
+      "id": "cyclic-8",
+      "orders": [
+        {
+          "candidate": {
+            "minus": {
+              "record-000": 2,
+              "record-004": 1,
+              "record-007": 6,
+              "record-009": 2,
+              "record-014": 3,
+              "record-015": 3,
+              "record-017": 5,
+              "record-018": 4
+            },
+            "obstruction": [
+              {
+                "modulus": 8,
+                "weights": [
+                  -3,
+                  -1,
+                  -5,
+                  -4,
+                  -2,
+                  -7,
+                  -6,
+                  0
+                ]
+              }
+            ],
+            "order": 8,
+            "plus": {
+              "record-001": 6,
+              "record-006": 4,
+              "record-008": 2,
+              "record-010": 2,
+              "record-011": 1,
+              "record-012": 5,
+              "record-013": 6
+            }
+          },
+          "destination": 257,
+          "order": 8,
+          "rational_unit": true,
+          "source": 434
+        },
+        {
+          "candidate": {
+            "minus": {
+              "record-000": 2,
+              "record-004": 1,
+              "record-007": 2,
+              "record-009": 2,
+              "record-014": 3,
+              "record-017": 1
+            },
+            "obstruction": [
+              {
+                "modulus": 8,
+                "weights": [
+                  -3,
+                  -1,
+                  -5,
+                  -4,
+                  -2,
+                  -7,
+                  -6,
+                  0
+                ]
+              }
+            ],
+            "order": 4,
+            "plus": {
+              "record-001": 2,
+              "record-008": 2,
+              "record-010": 2,
+              "record-011": 1,
+              "record-012": 1,
+              "record-013": 2,
+              "record-015": 1
+            }
+          },
+          "destination": 346,
+          "order": 4,
+          "rational_unit": true,
+          "source": 434
+        },
+        {
+          "candidate": {
+            "minus": {
+              "record-001": 2,
+              "record-009": 2,
+              "record-010": 2,
+              "record-011": 1,
+              "record-012": 1,
+              "record-013": 2,
+              "record-014": 1
+            },
+            "obstruction": [
+              {
+                "modulus": 8,
+                "weights": [
+                  -3,
+                  -1,
+                  -5,
+                  -4,
+                  -2,
+                  -7,
+                  -6,
+                  0
+                ]
+              }
+            ],
+            "order": 4,
+            "plus": {
+              "record-000": 2,
+              "record-004": 1,
+              "record-007": 2,
+              "record-008": 2,
+              "record-015": 3,
+              "record-017": 1
+            }
+          },
+          "destination": 213,
+          "order": 4,
+          "rational_unit": true,
+          "source": 257
+        }
+      ],
+      "records": [
+        [
+          "record-000",
+          225,
+          256,
+          213
+        ],
+        [
+          "record-001",
+          258,
+          382,
+          257
+        ],
+        [
+          "record-002",
+          225,
+          317,
+          218
+        ],
+        [
+          "record-003",
+          409,
+          382,
+          371
+        ],
+        [
+          "record-004",
+          271,
+          424,
+          420
+        ],
+        [
+          "record-005",
+          378,
+          317,
+          316
+        ],
+        [
+          "record-006",
+          378,
+          424,
+          257
+        ],
+        [
+          "record-007",
+          258,
+          246,
+          371
+        ],
+        [
+          "record-008",
+          273,
+          317,
+          213
+        ],
+        [
+          "record-009",
+          271,
+          317,
+          257
+        ],
+        [
+          "record-010",
+          225,
+          424,
+          346
+        ],
+        [
+          "record-011",
+          273,
+          246,
+          346
+        ],
+        [
+          "record-012",
+          211,
+          246,
+          420
+        ],
+        [
+          "record-013",
+          271,
+          256,
+          371
+        ],
+        [
+          "record-014",
+          273,
+          382,
+          434
+        ],
+        [
+          "record-015",
+          271,
+          382,
+          346
+        ],
+        [
+          "record-016",
+          211,
+          256,
+          218
+        ],
+        [
+          "record-017",
+          211,
+          424,
+          434
+        ],
+        [
+          "record-018",
+          378,
+          256,
+          420
+        ],
+        [
+          "record-019",
+          211,
+          317,
+          371
+        ],
+        [
+          "record-020",
+          273,
+          424,
+          316
+        ],
+        [
+          "record-021",
+          262,
+          317,
+          420
+        ],
+        [
+          "record-022",
+          225,
+          296,
+          371
+        ],
+        [
+          "record-023",
+          262,
+          424,
+          371
+        ],
+        [
+          "record-024",
+          225,
+          384,
+          257
+        ],
+        [
+          "record-025",
+          273,
+          239,
+          420
+        ],
+        [
+          "record-026",
+          378,
+          382,
+          218
+        ],
+        [
+          "record-027",
+          378,
+          239,
+          371
+        ],
+        [
+          "record-028",
+          271,
+          384,
+          218
+        ],
+        [
+          "record-029",
+          378,
+          296,
+          346
+        ],
+        [
+          "record-030",
+          225,
+          246,
+          434
+        ],
+        [
+          "record-031",
+          258,
+          424,
+          218
+        ],
+        [
+          "record-032",
+          271,
+          296,
+          213
+        ],
+        [
+          "record-033",
+          378,
+          246,
+          213
+        ],
+        [
+          "record-034",
+          258,
+          317,
+          434
+        ],
+        [
+          "record-035",
+          409,
+          256,
+          316
+        ],
+        [
+          "record-036",
+          262,
+          246,
+          257
+        ],
+        [
+          "record-037",
+          273,
+          384,
+          371
+        ],
+        [
+          "record-038",
+          262,
+          239,
+          218
+        ],
+        [
+          "record-039",
+          258,
+          384,
+          316
+        ],
+        [
+          "record-040",
+          258,
+          256,
+          346
+        ],
+        [
+          "record-041",
+          409,
+          296,
+          434
+        ],
+        [
+          "record-042",
+          211,
+          384,
+          213
+        ],
+        [
+          "record-043",
+          271,
+          246,
+          316
+        ],
+        [
+          "record-044",
+          262,
+          384,
+          346
+        ],
+        [
+          "record-045",
+          225,
+          382,
+          420
+        ],
+        [
+          "record-046",
+          211,
+          382,
+          316
+        ],
+        [
+          "record-047",
+          262,
+          382,
+          213
+        ],
+        [
+          "record-048",
+          258,
+          239,
+          213
+        ],
+        [
+          "record-049",
+          409,
+          384,
+          420
+        ],
+        [
+          "record-050",
+          211,
+          239,
+          346
+        ],
+        [
+          "record-051",
+          378,
+          384,
+          434
+        ],
+        [
+          "record-052",
+          409,
+          317,
+          346
+        ],
+        [
+          "record-053",
+          273,
+          256,
+          257
+        ],
+        [
+          "record-054",
+          262,
+          296,
+          316
+        ],
+        [
+          "record-055",
+          258,
+          296,
+          420
+        ],
+        [
+          "record-056",
+          271,
+          239,
+          434
+        ],
+        [
+          "record-057",
+          409,
+          246,
+          218
+        ],
+        [
+          "record-058",
+          211,
+          296,
+          257
+        ],
+        [
+          "record-059",
+          409,
+          239,
+          257
+        ],
+        [
+          "record-060",
+          273,
+          296,
+          218
+        ],
+        [
+          "record-061",
+          225,
+          239,
+          316
+        ],
+        [
+          "record-062",
+          409,
+          424,
+          213
+        ],
+        [
+          "record-063",
+          262,
+          256,
+          434
+        ]
+      ]
+    },
+    {
+      "complete_capacity": 7,
+      "complete_unit_closure": [
+        {
+          "destination": 305,
+          "order": 9,
+          "source": 236
+        },
+        {
+          "destination": 307,
+          "order": 9,
+          "source": 236
+        },
+        {
+          "destination": 328,
+          "order": 3,
+          "source": 236
+        },
+        {
+          "destination": 349,
+          "order": 9,
+          "source": 236
+        },
+        {
+          "destination": 377,
+          "order": 9,
+          "source": 236
+        },
+        {
+          "destination": 385,
+          "order": 3,
+          "source": 236
+        },
+        {
+          "destination": 410,
+          "order": 9,
+          "source": 236
+        },
+        {
+          "destination": 443,
+          "order": 9,
+          "source": 236
+        },
+        {
+          "destination": 307,
+          "order": 9,
+          "source": 305
+        },
+        {
+          "destination": 328,
+          "order": 9,
+          "source": 305
+        },
+        {
+          "destination": 349,
+          "order": 3,
+          "source": 305
+        },
+        {
+          "destination": 377,
+          "order": 9,
+          "source": 305
+        },
+        {
+          "destination": 385,
+          "order": 9,
+          "source": 305
+        },
+        {
+          "destination": 410,
+          "order": 9,
+          "source": 305
+        },
+        {
+          "destination": 443,
+          "order": 3,
+          "source": 305
+        },
+        {
+          "destination": 328,
+          "order": 9,
+          "source": 307
+        },
+        {
+          "destination": 349,
+          "order": 9,
+          "source": 307
+        },
+        {
+          "destination": 377,
+          "order": 3,
+          "source": 307
+        },
+        {
+          "destination": 385,
+          "order": 9,
+          "source": 307
+        },
+        {
+          "destination": 410,
+          "order": 3,
+          "source": 307
+        },
+        {
+          "destination": 443,
+          "order": 9,
+          "source": 307
+        },
+        {
+          "destination": 349,
+          "order": 9,
+          "source": 328
+        },
+        {
+          "destination": 377,
+          "order": 9,
+          "source": 328
+        },
+        {
+          "destination": 385,
+          "order": 3,
+          "source": 328
+        },
+        {
+          "destination": 410,
+          "order": 9,
+          "source": 328
+        },
+        {
+          "destination": 443,
+          "order": 9,
+          "source": 328
+        },
+        {
+          "destination": 377,
+          "order": 9,
+          "source": 349
+        },
+        {
+          "destination": 385,
+          "order": 9,
+          "source": 349
+        },
+        {
+          "destination": 410,
+          "order": 9,
+          "source": 349
+        },
+        {
+          "destination": 443,
+          "order": 3,
+          "source": 349
+        },
+        {
+          "destination": 385,
+          "order": 9,
+          "source": 377
+        },
+        {
+          "destination": 410,
+          "order": 3,
+          "source": 377
+        },
+        {
+          "destination": 443,
+          "order": 9,
+          "source": 377
+        },
+        {
+          "destination": 410,
+          "order": 9,
+          "source": 385
+        },
+        {
+          "destination": 443,
+          "order": 9,
+          "source": 385
+        },
+        {
+          "destination": 443,
+          "order": 9,
+          "source": 410
+        }
+      ],
+      "family": "abelian groups",
+      "id": "cyclic-9",
+      "orders": [
+        {
+          "candidate": {
+            "minus": {
+              "record-001": 1,
+              "record-004": 4,
+              "record-005": 4,
+              "record-010": 2,
+              "record-013": 4,
+              "record-014": 1,
+              "record-016": 5,
+              "record-019": 1,
+              "record-023": 4,
+              "record-024": 8
+            },
+            "obstruction": [
+              {
+                "modulus": 9,
+                "weights": [
+                  5,
+                  3,
+                  1,
+                  2,
+                  6,
+                  4,
+                  -1,
+                  7,
+                  0
+                ]
+              }
+            ],
+            "order": 9,
+            "plus": {
+              "record-002": 4,
+              "record-003": 1,
+              "record-009": 4,
+              "record-011": 2,
+              "record-012": 4,
+              "record-015": 9,
+              "record-017": 5,
+              "record-021": 1,
+              "record-022": 1,
+              "record-026": 3
+            }
+          },
+          "destination": 410,
+          "order": 9,
+          "rational_unit": true,
+          "source": 385
+        },
+        {
+          "candidate": {
+            "minus": {
+              "record-003": 7,
+              "record-004": 8,
+              "record-005": 8,
+              "record-009": 10,
+              "record-010": 13,
+              "record-012": 10,
+              "record-014": 2,
+              "record-017": 17,
+              "record-019": 2,
+              "record-024": 7,
+              "record-026": 3
+            },
+            "obstruction": [
+              {
+                "modulus": 9,
+                "weights": [
+                  5,
+                  3,
+                  1,
+                  2,
+                  6,
+                  4,
+                  -1,
+                  7,
+                  0
+                ]
+              }
+            ],
+            "order": 9,
+            "plus": {
+              "record-000": 9,
+              "record-001": 7,
+              "record-002": 8,
+              "record-011": 13,
+              "record-013": 10,
+              "record-016": 17,
+              "record-021": 2,
+              "record-022": 11,
+              "record-023": 10
+            }
+          },
+          "destination": 349,
+          "order": 9,
+          "rational_unit": true,
+          "source": 385
+        },
+        {
+          "candidate": {
+            "minus": {
+              "record-003": 2,
+              "record-005": 1,
+              "record-009": 8,
+              "record-010": 5,
+              "record-012": 8,
+              "record-015": 9,
+              "record-017": 10,
+              "record-019": 7,
+              "record-022": 2,
+              "record-026": 6
+            },
+            "obstruction": [
+              {
+                "modulus": 9,
+                "weights": [
+                  5,
+                  3,
+                  1,
+                  2,
+                  6,
+                  4,
+                  -1,
+                  7,
+                  0
+                ]
+              }
+            ],
+            "order": 9,
+            "plus": {
+              "record-001": 2,
+              "record-002": 1,
+              "record-004": 8,
+              "record-011": 5,
+              "record-013": 8,
+              "record-014": 2,
+              "record-016": 10,
+              "record-021": 7,
+              "record-023": 8,
+              "record-024": 7
+            }
+          },
+          "destination": 443,
+          "order": 9,
+          "rational_unit": true,
+          "source": 410
+        }
+      ],
+      "records": [
+        [
+          "record-000",
+          235,
+          398,
+          349
+        ],
+        [
+          "record-001",
+          360,
+          262,
+          305
+        ],
+        [
+          "record-002",
+          244,
+          445,
+          443
+        ],
+        [
+          "record-003",
+          360,
+          351,
+          328
+        ],
+        [
+          "record-004",
+          366,
+          370,
+          443
+        ],
+        [
+          "record-005",
+          235,
+          445,
+          305
+        ],
+        [
+          "record-006",
+          305,
+          445,
+          377
+        ],
+        [
+          "record-007",
+          384,
+          262,
+          328
+        ],
+        [
+          "record-008",
+          384,
+          361,
+          410
+        ],
+        [
+          "record-009",
+          244,
+          216,
+          377
+        ],
+        [
+          "record-010",
+          244,
+          260,
+          307
+        ],
+        [
+          "record-011",
+          218,
+          260,
+          305
+        ],
+        [
+          "record-012",
+          444,
+          351,
+          305
+        ],
+        [
+          "record-013",
+          366,
+          398,
+          377
+        ],
+        [
+          "record-014",
+          244,
+          398,
+          305
+        ],
+        [
+          "record-015",
+          366,
+          262,
+          410
+        ],
+        [
+          "record-016",
+          244,
+          351,
+          236
+        ],
+        [
+          "record-017",
+          218,
+          398,
+          236
+        ],
+        [
+          "record-018",
+          338,
+          260,
+          443
+        ],
+        [
+          "record-019",
+          366,
+          354,
+          385
+        ],
+        [
+          "record-020",
+          444,
+          398,
+          307
+        ],
+        [
+          "record-021",
+          235,
+          354,
+          307
+        ],
+        [
+          "record-022",
+          218,
+          370,
+          307
+        ],
+        [
+          "record-023",
+          444,
+          216,
+          328
+        ],
+        [
+          "record-024",
+          218,
+          262,
+          385
+        ],
+        [
+          "record-025",
+          235,
+          216,
+          410
+        ],
+        [
+          "record-026",
+          235,
+          370,
+          328
+        ],
+        [
+          "record-027",
+          244,
+          361,
+          328
+        ],
+        [
+          "record-028",
+          360,
+          216,
+          307
+        ],
+        [
+          "record-029",
+          218,
+          216,
+          349
+        ],
+        [
+          "record-030",
+          444,
+          354,
+          236
+        ],
+        [
+          "record-031",
+          218,
+          445,
+          328
+        ],
+        [
+          "record-032",
+          366,
+          445,
+          307
+        ],
+        [
+          "record-033",
+          305,
+          351,
+          443
+        ],
+        [
+          "record-034",
+          218,
+          361,
+          377
+        ],
+        [
+          "record-035",
+          366,
+          260,
+          328
+        ],
+        [
+          "record-036",
+          444,
+          260,
+          385
+        ],
+        [
+          "record-037",
+          305,
+          370,
+          305
+        ],
+        [
+          "record-038",
+          384,
+          216,
+          443
+        ],
+        [
+          "record-039",
+          360,
+          445,
+          349
+        ],
+        [
+          "record-040",
+          360,
+          361,
+          385
+        ],
+        [
+          "record-041",
+          444,
+          370,
+          349
+        ],
+        [
+          "record-042",
+          444,
+          445,
+          410
+        ],
+        [
+          "record-043",
+          305,
+          398,
+          410
+        ],
+        [
+          "record-044",
+          384,
+          445,
+          236
+        ],
+        [
+          "record-045",
+          244,
+          262,
+          349
+        ],
+        [
+          "record-046",
+          244,
+          354,
+          410
+        ],
+        [
+          "record-047",
+          305,
+          354,
+          328
+        ],
+        [
+          "record-048",
+          338,
+          262,
+          236
+        ],
+        [
+          "record-049",
+          305,
+          260,
+          236
+        ],
+        [
+          "record-050",
+          235,
+          260,
+          377
+        ],
+        [
+          "record-051",
+          235,
+          361,
+          236
+        ],
+        [
+          "record-052",
+          338,
+          216,
+          305
+        ],
+        [
+          "record-053",
+          384,
+          370,
+          377
+        ],
+        [
+          "record-054",
+          244,
+          370,
+          385
+        ],
+        [
+          "record-055",
+          360,
+          260,
+          410
+        ],
+        [
+          "record-056",
+          384,
+          260,
+          349
+        ],
+        [
+          "record-057",
+          235,
+          262,
+          443
+        ],
+        [
+          "record-058",
+          338,
+          361,
+          307
+        ],
+        [
+          "record-059",
+          444,
+          262,
+          377
+        ],
+        [
+          "record-060",
+          338,
+          445,
+          385
+        ],
+        [
+          "record-061",
+          360,
+          370,
+          236
+        ],
+        [
+          "record-062",
+          384,
+          398,
+          385
+        ],
+        [
+          "record-063",
+          384,
+          354,
+          305
+        ],
+        [
+          "record-064",
+          218,
+          351,
+          410
+        ],
+        [
+          "record-065",
+          366,
+          351,
+          349
+        ],
+        [
+          "record-066",
+          338,
+          370,
+          410
+        ],
+        [
+          "record-067",
+          305,
+          262,
+          307
+        ],
+        [
+          "record-068",
+          444,
+          361,
+          443
+        ],
+        [
+          "record-069",
+          305,
+          361,
+          349
+        ],
+        [
+          "record-070",
+          338,
+          354,
+          349
+        ],
+        [
+          "record-071",
+          305,
+          216,
+          385
+        ],
+        [
+          "record-072",
+          338,
+          398,
+          328
+        ],
+        [
+          "record-073",
+          338,
+          351,
+          377
+        ],
+        [
+          "record-074",
+          384,
+          351,
+          307
+        ],
+        [
+          "record-075",
+          360,
+          354,
+          377
+        ],
+        [
+          "record-076",
+          360,
+          398,
+          443
+        ],
+        [
+          "record-077",
+          366,
+          216,
+          236
+        ],
+        [
+          "record-078",
+          366,
+          361,
+          305
+        ],
+        [
+          "record-079",
+          218,
+          354,
+          443
+        ],
+        [
+          "record-080",
+          235,
+          351,
+          385
+        ]
+      ]
+    },
+    {
+      "complete_capacity": 8,
+      "complete_unit_closure": [
+        {
+          "destination": 237,
+          "order": 1,
+          "source": 222
+        },
+        {
+          "destination": 239,
+          "order": 2,
+          "source": 222
+        },
+        {
+          "destination": 246,
+          "order": 2,
+          "source": 222
+        },
+        {
+          "destination": 264,
+          "order": 2,
+          "source": 222
+        },
+        {
+          "destination": 437,
+          "order": 1,
+          "source": 222
+        },
+        {
+          "destination": 239,
+          "order": 2,
+          "source": 237
+        },
+        {
+          "destination": 246,
+          "order": 2,
+          "source": 237
+        },
+        {
+          "destination": 264,
+          "order": 2,
+          "source": 237
+        },
+        {
+          "destination": 437,
+          "order": 1,
+          "source": 237
+        },
+        {
+          "destination": 246,
+          "order": 1,
+          "source": 239
+        },
+        {
+          "destination": 264,
+          "order": 1,
+          "source": 239
+        },
+        {
+          "destination": 437,
+          "order": 2,
+          "source": 239
+        },
+        {
+          "destination": 264,
+          "order": 1,
+          "source": 246
+        },
+        {
+          "destination": 437,
+          "order": 2,
+          "source": 246
+        },
+        {
+          "destination": 437,
+          "order": 2,
+          "source": 264
+        }
+      ],
+      "family": "nonabelian groups",
+      "id": "symmetric-group",
+      "native_menu_and_exchange": {
+        "exchange": {
+          "minus": {
+            "record-005": 1,
+            "record-011": 1,
+            "record-019": 1
+          },
+          "obstruction": [],
+          "order": 1,
+          "plus": {
+            "record-001": 1,
+            "record-033": 1,
+            "record-034": 1
+          }
+        },
+        "menu": [
+          [
+            [
+              238,
+              289,
+              437
+            ],
+            "record-002"
+          ],
+          [
+            [
+              263,
+              439,
+              239
+            ],
+            "record-000"
+          ],
+          [
+            [
+              232,
+              224,
+              246
+            ],
+            "record-019"
+          ],
+          [
+            [
+              238,
+              439,
+              437
+            ],
+            "record-033"
+          ],
+          [
+            [
+              238,
+              439,
+              239
+            ],
+            "record-034"
+          ],
+          [
+            [
+              238,
+              289,
+              239
+            ],
+            "record-011"
+          ],
+          [
+            [
+              263,
+              289,
+              239
+            ],
+            "record-001"
+          ],
+          [
+            [
+              263,
+              289,
+              437
+            ],
+            "record-005"
+          ]
+        ],
+        "pair": [
+          264,
+          246
+        ]
+      },
+      "orders": [
+        {
+          "candidate": {
+            "minus": {
+              "record-003": 1,
+              "record-007": 1,
+              "record-008": 1,
+              "record-009": 1,
+              "record-010": 1
+            },
+            "obstruction": [],
+            "order": 1,
+            "plus": {
+              "record-011": 1,
+              "record-012": 1,
+              "record-013": 2,
+              "record-015": 1
+            }
+          },
+          "destination": 237,
+          "order": 1,
+          "rational_unit": true,
+          "source": 222
+        },
+        {
+          "candidate": {
+            "minus": {
+              "record-001": 1,
+              "record-003": 2,
+              "record-007": 1,
+              "record-008": 2,
+              "record-009": 1,
+              "record-010": 2
+            },
+            "obstruction": [
+              {
+                "modulus": 2,
+                "weights": [
+                  2,
+                  4,
+                  5,
+                  1,
+                  3,
+                  0
+                ]
+              }
+            ],
+            "order": 2,
+            "plus": {
+              "record-000": 2,
+              "record-011": 2,
+              "record-012": 2,
+              "record-013": 2,
+              "record-015": 1
+            }
+          },
+          "destination": 264,
+          "order": 2,
+          "rational_unit": true,
+          "source": 222
+        },
+        {
+          "candidate": {
+            "minus": {
+              "record-003": 2,
+              "record-007": 2,
+              "record-008": 2,
+              "record-009": 1,
+              "record-010": 1
+            },
+            "obstruction": [],
+            "order": 1,
+            "plus": {
+              "record-011": 1,
+              "record-012": 2,
+              "record-013": 3,
+              "record-015": 2
+            }
+          },
+          "destination": 237,
+          "order": 1,
+          "rational_unit": true,
+          "source": 437
+        }
+      ],
+      "records": [
+        [
+          "record-000",
+          238,
+          282,
+          264
+        ],
+        [
+          "record-001",
+          238,
+          439,
+          246
+        ],
+        [
+          "record-002",
+          294,
+          282,
+          239
+        ],
+        [
+          "record-003",
+          351,
+          282,
+          437
+        ],
+        [
+          "record-004",
+          317,
+          282,
+          246
+        ],
+        [
+          "record-005",
+          238,
+          224,
+          239
+        ],
+        [
+          "record-006",
+          294,
+          439,
+          264
+        ],
+        [
+          "record-007",
+          263,
+          225,
+          246
+        ],
+        [
+          "record-008",
+          238,
+          289,
+          237
+        ],
+        [
+          "record-009",
+          263,
+          439,
+          222
+        ],
+        [
+          "record-010",
+          232,
+          282,
+          222
+        ],
+        [
+          "record-011",
+          232,
+          439,
+          437
+        ],
+        [
+          "record-012",
+          351,
+          289,
+          246
+        ],
+        [
+          "record-013",
+          263,
+          282,
+          237
+        ],
+        [
+          "record-014",
+          232,
+          225,
+          264
+        ],
+        [
+          "record-015",
+          238,
+          225,
+          222
+        ],
+        [
+          "record-016",
+          351,
+          225,
+          239
+        ],
+        [
+          "record-017",
+          317,
+          283,
+          222
+        ],
+        [
+          "record-018",
+          351,
+          224,
+          222
+        ],
+        [
+          "record-019",
+          263,
+          289,
+          264
+        ],
+        [
+          "record-020",
+          351,
+          283,
+          264
+        ],
+        [
+          "record-021",
+          232,
+          224,
+          237
+        ],
+        [
+          "record-022",
+          294,
+          283,
+          237
+        ],
+        [
+          "record-023",
+          294,
+          289,
+          222
+        ],
+        [
+          "record-024",
+          317,
+          224,
+          264
+        ],
+        [
+          "record-025",
+          317,
+          439,
+          239
+        ],
+        [
+          "record-026",
+          294,
+          225,
+          437
+        ],
+        [
+          "record-027",
+          263,
+          283,
+          239
+        ],
+        [
+          "record-028",
+          232,
+          283,
+          246
+        ],
+        [
+          "record-029",
+          317,
+          225,
+          237
+        ],
+        [
+          "record-030",
+          294,
+          224,
+          246
+        ],
+        [
+          "record-031",
+          351,
+          439,
+          237
+        ],
+        [
+          "record-032",
+          238,
+          283,
+          437
+        ],
+        [
+          "record-033",
+          232,
+          289,
+          239
+        ],
+        [
+          "record-034",
+          263,
+          224,
+          437
+        ],
+        [
+          "record-035",
+          317,
+          289,
+          437
+        ]
+      ]
+    },
+    {
+      "complete_capacity": 8,
+      "complete_unit_closure": [
+        {
+          "destination": 270,
+          "order": 1,
+          "source": 249
+        },
+        {
+          "destination": 291,
+          "order": 4,
+          "source": 249
+        },
+        {
+          "destination": 304,
+          "order": 4,
+          "source": 249
+        },
+        {
+          "destination": 324,
+          "order": 2,
+          "source": 249
+        },
+        {
+          "destination": 329,
+          "order": 4,
+          "source": 249
+        },
+        {
+          "destination": 361,
+          "order": 4,
+          "source": 249
+        },
+        {
+          "destination": 426,
+          "order": 2,
+          "source": 249
+        },
+        {
+          "destination": 291,
+          "order": 4,
+          "source": 270
+        },
+        {
+          "destination": 304,
+          "order": 4,
+          "source": 270
+        },
+        {
+          "destination": 324,
+          "order": 2,
+          "source": 270
+        },
+        {
+          "destination": 329,
+          "order": 4,
+          "source": 270
+        },
+        {
+          "destination": 361,
+          "order": 4,
+          "source": 270
+        },
+        {
+          "destination": 426,
+          "order": 2,
+          "source": 270
+        },
+        {
+          "destination": 304,
+          "order": 2,
+          "source": 291
+        },
+        {
+          "destination": 324,
+          "order": 4,
+          "source": 291
+        },
+        {
+          "destination": 329,
+          "order": 1,
+          "source": 291
+        },
+        {
+          "destination": 361,
+          "order": 2,
+          "source": 291
+        },
+        {
+          "destination": 426,
+          "order": 4,
+          "source": 291
+        },
+        {
+          "destination": 324,
+          "order": 4,
+          "source": 304
+        },
+        {
+          "destination": 329,
+          "order": 2,
+          "source": 304
+        },
+        {
+          "destination": 361,
+          "order": 1,
+          "source": 304
+        },
+        {
+          "destination": 426,
+          "order": 4,
+          "source": 304
+        },
+        {
+          "destination": 329,
+          "order": 4,
+          "source": 324
+        },
+        {
+          "destination": 361,
+          "order": 4,
+          "source": 324
+        },
+        {
+          "destination": 426,
+          "order": 1,
+          "source": 324
+        },
+        {
+          "destination": 361,
+          "order": 2,
+          "source": 329
+        },
+        {
+          "destination": 426,
+          "order": 4,
+          "source": 329
+        },
+        {
+          "destination": 426,
+          "order": 4,
+          "source": 361
+        }
+      ],
+      "family": "nontrivial Latin table",
+      "id": "symmetric Latin trade",
+      "native_menu_and_exchange": {
+        "exchange": {
+          "minus": {
+            "record-000": 1,
+            "record-051": 1,
+            "record-055": 1
+          },
+          "obstruction": [],
+          "order": 1,
+          "plus": {
+            "record-007": 1,
+            "record-017": 1,
+            "record-038": 1
+          }
+        },
+        "menu": [
+          [
+            [
+              270,
+              437,
+              324
+            ],
+            "record-001"
+          ],
+          [
+            [
+              338,
+              411,
+              304
+            ],
+            "record-005"
+          ],
+          [
+            [
+              214,
+              235,
+              329
+            ],
+            "record-000"
+          ],
+          [
+            [
+              270,
+              411,
+              324
+            ],
+            "record-038"
+          ],
+          [
+            [
+              270,
+              411,
+              304
+            ],
+            "record-017"
+          ],
+          [
+            [
+              270,
+              437,
+              304
+            ],
+            "record-051"
+          ],
+          [
+            [
+              338,
+              437,
+              304
+            ],
+            "record-007"
+          ],
+          [
+            [
+              338,
+              437,
+              324
+            ],
+            "record-055"
+          ]
+        ],
+        "pair": [
+          291,
+          329
+        ]
+      },
+      "orders": [
+        {
+          "candidate": {
+            "minus": {
+              "record-000": 13,
+              "record-002": 9,
+              "record-004": 17,
+              "record-005": 15,
+              "record-006": 15,
+              "record-008": 3,
+              "record-010": 6,
+              "record-012": 9,
+              "record-013": 13,
+              "record-015": 15,
+              "record-016": 9,
+              "record-023": 9
+            },
+            "obstruction": [
+              {
+                "modulus": 4,
+                "weights": [
+                  6,
+                  10,
+                  3,
+                  5,
+                  4,
+                  7,
+                  9,
+                  0
+                ]
+              }
+            ],
+            "order": 4,
+            "plus": {
+              "record-001": 17,
+              "record-003": 15,
+              "record-007": 9,
+              "record-009": 7,
+              "record-011": 23,
+              "record-014": 6,
+              "record-017": 10,
+              "record-018": 13,
+              "record-020": 15,
+              "record-022": 18
+            }
+          },
+          "destination": 426,
+          "order": 4,
+          "rational_unit": true,
+          "source": 361
+        },
+        {
+          "candidate": {
+            "minus": {
+              "record-000": 1,
+              "record-002": 1,
+              "record-004": 2,
+              "record-005": 2,
+              "record-006": 2,
+              "record-010": 1,
+              "record-012": 2,
+              "record-013": 1,
+              "record-015": 2,
+              "record-016": 1,
+              "record-023": 1
+            },
+            "obstruction": [],
+            "order": 1,
+            "plus": {
+              "record-001": 2,
+              "record-003": 2,
+              "record-007": 1,
+              "record-009": 1,
+              "record-011": 3,
+              "record-014": 1,
+              "record-017": 1,
+              "record-018": 1,
+              "record-020": 2,
+              "record-022": 2
+            }
+          },
+          "destination": 291,
+          "order": 1,
+          "rational_unit": true,
+          "source": 329
+        },
+        {
+          "candidate": {
+            "minus": {
+              "record-000": 1,
+              "record-002": 1,
+              "record-004": 2,
+              "record-005": 2,
+              "record-006": 1,
+              "record-008": 1,
+              "record-012": 1,
+              "record-013": 1,
+              "record-015": 1,
+              "record-016": 1,
+              "record-023": 1
+            },
+            "obstruction": [],
+            "order": 1,
+            "plus": {
+              "record-001": 2,
+              "record-003": 1,
+              "record-007": 1,
+              "record-009": 1,
+              "record-011": 2,
+              "record-017": 1,
+              "record-018": 1,
+              "record-020": 2,
+              "record-022": 2
+            }
+          },
+          "destination": 304,
+          "order": 1,
+          "rational_unit": true,
+          "source": 361
+        }
+      ],
+      "records": [
+        [
+          "record-000",
+          338,
+          437,
+          291
+        ],
+        [
+          "record-001",
+          356,
+          450,
+          249
+        ],
+        [
+          "record-002",
+          356,
+          411,
+          361
+        ],
+        [
+          "record-003",
+          414,
+          367,
+          270
+        ],
+        [
+          "record-004",
+          214,
+          235,
+          249
+        ],
+        [
+          "record-005",
+          356,
+          417,
+          324
+        ],
+        [
+          "record-006",
+          414,
+          309,
+          304
+        ],
+        [
+          "record-007",
+          270,
+          411,
+          329
+        ],
+        [
+          "record-008",
+          338,
+          309,
+          361
+        ],
+        [
+          "record-009",
+          356,
+          235,
+          291
+        ],
+        [
+          "record-010",
+          214,
+          386,
+          270
+        ],
+        [
+          "record-011",
+          214,
+          450,
+          361
+        ],
+        [
+          "record-012",
+          338,
+          450,
+          329
+        ],
+        [
+          "record-013",
+          319,
+          450,
+          324
+        ],
+        [
+          "record-014",
+          386,
+          386,
+          291
+        ],
+        [
+          "record-015",
+          386,
+          367,
+          361
+        ],
+        [
+          "record-016",
+          386,
+          450,
+          270
+        ],
+        [
+          "record-017",
+          338,
+          235,
+          324
+        ],
+        [
+          "record-018",
+          319,
+          437,
+          426
+        ],
+        [
+          "record-019",
+          214,
+          417,
+          329
+        ],
+        [
+          "record-020",
+          338,
+          417,
+          304
+        ],
+        [
+          "record-021",
+          357,
+          411,
+          426
+        ],
+        [
+          "record-022",
+          386,
+          309,
+          324
+        ],
+        [
+          "record-023",
+          270,
+          450,
+          426
+        ],
+        [
+          "record-024",
+          270,
+          309,
+          270
+        ],
+        [
+          "record-025",
+          414,
+          386,
+          324
+        ],
+        [
+          "record-026",
+          356,
+          367,
+          304
+        ],
+        [
+          "record-027",
+          319,
+          411,
+          291
+        ],
+        [
+          "record-028",
+          214,
+          309,
+          291
+        ],
+        [
+          "record-029",
+          414,
+          417,
+          361
+        ],
+        [
+          "record-030",
+          357,
+          309,
+          329
+        ],
+        [
+          "record-031",
+          357,
+          367,
+          324
+        ],
+        [
+          "record-032",
+          414,
+          437,
+          329
+        ],
+        [
+          "record-033",
+          356,
+          309,
+          426
+        ],
+        [
+          "record-034",
+          270,
+          437,
+          324
+        ],
+        [
+          "record-035",
+          270,
+          367,
+          291
+        ],
+        [
+          "record-036",
+          386,
+          411,
+          304
+        ],
+        [
+          "record-037",
+          214,
+          367,
+          426
+        ],
+        [
+          "record-038",
+          214,
+          437,
+          304
+        ],
+        [
+          "record-039",
+          414,
+          450,
+          291
+        ],
+        [
+          "record-040",
+          357,
+          437,
+          361
+        ],
+        [
+          "record-041",
+          386,
+          437,
+          249
+        ],
+        [
+          "record-042",
+          357,
+          417,
+          291
+        ],
+        [
+          "record-043",
+          357,
+          235,
+          270
+        ],
+        [
+          "record-044",
+          338,
+          386,
+          426
+        ],
+        [
+          "record-045",
+          319,
+          417,
+          270
+        ],
+        [
+          "record-046",
+          338,
+          411,
+          270
+        ],
+        [
+          "record-047",
+          356,
+          386,
+          329
+        ],
+        [
+          "record-048",
+          319,
+          367,
+          329
+        ],
+        [
+          "record-049",
+          319,
+          309,
+          249
+        ],
+        [
+          "record-050",
+          386,
+          235,
+          329
+        ],
+        [
+          "record-051",
+          214,
+          411,
+          324
+        ],
+        [
+          "record-052",
+          357,
+          386,
+          249
+        ],
+        [
+          "record-053",
+          414,
+          411,
+          249
+        ],
+        [
+          "record-054",
+          319,
+          235,
+          361
+        ],
+        [
+          "record-055",
+          270,
+          235,
+          304
+        ],
+        [
+          "record-056",
+          356,
+          437,
+          270
+        ],
+        [
+          "record-057",
+          270,
+          417,
+          249
+        ],
+        [
+          "record-058",
+          386,
+          417,
+          426
+        ],
+        [
+          "record-059",
+          270,
+          386,
+          361
+        ],
+        [
+          "record-060",
+          319,
+          386,
+          304
+        ],
+        [
+          "record-061",
+          338,
+          367,
+          249
+        ],
+        [
+          "record-062",
+          357,
+          450,
+          304
+        ],
+        [
+          "record-063",
+          414,
+          235,
+          426
+        ]
+      ]
+    }
+  ],
+  "seed": 1936801061,
+  "sparse_menus_checked": 8,
+  "tamper_rejections": 1
+}
