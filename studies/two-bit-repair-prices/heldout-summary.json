@@ -1,0 +1,83 @@
+{
+  "number": 3,
+  "round": 1,
+  "version": 1,
+  "status": "VERIFIED",
+  "decision": "CERTIFIED_JOINT_TWO_BIT_REPAIR_PRICE_INTERVAL",
+  "freeze_sha256": "a386a2075e5cff24f305bb3e70c1361f8e0d9e89ff8f34b7f1ff758c73ed2132",
+  "packet_sha256": "011206350a2c54cfff19c470c9e1e745c824f6c5eae7ab3d2b1167ac3f5330ba",
+  "researcher_packet_sha256": "73e4033d1a827917d54901c55cb1fca07ec9909cffffa8f5ecafcd677336a719",
+  "binary_optimum_checks": 102,
+  "configurations": 36,
+  "corrupted_witnesses_rejected": 34,
+  "current_cases": 29,
+  "direct_native_enumerations": 30,
+  "rotation_refusals": 2,
+  "sphere_phase_cases": 5,
+  "strict_price_fiber_instances": 16,
+  "strict_metric_collision_examples": [
+    {
+      "binary_prices": [
+        "2",
+        "2",
+        "2"
+      ],
+      "native_prices": {
+        "same-triple-0-lower": "3",
+        "same-triple-0-interior": "7/2",
+        "same-triple-0-upper": "4",
+        "same-triple-0-saturated": "4"
+      }
+    },
+    {
+      "binary_prices": [
+        "3",
+        "4",
+        "5"
+      ],
+      "native_prices": {
+        "same-triple-1-lower": "6",
+        "same-triple-1-interior": "13/2",
+        "same-triple-1-upper": "7",
+        "same-triple-1-saturated": "7"
+      }
+    },
+    {
+      "binary_prices": [
+        "19/12",
+        "13/7",
+        "17/9"
+      ],
+      "native_prices": {
+        "same-triple-2-lower": "1343/504",
+        "same-triple-2-interior": "3077/1008",
+        "same-triple-2-upper": "289/84",
+        "same-triple-2-saturated": "289/84"
+      }
+    },
+    {
+      "binary_prices": [
+        "4",
+        "5",
+        "6"
+      ],
+      "native_prices": {
+        "same-triple-3-lower": "15/2",
+        "same-triple-3-interior": "33/4",
+        "same-triple-3-upper": "9",
+        "same-triple-3-saturated": "9"
+      }
+    }
+  ],
+  "original_anchored_phase_prices": {
+    "original-cycle-bridges": "2/5",
+    "original-wheel": "47/21",
+    "original-prism": "37/20",
+    "k4-original-1": "3",
+    "k4-original-4": "4",
+    "ordered-k4-nonsphere": "19/6",
+    "ordered-k4-malformed": "38/35"
+  },
+  "scope": "Exact binary price projections and full sharp conditional interval for strict positive rational triangle prices. Exact named finite two-bit currents and sphere-only original phase reconstruction. The three-price interface loses joint information. Whole-input exact controls agree and no discovery, speed or priority claim is inferred.",
+  "actual_account_charges": null
+}

@@ -1,0 +1,38 @@
+{
+  "round": 1,
+  "number": 2,
+  "decision": "ACCEPT_FREEZE",
+  "status": "FROZEN",
+  "time_utc": "2026-12-07T03:44:39.524058+00:00",
+  "reviewer_role": "Codex independent mathematical and original decision coordinator",
+  "heldout_opened": false,
+  "freeze_sha256": "a386a2075e5cff24f305bb3e70c1361f8e0d9e89ff8f34b7f1ff758c73ed2132",
+  "seed": 24019869,
+  "independent_sha256": {
+    "development.py": "6da80ba6c438fc64508cfbf73aa923ed34e1c2894b1e5d098f10f8467fa0e762",
+    "local_guard.py": "00110db0583efb4ed508caeec7d1f76c213196bce82fe3a7d9eb0439d019652a",
+    "repair_cases.py": "6b394788d5aa0ced7a0649e8054bb21bec08477e6ec9dc30e2c32d7eb46ed7d0",
+    "repair_reference.py": "9873b47b26399b48edab10e2b90bbaa795e9c4cfee48a3ffb720e8ac659f1f02",
+    "repair_score.py": "293904f6646a9ab0771d8febb63d3f9b813e3397102cd852ef8d5b781128eb69"
+  },
+  "registered_groups": [
+    "strict rational metric collision through both endpoints and interior",
+    "zero and rank-one and degenerate metric",
+    "multiple zero-XOR components with disjoint pair and triplet witnesses",
+    "same weighted graph changed original defects and exact repeats",
+    "original spherical cycle, bridge, wheel, prism and K4",
+    "nonspherical and malformed distinct rotation refusals"
+  ],
+  "budget": {
+    "fixtures_max": 40,
+    "original_vertices_max": 12,
+    "original_edges_max": 18,
+    "direct_original_expansion_max": 70000,
+    "z3_timeout_milliseconds": 4500,
+    "independent_wall_seconds": 120,
+    "sampled_rss_limit_kib": 524288
+  },
+  "controls": "Independent original exact rational BitVec and direct original enumeration, exact binary coordinates and ordinary three-terminal shortest-path cost, complete original support and phase reconstruction. Worker comparator also checks exact cache, variable elimination, three-terminal oracle and cold/warm reuse.",
+  "decision_rule": "All admitted original named currents and anchored phases must match exact original optima and binary prices. Target every registered interval endpoint and interior with unchanged binary optima, including nonintegral exact prices. Refuse both malformed or nonspherical rotations and retain each ordinary native optimum. Preserve all named wrong-witness checks. No math novelty or competitive claim.",
+  "worker_suite_after_freeze": "../control/heldout-packet.json"
+}

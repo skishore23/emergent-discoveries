@@ -1,0 +1,1210 @@
+{
+  "cases": [
+    {
+      "binary": [
+        "2",
+        "2",
+        "2"
+      ],
+      "group": "strict-rational-price-fibers",
+      "id": "same-triple-0-lower",
+      "interval": [
+        "3",
+        "4"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "native_enumeration": true,
+      "native_price": "3",
+      "original_exact_witness": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "2",
+        "2",
+        "2"
+      ],
+      "group": "strict-rational-price-fibers",
+      "id": "same-triple-0-interior",
+      "interval": [
+        "3",
+        "4"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "native_enumeration": true,
+      "native_price": "7/2",
+      "original_exact_witness": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "2",
+        "2",
+        "2"
+      ],
+      "group": "strict-rational-price-fibers",
+      "id": "same-triple-0-upper",
+      "interval": [
+        "3",
+        "4"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        2,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_enumeration": true,
+      "native_price": "4",
+      "original_exact_witness": [
+        2,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "2",
+        "2",
+        "2"
+      ],
+      "group": "strict-rational-price-fibers",
+      "id": "same-triple-0-saturated",
+      "interval": [
+        "3",
+        "4"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        2,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_enumeration": true,
+      "native_price": "4",
+      "original_exact_witness": [
+        0,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "4",
+        "5",
+        "3"
+      ],
+      "group": "strict-rational-price-fibers",
+      "id": "same-triple-1-lower",
+      "interval": [
+        "6",
+        "7"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "native_enumeration": true,
+      "native_price": "6",
+      "original_exact_witness": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "4",
+        "5",
+        "3"
+      ],
+      "group": "strict-rational-price-fibers",
+      "id": "same-triple-1-interior",
+      "interval": [
+        "6",
+        "7"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "native_enumeration": true,
+      "native_price": "13/2",
+      "original_exact_witness": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "4",
+        "5",
+        "3"
+      ],
+      "group": "strict-rational-price-fibers",
+      "id": "same-triple-1-upper",
+      "interval": [
+        "6",
+        "7"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        2,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_enumeration": true,
+      "native_price": "7",
+      "original_exact_witness": [
+        2,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "4",
+        "5",
+        "3"
+      ],
+      "group": "strict-rational-price-fibers",
+      "id": "same-triple-1-saturated",
+      "interval": [
+        "6",
+        "7"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        2,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_enumeration": true,
+      "native_price": "7",
+      "original_exact_witness": [
+        2,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "13/7",
+        "19/12",
+        "17/9"
+      ],
+      "group": "strict-rational-price-fibers",
+      "id": "same-triple-2-lower",
+      "interval": [
+        "1343/504",
+        "289/84"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "native_enumeration": true,
+      "native_price": "1343/504",
+      "original_exact_witness": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "13/7",
+        "19/12",
+        "17/9"
+      ],
+      "group": "strict-rational-price-fibers",
+      "id": "same-triple-2-interior",
+      "interval": [
+        "1343/504",
+        "289/84"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "native_enumeration": true,
+      "native_price": "3077/1008",
+      "original_exact_witness": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "13/7",
+        "19/12",
+        "17/9"
+      ],
+      "group": "strict-rational-price-fibers",
+      "id": "same-triple-2-upper",
+      "interval": [
+        "1343/504",
+        "289/84"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        0,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "native_enumeration": true,
+      "native_price": "289/84",
+      "original_exact_witness": [
+        0,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "13/7",
+        "19/12",
+        "17/9"
+      ],
+      "group": "strict-rational-price-fibers",
+      "id": "same-triple-2-saturated",
+      "interval": [
+        "1343/504",
+        "289/84"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        0,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "native_enumeration": true,
+      "native_price": "289/84",
+      "original_exact_witness": [
+        0,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "6",
+        "4",
+        "5"
+      ],
+      "group": "strict-rational-price-fibers",
+      "id": "same-triple-3-lower",
+      "interval": [
+        "15/2",
+        "9"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "native_enumeration": true,
+      "native_price": "15/2",
+      "original_exact_witness": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "6",
+        "4",
+        "5"
+      ],
+      "group": "strict-rational-price-fibers",
+      "id": "same-triple-3-interior",
+      "interval": [
+        "15/2",
+        "9"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "native_enumeration": true,
+      "native_price": "33/4",
+      "original_exact_witness": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "6",
+        "4",
+        "5"
+      ],
+      "group": "strict-rational-price-fibers",
+      "id": "same-triple-3-upper",
+      "interval": [
+        "15/2",
+        "9"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        1,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "native_enumeration": true,
+      "native_price": "9",
+      "original_exact_witness": [
+        1,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "6",
+        "4",
+        "5"
+      ],
+      "group": "strict-rational-price-fibers",
+      "id": "same-triple-3-saturated",
+      "interval": [
+        "15/2",
+        "9"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        1,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "native_enumeration": true,
+      "native_price": "9",
+      "original_exact_witness": [
+        1,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "2",
+        "3",
+        "1"
+      ],
+      "group": "projection-degeneracy",
+      "id": "nonstrict-distance",
+      "interval": [
+        "3",
+        "3"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        2,
+        3,
+        0
+      ],
+      "native_enumeration": true,
+      "native_price": "3",
+      "original_exact_witness": [
+        2,
+        3,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "4/5",
+        "4/5",
+        "0"
+      ],
+      "group": "projection-degeneracy",
+      "id": "parallel-rank-one",
+      "interval": [
+        "4/5",
+        "4/5"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        0,
+        3
+      ],
+      "native_enumeration": true,
+      "native_price": "4/5",
+      "original_exact_witness": [
+        0,
+        3
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "0",
+        "0",
+        "0"
+      ],
+      "group": "projection-degeneracy",
+      "id": "no-defects",
+      "interval": [
+        "0",
+        "0"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        0,
+        0
+      ],
+      "native_enumeration": true,
+      "native_price": "0",
+      "original_exact_witness": [
+        0,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "4",
+        "4",
+        "4"
+      ],
+      "group": "zero-xor-component-choice",
+      "id": "independent-triplets",
+      "interval": [
+        "6",
+        "8"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        0
+      ],
+      "native_enumeration": true,
+      "native_price": "6",
+      "original_exact_witness": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "2",
+        "2",
+        "2"
+      ],
+      "group": "zero-xor-component-choice",
+      "id": "separated-pairs",
+      "interval": [
+        "3",
+        "4"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        1,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_enumeration": true,
+      "native_price": "3",
+      "original_exact_witness": [
+        1,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "2",
+        "1",
+        "1"
+      ],
+      "group": "cache-controls",
+      "id": "fixed-tariff-changed-defects",
+      "interval": [
+        "2",
+        "2"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        3,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_enumeration": true,
+      "native_price": "2",
+      "original_exact_witness": [
+        3,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "2",
+        "2",
+        "2"
+      ],
+      "group": "cache-controls",
+      "id": "fixed-input-repeat-left",
+      "interval": [
+        "3",
+        "4"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        1,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_enumeration": true,
+      "native_price": "3",
+      "original_exact_witness": [
+        1,
+        2,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "30/7",
+        "33/7",
+        "3"
+      ],
+      "group": "zero-xor-component-choice",
+      "id": "named-weighted-cycle-0",
+      "interval": [
+        "6",
+        "51/7"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        3,
+        1,
+        0,
+        3,
+        0,
+        2
+      ],
+      "native_enumeration": false,
+      "native_price": "6",
+      "original_exact_witness": [
+        3,
+        1,
+        0,
+        3,
+        0,
+        2
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "9",
+        "71/20",
+        "6"
+      ],
+      "group": "zero-xor-component-choice",
+      "id": "named-weighted-cycle-1",
+      "interval": [
+        "371/40",
+        "191/20"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        0,
+        3,
+        3,
+        1,
+        1,
+        0
+      ],
+      "native_enumeration": false,
+      "native_price": "191/20",
+      "original_exact_witness": [
+        0,
+        3,
+        3,
+        1,
+        1,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "37/7",
+        "55/28",
+        "10/3"
+      ],
+      "group": "zero-xor-component-choice",
+      "id": "named-weighted-cycle-2",
+      "interval": [
+        "127/24",
+        "445/84"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        1,
+        0,
+        0,
+        0,
+        3,
+        0,
+        3,
+        3,
+        0,
+        0
+      ],
+      "native_enumeration": false,
+      "native_price": "445/84",
+      "original_exact_witness": [
+        1,
+        0,
+        0,
+        0,
+        3,
+        0,
+        3,
+        3,
+        0,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "17/6",
+        "1",
+        "167/60"
+      ],
+      "group": "zero-xor-component-choice",
+      "id": "named-weighted-cycle-3",
+      "interval": [
+        "397/120",
+        "227/60"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        1,
+        2,
+        1,
+        0,
+        0,
+        3
+      ],
+      "native_enumeration": false,
+      "native_price": "53/15",
+      "original_exact_witness": [
+        1,
+        2,
+        1,
+        0,
+        0,
+        3
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "205/42",
+        "205/42",
+        "0"
+      ],
+      "group": "zero-xor-component-choice",
+      "id": "named-weighted-cycle-4",
+      "interval": [
+        "205/42",
+        "205/42"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        3,
+        3,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      "native_enumeration": false,
+      "native_price": "205/42",
+      "original_exact_witness": [
+        3,
+        3,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "19/12",
+        "3/2",
+        "11/4"
+      ],
+      "group": "zero-xor-component-choice",
+      "id": "named-weighted-cycle-5",
+      "interval": [
+        "35/12",
+        "37/12"
+      ],
+      "kind": "repair",
+      "native_currents": [
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        1,
+        3,
+        0,
+        0,
+        0
+      ],
+      "native_enumeration": false,
+      "native_price": "35/12",
+      "original_exact_witness": [
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        1,
+        3,
+        0,
+        0,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "2/5",
+        "2/5",
+        "0"
+      ],
+      "dual_current": [
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      "group": "sphere-native-phase",
+      "id": "original-cycle-bridges",
+      "interval": [
+        "2/5",
+        "2/5"
+      ],
+      "kind": "phase",
+      "native_enumeration": true,
+      "native_phases": [
+        0,
+        1,
+        3,
+        3,
+        2
+      ],
+      "native_price": "2/5",
+      "original_exact_witness": [
+        0,
+        1,
+        3,
+        3,
+        2
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "1/7",
+        "13/6",
+        "44/21"
+      ],
+      "dual_current": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        2
+      ],
+      "group": "sphere-native-phase",
+      "id": "original-wheel",
+      "interval": [
+        "185/84",
+        "47/21"
+      ],
+      "kind": "phase",
+      "native_enumeration": true,
+      "native_phases": [
+        3,
+        2,
+        0,
+        0,
+        3
+      ],
+      "native_price": "47/21",
+      "original_exact_witness": [
+        3,
+        2,
+        0,
+        0,
+        3
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "0",
+        "37/20",
+        "37/20"
+      ],
+      "dual_current": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "group": "sphere-native-phase",
+      "id": "original-prism",
+      "interval": [
+        "37/20",
+        "37/20"
+      ],
+      "kind": "phase",
+      "native_enumeration": true,
+      "native_phases": [
+        3,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_price": "37/20",
+      "original_exact_witness": [
+        3,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "2",
+        "2",
+        "2"
+      ],
+      "dual_current": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        3
+      ],
+      "group": "sphere-native-phase",
+      "id": "k4-original-1",
+      "interval": [
+        "3",
+        "4"
+      ],
+      "kind": "phase",
+      "native_enumeration": true,
+      "native_phases": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_price": "3",
+      "original_exact_witness": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "binary": [
+        "2",
+        "2",
+        "2"
+      ],
+      "dual_current": [
+        2,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "group": "sphere-native-phase",
+      "id": "k4-original-4",
+      "interval": [
+        "3",
+        "4"
+      ],
+      "kind": "phase",
+      "native_enumeration": true,
+      "native_phases": [
+        0,
+        2,
+        3,
+        0
+      ],
+      "native_price": "4",
+      "original_exact_witness": [
+        0,
+        1,
+        0,
+        3
+      ],
+      "tamper_rejections": 1
+    },
+    {
+      "group": "rotation-refusal",
+      "id": "ordered-k4-nonsphere",
+      "kind": "refusal",
+      "native_enumeration": true,
+      "native_price": "19/6",
+      "original_exact_witness": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "out_of_guard": "off_sphere"
+    },
+    {
+      "group": "rotation-refusal",
+      "id": "ordered-k4-malformed",
+      "kind": "refusal",
+      "native_enumeration": true,
+      "native_price": "38/35",
+      "original_exact_witness": [
+        1,
+        0,
+        2,
+        2
+      ],
+      "out_of_guard": "malformed_rotation"
+    }
+  ],
+  "packet_sha256": "011206350a2c54cfff19c470c9e1e745c824f6c5eae7ab3d2b1167ac3f5330ba",
+  "summary": {
+    "binary_optimum_checks": 102,
+    "configurations": 36,
+    "corrupted_witnesses_rejected": 34,
+    "current_cases": 29,
+    "direct_native_enumerations": 30,
+    "rotation_refusals": 2,
+    "sphere_phase_cases": 5,
+    "strict_price_fiber_instances": 16
+  }
+}

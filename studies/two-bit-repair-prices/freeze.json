@@ -1,0 +1,33 @@
+{
+  "cycle": 24,
+  "version": 1,
+  "stage": "freeze",
+  "status": "awaiting_signed_freeze_review",
+  "admission": "../control/review-01.json",
+  "nomination_sha256": "30a35b134f9d714ff0c0230b15f2fbe80d00065dae00f3d6e9d8024a1afb219d",
+  "contract_sha256": "582d749bb23f4465a1805c2432791fae1b8270bbc8c8ad5bf12b48c365ea5a96",
+  "sha256": {
+    "AGENTS.md": "e8f0a4797ee77a6beb3080de264f0ab2bea62a0e95d8dda7588fd84c4aa63de3",
+    "nomination.json": "30a35b134f9d714ff0c0230b15f2fbe80d00065dae00f3d6e9d8024a1afb219d",
+    "contract-v1.md": "582d749bb23f4465a1805c2432791fae1b8270bbc8c8ad5bf12b48c365ea5a96",
+    "freeze-protocol.md": "aba3756a3d6ac938419e059fe52fea0417c7fad6f5f30df405870daee1406ce7",
+    "candidate.py": "e0b67ebdae13e34d9f4c10353973a5d38823e866d2d5fe76d4d0ec8b09e9628a",
+    "ordinary.py": "6ca2aee6a8837d97f669d7cf8ca9848c187ac7f7656e0ceb593f4ca632dc540e",
+    "verifier.py": "cfe4442a1088e2f283c3e923eb1c9038acaeda342d6b5026674a51532b91ba93",
+    "experiment.py": "590ec071f491d8494e27820a87bffb8d6f1b79c6ad7c9a385fa8dfb85dae4520",
+    "development.py": "37661e616430bf715e008481908239474387fd6bd47e896c58a38164a071bc92",
+    "development.json": "37e408333159a9ab90affdcf70fd36e779f03bce0423a4c198f9f05ad38b72fa",
+    "development-results.json": "cbe1bea367cfc232edfd00419422867b1312dc8f6a81618add25d1b63f3e7cc2",
+    "../control/review-01.json": "5774e9bda6658a8bf7b8700ef600512ad6a7ed91c583ef979b4880dfa4e1885e",
+    "../support/z3/z3.py": "4b6130ea4f9f98d1c119e3e854802b11182a6f83c0057a29bb0bd53550299ca1",
+    "../support/z3/lib/libz3.4.16.dylib": "752e7241ea570da619daf1fd4e5974c2638f5e83a2c19977ac2aa622bcc139c2",
+    "../support/z3/lib/libz3.dylib": "752e7241ea570da619daf1fd4e5974c2638f5e83a2c19977ac2aa622bcc139c2"
+  },
+  "protocol": "freeze-protocol.md",
+  "candidate": "candidate.py",
+  "comparer": "ordinary.py",
+  "original_verifier": "verifier.py",
+  "runner": "experiment.py",
+  "heldout_requested": false,
+  "request": "Approve the frozen executable, schema, controls and exact resource caps. No unfamiliar data are requested before approval."
+}
