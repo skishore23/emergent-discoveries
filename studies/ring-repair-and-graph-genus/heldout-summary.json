@@ -1,0 +1,56 @@
+{
+  "number": 1,
+  "round": 1,
+  "status": "VERIFIED",
+  "decision": "VERIFIED",
+  "freeze_sha256": "9bc8e76d98e20cc295f0123a075011394e2e4bfa0233b5b40ee3470af7525a1a",
+  "packet_sha256": "32e6429211532dab9f851cef9489c61d8ea60ec9d5c2b74bb6cd43977e2f3238",
+  "certificate_tamper_rejections": 2,
+  "configurations": 40,
+  "forest_optima": 12,
+  "guard_rejections": 3,
+  "literal_bfs_cases": 18,
+  "literal_bfs_discovered": 33564,
+  "max_genus": 2,
+  "ordinary_endpoints": 274,
+  "outcomes": {
+    "infeasible": 10,
+    "optimal": 30
+  },
+  "positive_genus_ribbons": 18,
+  "projections": 50,
+  "ribbon_checks": 102,
+  "seed": 1422411266,
+  "strict_projection_support_improvements": 7,
+  "strict_projection_swap_improvements": 5,
+  "alternate_anchor_optima": 30,
+  "bounded_feasible_limit_verified": true,
+  "page_graph_results": [
+    {
+      "id": "star:all",
+      "genus": 0,
+      "original_swap_optimum": 7
+    },
+    {
+      "id": "triangle:all",
+      "genus": 0,
+      "original_swap_optimum": 4
+    },
+    {
+      "id": "chorded quadrilateral:all",
+      "genus": 0,
+      "original_swap_optimum": 7
+    },
+    {
+      "id": "complete graph on four rings:all",
+      "genus": 0,
+      "original_swap_optimum": 8
+    },
+    {
+      "id": "complete bipartite:all",
+      "genus": 1,
+      "original_swap_optimum": 15
+    }
+  ],
+  "scope": "Original support projection, exact forest theorem, and minimum genus equivalence on the connected paired-edge subclass. PAGE exactly matches the native optimization there. No runtime, priority, economic or five-arm claim."
+}

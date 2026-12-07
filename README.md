@@ -25,6 +25,7 @@ This repository publishes mathematical results and algorithms developed with Eme
 | Can arbitrary coefficients avoid the affine growth boundary? | [Unrestricted affine support growth](studies/unrestricted-affine-support-growth/README.md) proves the same periodic boundary without invariant entries in any fixed odd finite field. |
 | How many named slots must change when degree moves between vertices in a fixed map? | [Minimum-slot map revision](studies/fixed-map-minimum-slot-revision/README.md) gives an exact shortest path for one unit and an exact Set Cover reduction for bulk transfers. |
 | How many edits repair two assigned station rings when some successor slots are protected? | [Exact two-ring repair](studies/two-assigned-ring-repair/README.md) finds one schedule minimizing both swaps and changed slots in linear time. |
+| When does minimum station-ring repair become a graph-embedding problem? | [Ring repair and graph genus](studies/ring-repair-and-graph-genus/README.md) gives exact minimum-support projection, a linear forest algorithm and a native equivalence to orientable genus. |
 
 ## Try a check
 

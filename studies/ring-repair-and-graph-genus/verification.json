@@ -1,0 +1,7513 @@
+{
+  "bounded_feasible_limit": {
+    "certificate": {
+      "anchors": [],
+      "boundary_slots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "endpoint_limit": 0,
+      "endpoints_checked": 1,
+      "method": "projected_endpoint_enumeration",
+      "proper_cycles": []
+    },
+    "changed_count": 6,
+    "changed_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "status": "limit",
+    "successor": [
+      1,
+      0,
+      4,
+      5,
+      2,
+      3
+    ],
+    "swap_count": 4,
+    "swaps": [
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        5,
+        2
+      ]
+    ]
+  },
+  "certificate_tamper_rejections": 2,
+  "configurations": 40,
+  "forest_optima": 12,
+  "guard_rejections": 3,
+  "literal_bfs_cases": 18,
+  "literal_bfs_discovered": 33564,
+  "max_genus": 2,
+  "ordinary_endpoints": 274,
+  "outcomes": {
+    "infeasible": 10,
+    "optimal": 30
+  },
+  "positive_genus_ribbons": 18,
+  "projections": 50,
+  "ribbon_checks": 102,
+  "rows": [
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              1,
+              3,
+              5,
+              6,
+              7
+            ],
+            "lower_swaps": 5,
+            "method": "forest",
+            "opposite_tails": [
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                3,
+                6
+              ]
+            ],
+            "proper_cycles": [],
+            "provisional_orbits": [
+              [
+                [
+                  0
+                ]
+              ],
+              [
+                [
+                  1
+                ],
+                [
+                  3
+                ]
+              ],
+              [
+                [
+                  2,
+                  4
+                ]
+              ],
+              [
+                [
+                  5
+                ],
+                [
+                  7
+                ]
+              ],
+              [
+                [
+                  6
+                ]
+              ]
+            ]
+          },
+          "changed_count": 6,
+          "changed_slots": [
+            0,
+            1,
+            3,
+            5,
+            6,
+            7
+          ],
+          "status": "optimal",
+          "successor": [
+            0,
+            3,
+            4,
+            1,
+            2,
+            7,
+            6,
+            5
+          ],
+          "swap_count": 5,
+          "swaps": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      },
+      "expected_changed": 6,
+      "expected_swaps": 5,
+      "family": "path",
+      "id": "path:all",
+      "optimum_ribbon": {
+        "components": 3,
+        "correction_cost": 2,
+        "edges": 3,
+        "faces": 3,
+        "genus": 0,
+        "nullity": 0,
+        "relative_swap_cost": 5,
+        "vertices": 6
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            1,
+            3,
+            5,
+            6,
+            7
+          ],
+          "lower_swaps": 5,
+          "method": "forest",
+          "opposite_tails": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "proper_cycles": [],
+          "provisional_orbits": [
+            [
+              [
+                0
+              ]
+            ],
+            [
+              [
+                1
+              ],
+              [
+                3
+              ]
+            ],
+            [
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              [
+                5
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                6
+              ]
+            ]
+          ]
+        },
+        "changed_count": 6,
+        "changed_slots": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "status": "optimal",
+        "successor": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          7,
+          6,
+          5
+        ],
+        "swap_count": 5,
+        "swaps": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            0,
+            3,
+            4,
+            1,
+            2,
+            7,
+            6,
+            5
+          ],
+          "after_changed": 6,
+          "after_cost": 5,
+          "before_changed": 6,
+          "before_cost": 5,
+          "before_ribbon": {
+            "components": 3,
+            "correction_cost": 2,
+            "edges": 3,
+            "faces": 3,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 5,
+            "vertices": 6
+          },
+          "ribbon": {
+            "components": 3,
+            "correction_cost": 2,
+            "edges": 3,
+            "faces": 3,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 5,
+            "vertices": 6
+          }
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              1,
+              3,
+              5,
+              6,
+              7
+            ],
+            "lower_swaps": 5,
+            "method": "forest",
+            "opposite_tails": [
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                3,
+                6
+              ]
+            ],
+            "proper_cycles": [],
+            "provisional_orbits": [
+              [
+                [
+                  0
+                ]
+              ],
+              [
+                [
+                  1
+                ],
+                [
+                  3
+                ]
+              ],
+              [
+                [
+                  2,
+                  4
+                ]
+              ],
+              [
+                [
+                  5
+                ],
+                [
+                  7
+                ]
+              ],
+              [
+                [
+                  6
+                ]
+              ]
+            ]
+          },
+          "changed_count": 6,
+          "changed_slots": [
+            0,
+            1,
+            3,
+            5,
+            6,
+            7
+          ],
+          "status": "optimal",
+          "successor": [
+            0,
+            3,
+            4,
+            1,
+            2,
+            7,
+            6,
+            5
+          ],
+          "swap_count": 5,
+          "swaps": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      },
+      "expected_changed": 6,
+      "expected_swaps": 5,
+      "family": "path",
+      "id": "path:only selected anchors",
+      "optimum_ribbon": {
+        "components": 3,
+        "correction_cost": 2,
+        "edges": 3,
+        "faces": 3,
+        "genus": 0,
+        "nullity": 0,
+        "relative_swap_cost": 5,
+        "vertices": 6
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            1,
+            3,
+            5,
+            6,
+            7
+          ],
+          "lower_swaps": 5,
+          "method": "forest",
+          "opposite_tails": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "proper_cycles": [],
+          "provisional_orbits": [
+            [
+              [
+                0
+              ]
+            ],
+            [
+              [
+                1
+              ],
+              [
+                3
+              ]
+            ],
+            [
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              [
+                5
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                6
+              ]
+            ]
+          ]
+        },
+        "changed_count": 6,
+        "changed_slots": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "status": "optimal",
+        "successor": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          7,
+          6,
+          5
+        ],
+        "swap_count": 5,
+        "swaps": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            0,
+            3,
+            4,
+            1,
+            2,
+            7,
+            6,
+            5
+          ],
+          "after_changed": 6,
+          "after_cost": 5,
+          "before_changed": 6,
+          "before_cost": 5,
+          "before_ribbon": {
+            "components": 3,
+            "correction_cost": 2,
+            "edges": 3,
+            "faces": 3,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 5,
+            "vertices": 6
+          },
+          "ribbon": {
+            "components": 3,
+            "correction_cost": 2,
+            "edges": 3,
+            "faces": 3,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 5,
+            "vertices": 6
+          }
+        }
+      ]
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "path",
+      "id": "path:one protected boundary",
+      "prediction": {
+        "obstruction": "protected_boundary",
+        "slot": 0,
+        "status": "infeasible"
+      }
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "lower_swaps": 7,
+            "method": "forest",
+            "opposite_tails": [
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            "proper_cycles": [],
+            "provisional_orbits": [
+              [
+                [
+                  0
+                ],
+                [
+                  1
+                ],
+                [
+                  3
+                ],
+                [
+                  4
+                ]
+              ],
+              [
+                [
+                  2
+                ]
+              ],
+              [
+                [
+                  5
+                ]
+              ],
+              [
+                [
+                  6
+                ]
+              ],
+              [
+                [
+                  7
+                ]
+              ]
+            ]
+          },
+          "changed_count": 8,
+          "changed_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "status": "optimal",
+          "successor": [
+            4,
+            0,
+            2,
+            1,
+            3,
+            5,
+            6,
+            7
+          ],
+          "swap_count": 7,
+          "swaps": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ]
+          ]
+        }
+      },
+      "expected_changed": 8,
+      "expected_swaps": 7,
+      "family": "star",
+      "id": "star:all",
+      "optimum_ribbon": {
+        "components": 1,
+        "correction_cost": 3,
+        "edges": 4,
+        "faces": 1,
+        "genus": 0,
+        "nullity": 0,
+        "relative_swap_cost": 7,
+        "vertices": 5
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "lower_swaps": 7,
+          "method": "forest",
+          "opposite_tails": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "proper_cycles": [],
+          "provisional_orbits": [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            [
+              [
+                2
+              ]
+            ],
+            [
+              [
+                5
+              ]
+            ],
+            [
+              [
+                6
+              ]
+            ],
+            [
+              [
+                7
+              ]
+            ]
+          ]
+        },
+        "changed_count": 8,
+        "changed_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "status": "optimal",
+        "successor": [
+          4,
+          0,
+          2,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "swap_count": 7,
+        "swaps": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            1,
+            3,
+            2,
+            4,
+            0,
+            5,
+            6,
+            7
+          ],
+          "after_changed": 8,
+          "after_cost": 7,
+          "before_changed": 8,
+          "before_cost": 7,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 3,
+            "edges": 4,
+            "faces": 1,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 7,
+            "vertices": 5
+          },
+          "ribbon": {
+            "components": 1,
+            "correction_cost": 3,
+            "edges": 4,
+            "faces": 1,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 7,
+            "vertices": 5
+          }
+        },
+        {
+          "after": [
+            4,
+            0,
+            2,
+            1,
+            3,
+            5,
+            6,
+            7
+          ],
+          "after_changed": 8,
+          "after_cost": 7,
+          "before_changed": 8,
+          "before_cost": 7,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 3,
+            "edges": 4,
+            "faces": 1,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 7,
+            "vertices": 5
+          },
+          "ribbon": {
+            "components": 1,
+            "correction_cost": 3,
+            "edges": 4,
+            "faces": 1,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 7,
+            "vertices": 5
+          }
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "lower_swaps": 7,
+            "method": "forest",
+            "opposite_tails": [
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                6
+              ]
+            ],
+            "proper_cycles": [],
+            "provisional_orbits": [
+              [
+                [
+                  0
+                ],
+                [
+                  1
+                ],
+                [
+                  3
+                ],
+                [
+                  4
+                ]
+              ],
+              [
+                [
+                  2
+                ]
+              ],
+              [
+                [
+                  5
+                ]
+              ],
+              [
+                [
+                  6
+                ]
+              ],
+              [
+                [
+                  7
+                ]
+              ]
+            ]
+          },
+          "changed_count": 8,
+          "changed_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "status": "optimal",
+          "successor": [
+            4,
+            0,
+            2,
+            1,
+            3,
+            5,
+            6,
+            7
+          ],
+          "swap_count": 7,
+          "swaps": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ]
+          ]
+        }
+      },
+      "expected_changed": 8,
+      "expected_swaps": 7,
+      "family": "star",
+      "id": "star:only selected anchors",
+      "optimum_ribbon": {
+        "components": 1,
+        "correction_cost": 3,
+        "edges": 4,
+        "faces": 1,
+        "genus": 0,
+        "nullity": 0,
+        "relative_swap_cost": 7,
+        "vertices": 5
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "lower_swaps": 7,
+          "method": "forest",
+          "opposite_tails": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "proper_cycles": [],
+          "provisional_orbits": [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            [
+              [
+                2
+              ]
+            ],
+            [
+              [
+                5
+              ]
+            ],
+            [
+              [
+                6
+              ]
+            ],
+            [
+              [
+                7
+              ]
+            ]
+          ]
+        },
+        "changed_count": 8,
+        "changed_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "status": "optimal",
+        "successor": [
+          4,
+          0,
+          2,
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "swap_count": 7,
+        "swaps": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            1,
+            3,
+            2,
+            4,
+            0,
+            5,
+            6,
+            7
+          ],
+          "after_changed": 8,
+          "after_cost": 7,
+          "before_changed": 8,
+          "before_cost": 7,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 3,
+            "edges": 4,
+            "faces": 1,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 7,
+            "vertices": 5
+          },
+          "ribbon": {
+            "components": 1,
+            "correction_cost": 3,
+            "edges": 4,
+            "faces": 1,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 7,
+            "vertices": 5
+          }
+        },
+        {
+          "after": [
+            4,
+            0,
+            2,
+            1,
+            3,
+            5,
+            6,
+            7
+          ],
+          "after_changed": 8,
+          "after_cost": 7,
+          "before_changed": 8,
+          "before_cost": 7,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 3,
+            "edges": 4,
+            "faces": 1,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 7,
+            "vertices": 5
+          },
+          "ribbon": {
+            "components": 1,
+            "correction_cost": 3,
+            "edges": 4,
+            "faces": 1,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 7,
+            "vertices": 5
+          }
+        }
+      ]
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "star",
+      "id": "star:one protected boundary",
+      "prediction": {
+        "obstruction": "protected_boundary",
+        "slot": 0,
+        "status": "infeasible"
+      }
+    },
+    {
+      "anchor_choice": {
+        "anchors": [
+          3,
+          8,
+          9
+        ],
+        "answer": {
+          "certificate": {
+            "anchors": [
+              3,
+              8,
+              9
+            ],
+            "boundary_slots": [
+              0,
+              2,
+              4,
+              5
+            ],
+            "lower_swaps": 6,
+            "method": "forest",
+            "opposite_tails": [
+              [
+                0,
+                2
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "proper_cycles": [
+              [
+                3
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "provisional_orbits": [
+              [
+                [
+                  0,
+                  7
+                ],
+                [
+                  5
+                ],
+                [
+                  9
+                ]
+              ],
+              [
+                [
+                  1,
+                  4
+                ],
+                [
+                  8
+                ]
+              ],
+              [
+                [
+                  2,
+                  6
+                ],
+                [
+                  3
+                ]
+              ]
+            ]
+          },
+          "changed_count": 7,
+          "changed_slots": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9
+          ],
+          "status": "optimal",
+          "successor": [
+            9,
+            4,
+            3,
+            6,
+            8,
+            7,
+            2,
+            0,
+            1,
+            5
+          ],
+          "swap_count": 6,
+          "swaps": [
+            [
+              0,
+              2
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      "expected_changed": 7,
+      "expected_swaps": 6,
+      "family": "path with nontrivial runs",
+      "id": "path with nontrivial runs:all",
+      "optimum_ribbon": {
+        "components": 4,
+        "correction_cost": 4,
+        "edges": 2,
+        "faces": 4,
+        "genus": 0,
+        "nullity": 0,
+        "relative_swap_cost": 6,
+        "vertices": 6
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [
+            3,
+            8,
+            9
+          ],
+          "boundary_slots": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "lower_swaps": 6,
+          "method": "forest",
+          "opposite_tails": [
+            [
+              0,
+              2
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "proper_cycles": [
+            [
+              3
+            ],
+            [
+              8
+            ],
+            [
+              9
+            ]
+          ],
+          "provisional_orbits": [
+            [
+              [
+                0,
+                7
+              ],
+              [
+                5
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                1,
+                4
+              ],
+              [
+                8
+              ]
+            ],
+            [
+              [
+                2,
+                6
+              ],
+              [
+                3
+              ]
+            ]
+          ]
+        },
+        "changed_count": 7,
+        "changed_slots": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          8,
+          9
+        ],
+        "status": "optimal",
+        "successor": [
+          9,
+          4,
+          3,
+          6,
+          8,
+          7,
+          2,
+          0,
+          1,
+          5
+        ],
+        "swap_count": 6,
+        "swaps": [
+          [
+            0,
+            2
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            5,
+            4,
+            3,
+            6,
+            8,
+            9,
+            2,
+            0,
+            1,
+            7
+          ],
+          "after_changed": 7,
+          "after_cost": 6,
+          "before_changed": 7,
+          "before_cost": 6,
+          "before_ribbon": {
+            "components": 4,
+            "correction_cost": 4,
+            "edges": 2,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 6,
+            "vertices": 6
+          },
+          "ribbon": {
+            "components": 4,
+            "correction_cost": 4,
+            "edges": 2,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 6,
+            "vertices": 6
+          }
+        },
+        {
+          "after": [
+            5,
+            4,
+            3,
+            6,
+            8,
+            9,
+            2,
+            0,
+            1,
+            7
+          ],
+          "after_changed": 7,
+          "after_cost": 6,
+          "before_changed": 10,
+          "before_cost": 6,
+          "before_ribbon": {
+            "components": 4,
+            "correction_cost": 4,
+            "edges": 2,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 6,
+            "vertices": 6
+          },
+          "ribbon": {
+            "components": 4,
+            "correction_cost": 4,
+            "edges": 2,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 6,
+            "vertices": 6
+          }
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [
+          3,
+          8,
+          9
+        ],
+        "answer": {
+          "certificate": {
+            "anchors": [
+              3,
+              8,
+              9
+            ],
+            "boundary_slots": [
+              0,
+              2,
+              4,
+              5
+            ],
+            "lower_swaps": 6,
+            "method": "forest",
+            "opposite_tails": [
+              [
+                0,
+                2
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "proper_cycles": [
+              [
+                3
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "provisional_orbits": [
+              [
+                [
+                  0,
+                  7
+                ],
+                [
+                  5
+                ],
+                [
+                  9
+                ]
+              ],
+              [
+                [
+                  1,
+                  4
+                ],
+                [
+                  8
+                ]
+              ],
+              [
+                [
+                  2,
+                  6
+                ],
+                [
+                  3
+                ]
+              ]
+            ]
+          },
+          "changed_count": 7,
+          "changed_slots": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9
+          ],
+          "status": "optimal",
+          "successor": [
+            9,
+            4,
+            3,
+            6,
+            8,
+            7,
+            2,
+            0,
+            1,
+            5
+          ],
+          "swap_count": 6,
+          "swaps": [
+            [
+              0,
+              2
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      "expected_changed": 7,
+      "expected_swaps": 6,
+      "family": "path with nontrivial runs",
+      "id": "path with nontrivial runs:only selected anchors",
+      "optimum_ribbon": {
+        "components": 4,
+        "correction_cost": 4,
+        "edges": 2,
+        "faces": 4,
+        "genus": 0,
+        "nullity": 0,
+        "relative_swap_cost": 6,
+        "vertices": 6
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [
+            3,
+            8,
+            9
+          ],
+          "boundary_slots": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "lower_swaps": 6,
+          "method": "forest",
+          "opposite_tails": [
+            [
+              0,
+              2
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "proper_cycles": [
+            [
+              3
+            ],
+            [
+              8
+            ],
+            [
+              9
+            ]
+          ],
+          "provisional_orbits": [
+            [
+              [
+                0,
+                7
+              ],
+              [
+                5
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                1,
+                4
+              ],
+              [
+                8
+              ]
+            ],
+            [
+              [
+                2,
+                6
+              ],
+              [
+                3
+              ]
+            ]
+          ]
+        },
+        "changed_count": 7,
+        "changed_slots": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          8,
+          9
+        ],
+        "status": "optimal",
+        "successor": [
+          9,
+          4,
+          3,
+          6,
+          8,
+          7,
+          2,
+          0,
+          1,
+          5
+        ],
+        "swap_count": 6,
+        "swaps": [
+          [
+            0,
+            2
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            5,
+            4,
+            3,
+            6,
+            8,
+            9,
+            2,
+            0,
+            1,
+            7
+          ],
+          "after_changed": 7,
+          "after_cost": 6,
+          "before_changed": 7,
+          "before_cost": 6,
+          "before_ribbon": {
+            "components": 4,
+            "correction_cost": 4,
+            "edges": 2,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 6,
+            "vertices": 6
+          },
+          "ribbon": {
+            "components": 4,
+            "correction_cost": 4,
+            "edges": 2,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 6,
+            "vertices": 6
+          }
+        },
+        {
+          "after": [
+            9,
+            4,
+            3,
+            6,
+            8,
+            7,
+            2,
+            0,
+            1,
+            5
+          ],
+          "after_changed": 7,
+          "after_cost": 6,
+          "before_changed": 7,
+          "before_cost": 6,
+          "before_ribbon": {
+            "components": 4,
+            "correction_cost": 4,
+            "edges": 2,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 6,
+            "vertices": 6
+          },
+          "ribbon": {
+            "components": 4,
+            "correction_cost": 4,
+            "edges": 2,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 6,
+            "vertices": 6
+          }
+        }
+      ]
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "path with nontrivial runs",
+      "id": "path with nontrivial runs:one protected boundary",
+      "prediction": {
+        "obstruction": "protected_boundary",
+        "slot": 0,
+        "status": "infeasible"
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "path with nontrivial runs",
+      "id": "path with nontrivial runs:one protected proper cycle",
+      "prediction": {
+        "cycle": [
+          3
+        ],
+        "obstruction": "protected_proper_cycle",
+        "status": "infeasible"
+      }
+    },
+    {
+      "anchor_choice": {
+        "anchors": [
+          3,
+          8,
+          9
+        ],
+        "answer": {
+          "certificate": {
+            "anchors": [
+              3,
+              8,
+              9
+            ],
+            "boundary_slots": [
+              0,
+              2,
+              4,
+              5
+            ],
+            "lower_swaps": 6,
+            "method": "forest",
+            "opposite_tails": [
+              [
+                0,
+                2
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "proper_cycles": [
+              [
+                3
+              ],
+              [
+                8
+              ],
+              [
+                9
+              ]
+            ],
+            "provisional_orbits": [
+              [
+                [
+                  0,
+                  7
+                ],
+                [
+                  5
+                ],
+                [
+                  9
+                ]
+              ],
+              [
+                [
+                  1,
+                  4
+                ],
+                [
+                  8
+                ]
+              ],
+              [
+                [
+                  2,
+                  6
+                ],
+                [
+                  3
+                ]
+              ]
+            ]
+          },
+          "changed_count": 7,
+          "changed_slots": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9
+          ],
+          "status": "optimal",
+          "successor": [
+            9,
+            4,
+            3,
+            6,
+            8,
+            7,
+            2,
+            0,
+            1,
+            5
+          ],
+          "swap_count": 6,
+          "swaps": [
+            [
+              0,
+              2
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      "expected_changed": 7,
+      "expected_swaps": 6,
+      "family": "path with nontrivial runs",
+      "id": "path with nontrivial runs:one editable chosen anchor",
+      "optimum_ribbon": {
+        "components": 4,
+        "correction_cost": 4,
+        "edges": 2,
+        "faces": 4,
+        "genus": 0,
+        "nullity": 0,
+        "relative_swap_cost": 6,
+        "vertices": 6
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [
+            3,
+            8,
+            9
+          ],
+          "boundary_slots": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "lower_swaps": 6,
+          "method": "forest",
+          "opposite_tails": [
+            [
+              0,
+              2
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "proper_cycles": [
+            [
+              3
+            ],
+            [
+              8
+            ],
+            [
+              9
+            ]
+          ],
+          "provisional_orbits": [
+            [
+              [
+                0,
+                7
+              ],
+              [
+                5
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                1,
+                4
+              ],
+              [
+                8
+              ]
+            ],
+            [
+              [
+                2,
+                6
+              ],
+              [
+                3
+              ]
+            ]
+          ]
+        },
+        "changed_count": 7,
+        "changed_slots": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          8,
+          9
+        ],
+        "status": "optimal",
+        "successor": [
+          9,
+          4,
+          3,
+          6,
+          8,
+          7,
+          2,
+          0,
+          1,
+          5
+        ],
+        "swap_count": 6,
+        "swaps": [
+          [
+            0,
+            2
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            5,
+            4,
+            3,
+            6,
+            8,
+            9,
+            2,
+            0,
+            1,
+            7
+          ],
+          "after_changed": 7,
+          "after_cost": 6,
+          "before_changed": 7,
+          "before_cost": 6,
+          "before_ribbon": {
+            "components": 4,
+            "correction_cost": 4,
+            "edges": 2,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 6,
+            "vertices": 6
+          },
+          "ribbon": {
+            "components": 4,
+            "correction_cost": 4,
+            "edges": 2,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 6,
+            "vertices": 6
+          }
+        },
+        {
+          "after": [
+            5,
+            4,
+            3,
+            6,
+            8,
+            9,
+            2,
+            0,
+            1,
+            7
+          ],
+          "after_changed": 7,
+          "after_cost": 6,
+          "before_changed": 10,
+          "before_cost": 6,
+          "before_ribbon": {
+            "components": 4,
+            "correction_cost": 4,
+            "edges": 2,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 6,
+            "vertices": 6
+          },
+          "ribbon": {
+            "components": 4,
+            "correction_cost": 4,
+            "edges": 2,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 6,
+            "vertices": 6
+          }
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              1,
+              2,
+              3,
+              6,
+              7
+            ],
+            "lower_swaps": 4,
+            "method": "forest",
+            "opposite_tails": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                6
+              ]
+            ],
+            "proper_cycles": [],
+            "provisional_orbits": [
+              [
+                [
+                  0
+                ]
+              ],
+              [
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  2
+                ]
+              ],
+              [
+                [
+                  3
+                ]
+              ],
+              [
+                [
+                  4,
+                  5
+                ]
+              ],
+              [
+                [
+                  6
+                ],
+                [
+                  7
+                ]
+              ]
+            ]
+          },
+          "changed_count": 6,
+          "changed_slots": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "optimal",
+          "successor": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            4,
+            7,
+            6
+          ],
+          "swap_count": 4,
+          "swaps": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              6,
+              7
+            ]
+          ]
+        }
+      },
+      "expected_changed": 6,
+      "expected_swaps": 4,
+      "family": "forest with two mixed components",
+      "id": "forest with two mixed components:all",
+      "optimum_ribbon": {
+        "components": 4,
+        "correction_cost": 1,
+        "edges": 3,
+        "faces": 4,
+        "genus": 0,
+        "nullity": 0,
+        "relative_swap_cost": 4,
+        "vertices": 7
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "lower_swaps": 4,
+          "method": "forest",
+          "opposite_tails": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "proper_cycles": [],
+          "provisional_orbits": [
+            [
+              [
+                0
+              ]
+            ],
+            [
+              [
+                1
+              ]
+            ],
+            [
+              [
+                2
+              ]
+            ],
+            [
+              [
+                3
+              ]
+            ],
+            [
+              [
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                6
+              ],
+              [
+                7
+              ]
+            ]
+          ]
+        },
+        "changed_count": 6,
+        "changed_slots": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "status": "optimal",
+        "successor": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          4,
+          7,
+          6
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            4,
+            7,
+            6
+          ],
+          "after_changed": 6,
+          "after_cost": 4,
+          "before_changed": 6,
+          "before_cost": 4,
+          "before_ribbon": {
+            "components": 4,
+            "correction_cost": 1,
+            "edges": 3,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 4,
+            "vertices": 7
+          },
+          "ribbon": {
+            "components": 4,
+            "correction_cost": 1,
+            "edges": 3,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 4,
+            "vertices": 7
+          }
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              1,
+              2,
+              3,
+              6,
+              7
+            ],
+            "lower_swaps": 4,
+            "method": "forest",
+            "opposite_tails": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                6
+              ]
+            ],
+            "proper_cycles": [],
+            "provisional_orbits": [
+              [
+                [
+                  0
+                ]
+              ],
+              [
+                [
+                  1
+                ]
+              ],
+              [
+                [
+                  2
+                ]
+              ],
+              [
+                [
+                  3
+                ]
+              ],
+              [
+                [
+                  4,
+                  5
+                ]
+              ],
+              [
+                [
+                  6
+                ],
+                [
+                  7
+                ]
+              ]
+            ]
+          },
+          "changed_count": 6,
+          "changed_slots": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "status": "optimal",
+          "successor": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            4,
+            7,
+            6
+          ],
+          "swap_count": 4,
+          "swaps": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              6,
+              7
+            ]
+          ]
+        }
+      },
+      "expected_changed": 6,
+      "expected_swaps": 4,
+      "family": "forest with two mixed components",
+      "id": "forest with two mixed components:only selected anchors",
+      "optimum_ribbon": {
+        "components": 4,
+        "correction_cost": 1,
+        "edges": 3,
+        "faces": 4,
+        "genus": 0,
+        "nullity": 0,
+        "relative_swap_cost": 4,
+        "vertices": 7
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "lower_swaps": 4,
+          "method": "forest",
+          "opposite_tails": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "proper_cycles": [],
+          "provisional_orbits": [
+            [
+              [
+                0
+              ]
+            ],
+            [
+              [
+                1
+              ]
+            ],
+            [
+              [
+                2
+              ]
+            ],
+            [
+              [
+                3
+              ]
+            ],
+            [
+              [
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                6
+              ],
+              [
+                7
+              ]
+            ]
+          ]
+        },
+        "changed_count": 6,
+        "changed_slots": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "status": "optimal",
+        "successor": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          4,
+          7,
+          6
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            4,
+            7,
+            6
+          ],
+          "after_changed": 6,
+          "after_cost": 4,
+          "before_changed": 6,
+          "before_cost": 4,
+          "before_ribbon": {
+            "components": 4,
+            "correction_cost": 1,
+            "edges": 3,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 4,
+            "vertices": 7
+          },
+          "ribbon": {
+            "components": 4,
+            "correction_cost": 1,
+            "edges": 3,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 4,
+            "vertices": 7
+          }
+        }
+      ]
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "forest with two mixed components",
+      "id": "forest with two mixed components:one protected boundary",
+      "prediction": {
+        "obstruction": "protected_boundary",
+        "slot": 0,
+        "status": "infeasible"
+      }
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "endpoint_limit": 100000,
+            "endpoints_checked": 1,
+            "method": "projected_endpoint_enumeration",
+            "proper_cycles": []
+          },
+          "changed_count": 6,
+          "changed_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "status": "optimal",
+          "successor": [
+            1,
+            0,
+            4,
+            5,
+            2,
+            3
+          ],
+          "swap_count": 4,
+          "swaps": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              5,
+              2
+            ]
+          ]
+        }
+      },
+      "expected_changed": 6,
+      "expected_swaps": 4,
+      "family": "triangle",
+      "id": "triangle:all",
+      "optimum_ribbon": {
+        "components": 1,
+        "correction_cost": 3,
+        "edges": 3,
+        "faces": 2,
+        "genus": 0,
+        "nullity": 1,
+        "relative_swap_cost": 4,
+        "vertices": 3
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "endpoint_limit": 100000,
+          "endpoints_checked": 1,
+          "method": "projected_endpoint_enumeration",
+          "proper_cycles": []
+        },
+        "changed_count": 6,
+        "changed_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "status": "optimal",
+        "successor": [
+          1,
+          0,
+          4,
+          5,
+          2,
+          3
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            0,
+            4
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            5,
+            2
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            1,
+            0,
+            4,
+            5,
+            2,
+            3
+          ],
+          "after_changed": 6,
+          "after_cost": 4,
+          "before_changed": 6,
+          "before_cost": 4,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 3,
+            "edges": 3,
+            "faces": 2,
+            "genus": 0,
+            "nullity": 1,
+            "relative_swap_cost": 4,
+            "vertices": 3
+          },
+          "ribbon": {
+            "components": 1,
+            "correction_cost": 3,
+            "edges": 3,
+            "faces": 2,
+            "genus": 0,
+            "nullity": 1,
+            "relative_swap_cost": 4,
+            "vertices": 3
+          }
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "endpoint_limit": 100000,
+            "endpoints_checked": 1,
+            "method": "projected_endpoint_enumeration",
+            "proper_cycles": []
+          },
+          "changed_count": 6,
+          "changed_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "status": "optimal",
+          "successor": [
+            1,
+            0,
+            4,
+            5,
+            2,
+            3
+          ],
+          "swap_count": 4,
+          "swaps": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              5,
+              2
+            ]
+          ]
+        }
+      },
+      "expected_changed": 6,
+      "expected_swaps": 4,
+      "family": "triangle",
+      "id": "triangle:only selected anchors",
+      "optimum_ribbon": {
+        "components": 1,
+        "correction_cost": 3,
+        "edges": 3,
+        "faces": 2,
+        "genus": 0,
+        "nullity": 1,
+        "relative_swap_cost": 4,
+        "vertices": 3
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "endpoint_limit": 100000,
+          "endpoints_checked": 1,
+          "method": "projected_endpoint_enumeration",
+          "proper_cycles": []
+        },
+        "changed_count": 6,
+        "changed_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "status": "optimal",
+        "successor": [
+          1,
+          0,
+          4,
+          5,
+          2,
+          3
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            0,
+            4
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            5,
+            2
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            1,
+            0,
+            4,
+            5,
+            2,
+            3
+          ],
+          "after_changed": 6,
+          "after_cost": 4,
+          "before_changed": 6,
+          "before_cost": 4,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 3,
+            "edges": 3,
+            "faces": 2,
+            "genus": 0,
+            "nullity": 1,
+            "relative_swap_cost": 4,
+            "vertices": 3
+          },
+          "ribbon": {
+            "components": 1,
+            "correction_cost": 3,
+            "edges": 3,
+            "faces": 2,
+            "genus": 0,
+            "nullity": 1,
+            "relative_swap_cost": 4,
+            "vertices": 3
+          }
+        }
+      ]
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "triangle",
+      "id": "triangle:one protected boundary",
+      "prediction": {
+        "obstruction": "protected_boundary",
+        "slot": 0,
+        "status": "infeasible"
+      }
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "endpoint_limit": 100000,
+            "endpoints_checked": 4,
+            "method": "projected_endpoint_enumeration",
+            "proper_cycles": []
+          },
+          "changed_count": 10,
+          "changed_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "status": "optimal",
+          "successor": [
+            1,
+            2,
+            0,
+            5,
+            6,
+            7,
+            4,
+            3,
+            9,
+            8
+          ],
+          "swap_count": 7,
+          "swaps": [
+            [
+              0,
+              8
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              7,
+              4
+            ]
+          ]
+        }
+      },
+      "expected_changed": 10,
+      "expected_swaps": 7,
+      "family": "chorded quadrilateral",
+      "id": "chorded quadrilateral:all",
+      "optimum_ribbon": {
+        "components": 1,
+        "correction_cost": 6,
+        "edges": 5,
+        "faces": 3,
+        "genus": 0,
+        "nullity": 2,
+        "relative_swap_cost": 7,
+        "vertices": 4
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "endpoint_limit": 100000,
+          "endpoints_checked": 4,
+          "method": "projected_endpoint_enumeration",
+          "proper_cycles": []
+        },
+        "changed_count": 10,
+        "changed_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "status": "optimal",
+        "successor": [
+          1,
+          2,
+          0,
+          5,
+          6,
+          7,
+          4,
+          3,
+          9,
+          8
+        ],
+        "swap_count": 7,
+        "swaps": [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            7,
+            4
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            1,
+            2,
+            0,
+            5,
+            6,
+            7,
+            4,
+            3,
+            9,
+            8
+          ],
+          "after_changed": 10,
+          "after_cost": 7,
+          "before_changed": 10,
+          "before_cost": 7,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 6,
+            "edges": 5,
+            "faces": 3,
+            "genus": 0,
+            "nullity": 2,
+            "relative_swap_cost": 7,
+            "vertices": 4
+          },
+          "ribbon": {
+            "components": 1,
+            "correction_cost": 6,
+            "edges": 5,
+            "faces": 3,
+            "genus": 0,
+            "nullity": 2,
+            "relative_swap_cost": 7,
+            "vertices": 4
+          }
+        },
+        {
+          "after": [
+            2,
+            0,
+            1,
+            5,
+            6,
+            7,
+            4,
+            3,
+            9,
+            8
+          ],
+          "after_changed": 10,
+          "after_cost": 9,
+          "before_changed": 10,
+          "before_cost": 9,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 6,
+            "edges": 5,
+            "faces": 1,
+            "genus": 1,
+            "nullity": 2,
+            "relative_swap_cost": 9,
+            "vertices": 4
+          },
+          "ribbon": {
+            "components": 1,
+            "correction_cost": 6,
+            "edges": 5,
+            "faces": 1,
+            "genus": 1,
+            "nullity": 2,
+            "relative_swap_cost": 9,
+            "vertices": 4
+          }
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "endpoint_limit": 100000,
+            "endpoints_checked": 4,
+            "method": "projected_endpoint_enumeration",
+            "proper_cycles": []
+          },
+          "changed_count": 10,
+          "changed_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "status": "optimal",
+          "successor": [
+            1,
+            2,
+            0,
+            5,
+            6,
+            7,
+            4,
+            3,
+            9,
+            8
+          ],
+          "swap_count": 7,
+          "swaps": [
+            [
+              0,
+              8
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              7,
+              4
+            ]
+          ]
+        }
+      },
+      "expected_changed": 10,
+      "expected_swaps": 7,
+      "family": "chorded quadrilateral",
+      "id": "chorded quadrilateral:only selected anchors",
+      "optimum_ribbon": {
+        "components": 1,
+        "correction_cost": 6,
+        "edges": 5,
+        "faces": 3,
+        "genus": 0,
+        "nullity": 2,
+        "relative_swap_cost": 7,
+        "vertices": 4
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "endpoint_limit": 100000,
+          "endpoints_checked": 4,
+          "method": "projected_endpoint_enumeration",
+          "proper_cycles": []
+        },
+        "changed_count": 10,
+        "changed_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "status": "optimal",
+        "successor": [
+          1,
+          2,
+          0,
+          5,
+          6,
+          7,
+          4,
+          3,
+          9,
+          8
+        ],
+        "swap_count": 7,
+        "swaps": [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            7,
+            4
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            1,
+            2,
+            0,
+            5,
+            6,
+            7,
+            4,
+            3,
+            9,
+            8
+          ],
+          "after_changed": 10,
+          "after_cost": 7,
+          "before_changed": 10,
+          "before_cost": 7,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 6,
+            "edges": 5,
+            "faces": 3,
+            "genus": 0,
+            "nullity": 2,
+            "relative_swap_cost": 7,
+            "vertices": 4
+          },
+          "ribbon": {
+            "components": 1,
+            "correction_cost": 6,
+            "edges": 5,
+            "faces": 3,
+            "genus": 0,
+            "nullity": 2,
+            "relative_swap_cost": 7,
+            "vertices": 4
+          }
+        },
+        {
+          "after": [
+            2,
+            0,
+            1,
+            5,
+            6,
+            7,
+            4,
+            3,
+            9,
+            8
+          ],
+          "after_changed": 10,
+          "after_cost": 9,
+          "before_changed": 10,
+          "before_cost": 9,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 6,
+            "edges": 5,
+            "faces": 1,
+            "genus": 1,
+            "nullity": 2,
+            "relative_swap_cost": 9,
+            "vertices": 4
+          },
+          "ribbon": {
+            "components": 1,
+            "correction_cost": 6,
+            "edges": 5,
+            "faces": 1,
+            "genus": 1,
+            "nullity": 2,
+            "relative_swap_cost": 9,
+            "vertices": 4
+          }
+        }
+      ]
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "chorded quadrilateral",
+      "id": "chorded quadrilateral:one protected boundary",
+      "prediction": {
+        "obstruction": "protected_boundary",
+        "slot": 0,
+        "status": "infeasible"
+      }
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "endpoint_limit": 100000,
+            "endpoints_checked": 16,
+            "method": "projected_endpoint_enumeration",
+            "proper_cycles": []
+          },
+          "changed_count": 12,
+          "changed_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "status": "optimal",
+          "successor": [
+            2,
+            5,
+            3,
+            0,
+            8,
+            9,
+            7,
+            10,
+            11,
+            1,
+            6,
+            4
+          ],
+          "swap_count": 8,
+          "swaps": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              2,
+              10
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              8,
+              6
+            ]
+          ]
+        }
+      },
+      "expected_changed": 12,
+      "expected_swaps": 8,
+      "family": "complete graph on four rings",
+      "id": "complete graph on four rings:all",
+      "optimum_ribbon": {
+        "components": 1,
+        "correction_cost": 8,
+        "edges": 6,
+        "faces": 4,
+        "genus": 0,
+        "nullity": 3,
+        "relative_swap_cost": 8,
+        "vertices": 4
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "endpoint_limit": 100000,
+          "endpoints_checked": 16,
+          "method": "projected_endpoint_enumeration",
+          "proper_cycles": []
+        },
+        "changed_count": 12,
+        "changed_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "status": "optimal",
+        "successor": [
+          2,
+          5,
+          3,
+          0,
+          8,
+          9,
+          7,
+          10,
+          11,
+          1,
+          6,
+          4
+        ],
+        "swap_count": 8,
+        "swaps": [
+          [
+            0,
+            4
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            8,
+            6
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            2,
+            5,
+            3,
+            0,
+            8,
+            9,
+            7,
+            10,
+            11,
+            1,
+            6,
+            4
+          ],
+          "after_changed": 12,
+          "after_cost": 8,
+          "before_changed": 12,
+          "before_cost": 8,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 8,
+            "edges": 6,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 3,
+            "relative_swap_cost": 8,
+            "vertices": 4
+          },
+          "ribbon": {
+            "components": 1,
+            "correction_cost": 8,
+            "edges": 6,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 3,
+            "relative_swap_cost": 8,
+            "vertices": 4
+          }
+        },
+        {
+          "after": [
+            3,
+            9,
+            0,
+            2,
+            11,
+            1,
+            7,
+            10,
+            4,
+            5,
+            6,
+            8
+          ],
+          "after_changed": 12,
+          "after_cost": 10,
+          "before_changed": 12,
+          "before_cost": 10,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 8,
+            "edges": 6,
+            "faces": 2,
+            "genus": 1,
+            "nullity": 3,
+            "relative_swap_cost": 10,
+            "vertices": 4
+          },
+          "ribbon": {
+            "components": 1,
+            "correction_cost": 8,
+            "edges": 6,
+            "faces": 2,
+            "genus": 1,
+            "nullity": 3,
+            "relative_swap_cost": 10,
+            "vertices": 4
+          }
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "endpoint_limit": 100000,
+            "endpoints_checked": 16,
+            "method": "projected_endpoint_enumeration",
+            "proper_cycles": []
+          },
+          "changed_count": 12,
+          "changed_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "status": "optimal",
+          "successor": [
+            2,
+            5,
+            3,
+            0,
+            8,
+            9,
+            7,
+            10,
+            11,
+            1,
+            6,
+            4
+          ],
+          "swap_count": 8,
+          "swaps": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              2,
+              10
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              8,
+              6
+            ]
+          ]
+        }
+      },
+      "expected_changed": 12,
+      "expected_swaps": 8,
+      "family": "complete graph on four rings",
+      "id": "complete graph on four rings:only selected anchors",
+      "optimum_ribbon": {
+        "components": 1,
+        "correction_cost": 8,
+        "edges": 6,
+        "faces": 4,
+        "genus": 0,
+        "nullity": 3,
+        "relative_swap_cost": 8,
+        "vertices": 4
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "endpoint_limit": 100000,
+          "endpoints_checked": 16,
+          "method": "projected_endpoint_enumeration",
+          "proper_cycles": []
+        },
+        "changed_count": 12,
+        "changed_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "status": "optimal",
+        "successor": [
+          2,
+          5,
+          3,
+          0,
+          8,
+          9,
+          7,
+          10,
+          11,
+          1,
+          6,
+          4
+        ],
+        "swap_count": 8,
+        "swaps": [
+          [
+            0,
+            4
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            8,
+            6
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            2,
+            5,
+            3,
+            0,
+            8,
+            9,
+            7,
+            10,
+            11,
+            1,
+            6,
+            4
+          ],
+          "after_changed": 12,
+          "after_cost": 8,
+          "before_changed": 12,
+          "before_cost": 8,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 8,
+            "edges": 6,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 3,
+            "relative_swap_cost": 8,
+            "vertices": 4
+          },
+          "ribbon": {
+            "components": 1,
+            "correction_cost": 8,
+            "edges": 6,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 3,
+            "relative_swap_cost": 8,
+            "vertices": 4
+          }
+        },
+        {
+          "after": [
+            3,
+            9,
+            0,
+            2,
+            11,
+            1,
+            7,
+            10,
+            4,
+            5,
+            6,
+            8
+          ],
+          "after_changed": 12,
+          "after_cost": 10,
+          "before_changed": 12,
+          "before_cost": 10,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 8,
+            "edges": 6,
+            "faces": 2,
+            "genus": 1,
+            "nullity": 3,
+            "relative_swap_cost": 10,
+            "vertices": 4
+          },
+          "ribbon": {
+            "components": 1,
+            "correction_cost": 8,
+            "edges": 6,
+            "faces": 2,
+            "genus": 1,
+            "nullity": 3,
+            "relative_swap_cost": 10,
+            "vertices": 4
+          }
+        }
+      ]
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "complete graph on four rings",
+      "id": "complete graph on four rings:one protected boundary",
+      "prediction": {
+        "obstruction": "protected_boundary",
+        "slot": 0,
+        "status": "infeasible"
+      }
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "endpoint_limit": 100000,
+            "endpoints_checked": 64,
+            "method": "projected_endpoint_enumeration",
+            "proper_cycles": []
+          },
+          "changed_count": 18,
+          "changed_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "status": "optimal",
+          "successor": [
+            6,
+            2,
+            4,
+            5,
+            1,
+            8,
+            10,
+            9,
+            3,
+            17,
+            0,
+            14,
+            13,
+            15,
+            16,
+            12,
+            11,
+            7
+          ],
+          "swap_count": 15,
+          "swaps": [
+            [
+              0,
+              8
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              13
+            ],
+            [
+              13,
+              11
+            ],
+            [
+              4,
+              14
+            ],
+            [
+              14,
+              10
+            ],
+            [
+              10,
+              17
+            ],
+            [
+              17,
+              12
+            ],
+            [
+              12,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              16
+            ],
+            [
+              16,
+              15
+            ],
+            [
+              15,
+              7
+            ]
+          ]
+        }
+      },
+      "expected_changed": 18,
+      "expected_swaps": 15,
+      "family": "complete bipartite",
+      "id": "complete bipartite:all",
+      "optimum_ribbon": {
+        "components": 1,
+        "correction_cost": 12,
+        "edges": 9,
+        "faces": 3,
+        "genus": 1,
+        "nullity": 4,
+        "relative_swap_cost": 15,
+        "vertices": 6
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "endpoint_limit": 100000,
+          "endpoints_checked": 64,
+          "method": "projected_endpoint_enumeration",
+          "proper_cycles": []
+        },
+        "changed_count": 18,
+        "changed_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "status": "optimal",
+        "successor": [
+          6,
+          2,
+          4,
+          5,
+          1,
+          8,
+          10,
+          9,
+          3,
+          17,
+          0,
+          14,
+          13,
+          15,
+          16,
+          12,
+          11,
+          7
+        ],
+        "swap_count": 15,
+        "swaps": [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            4,
+            14
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            15,
+            7
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            6,
+            2,
+            4,
+            5,
+            1,
+            8,
+            10,
+            9,
+            3,
+            17,
+            0,
+            14,
+            13,
+            15,
+            16,
+            12,
+            11,
+            7
+          ],
+          "after_changed": 18,
+          "after_cost": 15,
+          "before_changed": 18,
+          "before_cost": 15,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 12,
+            "edges": 9,
+            "faces": 3,
+            "genus": 1,
+            "nullity": 4,
+            "relative_swap_cost": 15,
+            "vertices": 6
+          },
+          "ribbon": {
+            "components": 1,
+            "correction_cost": 12,
+            "edges": 9,
+            "faces": 3,
+            "genus": 1,
+            "nullity": 4,
+            "relative_swap_cost": 15,
+            "vertices": 6
+          }
+        },
+        {
+          "after": [
+            10,
+            4,
+            1,
+            8,
+            2,
+            3,
+            0,
+            9,
+            5,
+            17,
+            6,
+            14,
+            15,
+            12,
+            16,
+            13,
+            11,
+            7
+          ],
+          "after_changed": 18,
+          "after_cost": 17,
+          "before_changed": 18,
+          "before_cost": 17,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 12,
+            "edges": 9,
+            "faces": 1,
+            "genus": 2,
+            "nullity": 4,
+            "relative_swap_cost": 17,
+            "vertices": 6
+          },
+          "ribbon": {
+            "components": 1,
+            "correction_cost": 12,
+            "edges": 9,
+            "faces": 1,
+            "genus": 2,
+            "nullity": 4,
+            "relative_swap_cost": 17,
+            "vertices": 6
+          }
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "endpoint_limit": 100000,
+            "endpoints_checked": 64,
+            "method": "projected_endpoint_enumeration",
+            "proper_cycles": []
+          },
+          "changed_count": 18,
+          "changed_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "status": "optimal",
+          "successor": [
+            6,
+            2,
+            4,
+            5,
+            1,
+            8,
+            10,
+            9,
+            3,
+            17,
+            0,
+            14,
+            13,
+            15,
+            16,
+            12,
+            11,
+            7
+          ],
+          "swap_count": 15,
+          "swaps": [
+            [
+              0,
+              8
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              13
+            ],
+            [
+              13,
+              11
+            ],
+            [
+              4,
+              14
+            ],
+            [
+              14,
+              10
+            ],
+            [
+              10,
+              17
+            ],
+            [
+              17,
+              12
+            ],
+            [
+              12,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              16
+            ],
+            [
+              16,
+              15
+            ],
+            [
+              15,
+              7
+            ]
+          ]
+        }
+      },
+      "expected_changed": 18,
+      "expected_swaps": 15,
+      "family": "complete bipartite",
+      "id": "complete bipartite:only selected anchors",
+      "optimum_ribbon": {
+        "components": 1,
+        "correction_cost": 12,
+        "edges": 9,
+        "faces": 3,
+        "genus": 1,
+        "nullity": 4,
+        "relative_swap_cost": 15,
+        "vertices": 6
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "endpoint_limit": 100000,
+          "endpoints_checked": 64,
+          "method": "projected_endpoint_enumeration",
+          "proper_cycles": []
+        },
+        "changed_count": 18,
+        "changed_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "status": "optimal",
+        "successor": [
+          6,
+          2,
+          4,
+          5,
+          1,
+          8,
+          10,
+          9,
+          3,
+          17,
+          0,
+          14,
+          13,
+          15,
+          16,
+          12,
+          11,
+          7
+        ],
+        "swap_count": 15,
+        "swaps": [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            4,
+            14
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            15,
+            7
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            6,
+            2,
+            4,
+            5,
+            1,
+            8,
+            10,
+            9,
+            3,
+            17,
+            0,
+            14,
+            13,
+            15,
+            16,
+            12,
+            11,
+            7
+          ],
+          "after_changed": 18,
+          "after_cost": 15,
+          "before_changed": 18,
+          "before_cost": 15,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 12,
+            "edges": 9,
+            "faces": 3,
+            "genus": 1,
+            "nullity": 4,
+            "relative_swap_cost": 15,
+            "vertices": 6
+          },
+          "ribbon": {
+            "components": 1,
+            "correction_cost": 12,
+            "edges": 9,
+            "faces": 3,
+            "genus": 1,
+            "nullity": 4,
+            "relative_swap_cost": 15,
+            "vertices": 6
+          }
+        },
+        {
+          "after": [
+            10,
+            4,
+            1,
+            8,
+            2,
+            3,
+            0,
+            9,
+            5,
+            17,
+            6,
+            14,
+            15,
+            12,
+            16,
+            13,
+            11,
+            7
+          ],
+          "after_changed": 18,
+          "after_cost": 17,
+          "before_changed": 18,
+          "before_cost": 17,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 12,
+            "edges": 9,
+            "faces": 1,
+            "genus": 2,
+            "nullity": 4,
+            "relative_swap_cost": 17,
+            "vertices": 6
+          },
+          "ribbon": {
+            "components": 1,
+            "correction_cost": 12,
+            "edges": 9,
+            "faces": 1,
+            "genus": 2,
+            "nullity": 4,
+            "relative_swap_cost": 17,
+            "vertices": 6
+          }
+        }
+      ]
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "complete bipartite",
+      "id": "complete bipartite:one protected boundary",
+      "prediction": {
+        "obstruction": "protected_boundary",
+        "slot": 0,
+        "status": "infeasible"
+      }
+    },
+    {
+      "anchor_choice": {
+        "anchors": [
+          6,
+          7
+        ],
+        "answer": {
+          "certificate": {
+            "anchors": [
+              6,
+              7
+            ],
+            "boundary_slots": [],
+            "lower_swaps": 1,
+            "method": "forest",
+            "opposite_tails": [],
+            "proper_cycles": [
+              [
+                0,
+                6
+              ],
+              [
+                1,
+                7
+              ]
+            ],
+            "provisional_orbits": [
+              [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  7
+                ]
+              ],
+              [
+                [
+                  2,
+                  3
+                ]
+              ],
+              [
+                [
+                  4,
+                  5
+                ]
+              ]
+            ]
+          },
+          "changed_count": 2,
+          "changed_slots": [
+            6,
+            7
+          ],
+          "status": "optimal",
+          "successor": [
+            6,
+            7,
+            3,
+            2,
+            5,
+            4,
+            1,
+            0
+          ],
+          "swap_count": 1,
+          "swaps": [
+            [
+              6,
+              7
+            ]
+          ]
+        }
+      },
+      "expected_changed": 2,
+      "expected_swaps": 1,
+      "family": "all monochromatic",
+      "id": "all monochromatic:all",
+      "optimum_ribbon": {
+        "components": 7,
+        "correction_cost": 1,
+        "edges": 0,
+        "faces": 7,
+        "genus": 0,
+        "nullity": 0,
+        "relative_swap_cost": 1,
+        "vertices": 7
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [
+            0,
+            1
+          ],
+          "boundary_slots": [],
+          "lower_swaps": 1,
+          "method": "forest",
+          "opposite_tails": [],
+          "proper_cycles": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "provisional_orbits": [
+            [
+              [
+                0,
+                6
+              ],
+              [
+                1,
+                7
+              ]
+            ],
+            [
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        "changed_count": 2,
+        "changed_slots": [
+          0,
+          1
+        ],
+        "status": "optimal",
+        "successor": [
+          7,
+          6,
+          3,
+          2,
+          5,
+          4,
+          0,
+          1
+        ],
+        "swap_count": 1,
+        "swaps": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            6,
+            7,
+            3,
+            2,
+            5,
+            4,
+            1,
+            0
+          ],
+          "after_changed": 2,
+          "after_cost": 1,
+          "before_changed": 2,
+          "before_cost": 1,
+          "before_ribbon": {
+            "components": 7,
+            "correction_cost": 1,
+            "edges": 0,
+            "faces": 7,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 1,
+            "vertices": 7
+          },
+          "ribbon": {
+            "components": 7,
+            "correction_cost": 1,
+            "edges": 0,
+            "faces": 7,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 1,
+            "vertices": 7
+          }
+        },
+        {
+          "after": [
+            6,
+            7,
+            3,
+            2,
+            5,
+            4,
+            1,
+            0
+          ],
+          "after_changed": 2,
+          "after_cost": 1,
+          "before_changed": 4,
+          "before_cost": 3,
+          "before_ribbon": {
+            "components": 5,
+            "correction_cost": 3,
+            "edges": 0,
+            "faces": 5,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 3,
+            "vertices": 5
+          },
+          "ribbon": {
+            "components": 7,
+            "correction_cost": 1,
+            "edges": 0,
+            "faces": 7,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 1,
+            "vertices": 7
+          }
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [
+          0,
+          1
+        ],
+        "answer": {
+          "certificate": {
+            "anchors": [
+              0,
+              1
+            ],
+            "boundary_slots": [],
+            "lower_swaps": 1,
+            "method": "forest",
+            "opposite_tails": [],
+            "proper_cycles": [
+              [
+                0,
+                6
+              ],
+              [
+                1,
+                7
+              ]
+            ],
+            "provisional_orbits": [
+              [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  7
+                ]
+              ],
+              [
+                [
+                  2,
+                  3
+                ]
+              ],
+              [
+                [
+                  4,
+                  5
+                ]
+              ]
+            ]
+          },
+          "changed_count": 2,
+          "changed_slots": [
+            0,
+            1
+          ],
+          "status": "optimal",
+          "successor": [
+            7,
+            6,
+            3,
+            2,
+            5,
+            4,
+            0,
+            1
+          ],
+          "swap_count": 1,
+          "swaps": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      },
+      "expected_changed": 2,
+      "expected_swaps": 1,
+      "family": "all monochromatic",
+      "id": "all monochromatic:only selected anchors",
+      "optimum_ribbon": {
+        "components": 7,
+        "correction_cost": 1,
+        "edges": 0,
+        "faces": 7,
+        "genus": 0,
+        "nullity": 0,
+        "relative_swap_cost": 1,
+        "vertices": 7
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [
+            0,
+            1
+          ],
+          "boundary_slots": [],
+          "lower_swaps": 1,
+          "method": "forest",
+          "opposite_tails": [],
+          "proper_cycles": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "provisional_orbits": [
+            [
+              [
+                0,
+                6
+              ],
+              [
+                1,
+                7
+              ]
+            ],
+            [
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        "changed_count": 2,
+        "changed_slots": [
+          0,
+          1
+        ],
+        "status": "optimal",
+        "successor": [
+          7,
+          6,
+          3,
+          2,
+          5,
+          4,
+          0,
+          1
+        ],
+        "swap_count": 1,
+        "swaps": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            7,
+            6,
+            3,
+            2,
+            5,
+            4,
+            0,
+            1
+          ],
+          "after_changed": 2,
+          "after_cost": 1,
+          "before_changed": 2,
+          "before_cost": 1,
+          "before_ribbon": {
+            "components": 7,
+            "correction_cost": 1,
+            "edges": 0,
+            "faces": 7,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 1,
+            "vertices": 7
+          },
+          "ribbon": {
+            "components": 7,
+            "correction_cost": 1,
+            "edges": 0,
+            "faces": 7,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 1,
+            "vertices": 7
+          }
+        }
+      ]
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "all monochromatic",
+      "id": "all monochromatic:one protected proper cycle",
+      "prediction": {
+        "cycle": [
+          0,
+          6
+        ],
+        "obstruction": "protected_proper_cycle",
+        "status": "infeasible"
+      }
+    },
+    {
+      "anchor_choice": {
+        "anchors": [
+          6,
+          7
+        ],
+        "answer": {
+          "certificate": {
+            "anchors": [
+              6,
+              7
+            ],
+            "boundary_slots": [],
+            "lower_swaps": 1,
+            "method": "forest",
+            "opposite_tails": [],
+            "proper_cycles": [
+              [
+                0,
+                6
+              ],
+              [
+                1,
+                7
+              ]
+            ],
+            "provisional_orbits": [
+              [
+                [
+                  0,
+                  6
+                ],
+                [
+                  1,
+                  7
+                ]
+              ],
+              [
+                [
+                  2,
+                  3
+                ]
+              ],
+              [
+                [
+                  4,
+                  5
+                ]
+              ]
+            ]
+          },
+          "changed_count": 2,
+          "changed_slots": [
+            6,
+            7
+          ],
+          "status": "optimal",
+          "successor": [
+            6,
+            7,
+            3,
+            2,
+            5,
+            4,
+            1,
+            0
+          ],
+          "swap_count": 1,
+          "swaps": [
+            [
+              6,
+              7
+            ]
+          ]
+        }
+      },
+      "expected_changed": 2,
+      "expected_swaps": 1,
+      "family": "all monochromatic",
+      "id": "all monochromatic:one editable chosen anchor",
+      "optimum_ribbon": {
+        "components": 7,
+        "correction_cost": 1,
+        "edges": 0,
+        "faces": 7,
+        "genus": 0,
+        "nullity": 0,
+        "relative_swap_cost": 1,
+        "vertices": 7
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [
+            6,
+            1
+          ],
+          "boundary_slots": [],
+          "lower_swaps": 1,
+          "method": "forest",
+          "opposite_tails": [],
+          "proper_cycles": [
+            [
+              0,
+              6
+            ],
+            [
+              1,
+              7
+            ]
+          ],
+          "provisional_orbits": [
+            [
+              [
+                0,
+                6
+              ],
+              [
+                1,
+                7
+              ]
+            ],
+            [
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        "changed_count": 2,
+        "changed_slots": [
+          1,
+          6
+        ],
+        "status": "optimal",
+        "successor": [
+          6,
+          0,
+          3,
+          2,
+          5,
+          4,
+          7,
+          1
+        ],
+        "swap_count": 1,
+        "swaps": [
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            6,
+            7,
+            3,
+            2,
+            5,
+            4,
+            1,
+            0
+          ],
+          "after_changed": 2,
+          "after_cost": 1,
+          "before_changed": 2,
+          "before_cost": 1,
+          "before_ribbon": {
+            "components": 7,
+            "correction_cost": 1,
+            "edges": 0,
+            "faces": 7,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 1,
+            "vertices": 7
+          },
+          "ribbon": {
+            "components": 7,
+            "correction_cost": 1,
+            "edges": 0,
+            "faces": 7,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 1,
+            "vertices": 7
+          }
+        },
+        {
+          "after": [
+            6,
+            7,
+            3,
+            2,
+            5,
+            4,
+            1,
+            0
+          ],
+          "after_changed": 2,
+          "after_cost": 1,
+          "before_changed": 2,
+          "before_cost": 1,
+          "before_ribbon": {
+            "components": 7,
+            "correction_cost": 1,
+            "edges": 0,
+            "faces": 7,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 1,
+            "vertices": 7
+          },
+          "ribbon": {
+            "components": 7,
+            "correction_cost": 1,
+            "edges": 0,
+            "faces": 7,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 1,
+            "vertices": 7
+          }
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6
+            ],
+            "endpoint_limit": 100000,
+            "endpoints_checked": 2,
+            "method": "projected_endpoint_enumeration",
+            "proper_cycles": []
+          },
+          "changed_count": 6,
+          "changed_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "status": "optimal",
+          "successor": [
+            2,
+            5,
+            0,
+            4,
+            6,
+            1,
+            3
+          ],
+          "swap_count": 4,
+          "swaps": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      },
+      "expected_changed": 6,
+      "expected_swaps": 4,
+      "family": "general paired or unpaired transitions 0",
+      "id": "general paired or unpaired transitions 0:all",
+      "optimum_ribbon": null,
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "endpoint_limit": 100000,
+          "endpoints_checked": 2,
+          "method": "projected_endpoint_enumeration",
+          "proper_cycles": []
+        },
+        "changed_count": 6,
+        "changed_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "status": "optimal",
+        "successor": [
+          2,
+          5,
+          0,
+          4,
+          6,
+          1,
+          3
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            2,
+            5,
+            0,
+            4,
+            6,
+            1,
+            3
+          ],
+          "after_changed": 6,
+          "after_cost": 4,
+          "before_changed": 6,
+          "before_cost": 4,
+          "before_ribbon": null,
+          "ribbon": null
+        },
+        {
+          "after": [
+            2,
+            5,
+            0,
+            6,
+            3,
+            1,
+            4
+          ],
+          "after_changed": 6,
+          "after_cost": 4,
+          "before_changed": 6,
+          "before_cost": 4,
+          "before_ribbon": null,
+          "ribbon": null
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6
+            ],
+            "endpoint_limit": 100000,
+            "endpoints_checked": 2,
+            "method": "projected_endpoint_enumeration",
+            "proper_cycles": []
+          },
+          "changed_count": 6,
+          "changed_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "status": "optimal",
+          "successor": [
+            2,
+            5,
+            0,
+            4,
+            6,
+            1,
+            3
+          ],
+          "swap_count": 4,
+          "swaps": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      },
+      "expected_changed": 6,
+      "expected_swaps": 4,
+      "family": "general paired or unpaired transitions 0",
+      "id": "general paired or unpaired transitions 0:only selected anchors",
+      "optimum_ribbon": null,
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "endpoint_limit": 100000,
+          "endpoints_checked": 2,
+          "method": "projected_endpoint_enumeration",
+          "proper_cycles": []
+        },
+        "changed_count": 6,
+        "changed_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "status": "optimal",
+        "successor": [
+          2,
+          5,
+          0,
+          4,
+          6,
+          1,
+          3
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            2,
+            5,
+            0,
+            4,
+            6,
+            1,
+            3
+          ],
+          "after_changed": 6,
+          "after_cost": 4,
+          "before_changed": 6,
+          "before_cost": 4,
+          "before_ribbon": null,
+          "ribbon": null
+        },
+        {
+          "after": [
+            2,
+            5,
+            0,
+            6,
+            3,
+            1,
+            4
+          ],
+          "after_changed": 6,
+          "after_cost": 4,
+          "before_changed": 6,
+          "before_cost": 4,
+          "before_ribbon": null,
+          "ribbon": null
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              2,
+              3,
+              5,
+              7
+            ],
+            "endpoint_limit": 100000,
+            "endpoints_checked": 1,
+            "method": "projected_endpoint_enumeration",
+            "proper_cycles": []
+          },
+          "changed_count": 5,
+          "changed_slots": [
+            0,
+            2,
+            3,
+            5,
+            7
+          ],
+          "status": "optimal",
+          "successor": [
+            6,
+            7,
+            1,
+            4,
+            3,
+            0,
+            5,
+            2
+          ],
+          "swap_count": 4,
+          "swaps": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      },
+      "expected_changed": 5,
+      "expected_swaps": 4,
+      "family": "general paired or unpaired transitions 1",
+      "id": "general paired or unpaired transitions 1:all",
+      "optimum_ribbon": null,
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            2,
+            3,
+            5,
+            7
+          ],
+          "endpoint_limit": 100000,
+          "endpoints_checked": 1,
+          "method": "projected_endpoint_enumeration",
+          "proper_cycles": []
+        },
+        "changed_count": 5,
+        "changed_slots": [
+          0,
+          2,
+          3,
+          5,
+          7
+        ],
+        "status": "optimal",
+        "successor": [
+          6,
+          7,
+          1,
+          4,
+          3,
+          0,
+          5,
+          2
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            6,
+            7,
+            1,
+            4,
+            3,
+            0,
+            5,
+            2
+          ],
+          "after_changed": 5,
+          "after_cost": 4,
+          "before_changed": 5,
+          "before_cost": 4,
+          "before_ribbon": null,
+          "ribbon": null
+        },
+        {
+          "after": [
+            6,
+            7,
+            1,
+            4,
+            3,
+            0,
+            5,
+            2
+          ],
+          "after_changed": 5,
+          "after_cost": 4,
+          "before_changed": 7,
+          "before_cost": 6,
+          "before_ribbon": null,
+          "ribbon": null
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              2,
+              3,
+              5,
+              7
+            ],
+            "endpoint_limit": 100000,
+            "endpoints_checked": 1,
+            "method": "projected_endpoint_enumeration",
+            "proper_cycles": []
+          },
+          "changed_count": 5,
+          "changed_slots": [
+            0,
+            2,
+            3,
+            5,
+            7
+          ],
+          "status": "optimal",
+          "successor": [
+            6,
+            7,
+            1,
+            4,
+            3,
+            0,
+            5,
+            2
+          ],
+          "swap_count": 4,
+          "swaps": [
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              5,
+              7
+            ]
+          ]
+        }
+      },
+      "expected_changed": 5,
+      "expected_swaps": 4,
+      "family": "general paired or unpaired transitions 1",
+      "id": "general paired or unpaired transitions 1:only selected anchors",
+      "optimum_ribbon": null,
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            2,
+            3,
+            5,
+            7
+          ],
+          "endpoint_limit": 100000,
+          "endpoints_checked": 1,
+          "method": "projected_endpoint_enumeration",
+          "proper_cycles": []
+        },
+        "changed_count": 5,
+        "changed_slots": [
+          0,
+          2,
+          3,
+          5,
+          7
+        ],
+        "status": "optimal",
+        "successor": [
+          6,
+          7,
+          1,
+          4,
+          3,
+          0,
+          5,
+          2
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            6,
+            7,
+            1,
+            4,
+            3,
+            0,
+            5,
+            2
+          ],
+          "after_changed": 5,
+          "after_cost": 4,
+          "before_changed": 5,
+          "before_cost": 4,
+          "before_ribbon": null,
+          "ribbon": null
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8
+            ],
+            "endpoint_limit": 100000,
+            "endpoints_checked": 4,
+            "method": "projected_endpoint_enumeration",
+            "proper_cycles": []
+          },
+          "changed_count": 8,
+          "changed_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+          ],
+          "status": "optimal",
+          "successor": [
+            2,
+            4,
+            5,
+            8,
+            7,
+            0,
+            3,
+            1,
+            6
+          ],
+          "swap_count": 6,
+          "swaps": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              5,
+              3
+            ]
+          ]
+        }
+      },
+      "expected_changed": 8,
+      "expected_swaps": 6,
+      "family": "general paired or unpaired transitions 2",
+      "id": "general paired or unpaired transitions 2:all",
+      "optimum_ribbon": null,
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+          ],
+          "endpoint_limit": 100000,
+          "endpoints_checked": 4,
+          "method": "projected_endpoint_enumeration",
+          "proper_cycles": []
+        },
+        "changed_count": 8,
+        "changed_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8
+        ],
+        "status": "optimal",
+        "successor": [
+          2,
+          4,
+          5,
+          8,
+          7,
+          0,
+          3,
+          1,
+          6
+        ],
+        "swap_count": 6,
+        "swaps": [
+          [
+            0,
+            4
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            2,
+            4,
+            5,
+            8,
+            7,
+            0,
+            3,
+            1,
+            6
+          ],
+          "after_changed": 8,
+          "after_cost": 6,
+          "before_changed": 8,
+          "before_cost": 6,
+          "before_ribbon": null,
+          "ribbon": null
+        },
+        {
+          "after": [
+            2,
+            4,
+            5,
+            8,
+            7,
+            0,
+            3,
+            1,
+            6
+          ],
+          "after_changed": 8,
+          "after_cost": 6,
+          "before_changed": 9,
+          "before_cost": 8,
+          "before_ribbon": null,
+          "ribbon": null
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8
+            ],
+            "endpoint_limit": 100000,
+            "endpoints_checked": 4,
+            "method": "projected_endpoint_enumeration",
+            "proper_cycles": []
+          },
+          "changed_count": 8,
+          "changed_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+          ],
+          "status": "optimal",
+          "successor": [
+            2,
+            4,
+            5,
+            8,
+            7,
+            0,
+            3,
+            1,
+            6
+          ],
+          "swap_count": 6,
+          "swaps": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              5,
+              3
+            ]
+          ]
+        }
+      },
+      "expected_changed": 8,
+      "expected_swaps": 6,
+      "family": "general paired or unpaired transitions 2",
+      "id": "general paired or unpaired transitions 2:only selected anchors",
+      "optimum_ribbon": null,
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+          ],
+          "endpoint_limit": 100000,
+          "endpoints_checked": 4,
+          "method": "projected_endpoint_enumeration",
+          "proper_cycles": []
+        },
+        "changed_count": 8,
+        "changed_slots": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8
+        ],
+        "status": "optimal",
+        "successor": [
+          2,
+          4,
+          5,
+          8,
+          7,
+          0,
+          3,
+          1,
+          6
+        ],
+        "swap_count": 6,
+        "swaps": [
+          [
+            0,
+            4
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            2,
+            4,
+            5,
+            8,
+            7,
+            0,
+            3,
+            1,
+            6
+          ],
+          "after_changed": 8,
+          "after_cost": 6,
+          "before_changed": 8,
+          "before_cost": 6,
+          "before_ribbon": null,
+          "ribbon": null
+        },
+        {
+          "after": [
+            5,
+            7,
+            0,
+            8,
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "after_changed": 8,
+          "after_cost": 6,
+          "before_changed": 8,
+          "before_cost": 6,
+          "before_ribbon": null,
+          "ribbon": null
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "endpoint_limit": 100000,
+            "endpoints_checked": 1,
+            "method": "projected_endpoint_enumeration",
+            "proper_cycles": []
+          },
+          "changed_count": 6,
+          "changed_slots": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "status": "optimal",
+          "successor": [
+            2,
+            4,
+            3,
+            0,
+            1,
+            6,
+            5
+          ],
+          "swap_count": 4,
+          "swaps": [
+            [
+              1,
+              5
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      },
+      "expected_changed": 6,
+      "expected_swaps": 4,
+      "family": "general paired or unpaired transitions 3",
+      "id": "general paired or unpaired transitions 3:all",
+      "optimum_ribbon": {
+        "components": 3,
+        "correction_cost": 1,
+        "edges": 3,
+        "faces": 3,
+        "genus": 0,
+        "nullity": 0,
+        "relative_swap_cost": 4,
+        "vertices": 6
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "endpoint_limit": 100000,
+          "endpoints_checked": 1,
+          "method": "projected_endpoint_enumeration",
+          "proper_cycles": []
+        },
+        "changed_count": 6,
+        "changed_slots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "status": "optimal",
+        "successor": [
+          2,
+          4,
+          3,
+          0,
+          1,
+          6,
+          5
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            1,
+            5
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            2,
+            4,
+            3,
+            0,
+            1,
+            6,
+            5
+          ],
+          "after_changed": 6,
+          "after_cost": 4,
+          "before_changed": 6,
+          "before_cost": 4,
+          "before_ribbon": {
+            "components": 3,
+            "correction_cost": 1,
+            "edges": 3,
+            "faces": 3,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 4,
+            "vertices": 6
+          },
+          "ribbon": {
+            "components": 3,
+            "correction_cost": 1,
+            "edges": 3,
+            "faces": 3,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 4,
+            "vertices": 6
+          }
+        },
+        {
+          "after": [
+            2,
+            4,
+            3,
+            0,
+            1,
+            6,
+            5
+          ],
+          "after_changed": 6,
+          "after_cost": 4,
+          "before_changed": 7,
+          "before_cost": 6,
+          "before_ribbon": {
+            "components": 1,
+            "correction_cost": 3,
+            "edges": 3,
+            "faces": 1,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 6,
+            "vertices": 4
+          },
+          "ribbon": {
+            "components": 3,
+            "correction_cost": 1,
+            "edges": 3,
+            "faces": 3,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 4,
+            "vertices": 6
+          }
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "endpoint_limit": 100000,
+            "endpoints_checked": 1,
+            "method": "projected_endpoint_enumeration",
+            "proper_cycles": []
+          },
+          "changed_count": 6,
+          "changed_slots": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "status": "optimal",
+          "successor": [
+            2,
+            4,
+            3,
+            0,
+            1,
+            6,
+            5
+          ],
+          "swap_count": 4,
+          "swaps": [
+            [
+              1,
+              5
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      },
+      "expected_changed": 6,
+      "expected_swaps": 4,
+      "family": "general paired or unpaired transitions 3",
+      "id": "general paired or unpaired transitions 3:only selected anchors",
+      "optimum_ribbon": {
+        "components": 3,
+        "correction_cost": 1,
+        "edges": 3,
+        "faces": 3,
+        "genus": 0,
+        "nullity": 0,
+        "relative_swap_cost": 4,
+        "vertices": 6
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "endpoint_limit": 100000,
+          "endpoints_checked": 1,
+          "method": "projected_endpoint_enumeration",
+          "proper_cycles": []
+        },
+        "changed_count": 6,
+        "changed_slots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "status": "optimal",
+        "successor": [
+          2,
+          4,
+          3,
+          0,
+          1,
+          6,
+          5
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            1,
+            5
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            2,
+            4,
+            3,
+            0,
+            1,
+            6,
+            5
+          ],
+          "after_changed": 6,
+          "after_cost": 4,
+          "before_changed": 6,
+          "before_cost": 4,
+          "before_ribbon": {
+            "components": 3,
+            "correction_cost": 1,
+            "edges": 3,
+            "faces": 3,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 4,
+            "vertices": 6
+          },
+          "ribbon": {
+            "components": 3,
+            "correction_cost": 1,
+            "edges": 3,
+            "faces": 3,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 4,
+            "vertices": 6
+          }
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "endpoint_limit": 100000,
+            "endpoints_checked": 1,
+            "method": "projected_endpoint_enumeration",
+            "proper_cycles": []
+          },
+          "changed_count": 6,
+          "changed_slots": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "status": "optimal",
+          "successor": [
+            6,
+            0,
+            3,
+            2,
+            5,
+            7,
+            1,
+            4
+          ],
+          "swap_count": 4,
+          "swaps": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      },
+      "expected_changed": 6,
+      "expected_swaps": 4,
+      "family": "general paired or unpaired transitions 4",
+      "id": "general paired or unpaired transitions 4:all",
+      "optimum_ribbon": {
+        "components": 4,
+        "correction_cost": 1,
+        "edges": 3,
+        "faces": 4,
+        "genus": 0,
+        "nullity": 0,
+        "relative_swap_cost": 4,
+        "vertices": 7
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "endpoint_limit": 100000,
+          "endpoints_checked": 1,
+          "method": "projected_endpoint_enumeration",
+          "proper_cycles": []
+        },
+        "changed_count": 6,
+        "changed_slots": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "status": "optimal",
+        "successor": [
+          6,
+          0,
+          3,
+          2,
+          5,
+          7,
+          1,
+          4
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            0,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            6,
+            0,
+            3,
+            2,
+            5,
+            7,
+            1,
+            4
+          ],
+          "after_changed": 6,
+          "after_cost": 4,
+          "before_changed": 6,
+          "before_cost": 4,
+          "before_ribbon": {
+            "components": 4,
+            "correction_cost": 1,
+            "edges": 3,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 4,
+            "vertices": 7
+          },
+          "ribbon": {
+            "components": 4,
+            "correction_cost": 1,
+            "edges": 3,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 4,
+            "vertices": 7
+          }
+        },
+        {
+          "after": [
+            6,
+            0,
+            3,
+            2,
+            5,
+            7,
+            1,
+            4
+          ],
+          "after_changed": 6,
+          "after_cost": 4,
+          "before_changed": 8,
+          "before_cost": 6,
+          "before_ribbon": {
+            "components": 2,
+            "correction_cost": 3,
+            "edges": 3,
+            "faces": 2,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 6,
+            "vertices": 5
+          },
+          "ribbon": {
+            "components": 4,
+            "correction_cost": 1,
+            "edges": 3,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 4,
+            "vertices": 7
+          }
+        }
+      ]
+    },
+    {
+      "anchor_choice": {
+        "anchors": [],
+        "answer": {
+          "certificate": {
+            "anchors": [],
+            "boundary_slots": [
+              0,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "endpoint_limit": 100000,
+            "endpoints_checked": 1,
+            "method": "projected_endpoint_enumeration",
+            "proper_cycles": []
+          },
+          "changed_count": 6,
+          "changed_slots": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "status": "optimal",
+          "successor": [
+            6,
+            0,
+            3,
+            2,
+            5,
+            7,
+            1,
+            4
+          ],
+          "swap_count": 4,
+          "swaps": [
+            [
+              0,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      },
+      "expected_changed": 6,
+      "expected_swaps": 4,
+      "family": "general paired or unpaired transitions 4",
+      "id": "general paired or unpaired transitions 4:only selected anchors",
+      "optimum_ribbon": {
+        "components": 4,
+        "correction_cost": 1,
+        "edges": 3,
+        "faces": 4,
+        "genus": 0,
+        "nullity": 0,
+        "relative_swap_cost": 4,
+        "vertices": 7
+      },
+      "prediction": {
+        "certificate": {
+          "anchors": [],
+          "boundary_slots": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "endpoint_limit": 100000,
+          "endpoints_checked": 1,
+          "method": "projected_endpoint_enumeration",
+          "proper_cycles": []
+        },
+        "changed_count": 6,
+        "changed_slots": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "status": "optimal",
+        "successor": [
+          6,
+          0,
+          3,
+          2,
+          5,
+          7,
+          1,
+          4
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            0,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "after": [
+            6,
+            0,
+            3,
+            2,
+            5,
+            7,
+            1,
+            4
+          ],
+          "after_changed": 6,
+          "after_cost": 4,
+          "before_changed": 6,
+          "before_cost": 4,
+          "before_ribbon": {
+            "components": 4,
+            "correction_cost": 1,
+            "edges": 3,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 4,
+            "vertices": 7
+          },
+          "ribbon": {
+            "components": 4,
+            "correction_cost": 1,
+            "edges": 3,
+            "faces": 4,
+            "genus": 0,
+            "nullity": 0,
+            "relative_swap_cost": 4,
+            "vertices": 7
+          }
+        }
+      ]
+    }
+  ],
+  "seed": 1422411266,
+  "strict_projection_support_improvements": 7,
+  "strict_projection_swap_improvements": 5
+}

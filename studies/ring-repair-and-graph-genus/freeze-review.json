@@ -1,0 +1,36 @@
+{
+  "round": 1,
+  "version": 1,
+  "decision": "ACCEPT_FREEZE",
+  "status": "FROZEN",
+  "at_utc": "2026-12-07T01:54:44.149353+00:00",
+  "heldout_opened": false,
+  "seed": 1422411266,
+  "freeze_sha256": "9bc8e76d98e20cc295f0123a075011394e2e4bfa0233b5b40ee3470af7525a1a",
+  "independent_sha256": {
+    "original_control.py": "1b09210a61ee730759f490f48beb28a8611aaa9be831e003bc71aa64e98b808a",
+    "forest_cases.py": "c93ae16df442966d81dfa3d889df5ed2ebb3e20e2f51274f8aa12c23f833a89b",
+    "forest_score.py": "2767c0ce248172550b050b68c99c4b1d8b9aeff6e78753d1124eab6cf1f4f5b4",
+    "ribbon_control.py": "3b0c6130f47339ef7ff3676b03723022d9634a71df7ccf75903549931c308c61",
+    "page_control.py": "929fe6a7c4b1a1a42c15e1203ba77e4d5188489285cd0bd7f4298e5c04d20504",
+    "local_guard.py": "00110db0583efb4ed508caeec7d1f76c213196bce82fe3a7d9eb0439d019652a"
+  },
+  "families": "Labeled paths, stars, disconnected forests, nontrivial runs and protected cycles; three through six linked ring names; simple cyclic graphs with true genus; independent unrestricted original layouts.",
+  "controls": "Literal native station endpoints, direct original editable-position BFS up to seven editable slots, pin/anchor checks, and face walks on an independently constructed split ribbon graph.",
+  "optional_graph_control": {
+    "name": "PAGE",
+    "package": "graph-genus 0.1.4",
+    "wheel": "graph_genus-0.1.4-py3-none-macosx_15_0_arm64.whl",
+    "wheel_sha256": "f6a3c6880b290f4f3c412ce78a2d21f06bfaf894abf92e97ea92cb4c7d0d44e7",
+    "scope": "All connected paired-edge full-declaration original configurations from the sealed packet. Reconstruct the original endpoint and actual swaps from returned rotations."
+  },
+  "budget": {
+    "maximum_station_count": 18,
+    "maximum_cases": 48,
+    "endpoints_per_candidate_at_most": 100000,
+    "candidate_station_order_visits_at_most": 2000000,
+    "wall_seconds_per_invocation": 120,
+    "sampled_rss_limit_kib": 524288
+  },
+  "decision_rule": "Exact original feasibility, exact optima, original swaps, alternate anchor support, nonincreasing projection costs, lower certificates, and Euler identity must pass where registered. Keep any resource limits visible. No timing, novelty priority or research-procedure gain inferred."
+}
