@@ -1,0 +1,36 @@
+name: Research publication
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  formal-publication-gate:
+    name: Lean publication gate
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: formal
+          auto-config: false
+          build: false
+          use-github-cache: false
+      - name: Reproduce the reviewed claims
+        run: python3 -B formal/check.py
+      - name: Test the statement guard
+        run: python3 -B formal/check_regressions.py
+      - name: Replay project declarations in a separate kernel
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y bubblewrap
+          cd formal
+          lake check

@@ -6,6 +6,8 @@ With membership sequence `AAAABBBB`, exchanging successors at stations 3 and 7 m
 
 ## The result
 
+**Review status.** This is an archived proof argument and computational replay. The Lean target includes exact mixed and unmixed feasibility, simultaneous minima and the touched-slot claim.
+
 Suppose the initial permutation has \(t>0\) cycles meeting both rings, \(m\) cycles contained in one ring and \(2r\) outgoing slots that point across rings. A repair exists exactly when every cross-ring slot is editable and each initial monochromatic cycle has an editable slot. One schedule simultaneously attains both minima:
 
 \[

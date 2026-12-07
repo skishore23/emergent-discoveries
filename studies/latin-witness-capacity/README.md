@@ -6,6 +6,8 @@ The original solver detects that two left translations of the normalized table g
 
 ## Complete Latin squares
 
+**Review status.** This archived proof and solver cover order six and above. The statement under Lean review asks for the classification from order three. Its small-order coverage and general proof must both pass before promotion.
+
 For an explicit Latin square of order at least six, the capacity is **seven exactly when the square is isotopic to an abelian group table**, and eight otherwise. An isotopy independently relabels each of the three axes. The exact solver normalizes the table, tests its translations, and uses Latin division to recover an optimal menu in deterministic quadratic time and space in the table order. [Proof](LATIN-PROOF.md) · [Solver](latin_capacity.py)
 
 The group-table theorem supplies the seven ceiling on the abelian branch. Its proof transports the equality pattern of seven tail witnesses to a cyclic or elementary abelian reference group, where a scalar identity reduces the rank bound from eight to seven. For explicit group tables, capacity is one at order one, four at order two, seven for abelian groups of order at least three, and eight for nonabelian groups. [Group-table proof](GROUP-PROOF.md) · [Group-table solver](group_capacity.py)

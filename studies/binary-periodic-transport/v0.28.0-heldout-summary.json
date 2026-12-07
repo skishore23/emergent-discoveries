@@ -1,0 +1,64 @@
+{
+  "number": 3,
+  "round": 1,
+  "version": 1,
+  "status": "VERIFIED",
+  "decision": "CERTIFIED_EXACT_INTEGER_PERIODIC_RETURN",
+  "freeze_sha256": "21fe29510abc946f967a038a0ca3a9177f2c2639e5380bed973f13d4dc549557",
+  "packet_sha256": "73652cea881d0f033475160de5aa810a2807185db6cf8199aad2bef40b9d8a38",
+  "researcher_packet_sha256": "73652cea881d0f033475160de5aa810a2807185db6cf8199aad2bef40b9d8a38",
+  "configurations": 32,
+  "forced_aggregate_checks": 14,
+  "groups": [
+    "asymmetric-margins",
+    "binary-encoded-bulk",
+    "common-odd-word",
+    "empty",
+    "independently-generated-wirings",
+    "many-compressed-components",
+    "mixed-three-strand",
+    "odd-word-recombination",
+    "same-family-equivariance"
+  ],
+  "integer_flow_checks": 30,
+  "max_original_slots": 220000000000000000000000000000000000000000000000000000000138,
+  "mutations_rejected": 100,
+  "native_full_enumerations": 19,
+  "native_interval_blocks": 284,
+  "nonzero_deficits": 7,
+  "odd_words_exhaustively_checked": 4924,
+  "original_named_links": 346,
+  "rational_flow_checks": 27,
+  "descriptive_examples": {
+    "balanced-pure-twist": {
+      "periods": 5,
+      "fixed": 0,
+      "total": 6,
+      "native_interval_blocks": 1,
+      "two_period_orbits": 3
+    },
+    "three-change-repair": {
+      "periods": 5,
+      "fixed": 3,
+      "total": 5,
+      "native_interval_blocks": 4,
+      "two_period_orbits": 1
+    },
+    "repeat-mixed-lift": {
+      "periods": 7,
+      "fixed": 14,
+      "total": 24,
+      "native_interval_blocks": 8,
+      "two_period_orbits": 5
+    },
+    "long-odd-bulk-63": {
+      "periods": 63,
+      "fixed": 220000000000000000000000000000000000000000000000000000000138,
+      "total": 220000000000000000000000000000000000000000000000000000000138,
+      "native_interval_blocks": 14,
+      "two_period_orbits": 0
+    }
+  },
+  "scope": "Two named states at each checkpoint, exact integer transition counts, reconstruction in original contingent slot IDs and forced aggregate with a tight odd bound. Ordinary scalar contextuality theory matches the optimum; strongest-control cost and discovery-procedure advantage not established.",
+  "actual_account_charges": null
+}

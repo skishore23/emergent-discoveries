@@ -2,8 +2,8 @@
   "number": 3,
   "round": 1,
   "version": 1,
-  "status": "VERIFIED",
-  "decision": "CERTIFIED_EXACT_INTEGER_PERIODIC_RETURN",
+  "status": "SUPERSEDED_PARTIAL_RETRACTION",
+  "decision": "RETRACTED_ALL_OPTIMA_REMAINING_NAMED_PERIOD_TWO",
   "freeze_sha256": "21fe29510abc946f967a038a0ca3a9177f2c2639e5380bed973f13d4dc549557",
   "packet_sha256": "73652cea881d0f033475160de5aa810a2807185db6cf8199aad2bef40b9d8a38",
   "researcher_packet_sha256": "73652cea881d0f033475160de5aa810a2807185db6cf8199aad2bef40b9d8a38",
@@ -60,5 +60,11 @@
     }
   },
   "scope": "Two named states at each checkpoint, exact integer transition counts, reconstruction in original contingent slot IDs and forced aggregate with a tight odd bound. Ordinary scalar contextuality theory matches the optimum; strongest-control cost and discovery-procedure advantage not established.",
-  "actual_account_charges": null
+  "actual_account_charges": null,
+  "computational_replay_status": "PASSED_IN_REGISTERED_SCOPE",
+  "proof_assistant_status": "UNFORMALIZED",
+  "withdrawn_statement": "Every optimum's remaining named orbits have period two.",
+  "preserved_scope": "Exact fixed-slot objective, forced aggregate state routes, and existence of a constructed optimum with periods at most two.",
+  "counterexample": "ERRATUM.md",
+  "historical_replay_receipt": "v0.28.0-heldout-summary.json"
 }
