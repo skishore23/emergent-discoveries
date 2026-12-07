@@ -21,6 +21,7 @@ This repository publishes mathematical results and algorithms developed with Eme
 | How many whole-unit shipment plans can become cheapest when a few lanes are fixed? | [Ranked shipment faces](studies/ranked-shipment-faces/README.md) combines an exact h-vector capacity law with native integral reconstruction. |
 | How hard is it to withdraw the fewest routes needed to rule out eight productive reserve scenarios? | [Minimum reserve withdrawals](studies/minimum-reserve-withdrawals/README.md) proves NP-completeness and gives checkable original lower-budget certificates. |
 | Can a different coefficient field preserve affine continuation decisions using much less rank? | [Affine continuation minimum rank](studies/affine-continuation-minimum-rank/README.md) gives a sharp field separation and exact native retention under record withdrawals. |
+| Which affine dimension predicates admit low-rank representations, and when does the coefficient field matter? | [Dimension-invariant affine kernels](studies/dimension-invariant-affine-kernels/README.md) classifies the periods and gives the exact optimal exponential base. |
 
 ## Try a check
 

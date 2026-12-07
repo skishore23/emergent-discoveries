@@ -1,0 +1,37 @@
+{
+  "number": 1,
+  "version": 1,
+  "decision": "VERIFIED",
+  "status": "VERIFIED",
+  "verdict": "VERIFIED",
+  "certification_decision": "VERIFIED",
+  "freeze_sha256": "1c5d68d86ba799f43174475ff37b6c0c9a25729ba49c0898e301e5c146bc7347",
+  "solver_sha256": "a1593df838fdd32951b37fec3cd7c14c9a0b412d66ba76ec894e9bb824b87df6",
+  "packet_sha256": "c7090d3d1fe66fc8eb2d9e26b59e2f196d8c51f1c27c6d8580a88ebbe2240110",
+  "classifications": 17,
+  "finite_exact_rank_optima": 17,
+  "singly_exponential_configurations": 11,
+  "superexponential_configurations": 6,
+  "exact_original_queries": 391,
+  "original_affine_witnesses": 218,
+  "native_filtered_visits": 1633,
+  "compiled_visits": 1633,
+  "field_extension_result": [
+    {
+      "id": "same-characteristic-prime-field",
+      "degree": 3,
+      "base": 16
+    },
+    {
+      "id": "same-characteristic-extension-field",
+      "degree": 2,
+      "base": 8
+    }
+  ],
+  "mutations_rejected": 43,
+  "guards_rejected": 8,
+  "peak_child_rss_bytes": 16728064,
+  "applied_correction": "Affine exponent J+1 includes a translation factor. The provisional exponent J was falsified by the all-nonempty point encoding and corrected before the freeze.",
+  "cost_or_architecture_advantage": null,
+  "actual_account_charges": null
+}

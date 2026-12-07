@@ -1,0 +1,38 @@
+{
+  "prime-field": {
+    "degree": 3,
+    "base": 16,
+    "coefficients": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ]
+  },
+  "extension-field": {
+    "degree": 2,
+    "base": 8,
+    "coefficients": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  }
+}
