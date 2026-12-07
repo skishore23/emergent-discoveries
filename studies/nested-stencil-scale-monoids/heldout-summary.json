@@ -1,0 +1,143 @@
+{
+  "number": 3,
+  "round": 1,
+  "version": 1,
+  "status": "VERIFIED",
+  "decision": "CERTIFIED_NESTED_NATIVE_STENCIL_SCALE_MONOIDS",
+  "freeze_sha256": "5c0fd6abce78cbbb16b4580950bffb8c5945079ccecc0be3d9c77494338af106",
+  "packet_sha256": "2209da7d979b2778f6e6c87ab5dbdd9ea9b4b93705ce94f9ab21bd4f2c70c5c7",
+  "researcher_packet_sha256": "0a4a7ba4f171d979a769a569f47d1c2eee23744cf1174ed92ae9f20d76391978",
+  "distinct_nested_pairs": 7,
+  "largest_scale_checked": 1048698,
+  "named_feasible_witnesses": 62,
+  "named_optimal_witnesses": 30,
+  "native_feasibility_decisions": 144,
+  "native_scale_queries": 72,
+  "original_pair_witnesses": 21,
+  "distinct_feasible_spectrum_groups": 5,
+  "canonical_development_overlaps": 0,
+  "examples": [
+    {
+      "case": "coprime-face-with-gaps",
+      "A": [
+        4,
+        7,
+        9
+      ],
+      "B": [
+        7,
+        9
+      ],
+      "example_feasible_but_positive_tariff": [
+        4,
+        8,
+        11
+      ],
+      "named_cells": 148
+    },
+    {
+      "case": "one-divisor-face",
+      "A": [
+        4,
+        7,
+        9
+      ],
+      "B": [
+        7
+      ],
+      "example_feasible_but_positive_tariff": [
+        4,
+        8,
+        9
+      ],
+      "named_cells": 148
+    },
+    {
+      "case": "equal-feasible-and-optimal",
+      "A": [
+        4,
+        7,
+        9
+      ],
+      "B": [
+        4,
+        7,
+        9
+      ],
+      "example_feasible_but_positive_tariff": [],
+      "named_cells": 148
+    },
+    {
+      "case": "even-optimum-spectrum",
+      "A": [
+        6,
+        9,
+        20
+      ],
+      "B": [
+        18,
+        20
+      ],
+      "example_feasible_but_positive_tariff": [
+        6,
+        9,
+        12
+      ],
+      "named_cells": 240
+    },
+    {
+      "case": "joint-nontrivial-gcd",
+      "A": [
+        8,
+        12,
+        22
+      ],
+      "B": [
+        24,
+        44
+      ],
+      "example_feasible_but_positive_tariff": [
+        8,
+        12,
+        20
+      ],
+      "named_cells": 336
+    },
+    {
+      "case": "long-binary-generator",
+      "A": [
+        6,
+        17
+      ],
+      "B": [
+        119,
+        1048579
+      ],
+      "example_feasible_but_positive_tariff": [
+        6,
+        17,
+        120
+      ],
+      "named_cells": 488
+    },
+    {
+      "case": "unbalanced-coprime-optimum",
+      "A": [
+        5,
+        11
+      ],
+      "B": [
+        51,
+        55
+      ],
+      "example_feasible_but_positive_tariff": [
+        5,
+        11,
+        40
+      ],
+      "named_cells": 368
+    }
+  ],
+  "scope": "Nonempty nested additive submonoids of the nonnegative integers, sparse named stencil rows and columns each of degree two, and a bounded material-bin degree. Original per-layer Boolean occupancy with aggregate quotas, exact rational tariffs, and complete named witnesses. Ordinary cache and complete-input exact controls agree. No speed, mathematical priority or discovery-procedure advantage established.",
+  "actual_account_charges": null
+}

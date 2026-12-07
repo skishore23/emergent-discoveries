@@ -1,0 +1,35 @@
+{
+  "round": 1,
+  "number": 2,
+  "decision": "ACCEPT_FREEZE",
+  "status": "FROZEN",
+  "time_utc": "2026-12-07T04:04:49.340848+00:00",
+  "reviewer_role": "Codex independent mathematical and original decision coordinator",
+  "heldout_opened": false,
+  "freeze_sha256": "5c0fd6abce78cbbb16b4580950bffb8c5945079ccecc0be3d9c77494338af106",
+  "seed": 26022811,
+  "independent_sha256": {
+    "development.py": "9208513856f02c9259e87175182d3aa6ff1252d59b6e2b951a36401c8b6acbc4",
+    "local_guard.py": "00110db0583efb4ed508caeec7d1f76c213196bce82fe3a7d9eb0439d019652a",
+    "monoid_cases.py": "c6c23d7d9a0ecf78b082b61afd008410fc059a45e90eeffa5d77f42c1d05a530",
+    "monoid_score.py": "7a107228082dcd712bd6d5c3c6cc036b52faf0f4ed45870054f8cf6ed6d08d32"
+  },
+  "registered_groups": [
+    "same A with different B, plus exact equality A=B",
+    "proper gcd of optimum inside gcd-one feasible scale set",
+    "strict inclusion with nontrivial feasible gcd",
+    "long binary magnitude surrounded by adjacent exact queries"
+  ],
+  "budget": {
+    "fixtures_max": 10,
+    "scale_probes_per_fixture_max": 12,
+    "original_cells_max": 2000,
+    "maximum_scale": 2000000,
+    "z3_per_call_timeout_ms": 3500,
+    "independent_wall_seconds": 120,
+    "sampled_rss_limit_kib": 524288
+  },
+  "controls": "Original exact named cell quotas with and without tariff zero. Independent exact weighted integer selectors; ordinary shortest residue membership and warm native original solver in worker replay. All original interval witnesses and positive-zero fractional optimum witness are checked.",
+  "decision_rule": "Each native scale and zero-tariff decision agrees with independent selectors. The original row/column degree and all bin degrees satisfy the sparse claims. Retain canonical generators to exclude development source overlaps and group all common feasible spectra together. No novelty, numerical speed or causal research claim.",
+  "worker_suite_after_freeze": "../control/heldout-packet.json"
+}

@@ -1,0 +1,179 @@
+[
+  {
+    "available": [
+      7,
+      4,
+      9
+    ],
+    "group": "same-feasible-system",
+    "id": "coprime-face-with-gaps",
+    "optimal": [
+      7,
+      9
+    ],
+    "scales": [
+      1,
+      4,
+      7,
+      8,
+      9,
+      11,
+      14,
+      16,
+      17,
+      25,
+      48
+    ]
+  },
+  {
+    "available": [
+      4,
+      7,
+      9
+    ],
+    "group": "same-feasible-system",
+    "id": "one-divisor-face",
+    "optimal": [
+      7
+    ],
+    "scales": [
+      1,
+      4,
+      7,
+      8,
+      9,
+      14,
+      21,
+      22,
+      35
+    ]
+  },
+  {
+    "available": [
+      4,
+      7,
+      9
+    ],
+    "group": "same-feasible-system",
+    "id": "equal-feasible-and-optimal",
+    "optimal": [
+      9,
+      7,
+      4
+    ],
+    "scales": [
+      1,
+      4,
+      5,
+      7,
+      8,
+      9,
+      14,
+      29
+    ]
+  },
+  {
+    "available": [
+      20,
+      6,
+      9
+    ],
+    "group": "different-gcd",
+    "id": "even-optimum-spectrum",
+    "optimal": [
+      18,
+      20
+    ],
+    "scales": [
+      1,
+      6,
+      9,
+      12,
+      15,
+      18,
+      20,
+      28,
+      38,
+      57,
+      117
+    ]
+  },
+  {
+    "available": [
+      8,
+      22,
+      12
+    ],
+    "group": "different-gcd",
+    "id": "joint-nontrivial-gcd",
+    "optimal": [
+      44,
+      24
+    ],
+    "scales": [
+      1,
+      4,
+      8,
+      12,
+      20,
+      22,
+      24,
+      32,
+      44,
+      48,
+      76
+    ]
+  },
+  {
+    "available": [
+      17,
+      6,
+      1048579
+    ],
+    "group": "binary-generator-lengths",
+    "id": "long-binary-generator",
+    "optimal": [
+      119,
+      1048579
+    ],
+    "scales": [
+      1,
+      6,
+      17,
+      119,
+      120,
+      238,
+      1024,
+      1048578,
+      1048579,
+      1048580,
+      1048698
+    ]
+  },
+  {
+    "available": [
+      40,
+      5,
+      11
+    ],
+    "group": "binary-generator-lengths",
+    "id": "unbalanced-coprime-optimum",
+    "optimal": [
+      51,
+      55
+    ],
+    "scales": [
+      1,
+      5,
+      11,
+      40,
+      51,
+      52,
+      54,
+      55,
+      56,
+      106,
+      204
+    ]
+  }
+]

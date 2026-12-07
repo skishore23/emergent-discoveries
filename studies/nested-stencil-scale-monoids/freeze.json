@@ -1,0 +1,49 @@
+{
+  "cycle": 26,
+  "round": 2,
+  "status": "FROZEN_AWAITING_SIGNED_TRANSFER_ADMISSION",
+  "development_review": "../control/review-01.json",
+  "sha256": {
+    "candidate.py": "bdaccca907f9dba8002845f595d1ac3edbbf44c1496389930ca04d3cb46fcd1b",
+    "controls.py": "c49aa8e57ecf4eafe5424b8eb36205141f8953f448342b184da6ccc1468d0a9f",
+    "verify.py": "c080d74b3ab8a0c632d2be33f3a3bc737cf5cf1c81f2fdf798ff420b46e7eabf",
+    "run_cycle.py": "0fa327b475067d2fe97d088ddae5df248124b787e9ccfbbd791b73adb5c12af9",
+    "development-inputs.json": "a381f3d0531affac5df7b39eacc3f896b9301489bd26b58d9e5eb6ae26196170",
+    "development-results.json": "39a4f9dcdaa6aa81a5164f095e7e02f6f1a09e2ff4303cf1ce4b012fbcf90f63",
+    "nomination.json": "92a7df2d0d70907ac9a0114ac36beb835e4059cb401f6e13c982275c9b8b5877",
+    "contract-v1.md": "40cd2a2f7313b513d71b1e1e651ad12edc858d3bd3584dc95812120f39cecd7c",
+    "proof.md": "34aa890a1e2f212552cf8ded2e6e0409f601805b69cc3449bf760abb77af5208"
+  },
+  "transfer_input_rule": "Only coordinator-supplied signed JSON sources, each with id, a, b, scales; IDs and source origin from signed review. No synthetic transfer selection after freeze.",
+  "groups": [
+    "coprime optimum and independent feasible generators",
+    "proper gcd optimum inside coprime feasible monoid",
+    "unbalanced binary magnitudes"
+  ],
+  "resource_bounds": {
+    "max_generators_combined": 24,
+    "max_scales_per_source": 64,
+    "max_integer_bits": 128,
+    "max_min_generator": 4096,
+    "native_timeout_per_query_ms": 4000,
+    "executor": "/opt/homebrew/bin/python3.13",
+    "pythonpath": "../support",
+    "parallelism": 1
+  },
+  "decisions": {
+    "acceptance": "all named witnesses and all paired solver decisions agree; any disagreement or timeout is retained",
+    "overlap": "canonical minimal A and B generator sets; coordinator provenance also controls lineage and regression assignment",
+    "development_canonical": [
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "comparison": "identical per-source scale and tariff decisions; shared ordinary cached residue table; full original SMT cached model; descriptive timing only"
+  }
+}

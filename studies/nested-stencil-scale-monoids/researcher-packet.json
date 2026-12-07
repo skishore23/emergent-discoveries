@@ -1,0 +1,179 @@
+[
+  {
+    "a": [
+      7,
+      4,
+      9
+    ],
+    "b": [
+      7,
+      9
+    ],
+    "group": "same-feasible-system",
+    "id": "coprime-face-with-gaps",
+    "scales": [
+      1,
+      4,
+      7,
+      8,
+      9,
+      11,
+      14,
+      16,
+      17,
+      25,
+      48
+    ]
+  },
+  {
+    "a": [
+      4,
+      7,
+      9
+    ],
+    "b": [
+      7
+    ],
+    "group": "same-feasible-system",
+    "id": "one-divisor-face",
+    "scales": [
+      1,
+      4,
+      7,
+      8,
+      9,
+      14,
+      21,
+      22,
+      35
+    ]
+  },
+  {
+    "a": [
+      4,
+      7,
+      9
+    ],
+    "b": [
+      9,
+      7,
+      4
+    ],
+    "group": "same-feasible-system",
+    "id": "equal-feasible-and-optimal",
+    "scales": [
+      1,
+      4,
+      5,
+      7,
+      8,
+      9,
+      14,
+      29
+    ]
+  },
+  {
+    "a": [
+      20,
+      6,
+      9
+    ],
+    "b": [
+      18,
+      20
+    ],
+    "group": "different-gcd",
+    "id": "even-optimum-spectrum",
+    "scales": [
+      1,
+      6,
+      9,
+      12,
+      15,
+      18,
+      20,
+      28,
+      38,
+      57,
+      117
+    ]
+  },
+  {
+    "a": [
+      8,
+      22,
+      12
+    ],
+    "b": [
+      44,
+      24
+    ],
+    "group": "different-gcd",
+    "id": "joint-nontrivial-gcd",
+    "scales": [
+      1,
+      4,
+      8,
+      12,
+      20,
+      22,
+      24,
+      32,
+      44,
+      48,
+      76
+    ]
+  },
+  {
+    "a": [
+      17,
+      6,
+      1048579
+    ],
+    "b": [
+      119,
+      1048579
+    ],
+    "group": "binary-generator-lengths",
+    "id": "long-binary-generator",
+    "scales": [
+      1,
+      6,
+      17,
+      119,
+      120,
+      238,
+      1024,
+      1048578,
+      1048579,
+      1048580,
+      1048698
+    ]
+  },
+  {
+    "a": [
+      40,
+      5,
+      11
+    ],
+    "b": [
+      51,
+      55
+    ],
+    "group": "binary-generator-lengths",
+    "id": "unbalanced-coprime-optimum",
+    "scales": [
+      1,
+      5,
+      11,
+      40,
+      51,
+      52,
+      54,
+      55,
+      56,
+      106,
+      204
+    ]
+  }
+]

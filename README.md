@@ -37,6 +37,7 @@ This repository publishes mathematical results and algorithms developed with Eme
 | How many simultaneous control changes can make a legal order of named steps impossible? | [Grouped precedence continuations](studies/grouped-precedence-continuations/README.md) gives exact minimum changes, native cycles and a sharp frontier bound. |
 | Do the three separate binary repair prices determine the true joint two-bit cost? | [Two-bit repair prices](studies/two-bit-repair-prices/README.md) proves the full interval of possible joint costs and reconstructs original anchored phase assignments. |
 | How many binary layers can three exact ledgers force even when each pair needs only one? | [Three-ledger stencil refinement](studies/three-ledger-stencil-refinement/README.md) gives sparse constructions with arbitrary exact divisibility and lossless original witnesses. |
+| Which whole-layer stencils attain the exact fractional optimum? | [Nested stencil scale spectra](studies/nested-stencil-scale-monoids/README.md) gives a sparse realization of every nested pair of feasible and exact-optimal scales. |
 
 ## Try a check
 
