@@ -1,0 +1,31 @@
+{
+  "decision": "VERIFIED",
+  "status": "VERIFIED",
+  "verdict": "VERIFIED",
+  "certification_decision": "VERIFIED",
+  "freeze_sha256": "fca51e8207ff57f31662898abedc1526580423889148b040067ee07f5fa507e1",
+  "solver_sha256": "95d384e7fdf9358f59ec2818f7bd7a89e68785c1d48cf14308d3671b8ae8c912",
+  "packet_sha256": "0f7b7d4a06a4e6139796efc0c108e24e3670b173e6337ca441b376d2317ffa02",
+  "original_domain_cases": 16,
+  "checked_rational_vertices": 24,
+  "native_labels": 12,
+  "refined_labels": 14,
+  "rational_only_cases": 2,
+  "finite_cost_gaps": 3,
+  "individually_safe_joint_half_cases": 3,
+  "refinement_values": [
+    1,
+    2,
+    4,
+    6
+  ],
+  "named_lattice_obstructions": 12,
+  "mutation_rejections": 48,
+  "malformed_guards_rejected": 9,
+  "limit_refusal": {
+    "reason": "vertices",
+    "status": "refused"
+  },
+  "speed_or_architecture_advantage": "UNTESTED",
+  "original_semantics": "Original whole units and exact original-price optimum preserved. Refined output checked independently as relaxation data."
+}
