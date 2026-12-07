@@ -1,0 +1,45 @@
+{
+  "claim": {
+    "title": "Exact joint replay with finite shared state",
+    "study": "studies/finite-shared-state-replay/README.md",
+    "spec": "formal/Publication/ReplaySpec.lean",
+    "statement": "ReplaySpec.statement",
+    "proof": "formal/Publication/ReplayProof.lean",
+    "theorem": "ReplaySpec.result",
+    "support": [
+      "formal/Publication/Replay/Attainment.lean",
+      "formal/Publication/Replay/Bridge.lean",
+      "formal/Publication/Replay/Calibration.lean",
+      "formal/Publication/Replay/Corner.lean",
+      "formal/Publication/Replay/GeometricCost.lean",
+      "formal/Publication/Replay/IntegerBalance.lean",
+      "formal/Publication/Replay/Lemmas.lean",
+      "formal/Publication/Replay/Lower.lean",
+      "formal/Publication/Replay/NormalizedLift.lean",
+      "formal/Publication/Replay/Parameters.lean"
+    ],
+    "review": "formal/reviews/finite-shared-state-replay.json"
+  },
+  "decision": "APPROVED",
+  "proposer": "Emergent research worker, cycles 64–69",
+  "statement_reviewer": "Codex independent research coordinator",
+  "final_reviewer": "Codex independent research coordinator",
+  "scope": "The closed statement quantifies over all real normalized product mixtures with at most m effective shared values and positive label counts n ≥ m > 0. It uses half the full joint absolute deviation, compared with exactly uniform equal labels. The calibration lower bound covers either marginal alone. Attainment proves both marginals uniform with the same optimum. The first and second read laws may differ. The worked eight-label reconstruction and the two open development fixtures use exact arithmetic. No statement about a physical data source, a timed advantage or superiority of the discovery architecture is included. The coordinator separately developed and checked supporting proof lemmas and independently checked the original witness constructions.",
+  "significance": "The exact finite tradeoff goes beyond the general square-root overlap envelope, which is loose off square budgets. The same state budget has rigorously different error limits when preserving a marginal. The scope differs from the entropy and asymptotic objectives in the checked common-information and nonnegative-rank literature. This review makes no claim of exhaustive priority or human peer review.",
+  "approved_statement_commit": "a4a3a6d4529ce8bbd4f33937c613b80799f1b8b3",
+  "spec_sha256": "b82956ae760be72de99951b7189ebf96e7dbbe6385608e0d13891bd1560877ce",
+  "proof_sha256": "9267fa536ca936cc98f8e17e28979eceabaa2cbf846219b6ad81acc25c0f814d",
+  "readme_sha256": "a4326837b0157e76f2ecbce321767ae474b68be5201123ec84077c5aebeb02f0",
+  "support_sha256": {
+    "formal/Publication/Replay/Attainment.lean": "9663ef2b4582bf2ea4e07c9004e98db7d9e9700601697b12760eb76e57bbca10",
+    "formal/Publication/Replay/Bridge.lean": "70bd4aeecc8f741e2ec1682afe21ebe0047805270d8e78ae70e5906b8eda5a34",
+    "formal/Publication/Replay/Calibration.lean": "9effefa0a0126f32c7ca78f829a3ef9d92ddf0cda9e739a014335b67066608d5",
+    "formal/Publication/Replay/Corner.lean": "20d458b1e9593df7323478bd0ef2ec1250a49c36b6cc5d81261f5e4b931acdcc",
+    "formal/Publication/Replay/GeometricCost.lean": "3a56f5c5191a7d3d90c62866f7ec1e51aeca4098639620aea5a2e56ba1f57841",
+    "formal/Publication/Replay/IntegerBalance.lean": "488171e0d5f73a64575d81a18e2d67d19f259a0ee04fb77c6c60e3506d100ff6",
+    "formal/Publication/Replay/Lemmas.lean": "a7df860b3dcd1809a741c958f719aa65c89e2b9471bfaa3169ea2e148b4a4bc4",
+    "formal/Publication/Replay/Lower.lean": "5632e73de3758378891edbacda8de36b8b543b24573e2a16b9a96358c9a16e1e",
+    "formal/Publication/Replay/NormalizedLift.lean": "6349e0175fe093834a4059e1d3e857d40da2232b521b776ea4935ca34d839a9b",
+    "formal/Publication/Replay/Parameters.lean": "9731f8ffda7369f72c5de17fa5151de27d5419682ef46c6fa70b0c89f1b30e5a"
+  }
+}
