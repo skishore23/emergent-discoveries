@@ -1,0 +1,53 @@
+{
+  "claim": {
+    "title": "Sharp deterministic force-probe count for a passive resistance",
+    "study": "studies/passive-force-calibration/README.md",
+    "spec": "formal/Publication/CalibrationSpec.lean",
+    "statement": "CalibrationSpec.statement",
+    "proof": "formal/Publication/CalibrationProof.lean",
+    "theorem": "CalibrationSpec.result",
+    "support": [
+      "formal/Publication/Calibration/AdaptiveTranscript.lean",
+      "formal/Publication/Calibration/Clamp.lean",
+      "formal/Publication/Calibration/CoordinateReindex.lean",
+      "formal/Publication/Calibration/Coordinates.lean",
+      "formal/Publication/Calibration/Embedding.lean",
+      "formal/Publication/Calibration/ExactResponse.lean",
+      "formal/Publication/Calibration/Fiber.lean",
+      "formal/Publication/Calibration/FinPolicy.lean",
+      "formal/Publication/Calibration/First.lean",
+      "formal/Publication/Calibration/Physics.lean",
+      "formal/Publication/Calibration/ProbePair.lean",
+      "formal/Publication/Calibration/Schur.lean",
+      "formal/Publication/Calibration/Support.lean",
+      "formal/Publication/Calibration/UpperThreshold.lean"
+    ],
+    "review": "formal/reviews/passive-force-calibration.json"
+  },
+  "decision": "APPROVED",
+  "proposer": "Emergent research worker, exact passive measurement study",
+  "statement_reviewer": "Codex independent research coordinator",
+  "final_reviewer": "Codex independent research coordinator",
+  "scope": "The original resistance is real, symmetric, strictly positive definite and has an arbitrary prescribed positive diagonal. An applied force returns the exact complete velocity under the same fixed resistance on every call. The lower bound quantifies over every fixed-length deterministic adaptive policy using fewer than n minus one calls and gives two distinct fixed allowed plants with the full same response list. The upper bound proves uniqueness for every n minus one linearly independent forces. At dimension one the diagonal already suffices. The original worked dimension-four transcript and a separate constructed fixture were checked by exact arithmetic. The coordinator independently derived the adaptive argument and assembled the upper proof. Scope excludes randomized guarantees, measurement error, physical validation and computational performance.",
+  "significance": "The exact count resolves a force-controlled inverse-query problem with given diagonal. Standard direct matrix-vector recovery for an unconstrained symmetric positive-definite matrix uses an invisible rank-one perturbation that alters its diagonal. The two-support response and exact Schur lift supply a different adversarial mechanism that preserves the entire prescribed diagonal and adaptive response transcript. Reviewed comparison is to Halikias and Townsend, Structured matrix recovery from matrix-vector products, doi:10.1002/nla.2531. No priority or peer-review claim is made.",
+  "approved_statement_commit": "21cce7dc026480f93acd24562f48986a1a9d066a",
+  "spec_sha256": "be816961de9b59c17b3fdb4a61172e8aa5d3f2a7c9b18d4a56fb608d99ec4584",
+  "proof_sha256": "6e4e4354eff2f95c0e0fcf5ba481e180822f5860e9cb4c927439527f30026d38",
+  "readme_sha256": "cdc92f0e5f62d279bcb1b99c48d2103c30edd5f846f418e90e16f6fcb8c36012",
+  "support_sha256": {
+    "formal/Publication/Calibration/AdaptiveTranscript.lean": "190fdfc841dc142a74eca11b8e1a3d7ffd4eb0a140cc6720cb4d8391fc2a3949",
+    "formal/Publication/Calibration/Clamp.lean": "27f1f74a61c69eedac933c512d17a1b650fbb9710e15739c99c0327a3a12def4",
+    "formal/Publication/Calibration/CoordinateReindex.lean": "98af5da75d41911b329b1da1af20812186c5b9b3219b6157818475a7fe5137ad",
+    "formal/Publication/Calibration/Coordinates.lean": "a37935192a755e6a01b0885e284bc6c329516ed56108db0e0ff4630487f1cf94",
+    "formal/Publication/Calibration/Embedding.lean": "1a9e9a711e4d0ac747b6c4c0f361762c582508d260a820d61dcc246b0aa44382",
+    "formal/Publication/Calibration/ExactResponse.lean": "c0a03af9acf6f0178ae5d584c8009b3873889f5b7d97ebef3d84c325d4e2c8f4",
+    "formal/Publication/Calibration/Fiber.lean": "008393d90a025de7909b2d0fadfbc2a7268355d7eb646b02997c6b0f196fbe17",
+    "formal/Publication/Calibration/FinPolicy.lean": "12edf023a37f951254ef783e809ed01dee89d7ae26a99c744a4dd49962b208c3",
+    "formal/Publication/Calibration/First.lean": "f976a840904cc643f5ce974e9c82c2e1dbbfd1bd052e186a50927489b3d399ad",
+    "formal/Publication/Calibration/Physics.lean": "f82b2e7a0b36858fc7df6b329076c935c0d21cf70c398b3837cdcb7aeff74ea9",
+    "formal/Publication/Calibration/ProbePair.lean": "95d01f3828a57b7cfb015dc3d1d17b72eed742c7af7e65b38a8d9ad9b79b513b",
+    "formal/Publication/Calibration/Schur.lean": "d290b6d04b3fef1335d1a2d19788326d755a4465936e91b2acd16508f85125cb",
+    "formal/Publication/Calibration/Support.lean": "f57a334dc7d8b0f48aa67ad28a068c1b02078ea60f8b2e2aac1de33eb014ed2c",
+    "formal/Publication/Calibration/UpperThreshold.lean": "a2f89e67143c687eb9c66d2562c03ee79cc255d7790cb5c5ca521931c064110c"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "dimension": 4,
+  "resistance_diagonal": [1,1,1,1],
+  "first_force": [1,1,1,1],
+  "second_force": "unit vector at smallest zero coordinate of first observed velocity, else smallest absolute coordinate with least index tie break",
+  "third_force": "first coordinate axis independent of the first two forces",
+  "direct_velocities": [[-1,-1,1,0],[-1,1,0,1]],
+  "checks": "exact rational SPD pair, full same adaptive transcript through two requests, distinct third velocities and uniqueness with the third call, direct design rank and reconstruction",
+  "seeds": [],
+  "limits": "30 seconds, one worker, exact deterministic arithmetic, no extra test, measurements, external or financial scope"
+}

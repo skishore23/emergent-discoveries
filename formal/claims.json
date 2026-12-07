@@ -40,5 +40,30 @@
       "formal/Publication/Replay/Parameters.lean"
     ],
     "review": "formal/reviews/finite-shared-state-replay.json"
+  },
+  {
+    "title": "Sharp deterministic force-probe count for a passive resistance",
+    "study": "studies/passive-force-calibration/README.md",
+    "spec": "formal/Publication/CalibrationSpec.lean",
+    "statement": "CalibrationSpec.statement",
+    "proof": "formal/Publication/CalibrationProof.lean",
+    "theorem": "CalibrationSpec.result",
+    "support": [
+      "formal/Publication/Calibration/AdaptiveTranscript.lean",
+      "formal/Publication/Calibration/Clamp.lean",
+      "formal/Publication/Calibration/CoordinateReindex.lean",
+      "formal/Publication/Calibration/Coordinates.lean",
+      "formal/Publication/Calibration/Embedding.lean",
+      "formal/Publication/Calibration/ExactResponse.lean",
+      "formal/Publication/Calibration/Fiber.lean",
+      "formal/Publication/Calibration/FinPolicy.lean",
+      "formal/Publication/Calibration/First.lean",
+      "formal/Publication/Calibration/Physics.lean",
+      "formal/Publication/Calibration/ProbePair.lean",
+      "formal/Publication/Calibration/Schur.lean",
+      "formal/Publication/Calibration/Support.lean",
+      "formal/Publication/Calibration/UpperThreshold.lean"
+    ],
+    "review": "formal/reviews/passive-force-calibration.json"
   }
 ]

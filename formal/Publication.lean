@@ -7,7 +7,10 @@ import Publication.RingSpec
 import Publication.RingProof
 import Publication.ReplaySpec
 import Publication.ReplayProof
+import Publication.CalibrationSpec
+import Publication.CalibrationProof
 
 #publication_check latinCapacity : LatinSpec.statement
 #publication_check twoRingRepair : RingSpec.statement
 #publication_check ReplaySpec.result : ReplaySpec.statement
+#publication_check CalibrationSpec.result : CalibrationSpec.statement
