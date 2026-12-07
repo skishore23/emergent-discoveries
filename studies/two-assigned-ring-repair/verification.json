@@ -1,0 +1,1145 @@
+{
+  "configurations": 36,
+  "guard_rejections": 4,
+  "native_bfs_configurations": 26,
+  "native_bfs_discovered": 115482,
+  "ordinary_compatible_endpoints": 11824,
+  "outcomes": {
+    "infeasible": 13,
+    "optimal": 23
+  },
+  "protected_decisions": 23,
+  "rows": [
+    {
+      "expected_changed": 6,
+      "expected_swaps": 4,
+      "family": "two mixed cycles",
+      "id": "two mixed cycles-0",
+      "prediction": {
+        "changed": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "changed_count": 6,
+        "status": "optimal",
+        "successor": [
+          2,
+          7,
+          5,
+          0,
+          6,
+          3,
+          1,
+          4
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            6,
+            5
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            7,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": 6,
+      "expected_swaps": 4,
+      "family": "two mixed cycles",
+      "id": "two mixed cycles-1",
+      "prediction": {
+        "changed": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "changed_count": 6,
+        "status": "optimal",
+        "successor": [
+          2,
+          7,
+          5,
+          0,
+          6,
+          3,
+          1,
+          4
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            6,
+            5
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            7,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "two mixed cycles",
+      "id": "two mixed cycles-2",
+      "prediction": {
+        "obstruction": "protected_boundary",
+        "station": 6,
+        "status": "infeasible"
+      }
+    },
+    {
+      "expected_changed": 6,
+      "expected_swaps": 4,
+      "family": "mixed plus mono",
+      "id": "mixed plus mono-0",
+      "prediction": {
+        "changed": [
+          0,
+          1,
+          6,
+          7,
+          8,
+          9
+        ],
+        "changed_count": 6,
+        "status": "optimal",
+        "successor": [
+          3,
+          8,
+          0,
+          6,
+          1,
+          9,
+          5,
+          4,
+          7,
+          2
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            9,
+            7
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            1,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": 6,
+      "expected_swaps": 4,
+      "family": "mixed plus mono",
+      "id": "mixed plus mono-1",
+      "prediction": {
+        "changed": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          9
+        ],
+        "changed_count": 6,
+        "status": "optimal",
+        "successor": [
+          2,
+          8,
+          3,
+          6,
+          1,
+          9,
+          5,
+          4,
+          7,
+          0
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            9,
+            7
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            1,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "mixed plus mono",
+      "id": "mixed plus mono-2",
+      "prediction": {
+        "obstruction": "protected_boundary",
+        "station": 7,
+        "status": "infeasible"
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "mixed plus mono",
+      "id": "mixed plus mono-3",
+      "prediction": {
+        "obstruction": "protected_monochromatic_cycle",
+        "station": 8,
+        "status": "infeasible"
+      }
+    },
+    {
+      "expected_changed": 5,
+      "expected_swaps": 4,
+      "family": "mixed with parity cost",
+      "id": "mixed with parity cost-0",
+      "prediction": {
+        "changed": [
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "changed_count": 5,
+        "status": "optimal",
+        "successor": [
+          4,
+          8,
+          9,
+          7,
+          6,
+          0,
+          5,
+          1,
+          2,
+          3
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            4,
+            1
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": 5,
+      "expected_swaps": 4,
+      "family": "mixed with parity cost",
+      "id": "mixed with parity cost-1",
+      "prediction": {
+        "changed": [
+          1,
+          4,
+          6,
+          7,
+          8
+        ],
+        "changed_count": 5,
+        "status": "optimal",
+        "successor": [
+          4,
+          2,
+          8,
+          7,
+          6,
+          0,
+          5,
+          1,
+          9,
+          3
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            4,
+            1
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            1,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "mixed with parity cost",
+      "id": "mixed with parity cost-2",
+      "prediction": {
+        "obstruction": "protected_boundary",
+        "station": 7,
+        "status": "infeasible"
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "mixed with parity cost",
+      "id": "mixed with parity cost-3",
+      "prediction": {
+        "obstruction": "protected_monochromatic_cycle",
+        "station": 2,
+        "status": "infeasible"
+      }
+    },
+    {
+      "expected_changed": 4,
+      "expected_swaps": 2,
+      "family": "pure merge on two rings",
+      "id": "pure merge on two rings-0",
+      "prediction": {
+        "changed": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "changed_count": 4,
+        "status": "optimal",
+        "successor": [
+          8,
+          0,
+          7,
+          5,
+          6,
+          2,
+          1,
+          3,
+          4
+        ],
+        "swap_count": 2,
+        "swaps": [
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": 4,
+      "expected_swaps": 2,
+      "family": "pure merge on two rings",
+      "id": "pure merge on two rings-1",
+      "prediction": {
+        "changed": [
+          2,
+          3,
+          6,
+          8
+        ],
+        "changed_count": 4,
+        "status": "optimal",
+        "successor": [
+          6,
+          0,
+          7,
+          5,
+          8,
+          2,
+          4,
+          3,
+          1
+        ],
+        "swap_count": 2,
+        "swaps": [
+          [
+            2,
+            3
+          ],
+          [
+            6,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "pure merge on two rings",
+      "id": "pure merge on two rings-2",
+      "prediction": {
+        "obstruction": "protected_monochromatic_cycle",
+        "station": 0,
+        "status": "infeasible"
+      }
+    },
+    {
+      "expected_changed": 3,
+      "expected_swaps": 2,
+      "family": "pure mixed pin feasibility",
+      "id": "pure mixed pin feasibility-0",
+      "prediction": {
+        "changed": [
+          3,
+          5,
+          9
+        ],
+        "changed_count": 3,
+        "status": "optimal",
+        "successor": [
+          8,
+          2,
+          4,
+          9,
+          0,
+          6,
+          3,
+          5,
+          1,
+          7
+        ],
+        "swap_count": 2,
+        "swaps": [
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": 3,
+      "expected_swaps": 2,
+      "family": "pure mixed pin feasibility",
+      "id": "pure mixed pin feasibility-1",
+      "prediction": {
+        "changed": [
+          5,
+          6,
+          9
+        ],
+        "changed_count": 3,
+        "status": "optimal",
+        "successor": [
+          8,
+          2,
+          4,
+          6,
+          0,
+          3,
+          9,
+          5,
+          1,
+          7
+        ],
+        "swap_count": 2,
+        "swaps": [
+          [
+            6,
+            5
+          ],
+          [
+            6,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "pure mixed pin feasibility",
+      "id": "pure mixed pin feasibility-2",
+      "prediction": {
+        "obstruction": "protected_monochromatic_cycle",
+        "station": 9,
+        "status": "infeasible"
+      }
+    },
+    {
+      "expected_changed": 0,
+      "expected_swaps": 0,
+      "family": "pure ready",
+      "id": "pure ready-0",
+      "prediction": {
+        "changed": [],
+        "changed_count": 0,
+        "status": "optimal",
+        "successor": [
+          3,
+          4,
+          9,
+          2,
+          5,
+          8,
+          1,
+          0,
+          6,
+          7
+        ],
+        "swap_count": 0,
+        "swaps": []
+      }
+    },
+    {
+      "expected_changed": 0,
+      "expected_swaps": 0,
+      "family": "pure ready",
+      "id": "pure ready-1",
+      "prediction": {
+        "changed": [],
+        "changed_count": 0,
+        "status": "optimal",
+        "successor": [
+          3,
+          4,
+          9,
+          2,
+          5,
+          8,
+          1,
+          0,
+          6,
+          7
+        ],
+        "swap_count": 0,
+        "swaps": []
+      }
+    },
+    {
+      "expected_changed": 0,
+      "expected_swaps": 0,
+      "family": "pure ready",
+      "id": "pure ready-2",
+      "prediction": {
+        "changed": [],
+        "changed_count": 0,
+        "status": "optimal",
+        "successor": [
+          3,
+          4,
+          9,
+          2,
+          5,
+          8,
+          1,
+          0,
+          6,
+          7
+        ],
+        "swap_count": 0,
+        "swaps": []
+      }
+    },
+    {
+      "expected_changed": 3,
+      "expected_swaps": 2,
+      "family": "thin single-ring contribution",
+      "id": "thin single-ring contribution-0",
+      "prediction": {
+        "changed": [
+          0,
+          1,
+          5
+        ],
+        "changed_count": 3,
+        "status": "optimal",
+        "successor": [
+          5,
+          1,
+          6,
+          4,
+          8,
+          7,
+          0,
+          3,
+          2
+        ],
+        "swap_count": 2,
+        "swaps": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": 3,
+      "expected_swaps": 2,
+      "family": "thin single-ring contribution",
+      "id": "thin single-ring contribution-1",
+      "prediction": {
+        "changed": [
+          0,
+          1,
+          5
+        ],
+        "changed_count": 3,
+        "status": "optimal",
+        "successor": [
+          5,
+          1,
+          6,
+          4,
+          8,
+          7,
+          0,
+          3,
+          2
+        ],
+        "swap_count": 2,
+        "swaps": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "thin single-ring contribution",
+      "id": "thin single-ring contribution-2",
+      "prediction": {
+        "obstruction": "protected_boundary",
+        "station": 1,
+        "status": "infeasible"
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "thin single-ring contribution",
+      "id": "thin single-ring contribution-3",
+      "prediction": {
+        "obstruction": "protected_monochromatic_cycle",
+        "station": 5,
+        "status": "infeasible"
+      }
+    },
+    {
+      "expected_changed": 9,
+      "expected_swaps": 5,
+      "family": "four mixed cycles",
+      "id": "four mixed cycles-0",
+      "prediction": {
+        "changed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9
+        ],
+        "changed_count": 9,
+        "status": "optimal",
+        "successor": [
+          1,
+          7,
+          9,
+          8,
+          3,
+          2,
+          0,
+          6,
+          5,
+          4
+        ],
+        "swap_count": 5,
+        "swaps": [
+          [
+            8,
+            6
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            8,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": 9,
+      "expected_swaps": 5,
+      "family": "four mixed cycles",
+      "id": "four mixed cycles-1",
+      "prediction": {
+        "changed": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "changed_count": 9,
+        "status": "optimal",
+        "successor": [
+          1,
+          7,
+          5,
+          8,
+          3,
+          9,
+          0,
+          6,
+          2,
+          4
+        ],
+        "swap_count": 5,
+        "swaps": [
+          [
+            8,
+            6
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            8,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "four mixed cycles",
+      "id": "four mixed cycles-2",
+      "prediction": {
+        "obstruction": "protected_boundary",
+        "station": 6,
+        "status": "infeasible"
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "four mixed cycles",
+      "id": "four mixed cycles-3",
+      "prediction": {
+        "obstruction": "protected_monochromatic_cycle",
+        "station": 2,
+        "status": "infeasible"
+      }
+    },
+    {
+      "expected_changed": 4,
+      "expected_swaps": 2,
+      "family": "independent layouts",
+      "id": "independent-0",
+      "prediction": {
+        "changed": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "changed_count": 4,
+        "status": "optimal",
+        "successor": [
+          1,
+          2,
+          0,
+          5,
+          6,
+          4,
+          3
+        ],
+        "swap_count": 2,
+        "swaps": [
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "independent layouts",
+      "id": "independent-1",
+      "prediction": {
+        "obstruction": "protected_boundary",
+        "station": 6,
+        "status": "infeasible"
+      }
+    },
+    {
+      "expected_changed": 8,
+      "expected_swaps": 6,
+      "family": "independent layouts",
+      "id": "independent-2",
+      "prediction": {
+        "changed": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8
+        ],
+        "changed_count": 8,
+        "status": "optimal",
+        "successor": [
+          8,
+          2,
+          7,
+          4,
+          1,
+          6,
+          0,
+          3,
+          5
+        ],
+        "swap_count": 6,
+        "swaps": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "independent layouts",
+      "id": "independent-3",
+      "prediction": {
+        "obstruction": "protected_boundary",
+        "station": 1,
+        "status": "infeasible"
+      }
+    },
+    {
+      "expected_changed": 7,
+      "expected_swaps": 5,
+      "family": "independent layouts",
+      "id": "independent-4",
+      "prediction": {
+        "changed": [
+          0,
+          1,
+          3,
+          6,
+          8,
+          9,
+          10
+        ],
+        "changed_count": 7,
+        "status": "optimal",
+        "successor": [
+          5,
+          2,
+          3,
+          7,
+          9,
+          6,
+          4,
+          8,
+          10,
+          0,
+          1
+        ],
+        "swap_count": 5,
+        "swaps": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            8,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": 6,
+      "expected_swaps": 4,
+      "family": "independent layouts",
+      "id": "independent-5",
+      "prediction": {
+        "changed": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "changed_count": 6,
+        "status": "optimal",
+        "successor": [
+          5,
+          0,
+          1,
+          6,
+          3,
+          2,
+          4
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            4,
+            1
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            0,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": 6,
+      "expected_swaps": 4,
+      "family": "independent layouts",
+      "id": "independent-6",
+      "prediction": {
+        "changed": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "changed_count": 6,
+        "status": "optimal",
+        "successor": [
+          7,
+          3,
+          0,
+          5,
+          1,
+          4,
+          2,
+          6
+        ],
+        "swap_count": 4,
+        "swaps": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            6,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "expected_changed": 5,
+      "expected_swaps": 3,
+      "family": "independent layouts",
+      "id": "independent-7",
+      "prediction": {
+        "changed": [
+          0,
+          1,
+          2,
+          6,
+          8
+        ],
+        "changed_count": 5,
+        "status": "optimal",
+        "successor": [
+          7,
+          2,
+          4,
+          1,
+          6,
+          0,
+          3,
+          8,
+          5
+        ],
+        "swap_count": 3,
+        "swaps": [
+          [
+            0,
+            2
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "seed": 1505976639,
+  "tamper_rejections": 4
+}

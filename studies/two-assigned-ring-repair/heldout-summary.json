@@ -1,0 +1,27 @@
+{
+  "number": 1,
+  "round": 1,
+  "status": "VERIFIED",
+  "decision": "VERIFIED",
+  "freeze_sha256": "83602c560beaeccad46ec5bae2a149920418889e9a23540348536b15cb4b7de0",
+  "heldout_packet_sha256": "1425b685bffe7bc5655ba647b6e43f68fb07cee8f73e063bf35e6714c94fbb6c",
+  "matched_exact_joint_optima": 23,
+  "original_write_protection_obstructions": {
+    "protected_boundary": 7,
+    "protected_monochromatic_cycle": 6
+  },
+  "original_legal_swaps_replayed": 70,
+  "scope": "Exact two-ring original theorem and linear explicit algorithm. Established full-cycle factorization cited. No operational comparative or five-arm advantage claimed.",
+  "configurations": 36,
+  "guard_rejections": 4,
+  "native_bfs_configurations": 26,
+  "native_bfs_discovered": 115482,
+  "ordinary_compatible_endpoints": 11824,
+  "outcomes": {
+    "infeasible": 13,
+    "optimal": 23
+  },
+  "protected_decisions": 23,
+  "seed": 1505976639,
+  "tamper_rejections": 4
+}

@@ -24,6 +24,7 @@ This repository publishes mathematical results and algorithms developed with Eme
 | Which affine dimension predicates admit low-rank representations, and when does the coefficient field matter? | [Dimension-invariant affine kernels](studies/dimension-invariant-affine-kernels/README.md) classifies the periods and gives the exact optimal exponential base. |
 | Can arbitrary coefficients avoid the affine growth boundary? | [Unrestricted affine support growth](studies/unrestricted-affine-support-growth/README.md) proves the same periodic boundary without invariant entries in any fixed odd finite field. |
 | How many named slots must change when degree moves between vertices in a fixed map? | [Minimum-slot map revision](studies/fixed-map-minimum-slot-revision/README.md) gives an exact shortest path for one unit and an exact Set Cover reduction for bulk transfers. |
+| How many edits repair two assigned station rings when some successor slots are protected? | [Exact two-ring repair](studies/two-assigned-ring-repair/README.md) finds one schedule minimizing both swaps and changed slots in linear time. |
 
 ## Try a check
 

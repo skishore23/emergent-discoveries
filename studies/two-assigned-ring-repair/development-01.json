@@ -1,0 +1,10 @@
+{
+  "direct_enumeration_instances": 1130,
+  "exhaustive_native_instances": 146784,
+  "exhaustive_station_limit": 7,
+  "factorizations": 2957,
+  "literal_bfs_states": 375363,
+  "malformed_instances": 9,
+  "seeded_lift_instances": 96,
+  "seeded_native_instances": 90
+}

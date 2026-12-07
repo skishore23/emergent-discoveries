@@ -1,0 +1,29 @@
+{
+  "number": 1,
+  "round": 1,
+  "decision": "ACCEPT_FREEZE",
+  "status": "FROZEN",
+  "utc": "2026-12-07T01:43:17.267116+00:00",
+  "freeze_sha256": "83602c560beaeccad46ec5bae2a149920418889e9a23540348536b15cb4b7de0",
+  "independent_sha256": {
+    "repair_reference.py": "00fbab67b55f7bc84d537127cdf29605397cb7b0b15c23159628afdb01cb290a",
+    "heldout_cases.py": "61181adbbeb54e27be29c883667a4962a39bb980148c93778958adca4a8da0b1",
+    "heldout_score.py": "5319482c62cbe04dc87c2cf262f11259bad25a72561b65cd64d7af1b503f2994",
+    "local_guard.py": "00110db0583efb4ed508caeec7d1f76c213196bce82fe3a7d9eb0439d019652a"
+  },
+  "seed": 1505976639,
+  "heldout_opened": false,
+  "groups": [
+    "eight fixed original layout families with synchronized station labels",
+    "eight independently seeded configurations"
+  ],
+  "controls": "Original endpoint enumeration with cost by relative cycles, literal legal swap BFS when at most eight editable stations, full original operation replay and exact pinned witnesses.",
+  "budget": {
+    "stations_at_most": 11,
+    "cases_at_most": 40,
+    "wall_seconds_per_run": 120,
+    "rss_limit_kib_sampled_at_10hz": 524288,
+    "native_bfs_editable_slots_at_most": 8
+  },
+  "rule": "Exact agreement on both individual optima, same endpoint reaches both, touched equals changed, every claimed obstruction independently needed, and all guards and four tamper variants reject. Optimization and construction only, without timing or comparable research capability inference."
+}
