@@ -1,0 +1,27 @@
+{
+  "round": 1,
+  "number": 1,
+  "status": "FROZEN",
+  "decision": "ACCEPT_FREEZE",
+  "utc": "2026-12-07T02:05:59.811282+00:00",
+  "heldout_opened": false,
+  "seed": 2856959369,
+  "freeze_sha256": "811aa5ddb224538a484b5b634b2dd93d010c51726534c2997b3a0ae5347bd1dc",
+  "independent_sha256": {
+    "original_control.py": "1b09210a61ee730759f490f48beb28a8611aaa9be831e003bc71aa64e98b808a",
+    "decomposition_control.py": "d1ae26a8e9fd741bdf00a23b8f2a2a4c71bace27bf7d8826ab43ebdf05d70810",
+    "separated_cases.py": "d93e8383372421fcb9fade6fe8034f990fe441f7bde604784b7ce1180ce7c108",
+    "separated_score.py": "6763f30009ec4d8d294c6a08fe229472aedad783526e1ed9c7b0b8458671e884",
+    "local_guard.py": "00110db0583efb4ed508caeec7d1f76c213196bce82fe3a7d9eb0439d019652a"
+  },
+  "groups": "Original trees, changed provisional orders on the same square-with-leaf topology, pins and runs, bridged and disconnected separate cycles, and a shared-ring scope counterexample.",
+  "controls": "Direct exact original endpoint enumeration, literal legal-swap BFS for <=7 editable slots, named replay, full provisional cycles, ordinary cycle extraction and mark reconstruction, independent alternate prescribed anchors.",
+  "rule": "All exact original optima, projected support, feasibility certificates and guarded out-of-scope cases must agree. A cycle or support mismatch remains uncorrected in the frozen evidence. No advantage or source priority claim.",
+  "budget": {
+    "max_station_count": 26,
+    "max_configurations": 24,
+    "endpoint_limit": 100000,
+    "wall_seconds_per_call": 120,
+    "rss_kib_sampled_at_10hz": 524288
+  }
+}

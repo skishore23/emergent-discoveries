@@ -26,6 +26,7 @@ This repository publishes mathematical results and algorithms developed with Eme
 | How many named slots must change when degree moves between vertices in a fixed map? | [Minimum-slot map revision](studies/fixed-map-minimum-slot-revision/README.md) gives an exact shortest path for one unit and an exact Set Cover reduction for bulk transfers. |
 | How many edits repair two assigned station rings when some successor slots are protected? | [Exact two-ring repair](studies/two-assigned-ring-repair/README.md) finds one schedule minimizing both swaps and changed slots in linear time. |
 | When does minimum station-ring repair become a graph-embedding problem? | [Ring repair and graph genus](studies/ring-repair-and-graph-genus/README.md) gives exact minimum-support projection, a linear forest algorithm and a native equivalence to orientable genus. |
+| When can cyclic blocks save exactly two swaps in a prescribed station-ring repair? | [Separated-cycle repair](studies/separated-cycle-ring-repair/README.md) gives a linear algorithm and proves that tail placement matters even at fixed graph and cycle counts. |
 
 ## Try a check
 

@@ -1,0 +1,43 @@
+{
+  "number": 1,
+  "round": 1,
+  "status": "VERIFIED",
+  "decision": "VERIFIED",
+  "freeze_sha256": "811aa5ddb224538a484b5b634b2dd93d010c51726534c2997b3a0ae5347bd1dc",
+  "packet_sha256": "4f39a01f8739d7c0e405b06cf7dc5f95bab9623e196be803b5f12e8061aed5f2",
+  "additional_structural_refusals": 3,
+  "alternate_anchor_optima": 9,
+  "certified_swaps": 84,
+  "configurations": 18,
+  "independent_certificate_tamper_rejections": 1,
+  "literal_bfs_cases": 1,
+  "ordinary_compatible_endpoints": 100,
+  "outcomes": {
+    "infeasible": 7,
+    "optimal": 9,
+    "outside-scope": 2
+  },
+  "seed": 2856959369,
+  "same_topology_and_count_comparison": [
+    {
+      "id": "marked square:all",
+      "base": 9,
+      "marked": 1,
+      "swap_optimum": 7,
+      "changed_support": 10
+    },
+    {
+      "id": "unmarked square same counts:all",
+      "base": 9,
+      "marked": 0,
+      "swap_optimum": 9,
+      "changed_support": 10
+    }
+  ],
+  "shared_ring_counterexample": {
+    "exact_swaps": 9,
+    "hypothetical_formula": 7,
+    "properly_refused": true
+  },
+  "scope": "Exact linear original repair and minimum support with vertex-disjoint simple cycles. Controls match optimality. No timing, priority or five-arm advantage asserted."
+}

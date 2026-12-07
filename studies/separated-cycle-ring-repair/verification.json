@@ -1,0 +1,3365 @@
+{
+  "additional_structural_refusals": 3,
+  "alternate_anchor_optima": 9,
+  "certified_swaps": 84,
+  "configurations": 18,
+  "independent_certificate_tamper_rejections": 1,
+  "literal_bfs_cases": 1,
+  "ordinary_compatible_endpoints": 100,
+  "outcomes": {
+    "infeasible": 7,
+    "optimal": 9,
+    "outside-scope": 2
+  },
+  "rows": [
+    {
+      "alternative_anchor_answer": {
+        "anchors": [],
+        "certificate": {
+          "base": 5,
+          "correction": [
+            5,
+            1,
+            0,
+            3,
+            4,
+            2,
+            6,
+            7,
+            8
+          ],
+          "cycles": [],
+          "marked": 0,
+          "provisional": [
+            1,
+            0,
+            2,
+            6,
+            4,
+            5,
+            3,
+            7,
+            8
+          ]
+        },
+        "minimum_changed_support": 6,
+        "minimum_swaps": 5,
+        "status": "optimal",
+        "swaps": [
+          [
+            0,
+            7
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            8
+          ]
+        ],
+        "target": [
+          5,
+          0,
+          1,
+          6,
+          4,
+          2,
+          3,
+          7,
+          8
+        ]
+      },
+      "expected_changed": 6,
+      "expected_swaps": 5,
+      "family": "new tree",
+      "id": "new tree:all",
+      "prediction": {
+        "anchors": [],
+        "certificate": {
+          "base": 5,
+          "correction": [
+            5,
+            1,
+            0,
+            3,
+            4,
+            2,
+            6,
+            7,
+            8
+          ],
+          "cycles": [],
+          "marked": 0,
+          "provisional": [
+            1,
+            0,
+            2,
+            6,
+            4,
+            5,
+            3,
+            7,
+            8
+          ]
+        },
+        "minimum_changed_support": 6,
+        "minimum_swaps": 5,
+        "status": "optimal",
+        "swaps": [
+          [
+            0,
+            7
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            8
+          ]
+        ],
+        "target": [
+          5,
+          0,
+          1,
+          6,
+          4,
+          2,
+          3,
+          7,
+          8
+        ]
+      },
+      "topology": {
+        "admitted": true,
+        "base": 5,
+        "cycles": [],
+        "marked": [],
+        "opposite_tails": [
+          8,
+          1,
+          4,
+          3,
+          2,
+          7,
+          6,
+          5,
+          0
+        ],
+        "predicted": 5,
+        "provisional": [
+          1,
+          0,
+          2,
+          6,
+          4,
+          5,
+          3,
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "alternative_anchor_answer": {
+        "anchors": [],
+        "certificate": {
+          "base": 5,
+          "correction": [
+            5,
+            1,
+            0,
+            3,
+            4,
+            2,
+            6,
+            7,
+            8
+          ],
+          "cycles": [],
+          "marked": 0,
+          "provisional": [
+            1,
+            0,
+            2,
+            6,
+            4,
+            5,
+            3,
+            7,
+            8
+          ]
+        },
+        "minimum_changed_support": 6,
+        "minimum_swaps": 5,
+        "status": "optimal",
+        "swaps": [
+          [
+            0,
+            7
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            8
+          ]
+        ],
+        "target": [
+          5,
+          0,
+          1,
+          6,
+          4,
+          2,
+          3,
+          7,
+          8
+        ]
+      },
+      "expected_changed": 6,
+      "expected_swaps": 5,
+      "family": "new tree",
+      "id": "new tree:minimum editable",
+      "prediction": {
+        "anchors": [],
+        "certificate": {
+          "base": 5,
+          "correction": [
+            5,
+            1,
+            0,
+            3,
+            4,
+            2,
+            6,
+            7,
+            8
+          ],
+          "cycles": [],
+          "marked": 0,
+          "provisional": [
+            1,
+            0,
+            2,
+            6,
+            4,
+            5,
+            3,
+            7,
+            8
+          ]
+        },
+        "minimum_changed_support": 6,
+        "minimum_swaps": 5,
+        "status": "optimal",
+        "swaps": [
+          [
+            0,
+            7
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            8
+          ]
+        ],
+        "target": [
+          5,
+          0,
+          1,
+          6,
+          4,
+          2,
+          3,
+          7,
+          8
+        ]
+      },
+      "topology": {
+        "admitted": true,
+        "base": 5,
+        "cycles": [],
+        "marked": [],
+        "opposite_tails": [
+          8,
+          1,
+          4,
+          3,
+          2,
+          7,
+          6,
+          5,
+          0
+        ],
+        "predicted": 5,
+        "provisional": [
+          1,
+          0,
+          2,
+          6,
+          4,
+          5,
+          3,
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "new tree",
+      "id": "new tree:one protected boundary",
+      "prediction": {
+        "protected_boundary": 0,
+        "status": "infeasible"
+      },
+      "topology": {
+        "admitted": true,
+        "base": 5,
+        "cycles": [],
+        "marked": [],
+        "opposite_tails": [
+          8,
+          1,
+          4,
+          3,
+          2,
+          7,
+          6,
+          5,
+          0
+        ],
+        "predicted": 5,
+        "provisional": [
+          1,
+          0,
+          2,
+          6,
+          4,
+          5,
+          3,
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "alternative_anchor_answer": {
+        "anchors": [],
+        "certificate": {
+          "base": 9,
+          "correction": [
+            5,
+            3,
+            6,
+            1,
+            8,
+            0,
+            2,
+            7,
+            4,
+            9
+          ],
+          "cycles": [
+            {
+              "pairs": [
+                [
+                  0,
+                  5
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  8,
+                  4
+                ],
+                [
+                  6,
+                  2
+                ]
+              ],
+              "same_provisional_cycle": null
+            }
+          ],
+          "marked": 1,
+          "provisional": [
+            0,
+            1,
+            2,
+            9,
+            4,
+            5,
+            6,
+            7,
+            8,
+            3
+          ]
+        },
+        "minimum_changed_support": 10,
+        "minimum_swaps": 7,
+        "status": "optimal",
+        "swaps": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            7,
+            9
+          ]
+        ],
+        "target": [
+          5,
+          9,
+          6,
+          1,
+          8,
+          0,
+          2,
+          7,
+          4,
+          3
+        ]
+      },
+      "expected_changed": 10,
+      "expected_swaps": 7,
+      "family": "marked square",
+      "id": "marked square:all",
+      "prediction": {
+        "anchors": [],
+        "certificate": {
+          "base": 9,
+          "correction": [
+            5,
+            3,
+            6,
+            1,
+            8,
+            0,
+            2,
+            7,
+            4,
+            9
+          ],
+          "cycles": [
+            {
+              "pairs": [
+                [
+                  0,
+                  5
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  8,
+                  4
+                ],
+                [
+                  6,
+                  2
+                ]
+              ],
+              "same_provisional_cycle": null
+            }
+          ],
+          "marked": 1,
+          "provisional": [
+            0,
+            1,
+            2,
+            9,
+            4,
+            5,
+            6,
+            7,
+            8,
+            3
+          ]
+        },
+        "minimum_changed_support": 10,
+        "minimum_swaps": 7,
+        "status": "optimal",
+        "swaps": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            7,
+            9
+          ]
+        ],
+        "target": [
+          5,
+          9,
+          6,
+          1,
+          8,
+          0,
+          2,
+          7,
+          4,
+          3
+        ]
+      },
+      "topology": {
+        "admitted": true,
+        "base": 9,
+        "cycles": [
+          [
+            144,
+            196,
+            198,
+            293
+          ]
+        ],
+        "marked": [
+          [
+            144,
+            196,
+            198,
+            293
+          ]
+        ],
+        "opposite_tails": [
+          6,
+          5,
+          8,
+          4,
+          3,
+          1,
+          0,
+          9,
+          2,
+          7
+        ],
+        "predicted": 7,
+        "provisional": [
+          0,
+          1,
+          2,
+          9,
+          4,
+          5,
+          6,
+          7,
+          8,
+          3
+        ]
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "marked square",
+      "id": "marked square:one protected boundary",
+      "prediction": {
+        "protected_boundary": 0,
+        "status": "infeasible"
+      },
+      "topology": {
+        "admitted": true,
+        "base": 9,
+        "cycles": [
+          [
+            144,
+            196,
+            198,
+            293
+          ]
+        ],
+        "marked": [
+          [
+            144,
+            196,
+            198,
+            293
+          ]
+        ],
+        "opposite_tails": [
+          6,
+          5,
+          8,
+          4,
+          3,
+          1,
+          0,
+          9,
+          2,
+          7
+        ],
+        "predicted": 7,
+        "provisional": [
+          0,
+          1,
+          2,
+          9,
+          4,
+          5,
+          6,
+          7,
+          8,
+          3
+        ]
+      }
+    },
+    {
+      "alternative_anchor_answer": {
+        "anchors": [],
+        "certificate": {
+          "base": 9,
+          "correction": [
+            6,
+            2,
+            1,
+            5,
+            4,
+            3,
+            0,
+            9,
+            8,
+            7
+          ],
+          "cycles": [
+            {
+              "pairs": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  9,
+                  7
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  4,
+                  3
+                ]
+              ],
+              "same_provisional_cycle": [
+                4,
+                3
+              ]
+            }
+          ],
+          "marked": 0,
+          "provisional": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "minimum_changed_support": 10,
+        "minimum_swaps": 9,
+        "status": "optimal",
+        "swaps": [
+          [
+            0,
+            7
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            6,
+            4
+          ]
+        ],
+        "target": [
+          6,
+          2,
+          1,
+          5,
+          3,
+          4,
+          0,
+          9,
+          8,
+          7
+        ]
+      },
+      "expected_changed": 10,
+      "expected_swaps": 9,
+      "family": "unmarked square same counts",
+      "id": "unmarked square same counts:all",
+      "prediction": {
+        "anchors": [],
+        "certificate": {
+          "base": 9,
+          "correction": [
+            6,
+            2,
+            1,
+            5,
+            4,
+            3,
+            0,
+            9,
+            8,
+            7
+          ],
+          "cycles": [
+            {
+              "pairs": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  9,
+                  7
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  4,
+                  3
+                ]
+              ],
+              "same_provisional_cycle": [
+                4,
+                3
+              ]
+            }
+          ],
+          "marked": 0,
+          "provisional": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "minimum_changed_support": 10,
+        "minimum_swaps": 9,
+        "status": "optimal",
+        "swaps": [
+          [
+            0,
+            7
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            6,
+            4
+          ]
+        ],
+        "target": [
+          6,
+          2,
+          1,
+          5,
+          3,
+          4,
+          0,
+          9,
+          8,
+          7
+        ]
+      },
+      "topology": {
+        "admitted": true,
+        "base": 9,
+        "cycles": [
+          [
+            125,
+            213,
+            204,
+            263
+          ]
+        ],
+        "marked": [],
+        "opposite_tails": [
+          4,
+          9,
+          3,
+          2,
+          0,
+          8,
+          7,
+          6,
+          5,
+          1
+        ],
+        "predicted": 9,
+        "provisional": [
+          0,
+          1,
+          2,
+          4,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "unmarked square same counts",
+      "id": "unmarked square same counts:one protected boundary",
+      "prediction": {
+        "protected_boundary": 0,
+        "status": "infeasible"
+      },
+      "topology": {
+        "admitted": true,
+        "base": 9,
+        "cycles": [
+          [
+            125,
+            213,
+            204,
+            263
+          ]
+        ],
+        "marked": [],
+        "opposite_tails": [
+          4,
+          9,
+          3,
+          2,
+          0,
+          8,
+          7,
+          6,
+          5,
+          1
+        ],
+        "predicted": 9,
+        "provisional": [
+          0,
+          1,
+          2,
+          4,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "alternative_anchor_answer": {
+        "anchors": [
+          6
+        ],
+        "certificate": {
+          "base": 11,
+          "correction": [
+            12,
+            1,
+            10,
+            9,
+            13,
+            0,
+            4,
+            7,
+            8,
+            3,
+            2,
+            11,
+            5,
+            6
+          ],
+          "cycles": [
+            {
+              "pairs": [
+                [
+                  0,
+                  5
+                ],
+                [
+                  3,
+                  9
+                ],
+                [
+                  13,
+                  4
+                ],
+                [
+                  10,
+                  2
+                ]
+              ],
+              "same_provisional_cycle": null
+            }
+          ],
+          "marked": 1,
+          "provisional": [
+            0,
+            6,
+            2,
+            3,
+            4,
+            5,
+            1,
+            7,
+            12,
+            11,
+            10,
+            9,
+            8,
+            13
+          ]
+        },
+        "minimum_changed_support": 11,
+        "minimum_swaps": 9,
+        "status": "optimal",
+        "swaps": [
+          [
+            0,
+            7
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            13,
+            6
+          ]
+        ],
+        "target": [
+          8,
+          6,
+          10,
+          11,
+          13,
+          0,
+          4,
+          7,
+          12,
+          3,
+          2,
+          9,
+          5,
+          1
+        ]
+      },
+      "expected_changed": 11,
+      "expected_swaps": 9,
+      "family": "marked square with internals",
+      "id": "marked square with internals:all",
+      "prediction": {
+        "anchors": [
+          1
+        ],
+        "certificate": {
+          "base": 11,
+          "correction": [
+            12,
+            4,
+            10,
+            9,
+            13,
+            0,
+            6,
+            7,
+            8,
+            3,
+            2,
+            11,
+            5,
+            1
+          ],
+          "cycles": [
+            {
+              "pairs": [
+                [
+                  0,
+                  5
+                ],
+                [
+                  3,
+                  9
+                ],
+                [
+                  13,
+                  4
+                ],
+                [
+                  10,
+                  2
+                ]
+              ],
+              "same_provisional_cycle": null
+            }
+          ],
+          "marked": 1,
+          "provisional": [
+            0,
+            6,
+            2,
+            3,
+            4,
+            5,
+            1,
+            7,
+            12,
+            11,
+            10,
+            9,
+            8,
+            13
+          ]
+        },
+        "minimum_changed_support": 11,
+        "minimum_swaps": 9,
+        "status": "optimal",
+        "swaps": [
+          [
+            0,
+            7
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            10,
+            13
+          ]
+        ],
+        "target": [
+          8,
+          4,
+          10,
+          11,
+          13,
+          0,
+          1,
+          7,
+          12,
+          3,
+          2,
+          9,
+          5,
+          6
+        ]
+      },
+      "topology": {
+        "admitted": true,
+        "base": 11,
+        "cycles": [
+          [
+            145,
+            155,
+            165,
+            296
+          ]
+        ],
+        "marked": [
+          [
+            145,
+            155,
+            165,
+            296
+          ]
+        ],
+        "opposite_tails": [
+          10,
+          1,
+          13,
+          4,
+          3,
+          9,
+          6,
+          12,
+          8,
+          5,
+          0,
+          11,
+          7,
+          2
+        ],
+        "predicted": 9,
+        "provisional": [
+          0,
+          6,
+          2,
+          3,
+          4,
+          5,
+          1,
+          7,
+          12,
+          11,
+          10,
+          9,
+          8,
+          13
+        ]
+      }
+    },
+    {
+      "alternative_anchor_answer": {
+        "anchors": [
+          1
+        ],
+        "certificate": {
+          "base": 11,
+          "correction": [
+            12,
+            4,
+            10,
+            9,
+            13,
+            0,
+            6,
+            7,
+            8,
+            3,
+            2,
+            11,
+            5,
+            1
+          ],
+          "cycles": [
+            {
+              "pairs": [
+                [
+                  0,
+                  5
+                ],
+                [
+                  3,
+                  9
+                ],
+                [
+                  13,
+                  4
+                ],
+                [
+                  10,
+                  2
+                ]
+              ],
+              "same_provisional_cycle": null
+            }
+          ],
+          "marked": 1,
+          "provisional": [
+            0,
+            6,
+            2,
+            3,
+            4,
+            5,
+            1,
+            7,
+            12,
+            11,
+            10,
+            9,
+            8,
+            13
+          ]
+        },
+        "minimum_changed_support": 11,
+        "minimum_swaps": 9,
+        "status": "optimal",
+        "swaps": [
+          [
+            0,
+            7
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            10,
+            13
+          ]
+        ],
+        "target": [
+          8,
+          4,
+          10,
+          11,
+          13,
+          0,
+          1,
+          7,
+          12,
+          3,
+          2,
+          9,
+          5,
+          6
+        ]
+      },
+      "expected_changed": 11,
+      "expected_swaps": 9,
+      "family": "marked square with internals",
+      "id": "marked square with internals:minimum editable",
+      "prediction": {
+        "anchors": [
+          1
+        ],
+        "certificate": {
+          "base": 11,
+          "correction": [
+            12,
+            4,
+            10,
+            9,
+            13,
+            0,
+            6,
+            7,
+            8,
+            3,
+            2,
+            11,
+            5,
+            1
+          ],
+          "cycles": [
+            {
+              "pairs": [
+                [
+                  0,
+                  5
+                ],
+                [
+                  3,
+                  9
+                ],
+                [
+                  13,
+                  4
+                ],
+                [
+                  10,
+                  2
+                ]
+              ],
+              "same_provisional_cycle": null
+            }
+          ],
+          "marked": 1,
+          "provisional": [
+            0,
+            6,
+            2,
+            3,
+            4,
+            5,
+            1,
+            7,
+            12,
+            11,
+            10,
+            9,
+            8,
+            13
+          ]
+        },
+        "minimum_changed_support": 11,
+        "minimum_swaps": 9,
+        "status": "optimal",
+        "swaps": [
+          [
+            0,
+            7
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            10,
+            13
+          ]
+        ],
+        "target": [
+          8,
+          4,
+          10,
+          11,
+          13,
+          0,
+          1,
+          7,
+          12,
+          3,
+          2,
+          9,
+          5,
+          6
+        ]
+      },
+      "topology": {
+        "admitted": true,
+        "base": 11,
+        "cycles": [
+          [
+            145,
+            155,
+            165,
+            296
+          ]
+        ],
+        "marked": [
+          [
+            145,
+            155,
+            165,
+            296
+          ]
+        ],
+        "opposite_tails": [
+          10,
+          1,
+          13,
+          4,
+          3,
+          9,
+          6,
+          12,
+          8,
+          5,
+          0,
+          11,
+          7,
+          2
+        ],
+        "predicted": 9,
+        "provisional": [
+          0,
+          6,
+          2,
+          3,
+          4,
+          5,
+          1,
+          7,
+          12,
+          11,
+          10,
+          9,
+          8,
+          13
+        ]
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "marked square with internals",
+      "id": "marked square with internals:one protected boundary",
+      "prediction": {
+        "protected_boundary": 0,
+        "status": "infeasible"
+      },
+      "topology": {
+        "admitted": true,
+        "base": 11,
+        "cycles": [
+          [
+            145,
+            155,
+            165,
+            296
+          ]
+        ],
+        "marked": [
+          [
+            145,
+            155,
+            165,
+            296
+          ]
+        ],
+        "opposite_tails": [
+          10,
+          1,
+          13,
+          4,
+          3,
+          9,
+          6,
+          12,
+          8,
+          5,
+          0,
+          11,
+          7,
+          2
+        ],
+        "predicted": 9,
+        "provisional": [
+          0,
+          6,
+          2,
+          3,
+          4,
+          5,
+          1,
+          7,
+          12,
+          11,
+          10,
+          9,
+          8,
+          13
+        ]
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "marked square with internals",
+      "id": "marked square with internals:protected proper cycle",
+      "prediction": {
+        "protected_cycle": [
+          1,
+          6
+        ],
+        "status": "infeasible"
+      },
+      "topology": {
+        "admitted": true,
+        "base": 11,
+        "cycles": [
+          [
+            145,
+            155,
+            165,
+            296
+          ]
+        ],
+        "marked": [
+          [
+            145,
+            155,
+            165,
+            296
+          ]
+        ],
+        "opposite_tails": [
+          10,
+          1,
+          13,
+          4,
+          3,
+          9,
+          6,
+          12,
+          8,
+          5,
+          0,
+          11,
+          7,
+          2
+        ],
+        "predicted": 9,
+        "provisional": [
+          0,
+          6,
+          2,
+          3,
+          4,
+          5,
+          1,
+          7,
+          12,
+          11,
+          10,
+          9,
+          8,
+          13
+        ]
+      }
+    },
+    {
+      "alternative_anchor_answer": {
+        "anchors": [],
+        "certificate": {
+          "base": 18,
+          "correction": [
+            13,
+            9,
+            15,
+            7,
+            16,
+            11,
+            17,
+            3,
+            12,
+            1,
+            10,
+            5,
+            8,
+            14,
+            0,
+            2,
+            4,
+            6
+          ],
+          "cycles": [
+            {
+              "pairs": [
+                [
+                  14,
+                  13
+                ],
+                [
+                  4,
+                  16
+                ],
+                [
+                  12,
+                  8
+                ]
+              ],
+              "same_provisional_cycle": null
+            },
+            {
+              "pairs": [
+                [
+                  1,
+                  9
+                ],
+                [
+                  2,
+                  15
+                ],
+                [
+                  6,
+                  17
+                ],
+                [
+                  11,
+                  5
+                ]
+              ],
+              "same_provisional_cycle": null
+            }
+          ],
+          "marked": 2,
+          "provisional": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            10,
+            7,
+            8,
+            9,
+            6,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        "minimum_changed_support": 18,
+        "minimum_swaps": 14,
+        "status": "optimal",
+        "swaps": [
+          [
+            0,
+            16
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            17
+          ],
+          [
+            17,
+            5
+          ],
+          [
+            4,
+            13
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            6,
+            15
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "target": [
+          13,
+          9,
+          15,
+          7,
+          16,
+          11,
+          17,
+          3,
+          12,
+          1,
+          6,
+          5,
+          8,
+          14,
+          0,
+          2,
+          4,
+          10
+        ]
+      },
+      "expected_changed": 18,
+      "expected_swaps": 14,
+      "family": "paired cycles with bridged path",
+      "id": "paired cycles with bridged path:all",
+      "prediction": {
+        "anchors": [],
+        "certificate": {
+          "base": 18,
+          "correction": [
+            13,
+            9,
+            15,
+            7,
+            16,
+            11,
+            17,
+            3,
+            12,
+            1,
+            10,
+            5,
+            8,
+            14,
+            0,
+            2,
+            4,
+            6
+          ],
+          "cycles": [
+            {
+              "pairs": [
+                [
+                  14,
+                  13
+                ],
+                [
+                  4,
+                  16
+                ],
+                [
+                  12,
+                  8
+                ]
+              ],
+              "same_provisional_cycle": null
+            },
+            {
+              "pairs": [
+                [
+                  1,
+                  9
+                ],
+                [
+                  2,
+                  15
+                ],
+                [
+                  6,
+                  17
+                ],
+                [
+                  11,
+                  5
+                ]
+              ],
+              "same_provisional_cycle": null
+            }
+          ],
+          "marked": 2,
+          "provisional": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            10,
+            7,
+            8,
+            9,
+            6,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        "minimum_changed_support": 18,
+        "minimum_swaps": 14,
+        "status": "optimal",
+        "swaps": [
+          [
+            0,
+            16
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            17
+          ],
+          [
+            17,
+            5
+          ],
+          [
+            4,
+            13
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            6,
+            15
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "target": [
+          13,
+          9,
+          15,
+          7,
+          16,
+          11,
+          17,
+          3,
+          12,
+          1,
+          6,
+          5,
+          8,
+          14,
+          0,
+          2,
+          4,
+          10
+        ]
+      },
+      "topology": {
+        "admitted": true,
+        "base": 18,
+        "cycles": [
+          [
+            104,
+            163,
+            296,
+            284
+          ],
+          [
+            105,
+            145,
+            240
+          ]
+        ],
+        "marked": [
+          [
+            104,
+            163,
+            296,
+            284
+          ],
+          [
+            105,
+            145,
+            240
+          ]
+        ],
+        "opposite_tails": [
+          3,
+          11,
+          9,
+          0,
+          12,
+          6,
+          5,
+          10,
+          14,
+          2,
+          7,
+          1,
+          4,
+          16,
+          8,
+          17,
+          13,
+          15
+        ],
+        "predicted": 14,
+        "provisional": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          7,
+          8,
+          9,
+          6,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "paired cycles with bridged path",
+      "id": "paired cycles with bridged path:one protected boundary",
+      "prediction": {
+        "protected_boundary": 0,
+        "status": "infeasible"
+      },
+      "topology": {
+        "admitted": true,
+        "base": 18,
+        "cycles": [
+          [
+            104,
+            163,
+            296,
+            284
+          ],
+          [
+            105,
+            145,
+            240
+          ]
+        ],
+        "marked": [
+          [
+            104,
+            163,
+            296,
+            284
+          ],
+          [
+            105,
+            145,
+            240
+          ]
+        ],
+        "opposite_tails": [
+          3,
+          11,
+          9,
+          0,
+          12,
+          6,
+          5,
+          10,
+          14,
+          2,
+          7,
+          1,
+          4,
+          16,
+          8,
+          17,
+          13,
+          15
+        ],
+        "predicted": 14,
+        "provisional": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          7,
+          8,
+          9,
+          6,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      }
+    },
+    {
+      "alternative_anchor_answer": {
+        "anchors": [],
+        "certificate": {
+          "base": 17,
+          "correction": [
+            12,
+            11,
+            8,
+            3,
+            7,
+            17,
+            6,
+            4,
+            2,
+            14,
+            13,
+            1,
+            0,
+            10,
+            9,
+            15,
+            19,
+            5,
+            18,
+            16
+          ],
+          "cycles": [
+            {
+              "pairs": [
+                [
+                  0,
+                  12
+                ],
+                [
+                  3,
+                  18
+                ],
+                [
+                  2,
+                  8
+                ]
+              ],
+              "same_provisional_cycle": [
+                3,
+                18
+              ]
+            },
+            {
+              "pairs": [
+                [
+                  1,
+                  11
+                ],
+                [
+                  10,
+                  13
+                ],
+                [
+                  16,
+                  19
+                ]
+              ],
+              "same_provisional_cycle": null
+            },
+            {
+              "pairs": [
+                [
+                  4,
+                  7
+                ],
+                [
+                  5,
+                  17
+                ],
+                [
+                  14,
+                  9
+                ]
+              ],
+              "same_provisional_cycle": null
+            }
+          ],
+          "marked": 2,
+          "provisional": [
+            0,
+            1,
+            2,
+            18,
+            4,
+            5,
+            15,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            6,
+            16,
+            17,
+            3,
+            19
+          ]
+        },
+        "minimum_changed_support": 18,
+        "minimum_swaps": 13,
+        "status": "optimal",
+        "swaps": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            2,
+            18
+          ],
+          [
+            18,
+            8
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            4,
+            17
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            16,
+            13
+          ]
+        ],
+        "target": [
+          12,
+          11,
+          8,
+          18,
+          7,
+          17,
+          15,
+          4,
+          2,
+          14,
+          13,
+          1,
+          0,
+          10,
+          9,
+          6,
+          19,
+          5,
+          3,
+          16
+        ]
+      },
+      "expected_changed": 18,
+      "expected_swaps": 13,
+      "family": "mixed marks across disjoint components",
+      "id": "mixed marks across disjoint components:all",
+      "prediction": {
+        "anchors": [],
+        "certificate": {
+          "base": 17,
+          "correction": [
+            12,
+            11,
+            8,
+            3,
+            7,
+            17,
+            6,
+            4,
+            2,
+            14,
+            13,
+            1,
+            0,
+            10,
+            9,
+            15,
+            19,
+            5,
+            18,
+            16
+          ],
+          "cycles": [
+            {
+              "pairs": [
+                [
+                  0,
+                  12
+                ],
+                [
+                  3,
+                  18
+                ],
+                [
+                  2,
+                  8
+                ]
+              ],
+              "same_provisional_cycle": [
+                3,
+                18
+              ]
+            },
+            {
+              "pairs": [
+                [
+                  1,
+                  11
+                ],
+                [
+                  10,
+                  13
+                ],
+                [
+                  16,
+                  19
+                ]
+              ],
+              "same_provisional_cycle": null
+            },
+            {
+              "pairs": [
+                [
+                  4,
+                  7
+                ],
+                [
+                  5,
+                  17
+                ],
+                [
+                  14,
+                  9
+                ]
+              ],
+              "same_provisional_cycle": null
+            }
+          ],
+          "marked": 2,
+          "provisional": [
+            0,
+            1,
+            2,
+            18,
+            4,
+            5,
+            15,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            6,
+            16,
+            17,
+            3,
+            19
+          ]
+        },
+        "minimum_changed_support": 18,
+        "minimum_swaps": 13,
+        "status": "optimal",
+        "swaps": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            2,
+            18
+          ],
+          [
+            18,
+            8
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            4,
+            17
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            16,
+            13
+          ]
+        ],
+        "target": [
+          12,
+          11,
+          8,
+          18,
+          7,
+          17,
+          15,
+          4,
+          2,
+          14,
+          13,
+          1,
+          0,
+          10,
+          9,
+          6,
+          19,
+          5,
+          3,
+          16
+        ]
+      },
+      "topology": {
+        "admitted": true,
+        "base": 17,
+        "cycles": [
+          [
+            124,
+            131,
+            136
+          ],
+          [
+            137,
+            144,
+            224
+          ],
+          [
+            172,
+            243,
+            285
+          ]
+        ],
+        "marked": [
+          [
+            124,
+            131,
+            136
+          ],
+          [
+            137,
+            144,
+            224
+          ]
+        ],
+        "opposite_tails": [
+          2,
+          16,
+          0,
+          12,
+          14,
+          9,
+          6,
+          17,
+          18,
+          5,
+          11,
+          10,
+          3,
+          19,
+          4,
+          15,
+          1,
+          7,
+          8,
+          13
+        ],
+        "predicted": 13,
+        "provisional": [
+          0,
+          1,
+          2,
+          18,
+          4,
+          5,
+          15,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          6,
+          16,
+          17,
+          3,
+          19
+        ]
+      }
+    },
+    {
+      "alternative_anchor_answer": {
+        "anchors": [],
+        "certificate": {
+          "base": 17,
+          "correction": [
+            12,
+            11,
+            8,
+            3,
+            7,
+            17,
+            6,
+            4,
+            2,
+            14,
+            13,
+            1,
+            0,
+            10,
+            9,
+            15,
+            19,
+            5,
+            18,
+            16
+          ],
+          "cycles": [
+            {
+              "pairs": [
+                [
+                  0,
+                  12
+                ],
+                [
+                  3,
+                  18
+                ],
+                [
+                  2,
+                  8
+                ]
+              ],
+              "same_provisional_cycle": [
+                3,
+                18
+              ]
+            },
+            {
+              "pairs": [
+                [
+                  1,
+                  11
+                ],
+                [
+                  10,
+                  13
+                ],
+                [
+                  16,
+                  19
+                ]
+              ],
+              "same_provisional_cycle": null
+            },
+            {
+              "pairs": [
+                [
+                  4,
+                  7
+                ],
+                [
+                  5,
+                  17
+                ],
+                [
+                  14,
+                  9
+                ]
+              ],
+              "same_provisional_cycle": null
+            }
+          ],
+          "marked": 2,
+          "provisional": [
+            0,
+            1,
+            2,
+            18,
+            4,
+            5,
+            15,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            6,
+            16,
+            17,
+            3,
+            19
+          ]
+        },
+        "minimum_changed_support": 18,
+        "minimum_swaps": 13,
+        "status": "optimal",
+        "swaps": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            2,
+            18
+          ],
+          [
+            18,
+            8
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            4,
+            17
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            16,
+            13
+          ]
+        ],
+        "target": [
+          12,
+          11,
+          8,
+          18,
+          7,
+          17,
+          15,
+          4,
+          2,
+          14,
+          13,
+          1,
+          0,
+          10,
+          9,
+          6,
+          19,
+          5,
+          3,
+          16
+        ]
+      },
+      "expected_changed": 18,
+      "expected_swaps": 13,
+      "family": "mixed marks across disjoint components",
+      "id": "mixed marks across disjoint components:minimum editable",
+      "prediction": {
+        "anchors": [],
+        "certificate": {
+          "base": 17,
+          "correction": [
+            12,
+            11,
+            8,
+            3,
+            7,
+            17,
+            6,
+            4,
+            2,
+            14,
+            13,
+            1,
+            0,
+            10,
+            9,
+            15,
+            19,
+            5,
+            18,
+            16
+          ],
+          "cycles": [
+            {
+              "pairs": [
+                [
+                  0,
+                  12
+                ],
+                [
+                  3,
+                  18
+                ],
+                [
+                  2,
+                  8
+                ]
+              ],
+              "same_provisional_cycle": [
+                3,
+                18
+              ]
+            },
+            {
+              "pairs": [
+                [
+                  1,
+                  11
+                ],
+                [
+                  10,
+                  13
+                ],
+                [
+                  16,
+                  19
+                ]
+              ],
+              "same_provisional_cycle": null
+            },
+            {
+              "pairs": [
+                [
+                  4,
+                  7
+                ],
+                [
+                  5,
+                  17
+                ],
+                [
+                  14,
+                  9
+                ]
+              ],
+              "same_provisional_cycle": null
+            }
+          ],
+          "marked": 2,
+          "provisional": [
+            0,
+            1,
+            2,
+            18,
+            4,
+            5,
+            15,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            6,
+            16,
+            17,
+            3,
+            19
+          ]
+        },
+        "minimum_changed_support": 18,
+        "minimum_swaps": 13,
+        "status": "optimal",
+        "swaps": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            2,
+            18
+          ],
+          [
+            18,
+            8
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            4,
+            17
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            16,
+            13
+          ]
+        ],
+        "target": [
+          12,
+          11,
+          8,
+          18,
+          7,
+          17,
+          15,
+          4,
+          2,
+          14,
+          13,
+          1,
+          0,
+          10,
+          9,
+          6,
+          19,
+          5,
+          3,
+          16
+        ]
+      },
+      "topology": {
+        "admitted": true,
+        "base": 17,
+        "cycles": [
+          [
+            124,
+            131,
+            136
+          ],
+          [
+            137,
+            144,
+            224
+          ],
+          [
+            172,
+            243,
+            285
+          ]
+        ],
+        "marked": [
+          [
+            124,
+            131,
+            136
+          ],
+          [
+            137,
+            144,
+            224
+          ]
+        ],
+        "opposite_tails": [
+          2,
+          16,
+          0,
+          12,
+          14,
+          9,
+          6,
+          17,
+          18,
+          5,
+          11,
+          10,
+          3,
+          19,
+          4,
+          15,
+          1,
+          7,
+          8,
+          13
+        ],
+        "predicted": 13,
+        "provisional": [
+          0,
+          1,
+          2,
+          18,
+          4,
+          5,
+          15,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          6,
+          16,
+          17,
+          3,
+          19
+        ]
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "mixed marks across disjoint components",
+      "id": "mixed marks across disjoint components:one protected boundary",
+      "prediction": {
+        "protected_boundary": 0,
+        "status": "infeasible"
+      },
+      "topology": {
+        "admitted": true,
+        "base": 17,
+        "cycles": [
+          [
+            124,
+            131,
+            136
+          ],
+          [
+            137,
+            144,
+            224
+          ],
+          [
+            172,
+            243,
+            285
+          ]
+        ],
+        "marked": [
+          [
+            124,
+            131,
+            136
+          ],
+          [
+            137,
+            144,
+            224
+          ]
+        ],
+        "opposite_tails": [
+          2,
+          16,
+          0,
+          12,
+          14,
+          9,
+          6,
+          17,
+          18,
+          5,
+          11,
+          10,
+          3,
+          19,
+          4,
+          15,
+          1,
+          7,
+          8,
+          13
+        ],
+        "predicted": 13,
+        "provisional": [
+          0,
+          1,
+          2,
+          18,
+          4,
+          5,
+          15,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          6,
+          16,
+          17,
+          3,
+          19
+        ]
+      }
+    },
+    {
+      "expected_changed": 12,
+      "expected_swaps": 9,
+      "family": "shared center with incompatible full bonuses",
+      "id": "shared center with incompatible full bonuses:all",
+      "prediction": {
+        "reason": "cycles share a ring",
+        "status": "outside-scope"
+      },
+      "topology": {
+        "admitted": false,
+        "base": 11,
+        "cycles": [
+          [
+            112,
+            163,
+            175
+          ],
+          [
+            112,
+            188,
+            197
+          ]
+        ],
+        "marked": [
+          [
+            112,
+            163,
+            175
+          ],
+          [
+            112,
+            188,
+            197
+          ]
+        ],
+        "opposite_tails": [
+          5,
+          7,
+          11,
+          8,
+          9,
+          0,
+          10,
+          1,
+          3,
+          4,
+          6,
+          2
+        ],
+        "predicted": 7,
+        "provisional": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          9,
+          11,
+          7,
+          8,
+          5,
+          10,
+          6
+        ]
+      }
+    },
+    {
+      "expected_changed": null,
+      "expected_swaps": null,
+      "family": "shared center with incompatible full bonuses",
+      "id": "shared center with incompatible full bonuses:one protected boundary",
+      "prediction": {
+        "reason": "cycles share a ring",
+        "status": "outside-scope"
+      },
+      "topology": {
+        "admitted": false,
+        "base": 11,
+        "cycles": [
+          [
+            112,
+            163,
+            175
+          ],
+          [
+            112,
+            188,
+            197
+          ]
+        ],
+        "marked": [
+          [
+            112,
+            163,
+            175
+          ],
+          [
+            112,
+            188,
+            197
+          ]
+        ],
+        "opposite_tails": [
+          5,
+          7,
+          11,
+          8,
+          9,
+          0,
+          10,
+          1,
+          3,
+          4,
+          6,
+          2
+        ],
+        "predicted": 7,
+        "provisional": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          9,
+          11,
+          7,
+          8,
+          5,
+          10,
+          6
+        ]
+      }
+    }
+  ],
+  "seed": 2856959369
+}
