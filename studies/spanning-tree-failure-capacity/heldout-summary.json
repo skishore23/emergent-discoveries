@@ -1,0 +1,17 @@
+{
+  "certification_decision": "VERIFIED",
+  "verdict": "VERIFIED",
+  "freeze_sha256": "72c104ca50f4f255b4fa777890aa684a3a3c3ccc124810f44ac479dbd35378c8",
+  "solver_sha256": "4150b7546c599afb058f32da496637e7e0ac6ba4c7f2f3ce725a27495fa2cdd2",
+  "packet_sha256": "fcbd3f79772e97f17b1a52d66e85e5e4ce124a4d7ac6a7dafd2f183d0a2b7aaf",
+  "original_domain_cases": 23,
+  "native_full_optimization_cases": 19,
+  "native_original_tree_certificates": 180,
+  "native_weighted_winner_checks": 531,
+  "sharper_than_generic_binomial": 8,
+  "mutation_rejections": 23,
+  "refused_malformed_guards": 5,
+  "cost_advantage": "UNTESTED",
+  "shared_principle": "Filtered support rank with original witness lift, exactly instantiated on ranked spanning-tree contingencies. Permutation repair and transportation require additional reconstruction arguments.",
+  "prior_art_and_claim_safety": "Established representative and shelling techniques, no assertion of priority."
+}

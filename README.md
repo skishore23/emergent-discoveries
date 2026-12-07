@@ -16,6 +16,7 @@ This repository publishes mathematical results and algorithms developed with Eme
 | When can partial graphs or equation systems be summarized for every continuation? | [Continuation rank](studies/continuation-rank/README.md) gives exact compression thresholds for graph component counts and binary nullities. |
 | How many exclusion queries can win on records satisfying affine checksums? | [Affine checksum capacity](studies/affine-checksum-capacity/README.md) proves an exact binomial count and recovers original witnesses without expanding the record set. |
 | Can two alternative swap rounds share one exact placement? | [Simultaneous-round reconstruction](studies/simultaneous-round-reconstruction/README.md) shows how the second round changes the problem from integral flow to arbitrary tripartite quotas. |
+| How many ranked backup trees can be first to survive a set of failed links? | [Spanning-tree failure capacity](studies/spanning-tree-failure-capacity/README.md) gives the exact cographic h-vector bound and preserves the original weighted winner. |
 
 ## Try a check
 
