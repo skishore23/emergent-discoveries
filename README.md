@@ -36,6 +36,7 @@ This repository publishes mathematical results and algorithms developed with Eme
 | How many named slots can still meet their first-lap deadline after some handoffs are locked? | [Disjoint locked handoffs](studies/disjoint-locked-handoffs/README.md) gives exact loss, an optimal native wiring and a longer-fragment obstruction. |
 | How many simultaneous control changes can make a legal order of named steps impossible? | [Grouped precedence continuations](studies/grouped-precedence-continuations/README.md) gives exact minimum changes, native cycles and a sharp frontier bound. |
 | Do the three separate binary repair prices determine the true joint two-bit cost? | [Two-bit repair prices](studies/two-bit-repair-prices/README.md) proves the full interval of possible joint costs and reconstructs original anchored phase assignments. |
+| How many binary layers can three exact ledgers force even when each pair needs only one? | [Three-ledger stencil refinement](studies/three-ledger-stencil-refinement/README.md) gives sparse constructions with arbitrary exact divisibility and lossless original witnesses. |
 
 ## Try a check
 

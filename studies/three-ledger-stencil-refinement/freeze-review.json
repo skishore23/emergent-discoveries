@@ -1,0 +1,37 @@
+{
+  "round": 1,
+  "number": 2,
+  "decision": "ACCEPT_FREEZE",
+  "status": "FROZEN",
+  "time_utc": "2026-12-07T03:56:27.480175+00:00",
+  "reviewer_role": "Codex independent mathematical and original decision coordinator",
+  "heldout_opened": false,
+  "freeze_sha256": "3cdb5ed569a8ce626f6cd3f01125ba700cd93ddf1c4edaf0e4018d403b5094ac",
+  "seed": 25101606,
+  "independent_sha256": {
+    "development.py": "aaa9e344e62e8120b1bbad31802b35a647ca2277e53dfc5eeab1382253766810",
+    "local_guard.py": "00110db0583efb4ed508caeec7d1f76c213196bce82fe3a7d9eb0439d019652a",
+    "stencil_cases.py": "7e8757f960b6d856fc6ded6d1a65360aca4254149087c3ec070f368bc2bdca99",
+    "stencil_score.py": "fc7165bc78396761b95dc3ed808c2e6dd2fe62dff0d20ba4b99d5593a6c3d3af"
+  },
+  "registered_groups": [
+    "dyadic chains at exact positive multiples and adjacent nonmultiples",
+    "arbitrary odd and composite divisors as binary digit chains",
+    "signed unary coefficients and compulsory unused complement bin",
+    "nonunique feasible fibers and inactive coordinates",
+    "impossible individual and collective rows",
+    "name and ledger permutation",
+    "original degree-one refusal with full ordinary witness"
+  ],
+  "budget": {
+    "instances_max": 25,
+    "original_named_cells_max": 1024,
+    "scale_bits_max": 128,
+    "z3_per_call_timeout_ms": 3500,
+    "independent_wall_seconds": 120,
+    "sampled_rss_limit_kib": 524288
+  },
+  "controls": "Independent real and integer original stencil equations, direct reduced box comparisons, both directions of the affine map on all feasible points, original pair models, and reverse original cycle decoding after renaming. The worker also tests elimination and incremental native integer models on separately materialized original named stencils.",
+  "decision_rule": "Every registered original scale decision must agree, with three native scale-one pairs when real feasible. Verify both directions of the affine transform, strict degree caps per theorem family, native interval decoding and malformed/refused rows separately. Preserve the original named source and costs. No novelty, empirical speed or discovery advantage inferred.",
+  "worker_suite_after_freeze": "../control/heldout-packet.json"
+}

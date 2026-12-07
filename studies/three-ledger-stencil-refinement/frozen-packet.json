@@ -1,0 +1,1192 @@
+[
+  {
+    "compile_refusal": false,
+    "factor": 2,
+    "group": "dyadic-refinement",
+    "id": "dyadic-chain-1",
+    "matrix": [
+      [
+        2
+      ]
+    ],
+    "real_feasible": true,
+    "rhs": [
+      1
+    ],
+    "scales": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "unique": true
+  },
+  {
+    "compile_refusal": false,
+    "factor": 8,
+    "group": "dyadic-refinement",
+    "id": "dyadic-chain-3",
+    "matrix": [
+      [
+        0,
+        2,
+        -1
+      ],
+      [
+        -1,
+        0,
+        2
+      ],
+      [
+        2,
+        0,
+        0
+      ]
+    ],
+    "real_feasible": true,
+    "rhs": [
+      0,
+      0,
+      1
+    ],
+    "scales": [
+      1,
+      7,
+      8,
+      9,
+      16
+    ],
+    "unique": true
+  },
+  {
+    "compile_refusal": false,
+    "factor": 32,
+    "group": "dyadic-refinement",
+    "id": "dyadic-chain-5",
+    "matrix": [
+      [
+        0,
+        2,
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        -1
+      ],
+      [
+        2,
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    ],
+    "real_feasible": true,
+    "rhs": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "scales": [
+      1,
+      31,
+      32,
+      33,
+      64
+    ],
+    "unique": true
+  },
+  {
+    "compile_refusal": false,
+    "factor": 256,
+    "group": "dyadic-refinement",
+    "id": "dyadic-chain-8",
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        -1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "real_feasible": true,
+    "rhs": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "scales": [
+      1,
+      255,
+      256,
+      257,
+      512
+    ],
+    "unique": true
+  },
+  {
+    "compile_refusal": false,
+    "factor": 8192,
+    "group": "dyadic-refinement",
+    "id": "dyadic-chain-13",
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        -1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    ],
+    "real_feasible": true,
+    "rhs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "scales": [
+      1,
+      8191,
+      8192,
+      8193,
+      16384,
+      39614081257132168796771975168,
+      39614081257132168796771975169
+    ],
+    "unique": true
+  },
+  {
+    "compile_refusal": false,
+    "factor": 3,
+    "group": "arbitrary-ordered-divisors",
+    "id": "ordinary-binary-digit-3",
+    "matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        -1,
+        3
+      ]
+    ],
+    "real_feasible": true,
+    "rhs": [
+      1,
+      0
+    ],
+    "scales": [
+      1,
+      2,
+      3,
+      4,
+      6
+    ],
+    "unique": true
+  },
+  {
+    "compile_refusal": false,
+    "factor": 7,
+    "group": "arbitrary-ordered-divisors",
+    "id": "ordinary-binary-digit-7",
+    "matrix": [
+      [
+        0,
+        -1,
+        3
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        -1,
+        2,
+        1
+      ]
+    ],
+    "real_feasible": true,
+    "rhs": [
+      0,
+      1,
+      0
+    ],
+    "scales": [
+      1,
+      6,
+      7,
+      8,
+      14
+    ],
+    "unique": true
+  },
+  {
+    "compile_refusal": false,
+    "factor": 13,
+    "group": "arbitrary-ordered-divisors",
+    "id": "ordinary-binary-digit-13",
+    "matrix": [
+      [
+        2,
+        1,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        3,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        2,
+        0
+      ]
+    ],
+    "real_feasible": true,
+    "rhs": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "scales": [
+      1,
+      12,
+      13,
+      14,
+      26
+    ],
+    "unique": true
+  },
+  {
+    "compile_refusal": false,
+    "factor": 29,
+    "group": "arbitrary-ordered-divisors",
+    "id": "ordinary-binary-digit-29",
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        -1,
+        1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        -1
+      ]
+    ],
+    "real_feasible": true,
+    "rhs": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "scales": [
+      1,
+      28,
+      29,
+      30,
+      58
+    ],
+    "unique": true
+  },
+  {
+    "compile_refusal": false,
+    "factor": 73,
+    "group": "arbitrary-ordered-divisors",
+    "id": "ordinary-binary-digit-73",
+    "matrix": [
+      [
+        0,
+        2,
+        0,
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        -1,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        2,
+        0,
+        0,
+        0
+      ]
+    ],
+    "real_feasible": true,
+    "rhs": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "scales": [
+      1,
+      72,
+      73,
+      74,
+      146
+    ],
+    "unique": true
+  },
+  {
+    "compile_refusal": false,
+    "factor": 257,
+    "group": "arbitrary-ordered-divisors",
+    "id": "ordinary-binary-digit-257",
+    "matrix": [
+      [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        -1,
+        0
+      ],
+      [
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        -1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "real_feasible": true,
+    "rhs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "scales": [
+      1,
+      256,
+      257,
+      258,
+      514
+    ],
+    "unique": true
+  },
+  {
+    "compile_refusal": false,
+    "factor": 1021,
+    "group": "arbitrary-ordered-divisors",
+    "id": "ordinary-binary-digit-1021",
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "real_feasible": true,
+    "rhs": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "scales": [
+      1,
+      1020,
+      1021,
+      1022,
+      2042
+    ],
+    "unique": true
+  },
+  {
+    "compile_refusal": false,
+    "factor": 2,
+    "group": "signed-compiler",
+    "id": "all-signs-unoccupied-bin-reserve",
+    "matrix": [
+      [
+        2
+      ],
+      [
+        -2
+      ]
+    ],
+    "real_feasible": true,
+    "rhs": [
+      1,
+      -1
+    ],
+    "scales": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "unique": true
+  },
+  {
+    "compile_refusal": false,
+    "factor": null,
+    "group": "signed-compiler",
+    "id": "three-coordinates-signed-chain",
+    "matrix": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        2,
+        -3,
+        1
+      ]
+    ],
+    "real_feasible": true,
+    "rhs": [
+      1,
+      0
+    ],
+    "scales": [
+      1,
+      2,
+      3,
+      4,
+      7
+    ],
+    "unique": false
+  },
+  {
+    "compile_refusal": false,
+    "factor": null,
+    "group": "nonunique-fibers",
+    "id": "nonunique-even-required",
+    "matrix": [
+      [
+        2,
+        2
+      ]
+    ],
+    "real_feasible": true,
+    "rhs": [
+      1
+    ],
+    "scales": [
+      1,
+      2,
+      3,
+      4,
+      9
+    ],
+    "unique": false
+  },
+  {
+    "compile_refusal": false,
+    "factor": null,
+    "group": "nonunique-fibers",
+    "id": "native-inactive-coordinate",
+    "matrix": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "real_feasible": true,
+    "rhs": [
+      1,
+      0
+    ],
+    "scales": [
+      1,
+      2,
+      6
+    ],
+    "unique": false
+  },
+  {
+    "compile_refusal": false,
+    "factor": 1,
+    "group": "signed-compiler",
+    "id": "degenerate-one",
+    "matrix": [
+      [
+        1
+      ]
+    ],
+    "real_feasible": true,
+    "rhs": [
+      1
+    ],
+    "scales": [
+      1,
+      2,
+      3
+    ],
+    "unique": true
+  },
+  {
+    "compile_refusal": false,
+    "factor": null,
+    "group": "outside-real-feasibility",
+    "id": "inside-quota-conflict",
+    "matrix": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "real_feasible": false,
+    "rhs": [
+      1,
+      0
+    ],
+    "scales": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "unique": false
+  },
+  {
+    "compile_refusal": true,
+    "factor": null,
+    "group": "refused-impossible-row",
+    "id": "out-of-range-bin",
+    "matrix": [
+      [
+        1,
+        -1
+      ]
+    ],
+    "real_feasible": false,
+    "rhs": [
+      2
+    ],
+    "scales": [
+      1,
+      2
+    ],
+    "unique": false
+  },
+  {
+    "compile_refusal": true,
+    "factor": null,
+    "group": "refused-impossible-row",
+    "id": "contradictory-empty-row",
+    "matrix": [
+      [
+        0,
+        0
+      ]
+    ],
+    "real_feasible": false,
+    "rhs": [
+      1
+    ],
+    "scales": [
+      1,
+      2
+    ],
+    "unique": false
+  }
+]

@@ -1,0 +1,110 @@
+{
+  "number": 3,
+  "round": 1,
+  "version": 1,
+  "status": "VERIFIED",
+  "decision": "CERTIFIED_NATIVE_STENCIL_AND_SHARP_DIVISIBILITY",
+  "freeze_sha256": "3cdb5ed569a8ce626f6cd3f01125ba700cd93ddf1c4edaf0e4018d403b5094ac",
+  "packet_sha256": "a3d5affe296d4ac2c7c33524c157df36a5398f7a8dbc5cb0f75c5c68274bad51",
+  "researcher_packet_sha256": "697dce7474ef01eda90032dbbf423b2a4b3636f3cd0bde2bd560b641fb7640e4",
+  "bilateral_real_bijections": 18,
+  "compile_refusals": 2,
+  "compiled": 18,
+  "configurations": 20,
+  "exact_native_scale_decisions": 85,
+  "exact_pair_original_witnesses": 51,
+  "greatest_least_refinement": 8192,
+  "joint_feasible_named_witnesses": 37,
+  "maximum_scale_probe": 39614081257132168796771975169,
+  "mutations_rejected": 37,
+  "descriptive_examples": {
+    "dyadic-chain-13": {
+      "cells": 104,
+      "factor": 8192,
+      "exact_scales": [
+        {
+          "q": 1,
+          "joint_feasible": false
+        },
+        {
+          "q": 8191,
+          "joint_feasible": false
+        },
+        {
+          "q": 8192,
+          "joint_feasible": true
+        },
+        {
+          "q": 8193,
+          "joint_feasible": false
+        },
+        {
+          "q": 16384,
+          "joint_feasible": true
+        },
+        {
+          "q": 39614081257132168796771975168,
+          "joint_feasible": true
+        },
+        {
+          "q": 39614081257132168796771975169,
+          "joint_feasible": false
+        }
+      ]
+    },
+    "ordinary-binary-digit-1021": {
+      "cells": 112,
+      "factor": 1021,
+      "exact_scales": [
+        {
+          "q": 1,
+          "joint_feasible": false
+        },
+        {
+          "q": 1020,
+          "joint_feasible": false
+        },
+        {
+          "q": 1021,
+          "joint_feasible": true
+        },
+        {
+          "q": 1022,
+          "joint_feasible": false
+        },
+        {
+          "q": 2042,
+          "joint_feasible": true
+        }
+      ]
+    },
+    "nonunique-even-required": {
+      "cells": 16,
+      "factor": null,
+      "exact_scales": [
+        {
+          "q": 1,
+          "joint_feasible": false
+        },
+        {
+          "q": 2,
+          "joint_feasible": true
+        },
+        {
+          "q": 3,
+          "joint_feasible": false
+        },
+        {
+          "q": 4,
+          "joint_feasible": true
+        },
+        {
+          "q": 9,
+          "joint_feasible": false
+        }
+      ]
+    }
+  },
+  "scope": "Sparse named three axial ledgers with per-cell binary occupancy and aggregate original quotas across layers. Complete pairwise scale-one witnesses do not determine joint refinement. Original native integer checks and real affine directions agree, with no strongest-control advantage or mathematical priority established.",
+  "actual_account_charges": null
+}

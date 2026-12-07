@@ -1,0 +1,5305 @@
+{
+  "groups": [
+    {
+      "cases": [
+        {
+          "factor": 2,
+          "feasible": [
+            false,
+            true,
+            false,
+            true
+          ],
+          "id": "dyadic-chain-1",
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ],
+          "scales": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "stencil": {
+            "bins": {
+              "constraint-0": 1,
+              "constraint-complement-0": 1,
+              "pair-original-P-0-0-1": 1,
+              "pair-original-P-0-1-1": 1
+            },
+            "cells": {
+              "original-P-0-0-0": [
+                "row-P-0-0",
+                "col-P-0-0",
+                "constraint-0"
+              ],
+              "original-P-0-0-1": [
+                "row-P-0-0",
+                "col-P-0-1",
+                "pair-original-P-0-0-1"
+              ],
+              "original-P-0-1-0": [
+                "row-P-0-1",
+                "col-P-0-1",
+                "constraint-0"
+              ],
+              "original-P-0-1-1": [
+                "row-P-0-1",
+                "col-P-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-Q-0-0-0": [
+                "row-Q-0-0",
+                "col-Q-0-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-0-0-1": [
+                "row-Q-0-0",
+                "col-Q-0-1",
+                "pair-original-P-0-0-1"
+              ],
+              "original-Q-0-1-0": [
+                "row-Q-0-1",
+                "col-Q-0-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-0-1-1": [
+                "row-Q-0-1",
+                "col-Q-0-0",
+                "pair-original-P-0-1-1"
+              ]
+            },
+            "columns": {
+              "col-P-0-0": 1,
+              "col-P-0-1": 1,
+              "col-Q-0-0": 1,
+              "col-Q-0-1": 1
+            },
+            "rows": {
+              "row-P-0-0": 1,
+              "row-P-0-1": 1,
+              "row-Q-0-0": 1,
+              "row-Q-0-1": 1
+            }
+          }
+        },
+        {
+          "factor": 8,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "id": "dyadic-chain-3",
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ],
+          "scales": [
+            1,
+            7,
+            8,
+            9,
+            16
+          ],
+          "stencil": {
+            "bins": {
+              "constraint-0": 1,
+              "constraint-1": 1,
+              "constraint-2": 1,
+              "constraint-complement-0": 2,
+              "constraint-complement-1": 2,
+              "constraint-complement-2": 1,
+              "pair-original-P-0-1-1": 1,
+              "pair-original-P-1-0-1": 1,
+              "pair-original-P-1-1-1": 1,
+              "pair-original-P-2-1-1": 1
+            },
+            "cells": {
+              "original-P-0-0-0": [
+                "row-P-0-0",
+                "col-P-0-0",
+                "constraint-2"
+              ],
+              "original-P-0-0-1": [
+                "row-P-0-0",
+                "col-P-0-1",
+                "constraint-1"
+              ],
+              "original-P-0-1-0": [
+                "row-P-0-1",
+                "col-P-0-1",
+                "constraint-2"
+              ],
+              "original-P-0-1-1": [
+                "row-P-0-1",
+                "col-P-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-P-1-0-0": [
+                "row-P-1-0",
+                "col-P-1-0",
+                "constraint-0"
+              ],
+              "original-P-1-0-1": [
+                "row-P-1-0",
+                "col-P-1-1",
+                "pair-original-P-1-0-1"
+              ],
+              "original-P-1-1-0": [
+                "row-P-1-1",
+                "col-P-1-1",
+                "constraint-0"
+              ],
+              "original-P-1-1-1": [
+                "row-P-1-1",
+                "col-P-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-P-2-0-0": [
+                "row-P-2-0",
+                "col-P-2-0",
+                "constraint-1"
+              ],
+              "original-P-2-0-1": [
+                "row-P-2-0",
+                "col-P-2-1",
+                "constraint-0"
+              ],
+              "original-P-2-1-0": [
+                "row-P-2-1",
+                "col-P-2-1",
+                "constraint-1"
+              ],
+              "original-P-2-1-1": [
+                "row-P-2-1",
+                "col-P-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-Q-0-0-0": [
+                "row-Q-0-0",
+                "col-Q-0-0",
+                "constraint-complement-2"
+              ],
+              "original-Q-0-0-1": [
+                "row-Q-0-0",
+                "col-Q-0-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-0-1-0": [
+                "row-Q-0-1",
+                "col-Q-0-1",
+                "constraint-complement-2"
+              ],
+              "original-Q-0-1-1": [
+                "row-Q-0-1",
+                "col-Q-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-Q-1-0-0": [
+                "row-Q-1-0",
+                "col-Q-1-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-1-0-1": [
+                "row-Q-1-0",
+                "col-Q-1-1",
+                "pair-original-P-1-0-1"
+              ],
+              "original-Q-1-1-0": [
+                "row-Q-1-1",
+                "col-Q-1-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-1-1-1": [
+                "row-Q-1-1",
+                "col-Q-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-Q-2-0-0": [
+                "row-Q-2-0",
+                "col-Q-2-0",
+                "constraint-complement-1"
+              ],
+              "original-Q-2-0-1": [
+                "row-Q-2-0",
+                "col-Q-2-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-2-1-0": [
+                "row-Q-2-1",
+                "col-Q-2-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-2-1-1": [
+                "row-Q-2-1",
+                "col-Q-2-0",
+                "pair-original-P-2-1-1"
+              ]
+            },
+            "columns": {
+              "col-P-0-0": 1,
+              "col-P-0-1": 1,
+              "col-P-1-0": 1,
+              "col-P-1-1": 1,
+              "col-P-2-0": 1,
+              "col-P-2-1": 1,
+              "col-Q-0-0": 1,
+              "col-Q-0-1": 1,
+              "col-Q-1-0": 1,
+              "col-Q-1-1": 1,
+              "col-Q-2-0": 1,
+              "col-Q-2-1": 1
+            },
+            "rows": {
+              "row-P-0-0": 1,
+              "row-P-0-1": 1,
+              "row-P-1-0": 1,
+              "row-P-1-1": 1,
+              "row-P-2-0": 1,
+              "row-P-2-1": 1,
+              "row-Q-0-0": 1,
+              "row-Q-0-1": 1,
+              "row-Q-1-0": 1,
+              "row-Q-1-1": 1,
+              "row-Q-2-0": 1,
+              "row-Q-2-1": 1
+            }
+          }
+        },
+        {
+          "factor": 32,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "id": "dyadic-chain-5",
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ],
+          "scales": [
+            1,
+            31,
+            32,
+            33,
+            64
+          ],
+          "stencil": {
+            "bins": {
+              "constraint-0": 1,
+              "constraint-1": 1,
+              "constraint-2": 1,
+              "constraint-3": 1,
+              "constraint-4": 1,
+              "constraint-complement-0": 2,
+              "constraint-complement-1": 2,
+              "constraint-complement-2": 2,
+              "constraint-complement-3": 2,
+              "constraint-complement-4": 1,
+              "pair-original-P-0-1-1": 1,
+              "pair-original-P-1-0-1": 1,
+              "pair-original-P-1-1-1": 1,
+              "pair-original-P-2-1-1": 1,
+              "pair-original-P-3-1-1": 1,
+              "pair-original-P-4-1-1": 1
+            },
+            "cells": {
+              "original-P-0-0-0": [
+                "row-P-0-0",
+                "col-P-0-0",
+                "constraint-2"
+              ],
+              "original-P-0-0-1": [
+                "row-P-0-0",
+                "col-P-0-1",
+                "constraint-3"
+              ],
+              "original-P-0-1-0": [
+                "row-P-0-1",
+                "col-P-0-1",
+                "constraint-2"
+              ],
+              "original-P-0-1-1": [
+                "row-P-0-1",
+                "col-P-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-P-1-0-0": [
+                "row-P-1-0",
+                "col-P-1-0",
+                "constraint-0"
+              ],
+              "original-P-1-0-1": [
+                "row-P-1-0",
+                "col-P-1-1",
+                "pair-original-P-1-0-1"
+              ],
+              "original-P-1-1-0": [
+                "row-P-1-1",
+                "col-P-1-1",
+                "constraint-0"
+              ],
+              "original-P-1-1-1": [
+                "row-P-1-1",
+                "col-P-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-P-2-0-0": [
+                "row-P-2-0",
+                "col-P-2-0",
+                "constraint-4"
+              ],
+              "original-P-2-0-1": [
+                "row-P-2-0",
+                "col-P-2-1",
+                "constraint-2"
+              ],
+              "original-P-2-1-0": [
+                "row-P-2-1",
+                "col-P-2-1",
+                "constraint-4"
+              ],
+              "original-P-2-1-1": [
+                "row-P-2-1",
+                "col-P-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-P-3-0-0": [
+                "row-P-3-0",
+                "col-P-3-0",
+                "constraint-1"
+              ],
+              "original-P-3-0-1": [
+                "row-P-3-0",
+                "col-P-3-1",
+                "constraint-0"
+              ],
+              "original-P-3-1-0": [
+                "row-P-3-1",
+                "col-P-3-1",
+                "constraint-1"
+              ],
+              "original-P-3-1-1": [
+                "row-P-3-1",
+                "col-P-3-0",
+                "pair-original-P-3-1-1"
+              ],
+              "original-P-4-0-0": [
+                "row-P-4-0",
+                "col-P-4-0",
+                "constraint-3"
+              ],
+              "original-P-4-0-1": [
+                "row-P-4-0",
+                "col-P-4-1",
+                "constraint-1"
+              ],
+              "original-P-4-1-0": [
+                "row-P-4-1",
+                "col-P-4-1",
+                "constraint-3"
+              ],
+              "original-P-4-1-1": [
+                "row-P-4-1",
+                "col-P-4-0",
+                "pair-original-P-4-1-1"
+              ],
+              "original-Q-0-0-0": [
+                "row-Q-0-0",
+                "col-Q-0-0",
+                "constraint-complement-2"
+              ],
+              "original-Q-0-0-1": [
+                "row-Q-0-0",
+                "col-Q-0-1",
+                "constraint-complement-3"
+              ],
+              "original-Q-0-1-0": [
+                "row-Q-0-1",
+                "col-Q-0-1",
+                "constraint-complement-2"
+              ],
+              "original-Q-0-1-1": [
+                "row-Q-0-1",
+                "col-Q-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-Q-1-0-0": [
+                "row-Q-1-0",
+                "col-Q-1-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-1-0-1": [
+                "row-Q-1-0",
+                "col-Q-1-1",
+                "pair-original-P-1-0-1"
+              ],
+              "original-Q-1-1-0": [
+                "row-Q-1-1",
+                "col-Q-1-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-1-1-1": [
+                "row-Q-1-1",
+                "col-Q-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-Q-2-0-0": [
+                "row-Q-2-0",
+                "col-Q-2-0",
+                "constraint-complement-4"
+              ],
+              "original-Q-2-0-1": [
+                "row-Q-2-0",
+                "col-Q-2-1",
+                "constraint-complement-2"
+              ],
+              "original-Q-2-1-0": [
+                "row-Q-2-1",
+                "col-Q-2-1",
+                "constraint-complement-4"
+              ],
+              "original-Q-2-1-1": [
+                "row-Q-2-1",
+                "col-Q-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-Q-3-0-0": [
+                "row-Q-3-0",
+                "col-Q-3-0",
+                "constraint-complement-1"
+              ],
+              "original-Q-3-0-1": [
+                "row-Q-3-0",
+                "col-Q-3-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-3-1-0": [
+                "row-Q-3-1",
+                "col-Q-3-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-3-1-1": [
+                "row-Q-3-1",
+                "col-Q-3-0",
+                "pair-original-P-3-1-1"
+              ],
+              "original-Q-4-0-0": [
+                "row-Q-4-0",
+                "col-Q-4-0",
+                "constraint-complement-3"
+              ],
+              "original-Q-4-0-1": [
+                "row-Q-4-0",
+                "col-Q-4-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-4-1-0": [
+                "row-Q-4-1",
+                "col-Q-4-1",
+                "constraint-complement-3"
+              ],
+              "original-Q-4-1-1": [
+                "row-Q-4-1",
+                "col-Q-4-0",
+                "pair-original-P-4-1-1"
+              ]
+            },
+            "columns": {
+              "col-P-0-0": 1,
+              "col-P-0-1": 1,
+              "col-P-1-0": 1,
+              "col-P-1-1": 1,
+              "col-P-2-0": 1,
+              "col-P-2-1": 1,
+              "col-P-3-0": 1,
+              "col-P-3-1": 1,
+              "col-P-4-0": 1,
+              "col-P-4-1": 1,
+              "col-Q-0-0": 1,
+              "col-Q-0-1": 1,
+              "col-Q-1-0": 1,
+              "col-Q-1-1": 1,
+              "col-Q-2-0": 1,
+              "col-Q-2-1": 1,
+              "col-Q-3-0": 1,
+              "col-Q-3-1": 1,
+              "col-Q-4-0": 1,
+              "col-Q-4-1": 1
+            },
+            "rows": {
+              "row-P-0-0": 1,
+              "row-P-0-1": 1,
+              "row-P-1-0": 1,
+              "row-P-1-1": 1,
+              "row-P-2-0": 1,
+              "row-P-2-1": 1,
+              "row-P-3-0": 1,
+              "row-P-3-1": 1,
+              "row-P-4-0": 1,
+              "row-P-4-1": 1,
+              "row-Q-0-0": 1,
+              "row-Q-0-1": 1,
+              "row-Q-1-0": 1,
+              "row-Q-1-1": 1,
+              "row-Q-2-0": 1,
+              "row-Q-2-1": 1,
+              "row-Q-3-0": 1,
+              "row-Q-3-1": 1,
+              "row-Q-4-0": 1,
+              "row-Q-4-1": 1
+            }
+          }
+        },
+        {
+          "factor": 256,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "id": "dyadic-chain-8",
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ],
+          "scales": [
+            1,
+            255,
+            256,
+            257,
+            512
+          ],
+          "stencil": {
+            "bins": {
+              "constraint-0": 1,
+              "constraint-1": 1,
+              "constraint-2": 1,
+              "constraint-3": 1,
+              "constraint-4": 1,
+              "constraint-5": 1,
+              "constraint-6": 1,
+              "constraint-7": 1,
+              "constraint-complement-0": 2,
+              "constraint-complement-1": 2,
+              "constraint-complement-2": 2,
+              "constraint-complement-3": 1,
+              "constraint-complement-4": 2,
+              "constraint-complement-5": 2,
+              "constraint-complement-6": 2,
+              "constraint-complement-7": 2,
+              "pair-original-P-0-1-1": 1,
+              "pair-original-P-1-1-1": 1,
+              "pair-original-P-2-1-1": 1,
+              "pair-original-P-3-0-1": 1,
+              "pair-original-P-3-1-1": 1,
+              "pair-original-P-4-1-1": 1,
+              "pair-original-P-5-1-1": 1,
+              "pair-original-P-6-1-1": 1,
+              "pair-original-P-7-1-1": 1
+            },
+            "cells": {
+              "original-P-0-0-0": [
+                "row-P-0-0",
+                "col-P-0-0",
+                "constraint-7"
+              ],
+              "original-P-0-0-1": [
+                "row-P-0-0",
+                "col-P-0-1",
+                "constraint-1"
+              ],
+              "original-P-0-1-0": [
+                "row-P-0-1",
+                "col-P-0-1",
+                "constraint-7"
+              ],
+              "original-P-0-1-1": [
+                "row-P-0-1",
+                "col-P-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-P-1-0-0": [
+                "row-P-1-0",
+                "col-P-1-0",
+                "constraint-6"
+              ],
+              "original-P-1-0-1": [
+                "row-P-1-0",
+                "col-P-1-1",
+                "constraint-7"
+              ],
+              "original-P-1-1-0": [
+                "row-P-1-1",
+                "col-P-1-1",
+                "constraint-6"
+              ],
+              "original-P-1-1-1": [
+                "row-P-1-1",
+                "col-P-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-P-2-0-0": [
+                "row-P-2-0",
+                "col-P-2-0",
+                "constraint-2"
+              ],
+              "original-P-2-0-1": [
+                "row-P-2-0",
+                "col-P-2-1",
+                "constraint-6"
+              ],
+              "original-P-2-1-0": [
+                "row-P-2-1",
+                "col-P-2-1",
+                "constraint-2"
+              ],
+              "original-P-2-1-1": [
+                "row-P-2-1",
+                "col-P-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-P-3-0-0": [
+                "row-P-3-0",
+                "col-P-3-0",
+                "constraint-5"
+              ],
+              "original-P-3-0-1": [
+                "row-P-3-0",
+                "col-P-3-1",
+                "pair-original-P-3-0-1"
+              ],
+              "original-P-3-1-0": [
+                "row-P-3-1",
+                "col-P-3-1",
+                "constraint-5"
+              ],
+              "original-P-3-1-1": [
+                "row-P-3-1",
+                "col-P-3-0",
+                "pair-original-P-3-1-1"
+              ],
+              "original-P-4-0-0": [
+                "row-P-4-0",
+                "col-P-4-0",
+                "constraint-0"
+              ],
+              "original-P-4-0-1": [
+                "row-P-4-0",
+                "col-P-4-1",
+                "constraint-5"
+              ],
+              "original-P-4-1-0": [
+                "row-P-4-1",
+                "col-P-4-1",
+                "constraint-0"
+              ],
+              "original-P-4-1-1": [
+                "row-P-4-1",
+                "col-P-4-0",
+                "pair-original-P-4-1-1"
+              ],
+              "original-P-5-0-0": [
+                "row-P-5-0",
+                "col-P-5-0",
+                "constraint-1"
+              ],
+              "original-P-5-0-1": [
+                "row-P-5-0",
+                "col-P-5-1",
+                "constraint-0"
+              ],
+              "original-P-5-1-0": [
+                "row-P-5-1",
+                "col-P-5-1",
+                "constraint-1"
+              ],
+              "original-P-5-1-1": [
+                "row-P-5-1",
+                "col-P-5-0",
+                "pair-original-P-5-1-1"
+              ],
+              "original-P-6-0-0": [
+                "row-P-6-0",
+                "col-P-6-0",
+                "constraint-4"
+              ],
+              "original-P-6-0-1": [
+                "row-P-6-0",
+                "col-P-6-1",
+                "constraint-2"
+              ],
+              "original-P-6-1-0": [
+                "row-P-6-1",
+                "col-P-6-1",
+                "constraint-4"
+              ],
+              "original-P-6-1-1": [
+                "row-P-6-1",
+                "col-P-6-0",
+                "pair-original-P-6-1-1"
+              ],
+              "original-P-7-0-0": [
+                "row-P-7-0",
+                "col-P-7-0",
+                "constraint-3"
+              ],
+              "original-P-7-0-1": [
+                "row-P-7-0",
+                "col-P-7-1",
+                "constraint-4"
+              ],
+              "original-P-7-1-0": [
+                "row-P-7-1",
+                "col-P-7-1",
+                "constraint-3"
+              ],
+              "original-P-7-1-1": [
+                "row-P-7-1",
+                "col-P-7-0",
+                "pair-original-P-7-1-1"
+              ],
+              "original-Q-0-0-0": [
+                "row-Q-0-0",
+                "col-Q-0-0",
+                "constraint-complement-7"
+              ],
+              "original-Q-0-0-1": [
+                "row-Q-0-0",
+                "col-Q-0-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-0-1-0": [
+                "row-Q-0-1",
+                "col-Q-0-1",
+                "constraint-complement-7"
+              ],
+              "original-Q-0-1-1": [
+                "row-Q-0-1",
+                "col-Q-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-Q-1-0-0": [
+                "row-Q-1-0",
+                "col-Q-1-0",
+                "constraint-complement-6"
+              ],
+              "original-Q-1-0-1": [
+                "row-Q-1-0",
+                "col-Q-1-1",
+                "constraint-complement-7"
+              ],
+              "original-Q-1-1-0": [
+                "row-Q-1-1",
+                "col-Q-1-1",
+                "constraint-complement-6"
+              ],
+              "original-Q-1-1-1": [
+                "row-Q-1-1",
+                "col-Q-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-Q-2-0-0": [
+                "row-Q-2-0",
+                "col-Q-2-0",
+                "constraint-complement-2"
+              ],
+              "original-Q-2-0-1": [
+                "row-Q-2-0",
+                "col-Q-2-1",
+                "constraint-complement-6"
+              ],
+              "original-Q-2-1-0": [
+                "row-Q-2-1",
+                "col-Q-2-1",
+                "constraint-complement-2"
+              ],
+              "original-Q-2-1-1": [
+                "row-Q-2-1",
+                "col-Q-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-Q-3-0-0": [
+                "row-Q-3-0",
+                "col-Q-3-0",
+                "constraint-complement-5"
+              ],
+              "original-Q-3-0-1": [
+                "row-Q-3-0",
+                "col-Q-3-1",
+                "pair-original-P-3-0-1"
+              ],
+              "original-Q-3-1-0": [
+                "row-Q-3-1",
+                "col-Q-3-1",
+                "constraint-complement-5"
+              ],
+              "original-Q-3-1-1": [
+                "row-Q-3-1",
+                "col-Q-3-0",
+                "pair-original-P-3-1-1"
+              ],
+              "original-Q-4-0-0": [
+                "row-Q-4-0",
+                "col-Q-4-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-4-0-1": [
+                "row-Q-4-0",
+                "col-Q-4-1",
+                "constraint-complement-5"
+              ],
+              "original-Q-4-1-0": [
+                "row-Q-4-1",
+                "col-Q-4-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-4-1-1": [
+                "row-Q-4-1",
+                "col-Q-4-0",
+                "pair-original-P-4-1-1"
+              ],
+              "original-Q-5-0-0": [
+                "row-Q-5-0",
+                "col-Q-5-0",
+                "constraint-complement-1"
+              ],
+              "original-Q-5-0-1": [
+                "row-Q-5-0",
+                "col-Q-5-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-5-1-0": [
+                "row-Q-5-1",
+                "col-Q-5-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-5-1-1": [
+                "row-Q-5-1",
+                "col-Q-5-0",
+                "pair-original-P-5-1-1"
+              ],
+              "original-Q-6-0-0": [
+                "row-Q-6-0",
+                "col-Q-6-0",
+                "constraint-complement-4"
+              ],
+              "original-Q-6-0-1": [
+                "row-Q-6-0",
+                "col-Q-6-1",
+                "constraint-complement-2"
+              ],
+              "original-Q-6-1-0": [
+                "row-Q-6-1",
+                "col-Q-6-1",
+                "constraint-complement-4"
+              ],
+              "original-Q-6-1-1": [
+                "row-Q-6-1",
+                "col-Q-6-0",
+                "pair-original-P-6-1-1"
+              ],
+              "original-Q-7-0-0": [
+                "row-Q-7-0",
+                "col-Q-7-0",
+                "constraint-complement-3"
+              ],
+              "original-Q-7-0-1": [
+                "row-Q-7-0",
+                "col-Q-7-1",
+                "constraint-complement-4"
+              ],
+              "original-Q-7-1-0": [
+                "row-Q-7-1",
+                "col-Q-7-1",
+                "constraint-complement-3"
+              ],
+              "original-Q-7-1-1": [
+                "row-Q-7-1",
+                "col-Q-7-0",
+                "pair-original-P-7-1-1"
+              ]
+            },
+            "columns": {
+              "col-P-0-0": 1,
+              "col-P-0-1": 1,
+              "col-P-1-0": 1,
+              "col-P-1-1": 1,
+              "col-P-2-0": 1,
+              "col-P-2-1": 1,
+              "col-P-3-0": 1,
+              "col-P-3-1": 1,
+              "col-P-4-0": 1,
+              "col-P-4-1": 1,
+              "col-P-5-0": 1,
+              "col-P-5-1": 1,
+              "col-P-6-0": 1,
+              "col-P-6-1": 1,
+              "col-P-7-0": 1,
+              "col-P-7-1": 1,
+              "col-Q-0-0": 1,
+              "col-Q-0-1": 1,
+              "col-Q-1-0": 1,
+              "col-Q-1-1": 1,
+              "col-Q-2-0": 1,
+              "col-Q-2-1": 1,
+              "col-Q-3-0": 1,
+              "col-Q-3-1": 1,
+              "col-Q-4-0": 1,
+              "col-Q-4-1": 1,
+              "col-Q-5-0": 1,
+              "col-Q-5-1": 1,
+              "col-Q-6-0": 1,
+              "col-Q-6-1": 1,
+              "col-Q-7-0": 1,
+              "col-Q-7-1": 1
+            },
+            "rows": {
+              "row-P-0-0": 1,
+              "row-P-0-1": 1,
+              "row-P-1-0": 1,
+              "row-P-1-1": 1,
+              "row-P-2-0": 1,
+              "row-P-2-1": 1,
+              "row-P-3-0": 1,
+              "row-P-3-1": 1,
+              "row-P-4-0": 1,
+              "row-P-4-1": 1,
+              "row-P-5-0": 1,
+              "row-P-5-1": 1,
+              "row-P-6-0": 1,
+              "row-P-6-1": 1,
+              "row-P-7-0": 1,
+              "row-P-7-1": 1,
+              "row-Q-0-0": 1,
+              "row-Q-0-1": 1,
+              "row-Q-1-0": 1,
+              "row-Q-1-1": 1,
+              "row-Q-2-0": 1,
+              "row-Q-2-1": 1,
+              "row-Q-3-0": 1,
+              "row-Q-3-1": 1,
+              "row-Q-4-0": 1,
+              "row-Q-4-1": 1,
+              "row-Q-5-0": 1,
+              "row-Q-5-1": 1,
+              "row-Q-6-0": 1,
+              "row-Q-6-1": 1,
+              "row-Q-7-0": 1,
+              "row-Q-7-1": 1
+            }
+          }
+        },
+        {
+          "factor": 8192,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "id": "dyadic-chain-13",
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ],
+          "scales": [
+            1,
+            8191,
+            8192,
+            8193,
+            16384,
+            39614081257132168796771975168,
+            39614081257132168796771975169
+          ],
+          "stencil": {
+            "bins": {
+              "constraint-0": 1,
+              "constraint-1": 1,
+              "constraint-10": 1,
+              "constraint-11": 1,
+              "constraint-12": 1,
+              "constraint-2": 1,
+              "constraint-3": 1,
+              "constraint-4": 1,
+              "constraint-5": 1,
+              "constraint-6": 1,
+              "constraint-7": 1,
+              "constraint-8": 1,
+              "constraint-9": 1,
+              "constraint-complement-0": 2,
+              "constraint-complement-1": 2,
+              "constraint-complement-10": 2,
+              "constraint-complement-11": 2,
+              "constraint-complement-12": 2,
+              "constraint-complement-2": 2,
+              "constraint-complement-3": 2,
+              "constraint-complement-4": 2,
+              "constraint-complement-5": 2,
+              "constraint-complement-6": 2,
+              "constraint-complement-7": 1,
+              "constraint-complement-8": 2,
+              "constraint-complement-9": 2,
+              "pair-original-P-0-1-1": 1,
+              "pair-original-P-1-1-1": 1,
+              "pair-original-P-10-1-1": 1,
+              "pair-original-P-11-1-1": 1,
+              "pair-original-P-12-1-1": 1,
+              "pair-original-P-2-1-1": 1,
+              "pair-original-P-3-1-1": 1,
+              "pair-original-P-4-1-1": 1,
+              "pair-original-P-5-1-1": 1,
+              "pair-original-P-6-1-1": 1,
+              "pair-original-P-7-1-1": 1,
+              "pair-original-P-8-1-1": 1,
+              "pair-original-P-9-0-1": 1,
+              "pair-original-P-9-1-1": 1
+            },
+            "cells": {
+              "original-P-0-0-0": [
+                "row-P-0-0",
+                "col-P-0-0",
+                "constraint-3"
+              ],
+              "original-P-0-0-1": [
+                "row-P-0-0",
+                "col-P-0-1",
+                "constraint-4"
+              ],
+              "original-P-0-1-0": [
+                "row-P-0-1",
+                "col-P-0-1",
+                "constraint-3"
+              ],
+              "original-P-0-1-1": [
+                "row-P-0-1",
+                "col-P-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-P-1-0-0": [
+                "row-P-1-0",
+                "col-P-1-0",
+                "constraint-1"
+              ],
+              "original-P-1-0-1": [
+                "row-P-1-0",
+                "col-P-1-1",
+                "constraint-12"
+              ],
+              "original-P-1-1-0": [
+                "row-P-1-1",
+                "col-P-1-1",
+                "constraint-1"
+              ],
+              "original-P-1-1-1": [
+                "row-P-1-1",
+                "col-P-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-P-10-0-0": [
+                "row-P-10-0",
+                "col-P-10-0",
+                "constraint-12"
+              ],
+              "original-P-10-0-1": [
+                "row-P-10-0",
+                "col-P-10-1",
+                "constraint-8"
+              ],
+              "original-P-10-1-0": [
+                "row-P-10-1",
+                "col-P-10-1",
+                "constraint-12"
+              ],
+              "original-P-10-1-1": [
+                "row-P-10-1",
+                "col-P-10-0",
+                "pair-original-P-10-1-1"
+              ],
+              "original-P-11-0-0": [
+                "row-P-11-0",
+                "col-P-11-0",
+                "constraint-0"
+              ],
+              "original-P-11-0-1": [
+                "row-P-11-0",
+                "col-P-11-1",
+                "constraint-1"
+              ],
+              "original-P-11-1-0": [
+                "row-P-11-1",
+                "col-P-11-1",
+                "constraint-0"
+              ],
+              "original-P-11-1-1": [
+                "row-P-11-1",
+                "col-P-11-0",
+                "pair-original-P-11-1-1"
+              ],
+              "original-P-12-0-0": [
+                "row-P-12-0",
+                "col-P-12-0",
+                "constraint-5"
+              ],
+              "original-P-12-0-1": [
+                "row-P-12-0",
+                "col-P-12-1",
+                "constraint-9"
+              ],
+              "original-P-12-1-0": [
+                "row-P-12-1",
+                "col-P-12-1",
+                "constraint-5"
+              ],
+              "original-P-12-1-1": [
+                "row-P-12-1",
+                "col-P-12-0",
+                "pair-original-P-12-1-1"
+              ],
+              "original-P-2-0-0": [
+                "row-P-2-0",
+                "col-P-2-0",
+                "constraint-2"
+              ],
+              "original-P-2-0-1": [
+                "row-P-2-0",
+                "col-P-2-1",
+                "constraint-5"
+              ],
+              "original-P-2-1-0": [
+                "row-P-2-1",
+                "col-P-2-1",
+                "constraint-2"
+              ],
+              "original-P-2-1-1": [
+                "row-P-2-1",
+                "col-P-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-P-3-0-0": [
+                "row-P-3-0",
+                "col-P-3-0",
+                "constraint-4"
+              ],
+              "original-P-3-0-1": [
+                "row-P-3-0",
+                "col-P-3-1",
+                "constraint-6"
+              ],
+              "original-P-3-1-0": [
+                "row-P-3-1",
+                "col-P-3-1",
+                "constraint-4"
+              ],
+              "original-P-3-1-1": [
+                "row-P-3-1",
+                "col-P-3-0",
+                "pair-original-P-3-1-1"
+              ],
+              "original-P-4-0-0": [
+                "row-P-4-0",
+                "col-P-4-0",
+                "constraint-10"
+              ],
+              "original-P-4-0-1": [
+                "row-P-4-0",
+                "col-P-4-1",
+                "constraint-2"
+              ],
+              "original-P-4-1-0": [
+                "row-P-4-1",
+                "col-P-4-1",
+                "constraint-10"
+              ],
+              "original-P-4-1-1": [
+                "row-P-4-1",
+                "col-P-4-0",
+                "pair-original-P-4-1-1"
+              ],
+              "original-P-5-0-0": [
+                "row-P-5-0",
+                "col-P-5-0",
+                "constraint-6"
+              ],
+              "original-P-5-0-1": [
+                "row-P-5-0",
+                "col-P-5-1",
+                "constraint-0"
+              ],
+              "original-P-5-1-0": [
+                "row-P-5-1",
+                "col-P-5-1",
+                "constraint-6"
+              ],
+              "original-P-5-1-1": [
+                "row-P-5-1",
+                "col-P-5-0",
+                "pair-original-P-5-1-1"
+              ],
+              "original-P-6-0-0": [
+                "row-P-6-0",
+                "col-P-6-0",
+                "constraint-9"
+              ],
+              "original-P-6-0-1": [
+                "row-P-6-0",
+                "col-P-6-1",
+                "constraint-3"
+              ],
+              "original-P-6-1-0": [
+                "row-P-6-1",
+                "col-P-6-1",
+                "constraint-9"
+              ],
+              "original-P-6-1-1": [
+                "row-P-6-1",
+                "col-P-6-0",
+                "pair-original-P-6-1-1"
+              ],
+              "original-P-7-0-0": [
+                "row-P-7-0",
+                "col-P-7-0",
+                "constraint-11"
+              ],
+              "original-P-7-0-1": [
+                "row-P-7-0",
+                "col-P-7-1",
+                "constraint-10"
+              ],
+              "original-P-7-1-0": [
+                "row-P-7-1",
+                "col-P-7-1",
+                "constraint-11"
+              ],
+              "original-P-7-1-1": [
+                "row-P-7-1",
+                "col-P-7-0",
+                "pair-original-P-7-1-1"
+              ],
+              "original-P-8-0-0": [
+                "row-P-8-0",
+                "col-P-8-0",
+                "constraint-7"
+              ],
+              "original-P-8-0-1": [
+                "row-P-8-0",
+                "col-P-8-1",
+                "constraint-11"
+              ],
+              "original-P-8-1-0": [
+                "row-P-8-1",
+                "col-P-8-1",
+                "constraint-7"
+              ],
+              "original-P-8-1-1": [
+                "row-P-8-1",
+                "col-P-8-0",
+                "pair-original-P-8-1-1"
+              ],
+              "original-P-9-0-0": [
+                "row-P-9-0",
+                "col-P-9-0",
+                "constraint-8"
+              ],
+              "original-P-9-0-1": [
+                "row-P-9-0",
+                "col-P-9-1",
+                "pair-original-P-9-0-1"
+              ],
+              "original-P-9-1-0": [
+                "row-P-9-1",
+                "col-P-9-1",
+                "constraint-8"
+              ],
+              "original-P-9-1-1": [
+                "row-P-9-1",
+                "col-P-9-0",
+                "pair-original-P-9-1-1"
+              ],
+              "original-Q-0-0-0": [
+                "row-Q-0-0",
+                "col-Q-0-0",
+                "constraint-complement-3"
+              ],
+              "original-Q-0-0-1": [
+                "row-Q-0-0",
+                "col-Q-0-1",
+                "constraint-complement-4"
+              ],
+              "original-Q-0-1-0": [
+                "row-Q-0-1",
+                "col-Q-0-1",
+                "constraint-complement-3"
+              ],
+              "original-Q-0-1-1": [
+                "row-Q-0-1",
+                "col-Q-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-Q-1-0-0": [
+                "row-Q-1-0",
+                "col-Q-1-0",
+                "constraint-complement-1"
+              ],
+              "original-Q-1-0-1": [
+                "row-Q-1-0",
+                "col-Q-1-1",
+                "constraint-complement-12"
+              ],
+              "original-Q-1-1-0": [
+                "row-Q-1-1",
+                "col-Q-1-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-1-1-1": [
+                "row-Q-1-1",
+                "col-Q-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-Q-10-0-0": [
+                "row-Q-10-0",
+                "col-Q-10-0",
+                "constraint-complement-12"
+              ],
+              "original-Q-10-0-1": [
+                "row-Q-10-0",
+                "col-Q-10-1",
+                "constraint-complement-8"
+              ],
+              "original-Q-10-1-0": [
+                "row-Q-10-1",
+                "col-Q-10-1",
+                "constraint-complement-12"
+              ],
+              "original-Q-10-1-1": [
+                "row-Q-10-1",
+                "col-Q-10-0",
+                "pair-original-P-10-1-1"
+              ],
+              "original-Q-11-0-0": [
+                "row-Q-11-0",
+                "col-Q-11-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-11-0-1": [
+                "row-Q-11-0",
+                "col-Q-11-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-11-1-0": [
+                "row-Q-11-1",
+                "col-Q-11-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-11-1-1": [
+                "row-Q-11-1",
+                "col-Q-11-0",
+                "pair-original-P-11-1-1"
+              ],
+              "original-Q-12-0-0": [
+                "row-Q-12-0",
+                "col-Q-12-0",
+                "constraint-complement-5"
+              ],
+              "original-Q-12-0-1": [
+                "row-Q-12-0",
+                "col-Q-12-1",
+                "constraint-complement-9"
+              ],
+              "original-Q-12-1-0": [
+                "row-Q-12-1",
+                "col-Q-12-1",
+                "constraint-complement-5"
+              ],
+              "original-Q-12-1-1": [
+                "row-Q-12-1",
+                "col-Q-12-0",
+                "pair-original-P-12-1-1"
+              ],
+              "original-Q-2-0-0": [
+                "row-Q-2-0",
+                "col-Q-2-0",
+                "constraint-complement-2"
+              ],
+              "original-Q-2-0-1": [
+                "row-Q-2-0",
+                "col-Q-2-1",
+                "constraint-complement-5"
+              ],
+              "original-Q-2-1-0": [
+                "row-Q-2-1",
+                "col-Q-2-1",
+                "constraint-complement-2"
+              ],
+              "original-Q-2-1-1": [
+                "row-Q-2-1",
+                "col-Q-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-Q-3-0-0": [
+                "row-Q-3-0",
+                "col-Q-3-0",
+                "constraint-complement-4"
+              ],
+              "original-Q-3-0-1": [
+                "row-Q-3-0",
+                "col-Q-3-1",
+                "constraint-complement-6"
+              ],
+              "original-Q-3-1-0": [
+                "row-Q-3-1",
+                "col-Q-3-1",
+                "constraint-complement-4"
+              ],
+              "original-Q-3-1-1": [
+                "row-Q-3-1",
+                "col-Q-3-0",
+                "pair-original-P-3-1-1"
+              ],
+              "original-Q-4-0-0": [
+                "row-Q-4-0",
+                "col-Q-4-0",
+                "constraint-complement-10"
+              ],
+              "original-Q-4-0-1": [
+                "row-Q-4-0",
+                "col-Q-4-1",
+                "constraint-complement-2"
+              ],
+              "original-Q-4-1-0": [
+                "row-Q-4-1",
+                "col-Q-4-1",
+                "constraint-complement-10"
+              ],
+              "original-Q-4-1-1": [
+                "row-Q-4-1",
+                "col-Q-4-0",
+                "pair-original-P-4-1-1"
+              ],
+              "original-Q-5-0-0": [
+                "row-Q-5-0",
+                "col-Q-5-0",
+                "constraint-complement-6"
+              ],
+              "original-Q-5-0-1": [
+                "row-Q-5-0",
+                "col-Q-5-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-5-1-0": [
+                "row-Q-5-1",
+                "col-Q-5-1",
+                "constraint-complement-6"
+              ],
+              "original-Q-5-1-1": [
+                "row-Q-5-1",
+                "col-Q-5-0",
+                "pair-original-P-5-1-1"
+              ],
+              "original-Q-6-0-0": [
+                "row-Q-6-0",
+                "col-Q-6-0",
+                "constraint-complement-9"
+              ],
+              "original-Q-6-0-1": [
+                "row-Q-6-0",
+                "col-Q-6-1",
+                "constraint-complement-3"
+              ],
+              "original-Q-6-1-0": [
+                "row-Q-6-1",
+                "col-Q-6-1",
+                "constraint-complement-9"
+              ],
+              "original-Q-6-1-1": [
+                "row-Q-6-1",
+                "col-Q-6-0",
+                "pair-original-P-6-1-1"
+              ],
+              "original-Q-7-0-0": [
+                "row-Q-7-0",
+                "col-Q-7-0",
+                "constraint-complement-11"
+              ],
+              "original-Q-7-0-1": [
+                "row-Q-7-0",
+                "col-Q-7-1",
+                "constraint-complement-10"
+              ],
+              "original-Q-7-1-0": [
+                "row-Q-7-1",
+                "col-Q-7-1",
+                "constraint-complement-11"
+              ],
+              "original-Q-7-1-1": [
+                "row-Q-7-1",
+                "col-Q-7-0",
+                "pair-original-P-7-1-1"
+              ],
+              "original-Q-8-0-0": [
+                "row-Q-8-0",
+                "col-Q-8-0",
+                "constraint-complement-7"
+              ],
+              "original-Q-8-0-1": [
+                "row-Q-8-0",
+                "col-Q-8-1",
+                "constraint-complement-11"
+              ],
+              "original-Q-8-1-0": [
+                "row-Q-8-1",
+                "col-Q-8-1",
+                "constraint-complement-7"
+              ],
+              "original-Q-8-1-1": [
+                "row-Q-8-1",
+                "col-Q-8-0",
+                "pair-original-P-8-1-1"
+              ],
+              "original-Q-9-0-0": [
+                "row-Q-9-0",
+                "col-Q-9-0",
+                "constraint-complement-8"
+              ],
+              "original-Q-9-0-1": [
+                "row-Q-9-0",
+                "col-Q-9-1",
+                "pair-original-P-9-0-1"
+              ],
+              "original-Q-9-1-0": [
+                "row-Q-9-1",
+                "col-Q-9-1",
+                "constraint-complement-8"
+              ],
+              "original-Q-9-1-1": [
+                "row-Q-9-1",
+                "col-Q-9-0",
+                "pair-original-P-9-1-1"
+              ]
+            },
+            "columns": {
+              "col-P-0-0": 1,
+              "col-P-0-1": 1,
+              "col-P-1-0": 1,
+              "col-P-1-1": 1,
+              "col-P-10-0": 1,
+              "col-P-10-1": 1,
+              "col-P-11-0": 1,
+              "col-P-11-1": 1,
+              "col-P-12-0": 1,
+              "col-P-12-1": 1,
+              "col-P-2-0": 1,
+              "col-P-2-1": 1,
+              "col-P-3-0": 1,
+              "col-P-3-1": 1,
+              "col-P-4-0": 1,
+              "col-P-4-1": 1,
+              "col-P-5-0": 1,
+              "col-P-5-1": 1,
+              "col-P-6-0": 1,
+              "col-P-6-1": 1,
+              "col-P-7-0": 1,
+              "col-P-7-1": 1,
+              "col-P-8-0": 1,
+              "col-P-8-1": 1,
+              "col-P-9-0": 1,
+              "col-P-9-1": 1,
+              "col-Q-0-0": 1,
+              "col-Q-0-1": 1,
+              "col-Q-1-0": 1,
+              "col-Q-1-1": 1,
+              "col-Q-10-0": 1,
+              "col-Q-10-1": 1,
+              "col-Q-11-0": 1,
+              "col-Q-11-1": 1,
+              "col-Q-12-0": 1,
+              "col-Q-12-1": 1,
+              "col-Q-2-0": 1,
+              "col-Q-2-1": 1,
+              "col-Q-3-0": 1,
+              "col-Q-3-1": 1,
+              "col-Q-4-0": 1,
+              "col-Q-4-1": 1,
+              "col-Q-5-0": 1,
+              "col-Q-5-1": 1,
+              "col-Q-6-0": 1,
+              "col-Q-6-1": 1,
+              "col-Q-7-0": 1,
+              "col-Q-7-1": 1,
+              "col-Q-8-0": 1,
+              "col-Q-8-1": 1,
+              "col-Q-9-0": 1,
+              "col-Q-9-1": 1
+            },
+            "rows": {
+              "row-P-0-0": 1,
+              "row-P-0-1": 1,
+              "row-P-1-0": 1,
+              "row-P-1-1": 1,
+              "row-P-10-0": 1,
+              "row-P-10-1": 1,
+              "row-P-11-0": 1,
+              "row-P-11-1": 1,
+              "row-P-12-0": 1,
+              "row-P-12-1": 1,
+              "row-P-2-0": 1,
+              "row-P-2-1": 1,
+              "row-P-3-0": 1,
+              "row-P-3-1": 1,
+              "row-P-4-0": 1,
+              "row-P-4-1": 1,
+              "row-P-5-0": 1,
+              "row-P-5-1": 1,
+              "row-P-6-0": 1,
+              "row-P-6-1": 1,
+              "row-P-7-0": 1,
+              "row-P-7-1": 1,
+              "row-P-8-0": 1,
+              "row-P-8-1": 1,
+              "row-P-9-0": 1,
+              "row-P-9-1": 1,
+              "row-Q-0-0": 1,
+              "row-Q-0-1": 1,
+              "row-Q-1-0": 1,
+              "row-Q-1-1": 1,
+              "row-Q-10-0": 1,
+              "row-Q-10-1": 1,
+              "row-Q-11-0": 1,
+              "row-Q-11-1": 1,
+              "row-Q-12-0": 1,
+              "row-Q-12-1": 1,
+              "row-Q-2-0": 1,
+              "row-Q-2-1": 1,
+              "row-Q-3-0": 1,
+              "row-Q-3-1": 1,
+              "row-Q-4-0": 1,
+              "row-Q-4-1": 1,
+              "row-Q-5-0": 1,
+              "row-Q-5-1": 1,
+              "row-Q-6-0": 1,
+              "row-Q-6-1": 1,
+              "row-Q-7-0": 1,
+              "row-Q-7-1": 1,
+              "row-Q-8-0": 1,
+              "row-Q-8-1": 1,
+              "row-Q-9-0": 1,
+              "row-Q-9-1": 1
+            }
+          }
+        }
+      ],
+      "id": "dyadic-refinement"
+    },
+    {
+      "cases": [
+        {
+          "factor": 3,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "id": "ordinary-binary-digit-3",
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ],
+          "scales": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "stencil": {
+            "bins": {
+              "constraint-0": 1,
+              "constraint-1": 1,
+              "constraint-complement-0": 0,
+              "constraint-complement-1": 3,
+              "pair-original-P-0-1-0": 1,
+              "pair-original-P-0-1-1": 1,
+              "pair-original-P-1-0-1": 1,
+              "pair-original-P-1-1-1": 1,
+              "pair-original-P-1-2-1": 1
+            },
+            "cells": {
+              "original-P-0-0-0": [
+                "row-P-0-0",
+                "col-P-0-0",
+                "constraint-0"
+              ],
+              "original-P-0-0-1": [
+                "row-P-0-0",
+                "col-P-0-1",
+                "constraint-1"
+              ],
+              "original-P-0-1-0": [
+                "row-P-0-1",
+                "col-P-0-1",
+                "pair-original-P-0-1-0"
+              ],
+              "original-P-0-1-1": [
+                "row-P-0-1",
+                "col-P-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-P-1-0-0": [
+                "row-P-1-0",
+                "col-P-1-0",
+                "constraint-1"
+              ],
+              "original-P-1-0-1": [
+                "row-P-1-0",
+                "col-P-1-2",
+                "pair-original-P-1-0-1"
+              ],
+              "original-P-1-1-0": [
+                "row-P-1-1",
+                "col-P-1-1",
+                "constraint-1"
+              ],
+              "original-P-1-1-1": [
+                "row-P-1-1",
+                "col-P-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-P-1-2-0": [
+                "row-P-1-2",
+                "col-P-1-2",
+                "constraint-1"
+              ],
+              "original-P-1-2-1": [
+                "row-P-1-2",
+                "col-P-1-1",
+                "pair-original-P-1-2-1"
+              ],
+              "original-Q-0-0-0": [
+                "row-Q-0-0",
+                "col-Q-0-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-0-0-1": [
+                "row-Q-0-0",
+                "col-Q-0-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-0-1-0": [
+                "row-Q-0-1",
+                "col-Q-0-1",
+                "pair-original-P-0-1-0"
+              ],
+              "original-Q-0-1-1": [
+                "row-Q-0-1",
+                "col-Q-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-Q-1-0-0": [
+                "row-Q-1-0",
+                "col-Q-1-0",
+                "constraint-complement-1"
+              ],
+              "original-Q-1-0-1": [
+                "row-Q-1-0",
+                "col-Q-1-2",
+                "pair-original-P-1-0-1"
+              ],
+              "original-Q-1-1-0": [
+                "row-Q-1-1",
+                "col-Q-1-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-1-1-1": [
+                "row-Q-1-1",
+                "col-Q-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-Q-1-2-0": [
+                "row-Q-1-2",
+                "col-Q-1-2",
+                "constraint-complement-1"
+              ],
+              "original-Q-1-2-1": [
+                "row-Q-1-2",
+                "col-Q-1-1",
+                "pair-original-P-1-2-1"
+              ]
+            },
+            "columns": {
+              "col-P-0-0": 1,
+              "col-P-0-1": 1,
+              "col-P-1-0": 1,
+              "col-P-1-1": 1,
+              "col-P-1-2": 1,
+              "col-Q-0-0": 1,
+              "col-Q-0-1": 1,
+              "col-Q-1-0": 1,
+              "col-Q-1-1": 1,
+              "col-Q-1-2": 1
+            },
+            "rows": {
+              "row-P-0-0": 1,
+              "row-P-0-1": 1,
+              "row-P-1-0": 1,
+              "row-P-1-1": 1,
+              "row-P-1-2": 1,
+              "row-Q-0-0": 1,
+              "row-Q-0-1": 1,
+              "row-Q-1-0": 1,
+              "row-Q-1-1": 1,
+              "row-Q-1-2": 1
+            }
+          }
+        },
+        {
+          "factor": 7,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "id": "ordinary-binary-digit-7",
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ],
+          "scales": [
+            1,
+            6,
+            7,
+            8,
+            14
+          ],
+          "stencil": {
+            "bins": {
+              "constraint-0": 1,
+              "constraint-1": 1,
+              "constraint-2": 1,
+              "constraint-complement-0": 3,
+              "constraint-complement-1": 0,
+              "constraint-complement-2": 3,
+              "pair-original-P-0-1-0": 1,
+              "pair-original-P-0-1-1": 1,
+              "pair-original-P-1-1-1": 1,
+              "pair-original-P-2-0-1": 1,
+              "pair-original-P-2-1-1": 1,
+              "pair-original-P-2-2-1": 1,
+              "pair-original-P-2-3-1": 1
+            },
+            "cells": {
+              "original-P-0-0-0": [
+                "row-P-0-0",
+                "col-P-0-0",
+                "constraint-1"
+              ],
+              "original-P-0-0-1": [
+                "row-P-0-0",
+                "col-P-0-1",
+                "constraint-2"
+              ],
+              "original-P-0-1-0": [
+                "row-P-0-1",
+                "col-P-0-1",
+                "pair-original-P-0-1-0"
+              ],
+              "original-P-0-1-1": [
+                "row-P-0-1",
+                "col-P-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-P-1-0-0": [
+                "row-P-1-0",
+                "col-P-1-0",
+                "constraint-2"
+              ],
+              "original-P-1-0-1": [
+                "row-P-1-0",
+                "col-P-1-1",
+                "constraint-0"
+              ],
+              "original-P-1-1-0": [
+                "row-P-1-1",
+                "col-P-1-1",
+                "constraint-2"
+              ],
+              "original-P-1-1-1": [
+                "row-P-1-1",
+                "col-P-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-P-2-0-0": [
+                "row-P-2-0",
+                "col-P-2-0",
+                "constraint-0"
+              ],
+              "original-P-2-0-1": [
+                "row-P-2-0",
+                "col-P-2-3",
+                "pair-original-P-2-0-1"
+              ],
+              "original-P-2-1-0": [
+                "row-P-2-1",
+                "col-P-2-1",
+                "constraint-0"
+              ],
+              "original-P-2-1-1": [
+                "row-P-2-1",
+                "col-P-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-P-2-2-0": [
+                "row-P-2-2",
+                "col-P-2-2",
+                "constraint-0"
+              ],
+              "original-P-2-2-1": [
+                "row-P-2-2",
+                "col-P-2-1",
+                "pair-original-P-2-2-1"
+              ],
+              "original-P-2-3-0": [
+                "row-P-2-3",
+                "col-P-2-3",
+                "constraint-2"
+              ],
+              "original-P-2-3-1": [
+                "row-P-2-3",
+                "col-P-2-2",
+                "pair-original-P-2-3-1"
+              ],
+              "original-Q-0-0-0": [
+                "row-Q-0-0",
+                "col-Q-0-0",
+                "constraint-complement-1"
+              ],
+              "original-Q-0-0-1": [
+                "row-Q-0-0",
+                "col-Q-0-1",
+                "constraint-complement-2"
+              ],
+              "original-Q-0-1-0": [
+                "row-Q-0-1",
+                "col-Q-0-1",
+                "pair-original-P-0-1-0"
+              ],
+              "original-Q-0-1-1": [
+                "row-Q-0-1",
+                "col-Q-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-Q-1-0-0": [
+                "row-Q-1-0",
+                "col-Q-1-0",
+                "constraint-complement-2"
+              ],
+              "original-Q-1-0-1": [
+                "row-Q-1-0",
+                "col-Q-1-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-1-1-0": [
+                "row-Q-1-1",
+                "col-Q-1-1",
+                "constraint-complement-2"
+              ],
+              "original-Q-1-1-1": [
+                "row-Q-1-1",
+                "col-Q-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-Q-2-0-0": [
+                "row-Q-2-0",
+                "col-Q-2-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-2-0-1": [
+                "row-Q-2-0",
+                "col-Q-2-3",
+                "pair-original-P-2-0-1"
+              ],
+              "original-Q-2-1-0": [
+                "row-Q-2-1",
+                "col-Q-2-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-2-1-1": [
+                "row-Q-2-1",
+                "col-Q-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-Q-2-2-0": [
+                "row-Q-2-2",
+                "col-Q-2-2",
+                "constraint-complement-0"
+              ],
+              "original-Q-2-2-1": [
+                "row-Q-2-2",
+                "col-Q-2-1",
+                "pair-original-P-2-2-1"
+              ],
+              "original-Q-2-3-0": [
+                "row-Q-2-3",
+                "col-Q-2-3",
+                "constraint-complement-2"
+              ],
+              "original-Q-2-3-1": [
+                "row-Q-2-3",
+                "col-Q-2-2",
+                "pair-original-P-2-3-1"
+              ]
+            },
+            "columns": {
+              "col-P-0-0": 1,
+              "col-P-0-1": 1,
+              "col-P-1-0": 1,
+              "col-P-1-1": 1,
+              "col-P-2-0": 1,
+              "col-P-2-1": 1,
+              "col-P-2-2": 1,
+              "col-P-2-3": 1,
+              "col-Q-0-0": 1,
+              "col-Q-0-1": 1,
+              "col-Q-1-0": 1,
+              "col-Q-1-1": 1,
+              "col-Q-2-0": 1,
+              "col-Q-2-1": 1,
+              "col-Q-2-2": 1,
+              "col-Q-2-3": 1
+            },
+            "rows": {
+              "row-P-0-0": 1,
+              "row-P-0-1": 1,
+              "row-P-1-0": 1,
+              "row-P-1-1": 1,
+              "row-P-2-0": 1,
+              "row-P-2-1": 1,
+              "row-P-2-2": 1,
+              "row-P-2-3": 1,
+              "row-Q-0-0": 1,
+              "row-Q-0-1": 1,
+              "row-Q-1-0": 1,
+              "row-Q-1-1": 1,
+              "row-Q-2-0": 1,
+              "row-Q-2-1": 1,
+              "row-Q-2-2": 1,
+              "row-Q-2-3": 1
+            }
+          }
+        },
+        {
+          "factor": 13,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "id": "ordinary-binary-digit-13",
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ],
+          "scales": [
+            1,
+            12,
+            13,
+            14,
+            26
+          ],
+          "stencil": {
+            "bins": {
+              "constraint-0": 1,
+              "constraint-1": 1,
+              "constraint-2": 1,
+              "constraint-3": 1,
+              "constraint-complement-0": 3,
+              "constraint-complement-1": 0,
+              "constraint-complement-2": 3,
+              "constraint-complement-3": 2,
+              "pair-original-P-0-1-1": 1,
+              "pair-original-P-1-0-1": 1,
+              "pair-original-P-1-1-1": 1,
+              "pair-original-P-1-2-1": 1,
+              "pair-original-P-1-3-1": 1,
+              "pair-original-P-2-1-1": 1,
+              "pair-original-P-3-1-0": 1,
+              "pair-original-P-3-1-1": 1
+            },
+            "cells": {
+              "original-P-0-0-0": [
+                "row-P-0-0",
+                "col-P-0-0",
+                "constraint-0"
+              ],
+              "original-P-0-0-1": [
+                "row-P-0-0",
+                "col-P-0-1",
+                "constraint-3"
+              ],
+              "original-P-0-1-0": [
+                "row-P-0-1",
+                "col-P-0-1",
+                "constraint-0"
+              ],
+              "original-P-0-1-1": [
+                "row-P-0-1",
+                "col-P-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-P-1-0-0": [
+                "row-P-1-0",
+                "col-P-1-0",
+                "constraint-0"
+              ],
+              "original-P-1-0-1": [
+                "row-P-1-0",
+                "col-P-1-3",
+                "pair-original-P-1-0-1"
+              ],
+              "original-P-1-1-0": [
+                "row-P-1-1",
+                "col-P-1-1",
+                "constraint-2"
+              ],
+              "original-P-1-1-1": [
+                "row-P-1-1",
+                "col-P-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-P-1-2-0": [
+                "row-P-1-2",
+                "col-P-1-2",
+                "constraint-2"
+              ],
+              "original-P-1-2-1": [
+                "row-P-1-2",
+                "col-P-1-1",
+                "pair-original-P-1-2-1"
+              ],
+              "original-P-1-3-0": [
+                "row-P-1-3",
+                "col-P-1-3",
+                "constraint-2"
+              ],
+              "original-P-1-3-1": [
+                "row-P-1-3",
+                "col-P-1-2",
+                "pair-original-P-1-3-1"
+              ],
+              "original-P-2-0-0": [
+                "row-P-2-0",
+                "col-P-2-0",
+                "constraint-3"
+              ],
+              "original-P-2-0-1": [
+                "row-P-2-0",
+                "col-P-2-1",
+                "constraint-2"
+              ],
+              "original-P-2-1-0": [
+                "row-P-2-1",
+                "col-P-2-1",
+                "constraint-3"
+              ],
+              "original-P-2-1-1": [
+                "row-P-2-1",
+                "col-P-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-P-3-0-0": [
+                "row-P-3-0",
+                "col-P-3-0",
+                "constraint-1"
+              ],
+              "original-P-3-0-1": [
+                "row-P-3-0",
+                "col-P-3-1",
+                "constraint-0"
+              ],
+              "original-P-3-1-0": [
+                "row-P-3-1",
+                "col-P-3-1",
+                "pair-original-P-3-1-0"
+              ],
+              "original-P-3-1-1": [
+                "row-P-3-1",
+                "col-P-3-0",
+                "pair-original-P-3-1-1"
+              ],
+              "original-Q-0-0-0": [
+                "row-Q-0-0",
+                "col-Q-0-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-0-0-1": [
+                "row-Q-0-0",
+                "col-Q-0-1",
+                "constraint-complement-3"
+              ],
+              "original-Q-0-1-0": [
+                "row-Q-0-1",
+                "col-Q-0-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-0-1-1": [
+                "row-Q-0-1",
+                "col-Q-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-Q-1-0-0": [
+                "row-Q-1-0",
+                "col-Q-1-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-1-0-1": [
+                "row-Q-1-0",
+                "col-Q-1-3",
+                "pair-original-P-1-0-1"
+              ],
+              "original-Q-1-1-0": [
+                "row-Q-1-1",
+                "col-Q-1-1",
+                "constraint-complement-2"
+              ],
+              "original-Q-1-1-1": [
+                "row-Q-1-1",
+                "col-Q-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-Q-1-2-0": [
+                "row-Q-1-2",
+                "col-Q-1-2",
+                "constraint-complement-2"
+              ],
+              "original-Q-1-2-1": [
+                "row-Q-1-2",
+                "col-Q-1-1",
+                "pair-original-P-1-2-1"
+              ],
+              "original-Q-1-3-0": [
+                "row-Q-1-3",
+                "col-Q-1-3",
+                "constraint-complement-2"
+              ],
+              "original-Q-1-3-1": [
+                "row-Q-1-3",
+                "col-Q-1-2",
+                "pair-original-P-1-3-1"
+              ],
+              "original-Q-2-0-0": [
+                "row-Q-2-0",
+                "col-Q-2-0",
+                "constraint-complement-3"
+              ],
+              "original-Q-2-0-1": [
+                "row-Q-2-0",
+                "col-Q-2-1",
+                "constraint-complement-2"
+              ],
+              "original-Q-2-1-0": [
+                "row-Q-2-1",
+                "col-Q-2-1",
+                "constraint-complement-3"
+              ],
+              "original-Q-2-1-1": [
+                "row-Q-2-1",
+                "col-Q-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-Q-3-0-0": [
+                "row-Q-3-0",
+                "col-Q-3-0",
+                "constraint-complement-1"
+              ],
+              "original-Q-3-0-1": [
+                "row-Q-3-0",
+                "col-Q-3-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-3-1-0": [
+                "row-Q-3-1",
+                "col-Q-3-1",
+                "pair-original-P-3-1-0"
+              ],
+              "original-Q-3-1-1": [
+                "row-Q-3-1",
+                "col-Q-3-0",
+                "pair-original-P-3-1-1"
+              ]
+            },
+            "columns": {
+              "col-P-0-0": 1,
+              "col-P-0-1": 1,
+              "col-P-1-0": 1,
+              "col-P-1-1": 1,
+              "col-P-1-2": 1,
+              "col-P-1-3": 1,
+              "col-P-2-0": 1,
+              "col-P-2-1": 1,
+              "col-P-3-0": 1,
+              "col-P-3-1": 1,
+              "col-Q-0-0": 1,
+              "col-Q-0-1": 1,
+              "col-Q-1-0": 1,
+              "col-Q-1-1": 1,
+              "col-Q-1-2": 1,
+              "col-Q-1-3": 1,
+              "col-Q-2-0": 1,
+              "col-Q-2-1": 1,
+              "col-Q-3-0": 1,
+              "col-Q-3-1": 1
+            },
+            "rows": {
+              "row-P-0-0": 1,
+              "row-P-0-1": 1,
+              "row-P-1-0": 1,
+              "row-P-1-1": 1,
+              "row-P-1-2": 1,
+              "row-P-1-3": 1,
+              "row-P-2-0": 1,
+              "row-P-2-1": 1,
+              "row-P-3-0": 1,
+              "row-P-3-1": 1,
+              "row-Q-0-0": 1,
+              "row-Q-0-1": 1,
+              "row-Q-1-0": 1,
+              "row-Q-1-1": 1,
+              "row-Q-1-2": 1,
+              "row-Q-1-3": 1,
+              "row-Q-2-0": 1,
+              "row-Q-2-1": 1,
+              "row-Q-3-0": 1,
+              "row-Q-3-1": 1
+            }
+          }
+        },
+        {
+          "factor": 29,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "id": "ordinary-binary-digit-29",
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ],
+          "scales": [
+            1,
+            28,
+            29,
+            30,
+            58
+          ],
+          "stencil": {
+            "bins": {
+              "constraint-0": 1,
+              "constraint-1": 1,
+              "constraint-2": 1,
+              "constraint-3": 1,
+              "constraint-4": 1,
+              "constraint-complement-0": 0,
+              "constraint-complement-1": 3,
+              "constraint-complement-2": 3,
+              "constraint-complement-3": 3,
+              "constraint-complement-4": 2,
+              "pair-original-P-0-1-1": 1,
+              "pair-original-P-1-1-0": 1,
+              "pair-original-P-1-1-1": 1,
+              "pair-original-P-2-1-1": 1,
+              "pair-original-P-3-0-1": 1,
+              "pair-original-P-3-1-1": 1,
+              "pair-original-P-3-2-1": 1,
+              "pair-original-P-3-3-1": 1,
+              "pair-original-P-3-4-1": 1,
+              "pair-original-P-4-1-1": 1
+            },
+            "cells": {
+              "original-P-0-0-0": [
+                "row-P-0-0",
+                "col-P-0-0",
+                "constraint-1"
+              ],
+              "original-P-0-0-1": [
+                "row-P-0-0",
+                "col-P-0-1",
+                "constraint-2"
+              ],
+              "original-P-0-1-0": [
+                "row-P-0-1",
+                "col-P-0-1",
+                "constraint-1"
+              ],
+              "original-P-0-1-1": [
+                "row-P-0-1",
+                "col-P-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-P-1-0-0": [
+                "row-P-1-0",
+                "col-P-1-0",
+                "constraint-0"
+              ],
+              "original-P-1-0-1": [
+                "row-P-1-0",
+                "col-P-1-1",
+                "constraint-3"
+              ],
+              "original-P-1-1-0": [
+                "row-P-1-1",
+                "col-P-1-1",
+                "pair-original-P-1-1-0"
+              ],
+              "original-P-1-1-1": [
+                "row-P-1-1",
+                "col-P-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-P-2-0-0": [
+                "row-P-2-0",
+                "col-P-2-0",
+                "constraint-4"
+              ],
+              "original-P-2-0-1": [
+                "row-P-2-0",
+                "col-P-2-1",
+                "constraint-1"
+              ],
+              "original-P-2-1-0": [
+                "row-P-2-1",
+                "col-P-2-1",
+                "constraint-4"
+              ],
+              "original-P-2-1-1": [
+                "row-P-2-1",
+                "col-P-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-P-3-0-0": [
+                "row-P-3-0",
+                "col-P-3-0",
+                "constraint-1"
+              ],
+              "original-P-3-0-1": [
+                "row-P-3-0",
+                "col-P-3-4",
+                "pair-original-P-3-0-1"
+              ],
+              "original-P-3-1-0": [
+                "row-P-3-1",
+                "col-P-3-1",
+                "constraint-2"
+              ],
+              "original-P-3-1-1": [
+                "row-P-3-1",
+                "col-P-3-0",
+                "pair-original-P-3-1-1"
+              ],
+              "original-P-3-2-0": [
+                "row-P-3-2",
+                "col-P-3-2",
+                "constraint-2"
+              ],
+              "original-P-3-2-1": [
+                "row-P-3-2",
+                "col-P-3-1",
+                "pair-original-P-3-2-1"
+              ],
+              "original-P-3-3-0": [
+                "row-P-3-3",
+                "col-P-3-3",
+                "constraint-2"
+              ],
+              "original-P-3-3-1": [
+                "row-P-3-3",
+                "col-P-3-2",
+                "pair-original-P-3-3-1"
+              ],
+              "original-P-3-4-0": [
+                "row-P-3-4",
+                "col-P-3-4",
+                "constraint-3"
+              ],
+              "original-P-3-4-1": [
+                "row-P-3-4",
+                "col-P-3-3",
+                "pair-original-P-3-4-1"
+              ],
+              "original-P-4-0-0": [
+                "row-P-4-0",
+                "col-P-4-0",
+                "constraint-3"
+              ],
+              "original-P-4-0-1": [
+                "row-P-4-0",
+                "col-P-4-1",
+                "constraint-4"
+              ],
+              "original-P-4-1-0": [
+                "row-P-4-1",
+                "col-P-4-1",
+                "constraint-3"
+              ],
+              "original-P-4-1-1": [
+                "row-P-4-1",
+                "col-P-4-0",
+                "pair-original-P-4-1-1"
+              ],
+              "original-Q-0-0-0": [
+                "row-Q-0-0",
+                "col-Q-0-0",
+                "constraint-complement-1"
+              ],
+              "original-Q-0-0-1": [
+                "row-Q-0-0",
+                "col-Q-0-1",
+                "constraint-complement-2"
+              ],
+              "original-Q-0-1-0": [
+                "row-Q-0-1",
+                "col-Q-0-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-0-1-1": [
+                "row-Q-0-1",
+                "col-Q-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-Q-1-0-0": [
+                "row-Q-1-0",
+                "col-Q-1-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-1-0-1": [
+                "row-Q-1-0",
+                "col-Q-1-1",
+                "constraint-complement-3"
+              ],
+              "original-Q-1-1-0": [
+                "row-Q-1-1",
+                "col-Q-1-1",
+                "pair-original-P-1-1-0"
+              ],
+              "original-Q-1-1-1": [
+                "row-Q-1-1",
+                "col-Q-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-Q-2-0-0": [
+                "row-Q-2-0",
+                "col-Q-2-0",
+                "constraint-complement-4"
+              ],
+              "original-Q-2-0-1": [
+                "row-Q-2-0",
+                "col-Q-2-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-2-1-0": [
+                "row-Q-2-1",
+                "col-Q-2-1",
+                "constraint-complement-4"
+              ],
+              "original-Q-2-1-1": [
+                "row-Q-2-1",
+                "col-Q-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-Q-3-0-0": [
+                "row-Q-3-0",
+                "col-Q-3-0",
+                "constraint-complement-1"
+              ],
+              "original-Q-3-0-1": [
+                "row-Q-3-0",
+                "col-Q-3-4",
+                "pair-original-P-3-0-1"
+              ],
+              "original-Q-3-1-0": [
+                "row-Q-3-1",
+                "col-Q-3-1",
+                "constraint-complement-2"
+              ],
+              "original-Q-3-1-1": [
+                "row-Q-3-1",
+                "col-Q-3-0",
+                "pair-original-P-3-1-1"
+              ],
+              "original-Q-3-2-0": [
+                "row-Q-3-2",
+                "col-Q-3-2",
+                "constraint-complement-2"
+              ],
+              "original-Q-3-2-1": [
+                "row-Q-3-2",
+                "col-Q-3-1",
+                "pair-original-P-3-2-1"
+              ],
+              "original-Q-3-3-0": [
+                "row-Q-3-3",
+                "col-Q-3-3",
+                "constraint-complement-2"
+              ],
+              "original-Q-3-3-1": [
+                "row-Q-3-3",
+                "col-Q-3-2",
+                "pair-original-P-3-3-1"
+              ],
+              "original-Q-3-4-0": [
+                "row-Q-3-4",
+                "col-Q-3-4",
+                "constraint-complement-3"
+              ],
+              "original-Q-3-4-1": [
+                "row-Q-3-4",
+                "col-Q-3-3",
+                "pair-original-P-3-4-1"
+              ],
+              "original-Q-4-0-0": [
+                "row-Q-4-0",
+                "col-Q-4-0",
+                "constraint-complement-3"
+              ],
+              "original-Q-4-0-1": [
+                "row-Q-4-0",
+                "col-Q-4-1",
+                "constraint-complement-4"
+              ],
+              "original-Q-4-1-0": [
+                "row-Q-4-1",
+                "col-Q-4-1",
+                "constraint-complement-3"
+              ],
+              "original-Q-4-1-1": [
+                "row-Q-4-1",
+                "col-Q-4-0",
+                "pair-original-P-4-1-1"
+              ]
+            },
+            "columns": {
+              "col-P-0-0": 1,
+              "col-P-0-1": 1,
+              "col-P-1-0": 1,
+              "col-P-1-1": 1,
+              "col-P-2-0": 1,
+              "col-P-2-1": 1,
+              "col-P-3-0": 1,
+              "col-P-3-1": 1,
+              "col-P-3-2": 1,
+              "col-P-3-3": 1,
+              "col-P-3-4": 1,
+              "col-P-4-0": 1,
+              "col-P-4-1": 1,
+              "col-Q-0-0": 1,
+              "col-Q-0-1": 1,
+              "col-Q-1-0": 1,
+              "col-Q-1-1": 1,
+              "col-Q-2-0": 1,
+              "col-Q-2-1": 1,
+              "col-Q-3-0": 1,
+              "col-Q-3-1": 1,
+              "col-Q-3-2": 1,
+              "col-Q-3-3": 1,
+              "col-Q-3-4": 1,
+              "col-Q-4-0": 1,
+              "col-Q-4-1": 1
+            },
+            "rows": {
+              "row-P-0-0": 1,
+              "row-P-0-1": 1,
+              "row-P-1-0": 1,
+              "row-P-1-1": 1,
+              "row-P-2-0": 1,
+              "row-P-2-1": 1,
+              "row-P-3-0": 1,
+              "row-P-3-1": 1,
+              "row-P-3-2": 1,
+              "row-P-3-3": 1,
+              "row-P-3-4": 1,
+              "row-P-4-0": 1,
+              "row-P-4-1": 1,
+              "row-Q-0-0": 1,
+              "row-Q-0-1": 1,
+              "row-Q-1-0": 1,
+              "row-Q-1-1": 1,
+              "row-Q-2-0": 1,
+              "row-Q-2-1": 1,
+              "row-Q-3-0": 1,
+              "row-Q-3-1": 1,
+              "row-Q-3-2": 1,
+              "row-Q-3-3": 1,
+              "row-Q-3-4": 1,
+              "row-Q-4-0": 1,
+              "row-Q-4-1": 1
+            }
+          }
+        },
+        {
+          "factor": 73,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "id": "ordinary-binary-digit-73",
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ],
+          "scales": [
+            1,
+            72,
+            73,
+            74,
+            146
+          ],
+          "stencil": {
+            "bins": {
+              "constraint-0": 1,
+              "constraint-1": 1,
+              "constraint-2": 1,
+              "constraint-3": 1,
+              "constraint-4": 1,
+              "constraint-5": 1,
+              "constraint-6": 1,
+              "constraint-complement-0": 2,
+              "constraint-complement-1": 2,
+              "constraint-complement-2": 0,
+              "constraint-complement-3": 2,
+              "constraint-complement-4": 3,
+              "constraint-complement-5": 3,
+              "constraint-complement-6": 2,
+              "pair-original-P-0-1-0": 1,
+              "pair-original-P-0-1-1": 1,
+              "pair-original-P-1-1-1": 1,
+              "pair-original-P-2-1-1": 1,
+              "pair-original-P-3-1-1": 1,
+              "pair-original-P-4-1-1": 1,
+              "pair-original-P-5-1-1": 1,
+              "pair-original-P-6-0-1": 1,
+              "pair-original-P-6-1-1": 1,
+              "pair-original-P-6-2-1": 1,
+              "pair-original-P-6-3-1": 1
+            },
+            "cells": {
+              "original-P-0-0-0": [
+                "row-P-0-0",
+                "col-P-0-0",
+                "constraint-2"
+              ],
+              "original-P-0-0-1": [
+                "row-P-0-0",
+                "col-P-0-1",
+                "constraint-4"
+              ],
+              "original-P-0-1-0": [
+                "row-P-0-1",
+                "col-P-0-1",
+                "pair-original-P-0-1-0"
+              ],
+              "original-P-0-1-1": [
+                "row-P-0-1",
+                "col-P-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-P-1-0-0": [
+                "row-P-1-0",
+                "col-P-1-0",
+                "constraint-0"
+              ],
+              "original-P-1-0-1": [
+                "row-P-1-0",
+                "col-P-1-1",
+                "constraint-5"
+              ],
+              "original-P-1-1-0": [
+                "row-P-1-1",
+                "col-P-1-1",
+                "constraint-0"
+              ],
+              "original-P-1-1-1": [
+                "row-P-1-1",
+                "col-P-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-P-2-0-0": [
+                "row-P-2-0",
+                "col-P-2-0",
+                "constraint-5"
+              ],
+              "original-P-2-0-1": [
+                "row-P-2-0",
+                "col-P-2-1",
+                "constraint-6"
+              ],
+              "original-P-2-1-0": [
+                "row-P-2-1",
+                "col-P-2-1",
+                "constraint-5"
+              ],
+              "original-P-2-1-1": [
+                "row-P-2-1",
+                "col-P-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-P-3-0-0": [
+                "row-P-3-0",
+                "col-P-3-0",
+                "constraint-6"
+              ],
+              "original-P-3-0-1": [
+                "row-P-3-0",
+                "col-P-3-1",
+                "constraint-1"
+              ],
+              "original-P-3-1-0": [
+                "row-P-3-1",
+                "col-P-3-1",
+                "constraint-6"
+              ],
+              "original-P-3-1-1": [
+                "row-P-3-1",
+                "col-P-3-0",
+                "pair-original-P-3-1-1"
+              ],
+              "original-P-4-0-0": [
+                "row-P-4-0",
+                "col-P-4-0",
+                "constraint-3"
+              ],
+              "original-P-4-0-1": [
+                "row-P-4-0",
+                "col-P-4-1",
+                "constraint-0"
+              ],
+              "original-P-4-1-0": [
+                "row-P-4-1",
+                "col-P-4-1",
+                "constraint-3"
+              ],
+              "original-P-4-1-1": [
+                "row-P-4-1",
+                "col-P-4-0",
+                "pair-original-P-4-1-1"
+              ],
+              "original-P-5-0-0": [
+                "row-P-5-0",
+                "col-P-5-0",
+                "constraint-4"
+              ],
+              "original-P-5-0-1": [
+                "row-P-5-0",
+                "col-P-5-1",
+                "constraint-3"
+              ],
+              "original-P-5-1-0": [
+                "row-P-5-1",
+                "col-P-5-1",
+                "constraint-4"
+              ],
+              "original-P-5-1-1": [
+                "row-P-5-1",
+                "col-P-5-0",
+                "pair-original-P-5-1-1"
+              ],
+              "original-P-6-0-0": [
+                "row-P-6-0",
+                "col-P-6-0",
+                "constraint-1"
+              ],
+              "original-P-6-0-1": [
+                "row-P-6-0",
+                "col-P-6-3",
+                "pair-original-P-6-0-1"
+              ],
+              "original-P-6-1-0": [
+                "row-P-6-1",
+                "col-P-6-1",
+                "constraint-1"
+              ],
+              "original-P-6-1-1": [
+                "row-P-6-1",
+                "col-P-6-0",
+                "pair-original-P-6-1-1"
+              ],
+              "original-P-6-2-0": [
+                "row-P-6-2",
+                "col-P-6-2",
+                "constraint-4"
+              ],
+              "original-P-6-2-1": [
+                "row-P-6-2",
+                "col-P-6-1",
+                "pair-original-P-6-2-1"
+              ],
+              "original-P-6-3-0": [
+                "row-P-6-3",
+                "col-P-6-3",
+                "constraint-5"
+              ],
+              "original-P-6-3-1": [
+                "row-P-6-3",
+                "col-P-6-2",
+                "pair-original-P-6-3-1"
+              ],
+              "original-Q-0-0-0": [
+                "row-Q-0-0",
+                "col-Q-0-0",
+                "constraint-complement-2"
+              ],
+              "original-Q-0-0-1": [
+                "row-Q-0-0",
+                "col-Q-0-1",
+                "constraint-complement-4"
+              ],
+              "original-Q-0-1-0": [
+                "row-Q-0-1",
+                "col-Q-0-1",
+                "pair-original-P-0-1-0"
+              ],
+              "original-Q-0-1-1": [
+                "row-Q-0-1",
+                "col-Q-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-Q-1-0-0": [
+                "row-Q-1-0",
+                "col-Q-1-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-1-0-1": [
+                "row-Q-1-0",
+                "col-Q-1-1",
+                "constraint-complement-5"
+              ],
+              "original-Q-1-1-0": [
+                "row-Q-1-1",
+                "col-Q-1-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-1-1-1": [
+                "row-Q-1-1",
+                "col-Q-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-Q-2-0-0": [
+                "row-Q-2-0",
+                "col-Q-2-0",
+                "constraint-complement-5"
+              ],
+              "original-Q-2-0-1": [
+                "row-Q-2-0",
+                "col-Q-2-1",
+                "constraint-complement-6"
+              ],
+              "original-Q-2-1-0": [
+                "row-Q-2-1",
+                "col-Q-2-1",
+                "constraint-complement-5"
+              ],
+              "original-Q-2-1-1": [
+                "row-Q-2-1",
+                "col-Q-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-Q-3-0-0": [
+                "row-Q-3-0",
+                "col-Q-3-0",
+                "constraint-complement-6"
+              ],
+              "original-Q-3-0-1": [
+                "row-Q-3-0",
+                "col-Q-3-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-3-1-0": [
+                "row-Q-3-1",
+                "col-Q-3-1",
+                "constraint-complement-6"
+              ],
+              "original-Q-3-1-1": [
+                "row-Q-3-1",
+                "col-Q-3-0",
+                "pair-original-P-3-1-1"
+              ],
+              "original-Q-4-0-0": [
+                "row-Q-4-0",
+                "col-Q-4-0",
+                "constraint-complement-3"
+              ],
+              "original-Q-4-0-1": [
+                "row-Q-4-0",
+                "col-Q-4-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-4-1-0": [
+                "row-Q-4-1",
+                "col-Q-4-1",
+                "constraint-complement-3"
+              ],
+              "original-Q-4-1-1": [
+                "row-Q-4-1",
+                "col-Q-4-0",
+                "pair-original-P-4-1-1"
+              ],
+              "original-Q-5-0-0": [
+                "row-Q-5-0",
+                "col-Q-5-0",
+                "constraint-complement-4"
+              ],
+              "original-Q-5-0-1": [
+                "row-Q-5-0",
+                "col-Q-5-1",
+                "constraint-complement-3"
+              ],
+              "original-Q-5-1-0": [
+                "row-Q-5-1",
+                "col-Q-5-1",
+                "constraint-complement-4"
+              ],
+              "original-Q-5-1-1": [
+                "row-Q-5-1",
+                "col-Q-5-0",
+                "pair-original-P-5-1-1"
+              ],
+              "original-Q-6-0-0": [
+                "row-Q-6-0",
+                "col-Q-6-0",
+                "constraint-complement-1"
+              ],
+              "original-Q-6-0-1": [
+                "row-Q-6-0",
+                "col-Q-6-3",
+                "pair-original-P-6-0-1"
+              ],
+              "original-Q-6-1-0": [
+                "row-Q-6-1",
+                "col-Q-6-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-6-1-1": [
+                "row-Q-6-1",
+                "col-Q-6-0",
+                "pair-original-P-6-1-1"
+              ],
+              "original-Q-6-2-0": [
+                "row-Q-6-2",
+                "col-Q-6-2",
+                "constraint-complement-4"
+              ],
+              "original-Q-6-2-1": [
+                "row-Q-6-2",
+                "col-Q-6-1",
+                "pair-original-P-6-2-1"
+              ],
+              "original-Q-6-3-0": [
+                "row-Q-6-3",
+                "col-Q-6-3",
+                "constraint-complement-5"
+              ],
+              "original-Q-6-3-1": [
+                "row-Q-6-3",
+                "col-Q-6-2",
+                "pair-original-P-6-3-1"
+              ]
+            },
+            "columns": {
+              "col-P-0-0": 1,
+              "col-P-0-1": 1,
+              "col-P-1-0": 1,
+              "col-P-1-1": 1,
+              "col-P-2-0": 1,
+              "col-P-2-1": 1,
+              "col-P-3-0": 1,
+              "col-P-3-1": 1,
+              "col-P-4-0": 1,
+              "col-P-4-1": 1,
+              "col-P-5-0": 1,
+              "col-P-5-1": 1,
+              "col-P-6-0": 1,
+              "col-P-6-1": 1,
+              "col-P-6-2": 1,
+              "col-P-6-3": 1,
+              "col-Q-0-0": 1,
+              "col-Q-0-1": 1,
+              "col-Q-1-0": 1,
+              "col-Q-1-1": 1,
+              "col-Q-2-0": 1,
+              "col-Q-2-1": 1,
+              "col-Q-3-0": 1,
+              "col-Q-3-1": 1,
+              "col-Q-4-0": 1,
+              "col-Q-4-1": 1,
+              "col-Q-5-0": 1,
+              "col-Q-5-1": 1,
+              "col-Q-6-0": 1,
+              "col-Q-6-1": 1,
+              "col-Q-6-2": 1,
+              "col-Q-6-3": 1
+            },
+            "rows": {
+              "row-P-0-0": 1,
+              "row-P-0-1": 1,
+              "row-P-1-0": 1,
+              "row-P-1-1": 1,
+              "row-P-2-0": 1,
+              "row-P-2-1": 1,
+              "row-P-3-0": 1,
+              "row-P-3-1": 1,
+              "row-P-4-0": 1,
+              "row-P-4-1": 1,
+              "row-P-5-0": 1,
+              "row-P-5-1": 1,
+              "row-P-6-0": 1,
+              "row-P-6-1": 1,
+              "row-P-6-2": 1,
+              "row-P-6-3": 1,
+              "row-Q-0-0": 1,
+              "row-Q-0-1": 1,
+              "row-Q-1-0": 1,
+              "row-Q-1-1": 1,
+              "row-Q-2-0": 1,
+              "row-Q-2-1": 1,
+              "row-Q-3-0": 1,
+              "row-Q-3-1": 1,
+              "row-Q-4-0": 1,
+              "row-Q-4-1": 1,
+              "row-Q-5-0": 1,
+              "row-Q-5-1": 1,
+              "row-Q-6-0": 1,
+              "row-Q-6-1": 1,
+              "row-Q-6-2": 1,
+              "row-Q-6-3": 1
+            }
+          }
+        },
+        {
+          "factor": 257,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "id": "ordinary-binary-digit-257",
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ],
+          "scales": [
+            1,
+            256,
+            257,
+            258,
+            514
+          ],
+          "stencil": {
+            "bins": {
+              "constraint-0": 1,
+              "constraint-1": 1,
+              "constraint-2": 1,
+              "constraint-3": 1,
+              "constraint-4": 1,
+              "constraint-5": 1,
+              "constraint-6": 1,
+              "constraint-7": 1,
+              "constraint-8": 1,
+              "constraint-complement-0": 2,
+              "constraint-complement-1": 2,
+              "constraint-complement-2": 2,
+              "constraint-complement-3": 2,
+              "constraint-complement-4": 2,
+              "constraint-complement-5": 2,
+              "constraint-complement-6": 3,
+              "constraint-complement-7": 2,
+              "constraint-complement-8": 0,
+              "pair-original-P-0-0-1": 1,
+              "pair-original-P-0-1-1": 1,
+              "pair-original-P-0-2-1": 1,
+              "pair-original-P-1-1-1": 1,
+              "pair-original-P-2-1-1": 1,
+              "pair-original-P-3-1-0": 1,
+              "pair-original-P-3-1-1": 1,
+              "pair-original-P-4-1-1": 1,
+              "pair-original-P-5-1-1": 1,
+              "pair-original-P-6-1-1": 1,
+              "pair-original-P-7-1-1": 1,
+              "pair-original-P-8-1-1": 1
+            },
+            "cells": {
+              "original-P-0-0-0": [
+                "row-P-0-0",
+                "col-P-0-0",
+                "constraint-5"
+              ],
+              "original-P-0-0-1": [
+                "row-P-0-0",
+                "col-P-0-2",
+                "pair-original-P-0-0-1"
+              ],
+              "original-P-0-1-0": [
+                "row-P-0-1",
+                "col-P-0-1",
+                "constraint-5"
+              ],
+              "original-P-0-1-1": [
+                "row-P-0-1",
+                "col-P-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-P-0-2-0": [
+                "row-P-0-2",
+                "col-P-0-2",
+                "constraint-6"
+              ],
+              "original-P-0-2-1": [
+                "row-P-0-2",
+                "col-P-0-1",
+                "pair-original-P-0-2-1"
+              ],
+              "original-P-1-0-0": [
+                "row-P-1-0",
+                "col-P-1-0",
+                "constraint-2"
+              ],
+              "original-P-1-0-1": [
+                "row-P-1-0",
+                "col-P-1-1",
+                "constraint-5"
+              ],
+              "original-P-1-1-0": [
+                "row-P-1-1",
+                "col-P-1-1",
+                "constraint-2"
+              ],
+              "original-P-1-1-1": [
+                "row-P-1-1",
+                "col-P-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-P-2-0-0": [
+                "row-P-2-0",
+                "col-P-2-0",
+                "constraint-3"
+              ],
+              "original-P-2-0-1": [
+                "row-P-2-0",
+                "col-P-2-1",
+                "constraint-0"
+              ],
+              "original-P-2-1-0": [
+                "row-P-2-1",
+                "col-P-2-1",
+                "constraint-3"
+              ],
+              "original-P-2-1-1": [
+                "row-P-2-1",
+                "col-P-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-P-3-0-0": [
+                "row-P-3-0",
+                "col-P-3-0",
+                "constraint-8"
+              ],
+              "original-P-3-0-1": [
+                "row-P-3-0",
+                "col-P-3-1",
+                "constraint-6"
+              ],
+              "original-P-3-1-0": [
+                "row-P-3-1",
+                "col-P-3-1",
+                "pair-original-P-3-1-0"
+              ],
+              "original-P-3-1-1": [
+                "row-P-3-1",
+                "col-P-3-0",
+                "pair-original-P-3-1-1"
+              ],
+              "original-P-4-0-0": [
+                "row-P-4-0",
+                "col-P-4-0",
+                "constraint-6"
+              ],
+              "original-P-4-0-1": [
+                "row-P-4-0",
+                "col-P-4-1",
+                "constraint-1"
+              ],
+              "original-P-4-1-0": [
+                "row-P-4-1",
+                "col-P-4-1",
+                "constraint-6"
+              ],
+              "original-P-4-1-1": [
+                "row-P-4-1",
+                "col-P-4-0",
+                "pair-original-P-4-1-1"
+              ],
+              "original-P-5-0-0": [
+                "row-P-5-0",
+                "col-P-5-0",
+                "constraint-4"
+              ],
+              "original-P-5-0-1": [
+                "row-P-5-0",
+                "col-P-5-1",
+                "constraint-7"
+              ],
+              "original-P-5-1-0": [
+                "row-P-5-1",
+                "col-P-5-1",
+                "constraint-4"
+              ],
+              "original-P-5-1-1": [
+                "row-P-5-1",
+                "col-P-5-0",
+                "pair-original-P-5-1-1"
+              ],
+              "original-P-6-0-0": [
+                "row-P-6-0",
+                "col-P-6-0",
+                "constraint-0"
+              ],
+              "original-P-6-0-1": [
+                "row-P-6-0",
+                "col-P-6-1",
+                "constraint-2"
+              ],
+              "original-P-6-1-0": [
+                "row-P-6-1",
+                "col-P-6-1",
+                "constraint-0"
+              ],
+              "original-P-6-1-1": [
+                "row-P-6-1",
+                "col-P-6-0",
+                "pair-original-P-6-1-1"
+              ],
+              "original-P-7-0-0": [
+                "row-P-7-0",
+                "col-P-7-0",
+                "constraint-1"
+              ],
+              "original-P-7-0-1": [
+                "row-P-7-0",
+                "col-P-7-1",
+                "constraint-4"
+              ],
+              "original-P-7-1-0": [
+                "row-P-7-1",
+                "col-P-7-1",
+                "constraint-1"
+              ],
+              "original-P-7-1-1": [
+                "row-P-7-1",
+                "col-P-7-0",
+                "pair-original-P-7-1-1"
+              ],
+              "original-P-8-0-0": [
+                "row-P-8-0",
+                "col-P-8-0",
+                "constraint-7"
+              ],
+              "original-P-8-0-1": [
+                "row-P-8-0",
+                "col-P-8-1",
+                "constraint-3"
+              ],
+              "original-P-8-1-0": [
+                "row-P-8-1",
+                "col-P-8-1",
+                "constraint-7"
+              ],
+              "original-P-8-1-1": [
+                "row-P-8-1",
+                "col-P-8-0",
+                "pair-original-P-8-1-1"
+              ],
+              "original-Q-0-0-0": [
+                "row-Q-0-0",
+                "col-Q-0-0",
+                "constraint-complement-5"
+              ],
+              "original-Q-0-0-1": [
+                "row-Q-0-0",
+                "col-Q-0-2",
+                "pair-original-P-0-0-1"
+              ],
+              "original-Q-0-1-0": [
+                "row-Q-0-1",
+                "col-Q-0-1",
+                "constraint-complement-5"
+              ],
+              "original-Q-0-1-1": [
+                "row-Q-0-1",
+                "col-Q-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-Q-0-2-0": [
+                "row-Q-0-2",
+                "col-Q-0-2",
+                "constraint-complement-6"
+              ],
+              "original-Q-0-2-1": [
+                "row-Q-0-2",
+                "col-Q-0-1",
+                "pair-original-P-0-2-1"
+              ],
+              "original-Q-1-0-0": [
+                "row-Q-1-0",
+                "col-Q-1-0",
+                "constraint-complement-2"
+              ],
+              "original-Q-1-0-1": [
+                "row-Q-1-0",
+                "col-Q-1-1",
+                "constraint-complement-5"
+              ],
+              "original-Q-1-1-0": [
+                "row-Q-1-1",
+                "col-Q-1-1",
+                "constraint-complement-2"
+              ],
+              "original-Q-1-1-1": [
+                "row-Q-1-1",
+                "col-Q-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-Q-2-0-0": [
+                "row-Q-2-0",
+                "col-Q-2-0",
+                "constraint-complement-3"
+              ],
+              "original-Q-2-0-1": [
+                "row-Q-2-0",
+                "col-Q-2-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-2-1-0": [
+                "row-Q-2-1",
+                "col-Q-2-1",
+                "constraint-complement-3"
+              ],
+              "original-Q-2-1-1": [
+                "row-Q-2-1",
+                "col-Q-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-Q-3-0-0": [
+                "row-Q-3-0",
+                "col-Q-3-0",
+                "constraint-complement-8"
+              ],
+              "original-Q-3-0-1": [
+                "row-Q-3-0",
+                "col-Q-3-1",
+                "constraint-complement-6"
+              ],
+              "original-Q-3-1-0": [
+                "row-Q-3-1",
+                "col-Q-3-1",
+                "pair-original-P-3-1-0"
+              ],
+              "original-Q-3-1-1": [
+                "row-Q-3-1",
+                "col-Q-3-0",
+                "pair-original-P-3-1-1"
+              ],
+              "original-Q-4-0-0": [
+                "row-Q-4-0",
+                "col-Q-4-0",
+                "constraint-complement-6"
+              ],
+              "original-Q-4-0-1": [
+                "row-Q-4-0",
+                "col-Q-4-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-4-1-0": [
+                "row-Q-4-1",
+                "col-Q-4-1",
+                "constraint-complement-6"
+              ],
+              "original-Q-4-1-1": [
+                "row-Q-4-1",
+                "col-Q-4-0",
+                "pair-original-P-4-1-1"
+              ],
+              "original-Q-5-0-0": [
+                "row-Q-5-0",
+                "col-Q-5-0",
+                "constraint-complement-4"
+              ],
+              "original-Q-5-0-1": [
+                "row-Q-5-0",
+                "col-Q-5-1",
+                "constraint-complement-7"
+              ],
+              "original-Q-5-1-0": [
+                "row-Q-5-1",
+                "col-Q-5-1",
+                "constraint-complement-4"
+              ],
+              "original-Q-5-1-1": [
+                "row-Q-5-1",
+                "col-Q-5-0",
+                "pair-original-P-5-1-1"
+              ],
+              "original-Q-6-0-0": [
+                "row-Q-6-0",
+                "col-Q-6-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-6-0-1": [
+                "row-Q-6-0",
+                "col-Q-6-1",
+                "constraint-complement-2"
+              ],
+              "original-Q-6-1-0": [
+                "row-Q-6-1",
+                "col-Q-6-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-6-1-1": [
+                "row-Q-6-1",
+                "col-Q-6-0",
+                "pair-original-P-6-1-1"
+              ],
+              "original-Q-7-0-0": [
+                "row-Q-7-0",
+                "col-Q-7-0",
+                "constraint-complement-1"
+              ],
+              "original-Q-7-0-1": [
+                "row-Q-7-0",
+                "col-Q-7-1",
+                "constraint-complement-4"
+              ],
+              "original-Q-7-1-0": [
+                "row-Q-7-1",
+                "col-Q-7-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-7-1-1": [
+                "row-Q-7-1",
+                "col-Q-7-0",
+                "pair-original-P-7-1-1"
+              ],
+              "original-Q-8-0-0": [
+                "row-Q-8-0",
+                "col-Q-8-0",
+                "constraint-complement-7"
+              ],
+              "original-Q-8-0-1": [
+                "row-Q-8-0",
+                "col-Q-8-1",
+                "constraint-complement-3"
+              ],
+              "original-Q-8-1-0": [
+                "row-Q-8-1",
+                "col-Q-8-1",
+                "constraint-complement-7"
+              ],
+              "original-Q-8-1-1": [
+                "row-Q-8-1",
+                "col-Q-8-0",
+                "pair-original-P-8-1-1"
+              ]
+            },
+            "columns": {
+              "col-P-0-0": 1,
+              "col-P-0-1": 1,
+              "col-P-0-2": 1,
+              "col-P-1-0": 1,
+              "col-P-1-1": 1,
+              "col-P-2-0": 1,
+              "col-P-2-1": 1,
+              "col-P-3-0": 1,
+              "col-P-3-1": 1,
+              "col-P-4-0": 1,
+              "col-P-4-1": 1,
+              "col-P-5-0": 1,
+              "col-P-5-1": 1,
+              "col-P-6-0": 1,
+              "col-P-6-1": 1,
+              "col-P-7-0": 1,
+              "col-P-7-1": 1,
+              "col-P-8-0": 1,
+              "col-P-8-1": 1,
+              "col-Q-0-0": 1,
+              "col-Q-0-1": 1,
+              "col-Q-0-2": 1,
+              "col-Q-1-0": 1,
+              "col-Q-1-1": 1,
+              "col-Q-2-0": 1,
+              "col-Q-2-1": 1,
+              "col-Q-3-0": 1,
+              "col-Q-3-1": 1,
+              "col-Q-4-0": 1,
+              "col-Q-4-1": 1,
+              "col-Q-5-0": 1,
+              "col-Q-5-1": 1,
+              "col-Q-6-0": 1,
+              "col-Q-6-1": 1,
+              "col-Q-7-0": 1,
+              "col-Q-7-1": 1,
+              "col-Q-8-0": 1,
+              "col-Q-8-1": 1
+            },
+            "rows": {
+              "row-P-0-0": 1,
+              "row-P-0-1": 1,
+              "row-P-0-2": 1,
+              "row-P-1-0": 1,
+              "row-P-1-1": 1,
+              "row-P-2-0": 1,
+              "row-P-2-1": 1,
+              "row-P-3-0": 1,
+              "row-P-3-1": 1,
+              "row-P-4-0": 1,
+              "row-P-4-1": 1,
+              "row-P-5-0": 1,
+              "row-P-5-1": 1,
+              "row-P-6-0": 1,
+              "row-P-6-1": 1,
+              "row-P-7-0": 1,
+              "row-P-7-1": 1,
+              "row-P-8-0": 1,
+              "row-P-8-1": 1,
+              "row-Q-0-0": 1,
+              "row-Q-0-1": 1,
+              "row-Q-0-2": 1,
+              "row-Q-1-0": 1,
+              "row-Q-1-1": 1,
+              "row-Q-2-0": 1,
+              "row-Q-2-1": 1,
+              "row-Q-3-0": 1,
+              "row-Q-3-1": 1,
+              "row-Q-4-0": 1,
+              "row-Q-4-1": 1,
+              "row-Q-5-0": 1,
+              "row-Q-5-1": 1,
+              "row-Q-6-0": 1,
+              "row-Q-6-1": 1,
+              "row-Q-7-0": 1,
+              "row-Q-7-1": 1,
+              "row-Q-8-0": 1,
+              "row-Q-8-1": 1
+            }
+          }
+        },
+        {
+          "factor": 1021,
+          "feasible": [
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "id": "ordinary-binary-digit-1021",
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ],
+          "scales": [
+            1,
+            1020,
+            1021,
+            1022,
+            2042
+          ],
+          "stencil": {
+            "bins": {
+              "constraint-0": 1,
+              "constraint-1": 1,
+              "constraint-2": 1,
+              "constraint-3": 1,
+              "constraint-4": 1,
+              "constraint-5": 1,
+              "constraint-6": 1,
+              "constraint-7": 1,
+              "constraint-8": 1,
+              "constraint-9": 1,
+              "constraint-complement-0": 3,
+              "constraint-complement-1": 2,
+              "constraint-complement-2": 3,
+              "constraint-complement-3": 3,
+              "constraint-complement-4": 3,
+              "constraint-complement-5": 3,
+              "constraint-complement-6": 3,
+              "constraint-complement-7": 3,
+              "constraint-complement-8": 3,
+              "constraint-complement-9": 0,
+              "pair-original-P-0-1-1": 1,
+              "pair-original-P-1-1-1": 1,
+              "pair-original-P-2-1-1": 1,
+              "pair-original-P-3-1-1": 1,
+              "pair-original-P-4-0-1": 1,
+              "pair-original-P-4-1-1": 1,
+              "pair-original-P-4-2-1": 1,
+              "pair-original-P-4-3-1": 1,
+              "pair-original-P-4-4-1": 1,
+              "pair-original-P-4-5-1": 1,
+              "pair-original-P-4-6-1": 1,
+              "pair-original-P-4-7-1": 1,
+              "pair-original-P-4-8-1": 1,
+              "pair-original-P-4-9-1": 1,
+              "pair-original-P-5-1-1": 1,
+              "pair-original-P-6-1-1": 1,
+              "pair-original-P-7-1-1": 1,
+              "pair-original-P-8-1-0": 1,
+              "pair-original-P-8-1-1": 1,
+              "pair-original-P-9-1-1": 1
+            },
+            "cells": {
+              "original-P-0-0-0": [
+                "row-P-0-0",
+                "col-P-0-0",
+                "constraint-8"
+              ],
+              "original-P-0-0-1": [
+                "row-P-0-0",
+                "col-P-0-1",
+                "constraint-2"
+              ],
+              "original-P-0-1-0": [
+                "row-P-0-1",
+                "col-P-0-1",
+                "constraint-8"
+              ],
+              "original-P-0-1-1": [
+                "row-P-0-1",
+                "col-P-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-P-1-0-0": [
+                "row-P-1-0",
+                "col-P-1-0",
+                "constraint-3"
+              ],
+              "original-P-1-0-1": [
+                "row-P-1-0",
+                "col-P-1-1",
+                "constraint-5"
+              ],
+              "original-P-1-1-0": [
+                "row-P-1-1",
+                "col-P-1-1",
+                "constraint-3"
+              ],
+              "original-P-1-1-1": [
+                "row-P-1-1",
+                "col-P-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-P-2-0-0": [
+                "row-P-2-0",
+                "col-P-2-0",
+                "constraint-4"
+              ],
+              "original-P-2-0-1": [
+                "row-P-2-0",
+                "col-P-2-1",
+                "constraint-1"
+              ],
+              "original-P-2-1-0": [
+                "row-P-2-1",
+                "col-P-2-1",
+                "constraint-4"
+              ],
+              "original-P-2-1-1": [
+                "row-P-2-1",
+                "col-P-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-P-3-0-0": [
+                "row-P-3-0",
+                "col-P-3-0",
+                "constraint-0"
+              ],
+              "original-P-3-0-1": [
+                "row-P-3-0",
+                "col-P-3-1",
+                "constraint-6"
+              ],
+              "original-P-3-1-0": [
+                "row-P-3-1",
+                "col-P-3-1",
+                "constraint-0"
+              ],
+              "original-P-3-1-1": [
+                "row-P-3-1",
+                "col-P-3-0",
+                "pair-original-P-3-1-1"
+              ],
+              "original-P-4-0-0": [
+                "row-P-4-0",
+                "col-P-4-0",
+                "constraint-0"
+              ],
+              "original-P-4-0-1": [
+                "row-P-4-0",
+                "col-P-4-9",
+                "pair-original-P-4-0-1"
+              ],
+              "original-P-4-1-0": [
+                "row-P-4-1",
+                "col-P-4-1",
+                "constraint-2"
+              ],
+              "original-P-4-1-1": [
+                "row-P-4-1",
+                "col-P-4-0",
+                "pair-original-P-4-1-1"
+              ],
+              "original-P-4-2-0": [
+                "row-P-4-2",
+                "col-P-4-2",
+                "constraint-3"
+              ],
+              "original-P-4-2-1": [
+                "row-P-4-2",
+                "col-P-4-1",
+                "pair-original-P-4-2-1"
+              ],
+              "original-P-4-3-0": [
+                "row-P-4-3",
+                "col-P-4-3",
+                "constraint-4"
+              ],
+              "original-P-4-3-1": [
+                "row-P-4-3",
+                "col-P-4-2",
+                "pair-original-P-4-3-1"
+              ],
+              "original-P-4-4-0": [
+                "row-P-4-4",
+                "col-P-4-4",
+                "constraint-5"
+              ],
+              "original-P-4-4-1": [
+                "row-P-4-4",
+                "col-P-4-3",
+                "pair-original-P-4-4-1"
+              ],
+              "original-P-4-5-0": [
+                "row-P-4-5",
+                "col-P-4-5",
+                "constraint-5"
+              ],
+              "original-P-4-5-1": [
+                "row-P-4-5",
+                "col-P-4-4",
+                "pair-original-P-4-5-1"
+              ],
+              "original-P-4-6-0": [
+                "row-P-4-6",
+                "col-P-4-6",
+                "constraint-5"
+              ],
+              "original-P-4-6-1": [
+                "row-P-4-6",
+                "col-P-4-5",
+                "pair-original-P-4-6-1"
+              ],
+              "original-P-4-7-0": [
+                "row-P-4-7",
+                "col-P-4-7",
+                "constraint-6"
+              ],
+              "original-P-4-7-1": [
+                "row-P-4-7",
+                "col-P-4-6",
+                "pair-original-P-4-7-1"
+              ],
+              "original-P-4-8-0": [
+                "row-P-4-8",
+                "col-P-4-8",
+                "constraint-7"
+              ],
+              "original-P-4-8-1": [
+                "row-P-4-8",
+                "col-P-4-7",
+                "pair-original-P-4-8-1"
+              ],
+              "original-P-4-9-0": [
+                "row-P-4-9",
+                "col-P-4-9",
+                "constraint-8"
+              ],
+              "original-P-4-9-1": [
+                "row-P-4-9",
+                "col-P-4-8",
+                "pair-original-P-4-9-1"
+              ],
+              "original-P-5-0-0": [
+                "row-P-5-0",
+                "col-P-5-0",
+                "constraint-6"
+              ],
+              "original-P-5-0-1": [
+                "row-P-5-0",
+                "col-P-5-1",
+                "constraint-7"
+              ],
+              "original-P-5-1-0": [
+                "row-P-5-1",
+                "col-P-5-1",
+                "constraint-6"
+              ],
+              "original-P-5-1-1": [
+                "row-P-5-1",
+                "col-P-5-0",
+                "pair-original-P-5-1-1"
+              ],
+              "original-P-6-0-0": [
+                "row-P-6-0",
+                "col-P-6-0",
+                "constraint-7"
+              ],
+              "original-P-6-0-1": [
+                "row-P-6-0",
+                "col-P-6-1",
+                "constraint-3"
+              ],
+              "original-P-6-1-0": [
+                "row-P-6-1",
+                "col-P-6-1",
+                "constraint-7"
+              ],
+              "original-P-6-1-1": [
+                "row-P-6-1",
+                "col-P-6-0",
+                "pair-original-P-6-1-1"
+              ],
+              "original-P-7-0-0": [
+                "row-P-7-0",
+                "col-P-7-0",
+                "constraint-2"
+              ],
+              "original-P-7-0-1": [
+                "row-P-7-0",
+                "col-P-7-1",
+                "constraint-0"
+              ],
+              "original-P-7-1-0": [
+                "row-P-7-1",
+                "col-P-7-1",
+                "constraint-2"
+              ],
+              "original-P-7-1-1": [
+                "row-P-7-1",
+                "col-P-7-0",
+                "pair-original-P-7-1-1"
+              ],
+              "original-P-8-0-0": [
+                "row-P-8-0",
+                "col-P-8-0",
+                "constraint-9"
+              ],
+              "original-P-8-0-1": [
+                "row-P-8-0",
+                "col-P-8-1",
+                "constraint-4"
+              ],
+              "original-P-8-1-0": [
+                "row-P-8-1",
+                "col-P-8-1",
+                "pair-original-P-8-1-0"
+              ],
+              "original-P-8-1-1": [
+                "row-P-8-1",
+                "col-P-8-0",
+                "pair-original-P-8-1-1"
+              ],
+              "original-P-9-0-0": [
+                "row-P-9-0",
+                "col-P-9-0",
+                "constraint-1"
+              ],
+              "original-P-9-0-1": [
+                "row-P-9-0",
+                "col-P-9-1",
+                "constraint-8"
+              ],
+              "original-P-9-1-0": [
+                "row-P-9-1",
+                "col-P-9-1",
+                "constraint-1"
+              ],
+              "original-P-9-1-1": [
+                "row-P-9-1",
+                "col-P-9-0",
+                "pair-original-P-9-1-1"
+              ],
+              "original-Q-0-0-0": [
+                "row-Q-0-0",
+                "col-Q-0-0",
+                "constraint-complement-8"
+              ],
+              "original-Q-0-0-1": [
+                "row-Q-0-0",
+                "col-Q-0-1",
+                "constraint-complement-2"
+              ],
+              "original-Q-0-1-0": [
+                "row-Q-0-1",
+                "col-Q-0-1",
+                "constraint-complement-8"
+              ],
+              "original-Q-0-1-1": [
+                "row-Q-0-1",
+                "col-Q-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-Q-1-0-0": [
+                "row-Q-1-0",
+                "col-Q-1-0",
+                "constraint-complement-3"
+              ],
+              "original-Q-1-0-1": [
+                "row-Q-1-0",
+                "col-Q-1-1",
+                "constraint-complement-5"
+              ],
+              "original-Q-1-1-0": [
+                "row-Q-1-1",
+                "col-Q-1-1",
+                "constraint-complement-3"
+              ],
+              "original-Q-1-1-1": [
+                "row-Q-1-1",
+                "col-Q-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-Q-2-0-0": [
+                "row-Q-2-0",
+                "col-Q-2-0",
+                "constraint-complement-4"
+              ],
+              "original-Q-2-0-1": [
+                "row-Q-2-0",
+                "col-Q-2-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-2-1-0": [
+                "row-Q-2-1",
+                "col-Q-2-1",
+                "constraint-complement-4"
+              ],
+              "original-Q-2-1-1": [
+                "row-Q-2-1",
+                "col-Q-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-Q-3-0-0": [
+                "row-Q-3-0",
+                "col-Q-3-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-3-0-1": [
+                "row-Q-3-0",
+                "col-Q-3-1",
+                "constraint-complement-6"
+              ],
+              "original-Q-3-1-0": [
+                "row-Q-3-1",
+                "col-Q-3-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-3-1-1": [
+                "row-Q-3-1",
+                "col-Q-3-0",
+                "pair-original-P-3-1-1"
+              ],
+              "original-Q-4-0-0": [
+                "row-Q-4-0",
+                "col-Q-4-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-4-0-1": [
+                "row-Q-4-0",
+                "col-Q-4-9",
+                "pair-original-P-4-0-1"
+              ],
+              "original-Q-4-1-0": [
+                "row-Q-4-1",
+                "col-Q-4-1",
+                "constraint-complement-2"
+              ],
+              "original-Q-4-1-1": [
+                "row-Q-4-1",
+                "col-Q-4-0",
+                "pair-original-P-4-1-1"
+              ],
+              "original-Q-4-2-0": [
+                "row-Q-4-2",
+                "col-Q-4-2",
+                "constraint-complement-3"
+              ],
+              "original-Q-4-2-1": [
+                "row-Q-4-2",
+                "col-Q-4-1",
+                "pair-original-P-4-2-1"
+              ],
+              "original-Q-4-3-0": [
+                "row-Q-4-3",
+                "col-Q-4-3",
+                "constraint-complement-4"
+              ],
+              "original-Q-4-3-1": [
+                "row-Q-4-3",
+                "col-Q-4-2",
+                "pair-original-P-4-3-1"
+              ],
+              "original-Q-4-4-0": [
+                "row-Q-4-4",
+                "col-Q-4-4",
+                "constraint-complement-5"
+              ],
+              "original-Q-4-4-1": [
+                "row-Q-4-4",
+                "col-Q-4-3",
+                "pair-original-P-4-4-1"
+              ],
+              "original-Q-4-5-0": [
+                "row-Q-4-5",
+                "col-Q-4-5",
+                "constraint-complement-5"
+              ],
+              "original-Q-4-5-1": [
+                "row-Q-4-5",
+                "col-Q-4-4",
+                "pair-original-P-4-5-1"
+              ],
+              "original-Q-4-6-0": [
+                "row-Q-4-6",
+                "col-Q-4-6",
+                "constraint-complement-5"
+              ],
+              "original-Q-4-6-1": [
+                "row-Q-4-6",
+                "col-Q-4-5",
+                "pair-original-P-4-6-1"
+              ],
+              "original-Q-4-7-0": [
+                "row-Q-4-7",
+                "col-Q-4-7",
+                "constraint-complement-6"
+              ],
+              "original-Q-4-7-1": [
+                "row-Q-4-7",
+                "col-Q-4-6",
+                "pair-original-P-4-7-1"
+              ],
+              "original-Q-4-8-0": [
+                "row-Q-4-8",
+                "col-Q-4-8",
+                "constraint-complement-7"
+              ],
+              "original-Q-4-8-1": [
+                "row-Q-4-8",
+                "col-Q-4-7",
+                "pair-original-P-4-8-1"
+              ],
+              "original-Q-4-9-0": [
+                "row-Q-4-9",
+                "col-Q-4-9",
+                "constraint-complement-8"
+              ],
+              "original-Q-4-9-1": [
+                "row-Q-4-9",
+                "col-Q-4-8",
+                "pair-original-P-4-9-1"
+              ],
+              "original-Q-5-0-0": [
+                "row-Q-5-0",
+                "col-Q-5-0",
+                "constraint-complement-6"
+              ],
+              "original-Q-5-0-1": [
+                "row-Q-5-0",
+                "col-Q-5-1",
+                "constraint-complement-7"
+              ],
+              "original-Q-5-1-0": [
+                "row-Q-5-1",
+                "col-Q-5-1",
+                "constraint-complement-6"
+              ],
+              "original-Q-5-1-1": [
+                "row-Q-5-1",
+                "col-Q-5-0",
+                "pair-original-P-5-1-1"
+              ],
+              "original-Q-6-0-0": [
+                "row-Q-6-0",
+                "col-Q-6-0",
+                "constraint-complement-7"
+              ],
+              "original-Q-6-0-1": [
+                "row-Q-6-0",
+                "col-Q-6-1",
+                "constraint-complement-3"
+              ],
+              "original-Q-6-1-0": [
+                "row-Q-6-1",
+                "col-Q-6-1",
+                "constraint-complement-7"
+              ],
+              "original-Q-6-1-1": [
+                "row-Q-6-1",
+                "col-Q-6-0",
+                "pair-original-P-6-1-1"
+              ],
+              "original-Q-7-0-0": [
+                "row-Q-7-0",
+                "col-Q-7-0",
+                "constraint-complement-2"
+              ],
+              "original-Q-7-0-1": [
+                "row-Q-7-0",
+                "col-Q-7-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-7-1-0": [
+                "row-Q-7-1",
+                "col-Q-7-1",
+                "constraint-complement-2"
+              ],
+              "original-Q-7-1-1": [
+                "row-Q-7-1",
+                "col-Q-7-0",
+                "pair-original-P-7-1-1"
+              ],
+              "original-Q-8-0-0": [
+                "row-Q-8-0",
+                "col-Q-8-0",
+                "constraint-complement-9"
+              ],
+              "original-Q-8-0-1": [
+                "row-Q-8-0",
+                "col-Q-8-1",
+                "constraint-complement-4"
+              ],
+              "original-Q-8-1-0": [
+                "row-Q-8-1",
+                "col-Q-8-1",
+                "pair-original-P-8-1-0"
+              ],
+              "original-Q-8-1-1": [
+                "row-Q-8-1",
+                "col-Q-8-0",
+                "pair-original-P-8-1-1"
+              ],
+              "original-Q-9-0-0": [
+                "row-Q-9-0",
+                "col-Q-9-0",
+                "constraint-complement-1"
+              ],
+              "original-Q-9-0-1": [
+                "row-Q-9-0",
+                "col-Q-9-1",
+                "constraint-complement-8"
+              ],
+              "original-Q-9-1-0": [
+                "row-Q-9-1",
+                "col-Q-9-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-9-1-1": [
+                "row-Q-9-1",
+                "col-Q-9-0",
+                "pair-original-P-9-1-1"
+              ]
+            },
+            "columns": {
+              "col-P-0-0": 1,
+              "col-P-0-1": 1,
+              "col-P-1-0": 1,
+              "col-P-1-1": 1,
+              "col-P-2-0": 1,
+              "col-P-2-1": 1,
+              "col-P-3-0": 1,
+              "col-P-3-1": 1,
+              "col-P-4-0": 1,
+              "col-P-4-1": 1,
+              "col-P-4-2": 1,
+              "col-P-4-3": 1,
+              "col-P-4-4": 1,
+              "col-P-4-5": 1,
+              "col-P-4-6": 1,
+              "col-P-4-7": 1,
+              "col-P-4-8": 1,
+              "col-P-4-9": 1,
+              "col-P-5-0": 1,
+              "col-P-5-1": 1,
+              "col-P-6-0": 1,
+              "col-P-6-1": 1,
+              "col-P-7-0": 1,
+              "col-P-7-1": 1,
+              "col-P-8-0": 1,
+              "col-P-8-1": 1,
+              "col-P-9-0": 1,
+              "col-P-9-1": 1,
+              "col-Q-0-0": 1,
+              "col-Q-0-1": 1,
+              "col-Q-1-0": 1,
+              "col-Q-1-1": 1,
+              "col-Q-2-0": 1,
+              "col-Q-2-1": 1,
+              "col-Q-3-0": 1,
+              "col-Q-3-1": 1,
+              "col-Q-4-0": 1,
+              "col-Q-4-1": 1,
+              "col-Q-4-2": 1,
+              "col-Q-4-3": 1,
+              "col-Q-4-4": 1,
+              "col-Q-4-5": 1,
+              "col-Q-4-6": 1,
+              "col-Q-4-7": 1,
+              "col-Q-4-8": 1,
+              "col-Q-4-9": 1,
+              "col-Q-5-0": 1,
+              "col-Q-5-1": 1,
+              "col-Q-6-0": 1,
+              "col-Q-6-1": 1,
+              "col-Q-7-0": 1,
+              "col-Q-7-1": 1,
+              "col-Q-8-0": 1,
+              "col-Q-8-1": 1,
+              "col-Q-9-0": 1,
+              "col-Q-9-1": 1
+            },
+            "rows": {
+              "row-P-0-0": 1,
+              "row-P-0-1": 1,
+              "row-P-1-0": 1,
+              "row-P-1-1": 1,
+              "row-P-2-0": 1,
+              "row-P-2-1": 1,
+              "row-P-3-0": 1,
+              "row-P-3-1": 1,
+              "row-P-4-0": 1,
+              "row-P-4-1": 1,
+              "row-P-4-2": 1,
+              "row-P-4-3": 1,
+              "row-P-4-4": 1,
+              "row-P-4-5": 1,
+              "row-P-4-6": 1,
+              "row-P-4-7": 1,
+              "row-P-4-8": 1,
+              "row-P-4-9": 1,
+              "row-P-5-0": 1,
+              "row-P-5-1": 1,
+              "row-P-6-0": 1,
+              "row-P-6-1": 1,
+              "row-P-7-0": 1,
+              "row-P-7-1": 1,
+              "row-P-8-0": 1,
+              "row-P-8-1": 1,
+              "row-P-9-0": 1,
+              "row-P-9-1": 1,
+              "row-Q-0-0": 1,
+              "row-Q-0-1": 1,
+              "row-Q-1-0": 1,
+              "row-Q-1-1": 1,
+              "row-Q-2-0": 1,
+              "row-Q-2-1": 1,
+              "row-Q-3-0": 1,
+              "row-Q-3-1": 1,
+              "row-Q-4-0": 1,
+              "row-Q-4-1": 1,
+              "row-Q-4-2": 1,
+              "row-Q-4-3": 1,
+              "row-Q-4-4": 1,
+              "row-Q-4-5": 1,
+              "row-Q-4-6": 1,
+              "row-Q-4-7": 1,
+              "row-Q-4-8": 1,
+              "row-Q-4-9": 1,
+              "row-Q-5-0": 1,
+              "row-Q-5-1": 1,
+              "row-Q-6-0": 1,
+              "row-Q-6-1": 1,
+              "row-Q-7-0": 1,
+              "row-Q-7-1": 1,
+              "row-Q-8-0": 1,
+              "row-Q-8-1": 1,
+              "row-Q-9-0": 1,
+              "row-Q-9-1": 1
+            }
+          }
+        }
+      ],
+      "id": "arbitrary-ordered-divisors"
+    },
+    {
+      "cases": [
+        {
+          "factor": 2,
+          "feasible": [
+            false,
+            true,
+            false,
+            true
+          ],
+          "id": "all-signs-unoccupied-bin-reserve",
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ],
+          "scales": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "stencil": {
+            "bins": {
+              "constraint-0": 1,
+              "constraint-1": 1,
+              "constraint-complement-0": 1,
+              "constraint-complement-1": 1,
+              "pair-original-P-0-2-0": 1,
+              "pair-original-P-0-2-1": 1
+            },
+            "cells": {
+              "original-P-0-0-0": [
+                "row-P-0-0",
+                "col-P-0-0",
+                "constraint-0"
+              ],
+              "original-P-0-0-1": [
+                "row-P-0-0",
+                "col-P-0-2",
+                "constraint-1"
+              ],
+              "original-P-0-1-0": [
+                "row-P-0-1",
+                "col-P-0-1",
+                "constraint-0"
+              ],
+              "original-P-0-1-1": [
+                "row-P-0-1",
+                "col-P-0-0",
+                "constraint-1"
+              ],
+              "original-P-0-2-0": [
+                "row-P-0-2",
+                "col-P-0-2",
+                "pair-original-P-0-2-0"
+              ],
+              "original-P-0-2-1": [
+                "row-P-0-2",
+                "col-P-0-1",
+                "pair-original-P-0-2-1"
+              ],
+              "original-Q-0-0-0": [
+                "row-Q-0-0",
+                "col-Q-0-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-0-0-1": [
+                "row-Q-0-0",
+                "col-Q-0-2",
+                "constraint-complement-1"
+              ],
+              "original-Q-0-1-0": [
+                "row-Q-0-1",
+                "col-Q-0-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-0-1-1": [
+                "row-Q-0-1",
+                "col-Q-0-0",
+                "constraint-complement-1"
+              ],
+              "original-Q-0-2-0": [
+                "row-Q-0-2",
+                "col-Q-0-2",
+                "pair-original-P-0-2-0"
+              ],
+              "original-Q-0-2-1": [
+                "row-Q-0-2",
+                "col-Q-0-1",
+                "pair-original-P-0-2-1"
+              ]
+            },
+            "columns": {
+              "col-P-0-0": 1,
+              "col-P-0-1": 1,
+              "col-P-0-2": 1,
+              "col-Q-0-0": 1,
+              "col-Q-0-1": 1,
+              "col-Q-0-2": 1
+            },
+            "rows": {
+              "row-P-0-0": 1,
+              "row-P-0-1": 1,
+              "row-P-0-2": 1,
+              "row-Q-0-0": 1,
+              "row-Q-0-1": 1,
+              "row-Q-0-2": 1
+            }
+          }
+        },
+        {
+          "id": "three-coordinates-signed-chain",
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ],
+          "scales": [
+            1,
+            2,
+            3,
+            4,
+            7
+          ],
+          "stencil": {
+            "bins": {
+              "constraint-0": 1,
+              "constraint-1": 3,
+              "constraint-complement-0": 1,
+              "constraint-complement-1": 3,
+              "pair-original-P-0-0-1": 1,
+              "pair-original-P-0-1-1": 1,
+              "pair-original-P-1-1-0": 1,
+              "pair-original-P-1-2-0": 1,
+              "pair-original-P-2-0-1": 1,
+              "pair-original-P-2-1-1": 1
+            },
+            "cells": {
+              "original-P-0-0-0": [
+                "row-P-0-0",
+                "col-P-0-0",
+                "constraint-1"
+              ],
+              "original-P-0-0-1": [
+                "row-P-0-0",
+                "col-P-0-1",
+                "pair-original-P-0-0-1"
+              ],
+              "original-P-0-1-0": [
+                "row-P-0-1",
+                "col-P-0-1",
+                "constraint-1"
+              ],
+              "original-P-0-1-1": [
+                "row-P-0-1",
+                "col-P-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-P-1-0-0": [
+                "row-P-1-0",
+                "col-P-1-0",
+                "constraint-0"
+              ],
+              "original-P-1-0-1": [
+                "row-P-1-0",
+                "col-P-1-2",
+                "constraint-1"
+              ],
+              "original-P-1-1-0": [
+                "row-P-1-1",
+                "col-P-1-1",
+                "pair-original-P-1-1-0"
+              ],
+              "original-P-1-1-1": [
+                "row-P-1-1",
+                "col-P-1-0",
+                "constraint-1"
+              ],
+              "original-P-1-2-0": [
+                "row-P-1-2",
+                "col-P-1-2",
+                "pair-original-P-1-2-0"
+              ],
+              "original-P-1-2-1": [
+                "row-P-1-2",
+                "col-P-1-1",
+                "constraint-1"
+              ],
+              "original-P-2-0-0": [
+                "row-P-2-0",
+                "col-P-2-0",
+                "constraint-0"
+              ],
+              "original-P-2-0-1": [
+                "row-P-2-0",
+                "col-P-2-1",
+                "pair-original-P-2-0-1"
+              ],
+              "original-P-2-1-0": [
+                "row-P-2-1",
+                "col-P-2-1",
+                "constraint-1"
+              ],
+              "original-P-2-1-1": [
+                "row-P-2-1",
+                "col-P-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-Q-0-0-0": [
+                "row-Q-0-0",
+                "col-Q-0-0",
+                "constraint-complement-1"
+              ],
+              "original-Q-0-0-1": [
+                "row-Q-0-0",
+                "col-Q-0-1",
+                "pair-original-P-0-0-1"
+              ],
+              "original-Q-0-1-0": [
+                "row-Q-0-1",
+                "col-Q-0-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-0-1-1": [
+                "row-Q-0-1",
+                "col-Q-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-Q-1-0-0": [
+                "row-Q-1-0",
+                "col-Q-1-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-1-0-1": [
+                "row-Q-1-0",
+                "col-Q-1-2",
+                "constraint-complement-1"
+              ],
+              "original-Q-1-1-0": [
+                "row-Q-1-1",
+                "col-Q-1-1",
+                "pair-original-P-1-1-0"
+              ],
+              "original-Q-1-1-1": [
+                "row-Q-1-1",
+                "col-Q-1-0",
+                "constraint-complement-1"
+              ],
+              "original-Q-1-2-0": [
+                "row-Q-1-2",
+                "col-Q-1-2",
+                "pair-original-P-1-2-0"
+              ],
+              "original-Q-1-2-1": [
+                "row-Q-1-2",
+                "col-Q-1-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-2-0-0": [
+                "row-Q-2-0",
+                "col-Q-2-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-2-0-1": [
+                "row-Q-2-0",
+                "col-Q-2-1",
+                "pair-original-P-2-0-1"
+              ],
+              "original-Q-2-1-0": [
+                "row-Q-2-1",
+                "col-Q-2-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-2-1-1": [
+                "row-Q-2-1",
+                "col-Q-2-0",
+                "pair-original-P-2-1-1"
+              ]
+            },
+            "columns": {
+              "col-P-0-0": 1,
+              "col-P-0-1": 1,
+              "col-P-1-0": 1,
+              "col-P-1-1": 1,
+              "col-P-1-2": 1,
+              "col-P-2-0": 1,
+              "col-P-2-1": 1,
+              "col-Q-0-0": 1,
+              "col-Q-0-1": 1,
+              "col-Q-1-0": 1,
+              "col-Q-1-1": 1,
+              "col-Q-1-2": 1,
+              "col-Q-2-0": 1,
+              "col-Q-2-1": 1
+            },
+            "rows": {
+              "row-P-0-0": 1,
+              "row-P-0-1": 1,
+              "row-P-1-0": 1,
+              "row-P-1-1": 1,
+              "row-P-1-2": 1,
+              "row-P-2-0": 1,
+              "row-P-2-1": 1,
+              "row-Q-0-0": 1,
+              "row-Q-0-1": 1,
+              "row-Q-1-0": 1,
+              "row-Q-1-1": 1,
+              "row-Q-1-2": 1,
+              "row-Q-2-0": 1,
+              "row-Q-2-1": 1
+            }
+          }
+        },
+        {
+          "factor": 1,
+          "feasible": [
+            true,
+            true,
+            true
+          ],
+          "id": "degenerate-one",
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ],
+          "scales": [
+            1,
+            2,
+            3
+          ],
+          "stencil": {
+            "bins": {
+              "constraint-0": 1,
+              "constraint-complement-0": 0,
+              "pair-original-P-0-0-1": 1,
+              "pair-original-P-0-1-0": 1,
+              "pair-original-P-0-1-1": 1
+            },
+            "cells": {
+              "original-P-0-0-0": [
+                "row-P-0-0",
+                "col-P-0-0",
+                "constraint-0"
+              ],
+              "original-P-0-0-1": [
+                "row-P-0-0",
+                "col-P-0-1",
+                "pair-original-P-0-0-1"
+              ],
+              "original-P-0-1-0": [
+                "row-P-0-1",
+                "col-P-0-1",
+                "pair-original-P-0-1-0"
+              ],
+              "original-P-0-1-1": [
+                "row-P-0-1",
+                "col-P-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-Q-0-0-0": [
+                "row-Q-0-0",
+                "col-Q-0-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-0-0-1": [
+                "row-Q-0-0",
+                "col-Q-0-1",
+                "pair-original-P-0-0-1"
+              ],
+              "original-Q-0-1-0": [
+                "row-Q-0-1",
+                "col-Q-0-1",
+                "pair-original-P-0-1-0"
+              ],
+              "original-Q-0-1-1": [
+                "row-Q-0-1",
+                "col-Q-0-0",
+                "pair-original-P-0-1-1"
+              ]
+            },
+            "columns": {
+              "col-P-0-0": 1,
+              "col-P-0-1": 1,
+              "col-Q-0-0": 1,
+              "col-Q-0-1": 1
+            },
+            "rows": {
+              "row-P-0-0": 1,
+              "row-P-0-1": 1,
+              "row-Q-0-0": 1,
+              "row-Q-0-1": 1
+            }
+          }
+        }
+      ],
+      "id": "signed-compiler"
+    },
+    {
+      "cases": [
+        {
+          "id": "nonunique-even-required",
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ],
+          "scales": [
+            1,
+            2,
+            3,
+            4,
+            9
+          ],
+          "stencil": {
+            "bins": {
+              "constraint-0": 1,
+              "constraint-complement-0": 3,
+              "pair-original-P-0-0-1": 1,
+              "pair-original-P-0-1-1": 1,
+              "pair-original-P-1-0-1": 1,
+              "pair-original-P-1-1-1": 1
+            },
+            "cells": {
+              "original-P-0-0-0": [
+                "row-P-0-0",
+                "col-P-0-0",
+                "constraint-0"
+              ],
+              "original-P-0-0-1": [
+                "row-P-0-0",
+                "col-P-0-1",
+                "pair-original-P-0-0-1"
+              ],
+              "original-P-0-1-0": [
+                "row-P-0-1",
+                "col-P-0-1",
+                "constraint-0"
+              ],
+              "original-P-0-1-1": [
+                "row-P-0-1",
+                "col-P-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-P-1-0-0": [
+                "row-P-1-0",
+                "col-P-1-0",
+                "constraint-0"
+              ],
+              "original-P-1-0-1": [
+                "row-P-1-0",
+                "col-P-1-1",
+                "pair-original-P-1-0-1"
+              ],
+              "original-P-1-1-0": [
+                "row-P-1-1",
+                "col-P-1-1",
+                "constraint-0"
+              ],
+              "original-P-1-1-1": [
+                "row-P-1-1",
+                "col-P-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-Q-0-0-0": [
+                "row-Q-0-0",
+                "col-Q-0-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-0-0-1": [
+                "row-Q-0-0",
+                "col-Q-0-1",
+                "pair-original-P-0-0-1"
+              ],
+              "original-Q-0-1-0": [
+                "row-Q-0-1",
+                "col-Q-0-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-0-1-1": [
+                "row-Q-0-1",
+                "col-Q-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-Q-1-0-0": [
+                "row-Q-1-0",
+                "col-Q-1-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-1-0-1": [
+                "row-Q-1-0",
+                "col-Q-1-1",
+                "pair-original-P-1-0-1"
+              ],
+              "original-Q-1-1-0": [
+                "row-Q-1-1",
+                "col-Q-1-1",
+                "constraint-complement-0"
+              ],
+              "original-Q-1-1-1": [
+                "row-Q-1-1",
+                "col-Q-1-0",
+                "pair-original-P-1-1-1"
+              ]
+            },
+            "columns": {
+              "col-P-0-0": 1,
+              "col-P-0-1": 1,
+              "col-P-1-0": 1,
+              "col-P-1-1": 1,
+              "col-Q-0-0": 1,
+              "col-Q-0-1": 1,
+              "col-Q-1-0": 1,
+              "col-Q-1-1": 1
+            },
+            "rows": {
+              "row-P-0-0": 1,
+              "row-P-0-1": 1,
+              "row-P-1-0": 1,
+              "row-P-1-1": 1,
+              "row-Q-0-0": 1,
+              "row-Q-0-1": 1,
+              "row-Q-1-0": 1,
+              "row-Q-1-1": 1
+            }
+          }
+        },
+        {
+          "id": "native-inactive-coordinate",
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ],
+          "scales": [
+            1,
+            2,
+            6
+          ],
+          "stencil": {
+            "bins": {
+              "constraint-0": 1,
+              "constraint-complement-0": 0,
+              "pair-original-P-0-0-0": 1,
+              "pair-original-P-0-0-1": 1,
+              "pair-original-P-0-1-0": 1,
+              "pair-original-P-0-1-1": 1,
+              "pair-original-P-1-0-0": 1,
+              "pair-original-P-1-0-1": 1,
+              "pair-original-P-1-1-0": 1,
+              "pair-original-P-1-1-1": 1,
+              "pair-original-P-2-0-1": 1,
+              "pair-original-P-2-1-0": 1,
+              "pair-original-P-2-1-1": 1
+            },
+            "cells": {
+              "original-P-0-0-0": [
+                "row-P-0-0",
+                "col-P-0-0",
+                "pair-original-P-0-0-0"
+              ],
+              "original-P-0-0-1": [
+                "row-P-0-0",
+                "col-P-0-1",
+                "pair-original-P-0-0-1"
+              ],
+              "original-P-0-1-0": [
+                "row-P-0-1",
+                "col-P-0-1",
+                "pair-original-P-0-1-0"
+              ],
+              "original-P-0-1-1": [
+                "row-P-0-1",
+                "col-P-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-P-1-0-0": [
+                "row-P-1-0",
+                "col-P-1-0",
+                "pair-original-P-1-0-0"
+              ],
+              "original-P-1-0-1": [
+                "row-P-1-0",
+                "col-P-1-1",
+                "pair-original-P-1-0-1"
+              ],
+              "original-P-1-1-0": [
+                "row-P-1-1",
+                "col-P-1-1",
+                "pair-original-P-1-1-0"
+              ],
+              "original-P-1-1-1": [
+                "row-P-1-1",
+                "col-P-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-P-2-0-0": [
+                "row-P-2-0",
+                "col-P-2-0",
+                "constraint-0"
+              ],
+              "original-P-2-0-1": [
+                "row-P-2-0",
+                "col-P-2-1",
+                "pair-original-P-2-0-1"
+              ],
+              "original-P-2-1-0": [
+                "row-P-2-1",
+                "col-P-2-1",
+                "pair-original-P-2-1-0"
+              ],
+              "original-P-2-1-1": [
+                "row-P-2-1",
+                "col-P-2-0",
+                "pair-original-P-2-1-1"
+              ],
+              "original-Q-0-0-0": [
+                "row-Q-0-0",
+                "col-Q-0-0",
+                "pair-original-P-0-0-0"
+              ],
+              "original-Q-0-0-1": [
+                "row-Q-0-0",
+                "col-Q-0-1",
+                "pair-original-P-0-0-1"
+              ],
+              "original-Q-0-1-0": [
+                "row-Q-0-1",
+                "col-Q-0-1",
+                "pair-original-P-0-1-0"
+              ],
+              "original-Q-0-1-1": [
+                "row-Q-0-1",
+                "col-Q-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-Q-1-0-0": [
+                "row-Q-1-0",
+                "col-Q-1-0",
+                "pair-original-P-1-0-0"
+              ],
+              "original-Q-1-0-1": [
+                "row-Q-1-0",
+                "col-Q-1-1",
+                "pair-original-P-1-0-1"
+              ],
+              "original-Q-1-1-0": [
+                "row-Q-1-1",
+                "col-Q-1-1",
+                "pair-original-P-1-1-0"
+              ],
+              "original-Q-1-1-1": [
+                "row-Q-1-1",
+                "col-Q-1-0",
+                "pair-original-P-1-1-1"
+              ],
+              "original-Q-2-0-0": [
+                "row-Q-2-0",
+                "col-Q-2-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-2-0-1": [
+                "row-Q-2-0",
+                "col-Q-2-1",
+                "pair-original-P-2-0-1"
+              ],
+              "original-Q-2-1-0": [
+                "row-Q-2-1",
+                "col-Q-2-1",
+                "pair-original-P-2-1-0"
+              ],
+              "original-Q-2-1-1": [
+                "row-Q-2-1",
+                "col-Q-2-0",
+                "pair-original-P-2-1-1"
+              ]
+            },
+            "columns": {
+              "col-P-0-0": 1,
+              "col-P-0-1": 1,
+              "col-P-1-0": 1,
+              "col-P-1-1": 1,
+              "col-P-2-0": 1,
+              "col-P-2-1": 1,
+              "col-Q-0-0": 1,
+              "col-Q-0-1": 1,
+              "col-Q-1-0": 1,
+              "col-Q-1-1": 1,
+              "col-Q-2-0": 1,
+              "col-Q-2-1": 1
+            },
+            "rows": {
+              "row-P-0-0": 1,
+              "row-P-0-1": 1,
+              "row-P-1-0": 1,
+              "row-P-1-1": 1,
+              "row-P-2-0": 1,
+              "row-P-2-1": 1,
+              "row-Q-0-0": 1,
+              "row-Q-0-1": 1,
+              "row-Q-1-0": 1,
+              "row-Q-1-1": 1,
+              "row-Q-2-0": 1,
+              "row-Q-2-1": 1
+            }
+          }
+        }
+      ],
+      "id": "nonunique-fibers"
+    },
+    {
+      "cases": [
+        {
+          "id": "inside-quota-conflict",
+          "scales": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "stencil": {
+            "bins": {
+              "constraint-0": 1,
+              "constraint-1": 0,
+              "constraint-complement-0": 0,
+              "constraint-complement-1": 1,
+              "pair-original-P-0-0-1": 1,
+              "pair-original-P-0-1-1": 1
+            },
+            "cells": {
+              "original-P-0-0-0": [
+                "row-P-0-0",
+                "col-P-0-0",
+                "constraint-0"
+              ],
+              "original-P-0-0-1": [
+                "row-P-0-0",
+                "col-P-0-1",
+                "pair-original-P-0-0-1"
+              ],
+              "original-P-0-1-0": [
+                "row-P-0-1",
+                "col-P-0-1",
+                "constraint-1"
+              ],
+              "original-P-0-1-1": [
+                "row-P-0-1",
+                "col-P-0-0",
+                "pair-original-P-0-1-1"
+              ],
+              "original-Q-0-0-0": [
+                "row-Q-0-0",
+                "col-Q-0-0",
+                "constraint-complement-0"
+              ],
+              "original-Q-0-0-1": [
+                "row-Q-0-0",
+                "col-Q-0-1",
+                "pair-original-P-0-0-1"
+              ],
+              "original-Q-0-1-0": [
+                "row-Q-0-1",
+                "col-Q-0-1",
+                "constraint-complement-1"
+              ],
+              "original-Q-0-1-1": [
+                "row-Q-0-1",
+                "col-Q-0-0",
+                "pair-original-P-0-1-1"
+              ]
+            },
+            "columns": {
+              "col-P-0-0": 1,
+              "col-P-0-1": 1,
+              "col-Q-0-0": 1,
+              "col-Q-0-1": 1
+            },
+            "rows": {
+              "row-P-0-0": 1,
+              "row-P-0-1": 1,
+              "row-Q-0-0": 1,
+              "row-Q-0-1": 1
+            }
+          }
+        }
+      ],
+      "id": "outside-real-feasibility"
+    },
+    {
+      "cases": [
+        {
+          "factor": 1,
+          "feasible": [
+            true,
+            true
+          ],
+          "id": "native-degree-one-guard",
+          "pair_feasible": [
+            true,
+            true,
+            true
+          ],
+          "scales": [
+            1,
+            5
+          ],
+          "stencil": {
+            "bins": {
+              "bin": 1
+            },
+            "cells": {
+              "only": [
+                "row",
+                "col",
+                "bin"
+              ]
+            },
+            "columns": {
+              "col": 1
+            },
+            "rows": {
+              "row": 1
+            }
+          }
+        }
+      ],
+      "id": "degree-guard"
+    }
+  ]
+}

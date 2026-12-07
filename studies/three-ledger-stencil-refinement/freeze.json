@@ -1,0 +1,35 @@
+{
+  "cycle": 25,
+  "round": 1,
+  "version": 1,
+  "request": "release of independently sourced grouped stencil transfer under this freeze",
+  "status": "frozen",
+  "contract_sha256": "3a345980fcaecf3c8dbcfc15103163595f0832290f46ba5dc3fc4a5ef27baeba",
+  "nomination_sha256": "d89c0216187894898b44606d4c72bfa46ab5771557403cf30a9974f35c2d3f37",
+  "review_sha256": "3f2458efbf3a9f73ad96a2c10a3a0a37b3341db8500c322957353ce6b899670e",
+  "files": {
+    "contract-v1.md": "3a345980fcaecf3c8dbcfc15103163595f0832290f46ba5dc3fc4a5ef27baeba",
+    "nomination-v1.json": "d89c0216187894898b44606d4c72bfa46ab5771557403cf30a9974f35c2d3f37",
+    "rules-v1.md": "1635926b6aef3841b1629223ec0743eb2c2aad5fff13c95921475a577c07247a",
+    "theorem.md": "7a48084889c78946228a3cd69cb1a1d4fc597157ca20b5d3def40b50c1e5cb7e",
+    "stencil.py": "0ab4f7d3c2bf49f5c718887f2096e98afed9ab6ab25db00089c6c968d27c782e",
+    "cycle_reduce.py": "70869c48222029b457967ff17398811d336eae657a407134750552419a5cd1f6",
+    "native_verify.py": "453fdd0bcf8331087430a56e18909aa2224f0722bfc6daf0da746a1a111ce1fc",
+    "native_compare.py": "5c1c140ca978d8b8e1e7bb12a746b45a0073ed4d9f262bb001676794d9c497df",
+    "run_stencils.py": "8e4e44a182299dcb88ecc08e652e22b5f3b4fd404aff36deab1c5ed8bdec4314",
+    "development.py": "1a83ca80f9a99153aa5a1a8521c95f542951e57da3639396b6b67248b999283e",
+    "development-inputs.json": "dfc0eb366b6b873d00a9d531328b85fa7c4e356596dd8574b6b35199bc84188b",
+    "development-results.json": "4d7d21f078e58bbc520ed49c7061219e4d3925ee89a3838c7a923bd0400d7f0c"
+  },
+  "protocol": "rules-v1.md",
+  "unfamiliar_data_read": false,
+  "development": {
+    "groups": 3,
+    "cases": 15,
+    "joint_scale_queries": 60,
+    "pair_queries": 45,
+    "native_pair_witnesses": 44,
+    "corruption_rejections": 25
+  },
+  "heldout_requested": true
+}
