@@ -6,7 +6,7 @@ Emergent develops candidate mathematical results, counterexamples and executable
 
 | Question | Review status |
 | --- | --- |
-| [Latin-square capacity](studies/latin-witness-capacity/README.md) | Formalization target. The statement includes orders three through five. The archived general proof and solver start at order six. |
+| [Latin-square capacity](studies/latin-witness-capacity/README.md) | Lean-checked exact capacity from order three onward. |
 | [Two-ring repair](studies/two-assigned-ring-repair/README.md) | Formalization target. It covers actual legal swaps, both exact minima and the conditions under which repair is possible. |
 | [Spanning-tree failure capacity](studies/spanning-tree-failure-capacity/README.md) | Focused review candidate. The lower construction uses standard matroid shelling. The proposed contribution is the sharp upper bound under arbitrary rankings and preservation of the first surviving tree. |
 

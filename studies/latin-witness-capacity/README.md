@@ -1,37 +1,78 @@
-# Exact witness capacity of Latin squares
+# Latin-square query capacity
 
-The order-16 table `bose-sixteen` has 256 records `(row, column, symbol)`. An exclusion query accepts a record when all three labels differ. Each record goes to its first accepting query. Both solver and verifier receive the same original table. The solver seeks the longest ordered list in which every query gets an original record. The verifier checks each assignment in menu order. [Table and cases](data/complete-cases.json)
+A Latin square puts each symbol exactly once in each row and column. Treat each cell as a triple of row, column and symbol. A query excludes one label on each axis and accepts a cell if all three labels differ. Each cell goes to its first accepting query. The goal is to put as many productive queries as possible into one ordered menu.
 
-The original solver detects that two left translations of the normalized table give different results in opposite orders, 15 and 8, at label 4. After relabeling a column, that supplies the noncommuting pair needed for an eight-query construction. The solver lifts all eight queries back to the input labels. Its last query uses a fresh ID on each axis and receives `(4,1,11)`. Each of the seven earlier queries rejects that record. Exact replay counts `211, 39, 1, 1, 1, 1, 1, 1` assigned records. The general rank ceiling makes eight optimal. [Original menus and replay](data/complete-scores.json)
+In the addition table modulo three, the query `(0,0,0)` can take cell `(1,1,2)`. The next query `(0,0,*)`, where `*` is a fresh symbol label, can take `(1,2,0)` because the first query rejects that cell. Five more queries can receive distinct cells in the same menu. A solver can certify an ordered menu by giving one such private cell per query. [A larger worked menu](data/latin-example.json)
 
-## Complete Latin squares
+The Lean proof covers the exact capacity of every complete square from order three onward. The group condition permits independent relabeling of the rows, columns and symbols. The proof bounds the number of productive queries by the rank of their evaluations, and it gives explicit private cells attaining the appropriate bound. For the abelian restriction, it encodes the equality patterns of just seven cells over rational scalars or a ring of characteristic two. [Lean proof](../../formal/Publication/LatinProof.lean)
 
-**Review status.** This archived proof and solver cover order six and above. The statement under Lean review asks for the classification from order three. Its small-order coverage and general proof must both pass before promotion.
+The earlier complete-square presentation and executable solver start at order six. The new proof uses the identity row to remove that restriction from the eight-query construction. This formalization covers mathematical correctness for complete squares. The separate archived masked-square study and running-time claims retain their original evidence. [Earlier proof](LATIN-PROOF.md) · [Archived solver](latin_capacity.py) · [Masked-square study](MASK-PROOF.md)
 
-For an explicit Latin square of order at least six, the capacity is **seven exactly when the square is isotopic to an abelian group table**, and eight otherwise. An isotopy independently relabels each of the three axes. The exact solver normalizes the table, tests its translations, and uses Latin division to recover an optimal menu in deterministic quadratic time and space in the table order. [Proof](LATIN-PROOF.md) · [Solver](latin_capacity.py)
+All five research arms solved 16 of 16 masked cases in each of three blocks. This workload showed no advantage from theorem reuse or from Emergent's research procedure. [Matched comparison](data/five-arm-summary.json)
 
-The group-table theorem supplies the seven ceiling on the abelian branch. Its proof transports the equality pattern of seven tail witnesses to a cyclic or elementary abelian reference group, where a scalar identity reduces the rank bound from eight to seven. For explicit group tables, capacity is one at order one, four at order two, seven for abelian groups of order at least three, and eight for nonabelian groups. [Group-table proof](GROUP-PROOF.md) · [Group-table solver](group_capacity.py)
+<!-- BEGIN LEAN CLAIM -->
 
-## At most one table order of erased cells
+## Lean-checked claim
 
-For order n at least six and at most n erasures, capacity remains seven or eight. In the archived order-six example `exact-trade-6-hide`, erasing the four traded cells changes the optimum from eight to seven. The algorithm checks only the surviving cells as potential native witnesses. [Masked cases](data/masked-cases.json.gz)
+```lean
+import Std
 
-Two possible prefix queries with distinct labels on every axis determine six intersections between their different-axis lines. Capacity eight holds exactly when all six intersections are distinct surviving cells and **exactly two of the three opposite free-label pairs agree**. The accepted construction restores the prefix and six tail witnesses. That yields a general quartic algorithm. The solver has a quadratic path for the subclass admitting a same-order abelian completion, which always has capacity seven. Both the ordinary full-memory run and the Emergent run with the archive erased found the criterion independently. [Criterion and proof](MASK-PROOF.md) · [Executable masked solver](masked_capacity.py)
+namespace LatinSpec
 
-## What the five-arm comparison showed
+def Bijective {α β : Type} (f : α → β) : Prop :=
+  (∀ ⦃x y⦄, f x = f y → x = y) ∧ (∀ y, ∃ x, f x = y)
 
-Three independently launched blocks each contained five matched research runs. The arms were an ordinary full-memory model, a ranked iterative control, Emergent with the archive erased, full Emergent, and the ordinary model with the same theorem bundle. Every run scored 16 of 16 on the common frozen masked cases. The 240 exact answers contained 1,770 original witnesses. The research cutoffs were enforced and all scoring used the submissions present at cutoff. The ranked iterative arm met its registered fidelity checks. The equal coverage supplies no measured advantage from theorem access or from the Emergent procedure on this workload. [Five-arm scores](data/five-arm-summary.json)
+structure Square (n : Nat) where
+  entry : Fin n → Fin n → Fin n
+  rowBijective : ∀ r, Bijective (entry r)
+  colBijective : ∀ c, Bijective (fun r => entry r c)
 
-The complete-square result separately passed 13 independently selected cases and 100 native witnesses, including independent exhaustive search for three order-six inputs. The sparse-case replay can recheck the frozen outputs with the executable from the archive-erasure arm and a separate exact search at order six. The replay does not rerun model research. The result concerns these explicit input families. External priority and runtime advantage over the strongest alternative construction remain open.
+/-- Each axis independently reserves the fresh ID `none`. -/
+structure Query (n : Nat) where
+  row : Option (Fin n)
+  col : Option (Fin n)
+  symbol : Option (Fin n)
 
-## Reproduce
+abbrev Cell (n : Nat) := Fin n × Fin n
 
-From the repository root, using Python 3.10 or later.
+def accepts {n : Nat} (L : Square n) (q : Query n) (w : Cell n) : Prop :=
+  q.row ≠ some w.1 ∧ q.col ≠ some w.2 ∧ q.symbol ≠ some (L.entry w.1 w.2)
 
-```sh
-cd studies/latin-witness-capacity
-python3 -B complete_replay.py verify data/complete-cases.json python3 -B latin_capacity.py
-python3 -B masked_replay.py
+/-- Every menu position is first accepting on its original private record. -/
+def Productive {n : Nat} (L : Square n) {k : Nat} (menu : Fin k → Query n)
+    (privateRecord : Fin k → Cell n) : Prop :=
+  (∀ i, accepts L (menu i) (privateRecord i)) ∧
+  (∀ i j, i < j → ¬ accepts L (menu i) (privateRecord j))
+
+def Attainable {n : Nat} (L : Square n) (k : Nat) : Prop :=
+  ∃ (menu : Fin k → Query n) (privateRecord : Fin k → Cell n),
+    Productive L menu privateRecord
+
+structure AbelianLaw (n : Nat) where
+  add : Fin n → Fin n → Fin n
+  zero : Fin n
+  neg : Fin n → Fin n
+  assoc : ∀ x y z, add (add x y) z = add x (add y z)
+  comm : ∀ x y, add x y = add y x
+  zero_add : ∀ x, add zero x = x
+  neg_add : ∀ x, add (neg x) x = zero
+
+def AbelianIsotope {n : Nat} (L : Square n) : Prop :=
+  ∃ (G : AbelianLaw n) (row col symbol : Fin n → Fin n),
+    Bijective row ∧ Bijective col ∧ Bijective symbol ∧
+      ∀ r c, symbol (L.entry r c) = G.add (row r) (col c)
+
+def ExactCapacity {n : Nat} (L : Square n) (k : Nat) : Prop :=
+  Attainable L k ∧ ∀ j, Attainable L j → j ≤ k
+
+def statement : Prop :=
+  ∀ (n : Nat) (L : Square n), 3 ≤ n →
+    (AbelianIsotope L → ExactCapacity L 7) ∧
+    (¬ AbelianIsotope L → ExactCapacity L 8)
+
+end LatinSpec
 ```
 
-The dimension-three ceiling is an instance of the skew Hamming set-pair bound. Group verification and partial Latin embeddings supply related algebraic controls and context. The exact witness menus and the criterion for their survival are the results of this study. [Skew Hamming bound](https://arxiv.org/abs/2607.17261) · [Constructive group verification](https://eccc.weizmann.ac.il/report/2023/195/) · [Latin trades and group embeddings](https://users.monash.edu.au/~iwanless/papers/groupembedJAC.pdf)
+[Independent scope and significance review](../../formal/reviews/latin-capacity.json)
+
+<!-- END LEAN CLAIM -->
