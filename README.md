@@ -19,6 +19,7 @@ This repository publishes mathematical results and algorithms developed with Eme
 | How many ranked backup trees can be first to survive a set of failed links? | [Spanning-tree failure capacity](studies/spanning-tree-failure-capacity/README.md) gives the exact cographic h-vector bound and preserves the original weighted winner. |
 | Can quotas that each preserve whole-unit dispatch force fractional units together? | [Dispatch quota refinement](studies/dispatch-quota-refinement/README.md) identifies the least exact denominator and the two-cycle obstruction. |
 | How many whole-unit shipment plans can become cheapest when a few lanes are fixed? | [Ranked shipment faces](studies/ranked-shipment-faces/README.md) combines an exact h-vector capacity law with native integral reconstruction. |
+| How hard is it to withdraw the fewest routes needed to rule out eight productive reserve scenarios? | [Minimum reserve withdrawals](studies/minimum-reserve-withdrawals/README.md) proves NP-completeness and gives checkable original lower-budget certificates. |
 
 ## Try a check
 

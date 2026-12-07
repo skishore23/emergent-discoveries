@@ -1,0 +1,21 @@
+{
+  "number": 1,
+  "version": 1,
+  "decision": "VERIFIED",
+  "status": "VERIFIED",
+  "verdict": "VERIFIED",
+  "certification_decision": "VERIFIED",
+  "freeze_sha256": "ff22f7f4e8140f81b58e30cb994c3a84e2dda7a32ef7302e49549ae1f5b28030",
+  "solver_sha256": "64a604357d33bb7ec11f922416a4f6b2e8bed29ae4008d60b761ffc6054846c3",
+  "packet_sha256": "a5616b4821ec8a9d56f4d7b4637991c700c2af2b8edab89cb11a12174db6dd71",
+  "catalogue_configurations": 11,
+  "vertex_cover_transfer_configurations": 11,
+  "full_native_optimum_configurations": 17,
+  "native_exact_positive_optima": 14,
+  "original_lower_certificate_nodes": 203,
+  "mutations_rejected": 44,
+  "malformed_or_limit_refusals": 7,
+  "measured_headroom_over_strongest_controls": null,
+  "account_charges": null,
+  "decision_scope": "Native inverse withdrawal theorem and bidirectional graph optimum transfer. Scientific procedure and timing superiority remain untested."
+}
