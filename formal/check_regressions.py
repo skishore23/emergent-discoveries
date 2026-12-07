@@ -34,6 +34,12 @@ cases = (
         "unapproved transitive axioms: [sorryAx]",
     ),
     (
+        "trusted compiler shortcuts",
+        "def approved : Prop := 1 = 1\ntheorem result : approved := by unfold approved; native_decide",
+        False,
+        "unapproved transitive axioms",
+    ),
+    (
         "false named period",
         "def approved : Prop := Publication.OrbitRegression.badUniversalClaim\n"
         "theorem result : Publication.OrbitRegression.counterexample := "
