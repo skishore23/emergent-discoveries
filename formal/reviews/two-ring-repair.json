@@ -1,0 +1,38 @@
+{
+  "claim": {
+    "title": "Exact repair for two assigned rings",
+    "study": "studies/two-assigned-ring-repair/README.md",
+    "spec": "formal/Publication/RingSpec.lean",
+    "statement": "RingSpec.statement",
+    "proof": "formal/Publication/RingProof.lean",
+    "theorem": "twoRingRepair",
+    "support": [
+      "formal/Publication/RingReturn.lean"
+    ],
+    "review": "formal/reviews/two-ring-repair.json"
+  },
+  "decision": "APPROVED",
+  "proposer": "Emergent",
+  "statement_reviewer": "Codex independent scope review",
+  "final_reviewer": "Codex independent strict rebuild and scope review",
+  "approved_statement_commit": "990647494e6275b3307ad7a08f27e6c56e2a2ec2",
+  "reviewed_at_utc": "2026-12-07T05:29:13+00:00",
+  "scope": "Exact editability conditions and simultaneous minima for swaps and changed slots, in both mixed and unmixed cases. The quantified competitors are sequential legal original-slot schedules. An attaining schedule touches exactly the changed slots. The parity correction and full-cycle factorization are discharged in Lean.",
+  "significance": "The proof connects original editable swap histories to an exact parity-adjusted optimum, verifies integer reconstruction through compressed runs, and proves the scope left unresolved by the earlier computational replay.",
+  "spec_sha256": "a0b41f0e89cdf36e9d5aec1c6fea01e10ba3b72a310d76387ee6291d20e8d526",
+  "proof_sha256": "074b09b2bd11fd6d556ac18dc3d8aaafafad3ea672ef0d42870d4569027cd65f",
+  "support_sha256": {
+    "formal/Publication/RingReturn.lean": "4fa65d3af6743fcc978493275e99b0c9791603469e9533c32337e0331d8ebc94"
+  },
+  "readme_sha256": "6d43160ed528bb6a556b169ba49991bffa4e90267e9e80f0470467acb2f07cff",
+  "checked_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "excluded_from_formal_scope": [
+    "time and space bounds",
+    "mathematical priority",
+    "research-procedure advantage"
+  ]
+}
