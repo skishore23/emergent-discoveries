@@ -1,0 +1,48 @@
+{
+  "number": 1,
+  "version": 1,
+  "decision": "VERIFIED",
+  "status": "VERIFIED",
+  "verdict": "VERIFIED",
+  "certification_decision": "VERIFIED",
+  "freeze_sha256": "b67b7be3dd77363cce698d5a121d611f071e5c600ed9f18c44c834859afa6813",
+  "solver_sha256": "072e3783ddd67bb4da477a6f9b753bf27b9fd29a960f657f69c0af443ef14d77",
+  "packet_sha256": "5f67e948d85f6f5269f2b58540760fc23e70f7c8c8f0039b3126db470fc6209d",
+  "original_catalogues": 10,
+  "original_query_checks": 289,
+  "reconstructed_original_affine_sets": 163,
+  "ranks": [
+    {
+      "width": 4,
+      "modulus": 4,
+      "threshold": 3,
+      "prime": 5,
+      "spaces": 308,
+      "pairs": 94864,
+      "flats": 30,
+      "indicator_binary_rank": 30,
+      "native_modular_rank": 30
+    },
+    {
+      "width": 3,
+      "modulus": 3,
+      "threshold": 1,
+      "prime": 7,
+      "spaces": 52,
+      "pairs": 2704,
+      "flats": 28,
+      "indicator_binary_rank": 42,
+      "native_modular_rank": 28
+    }
+  ],
+  "forced_original_retained_labels": 86,
+  "retained_rows": 141,
+  "cached_native_deduplicated_rows": 141,
+  "omitted_nonzero_support_rows": 1,
+  "mutations_rejected": 23,
+  "guard_refusals": 7,
+  "measured_headroom": "Theoretical binary-to-odd-field representation size only. Observed retained count tied exact native deduplication in this replay, and feature compilation was slower.",
+  "registration_note": "Two distinct forcing groups share an ID label in the generator; their widths, params, hashes and task records distinguish both. Both were evaluated.",
+  "architecture_or_learning_advantage": null,
+  "account_charges": null
+}

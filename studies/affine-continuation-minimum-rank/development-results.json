@@ -1,0 +1,35 @@
+[
+  {
+    "width": 3,
+    "modulus": 2,
+    "threshold": 1,
+    "prime": 3,
+    "spaces": 52,
+    "pairs": 2704,
+    "flats": 28,
+    "indicator_binary_rank": 29,
+    "native_modular_rank": 28
+  },
+  {
+    "width": 3,
+    "modulus": 3,
+    "threshold": 2,
+    "prime": 7,
+    "spaces": 52,
+    "pairs": 2704,
+    "flats": 14,
+    "indicator_binary_rank": 14,
+    "native_modular_rank": 14
+  },
+  {
+    "width": 4,
+    "modulus": 2,
+    "threshold": 1,
+    "prime": 3,
+    "spaces": 308,
+    "pairs": 94864,
+    "flats": 120,
+    "indicator_binary_rank": 150,
+    "native_modular_rank": 120
+  }
+]
