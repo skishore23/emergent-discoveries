@@ -1,0 +1,84 @@
+{
+  "cycle": 21,
+  "number": 1,
+  "version": 1,
+  "review": "review-01.json",
+  "status": "frozen_request_heldout",
+  "requested_action": "release independent held-out tasks",
+  "heldout_seen": false,
+  "candidate": "cycle21/grouped.py",
+  "ordinary_control": "cycle21/control_flow.py",
+  "native_verifier": "cycle21/native.py",
+  "mathematical_claim": "cycle21/theorem.md",
+  "bounds_and_rules": "cycle21/protocol.md",
+  "workload_and_runner": "cycle21/experiment.py",
+  "development": {
+    "corpus_cases": 69,
+    "proved_flow_controls": 69,
+    "exhaustive_tiny_tables": 193,
+    "explicit_exchange_replays": 4,
+    "rejected_witness_mutations": 5
+  },
+  "files": {
+    "contract-v1.md": {
+      "sha256": "0444f8189523d13762424fbdf9ab023904419213a155a54087bef549e5a58981",
+      "blake3": "18166c36f196cfe075f2cb132302393d92ba2e67c2ef4079dc99d6242fafd561",
+      "bytes": 7183
+    },
+    "cycle21/control_flow.py": {
+      "sha256": "2d69c39b10b80f56bc034a239d7cf42fb198b006039d40de16e3a5f8a8fa04fc",
+      "blake3": "e74ea6e2ea666d87888e75a9165d31cea906982d4819fa836934e400241def98",
+      "bytes": 3599
+    },
+    "cycle21/experiment.py": {
+      "sha256": "99e4891f0cf9dfacb878191a04eee22996634ba2cfea3f166ad1e8119911f520",
+      "blake3": "8c8eef0d802ed88c5288216886f14067a8f52fcd8882fbecb06f2b758db5288c",
+      "bytes": 9553
+    },
+    "cycle21/grouped.py": {
+      "sha256": "7db2c024af49a26c79af17edc408d6cb27dcb0ae5dac2e360dc076a953b60bc8",
+      "blake3": "b4756c4513705c82b605882c2b090c6012e896ddb7b092a46e260e76b575bab7",
+      "bytes": 3810
+    },
+    "cycle21/model.py": {
+      "sha256": "9eb5518e2377f911cdb721f24e411e3cf788a037c5354c020f6c5284f80c2656",
+      "blake3": "0178401c16e762f3cdfd0ffe6d893f94b9252b0b4991559a5e9907dc066876ea",
+      "bytes": 2835
+    },
+    "cycle21/native.py": {
+      "sha256": "800c97b013583fa5f326a8960c9145724cdd545ec9ae093d535105a4dfa79138",
+      "blake3": "e3f4364a6c0182385aa36abfa93f58034e41a1db0b54c681b6f0c62efe851ba1",
+      "bytes": 4809
+    },
+    "cycle21/protocol.md": {
+      "sha256": "500f30473a9377661efdc69bd340dd79a5a9481fe0eb74d837bba5e974df7f07",
+      "blake3": "3b53cc0ebe6122a1de68f71c6facfa546e2fed3bc1b774e0172a22a56606f48f",
+      "bytes": 3522
+    },
+    "cycle21/theorem.md": {
+      "sha256": "75491f93625d122a6e795fc5a0a761c6e745c3716b002fa31f473b0395810d37",
+      "blake3": "f738bf2c41b5d433f116d1ce6122ab07a97efed44d5f57d7021ad09bdd963b0a",
+      "bytes": 10897
+    },
+    "development/checks.json": {
+      "sha256": "d7ac25f702a8f92e700c6d8ba6999a1edc34afa0f984aeaa38ef7107a77f4af6",
+      "blake3": "e347b167d4a23c7e26d275ac7eba86058ff07b565ac220f61e1ace337e2008f4",
+      "bytes": 31195
+    },
+    "development/summary.json": {
+      "sha256": "8ae92725ed0e41e5b91fc317fbaab3882b25f272a4f884859fdc4422b7603b6d",
+      "blake3": "57a08e316bb218121cdf2d600ef9d7ba10f1eb596a84b65cf6479139611ea711",
+      "bytes": 548
+    },
+    "development/witnesses.json": {
+      "sha256": "1ec2f0d0fb1c3f064b182a130d7f46c372b0ab5ef71dcf916ec2c0a7867e0112",
+      "blake3": "d27fb0206b33edd56586ba306bc37554d6371cdf75d918290c0b2032f67d8485",
+      "bytes": 43488
+    },
+    "nomination.json": {
+      "sha256": "84c96b23b7a44ded965546ae0e7924157038eef6668f57c72616b1e7a6aae181",
+      "blake3": "e6695b552792800efb6985ec8b80f31545c150ab689cb2350e5d2e5ff1db9ec3",
+      "bytes": 1239
+    }
+  }
+}

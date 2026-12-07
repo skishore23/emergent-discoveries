@@ -1,0 +1,16 @@
+{
+  "schema": "emergent-nomination-v1",
+  "cycle": 21,
+  "nomination": 1,
+  "revision": 1,
+  "status": "submitted_for_development_only_review",
+  "title": "Exact fixed-slot capacity of binary periodic transportation",
+  "contract": "contract-v1.md",
+  "domain": "Periodic two-state batch routing with exact whole-unit transition counts",
+  "hypothesis": "The maximum fixed-slot count equals the smaller of the batch size and the minimum nonpreferred link count over all odd switching words. An optimal native realization has only one- and two-period routes and any residual two-period routes share one switching word.",
+  "new_consequence": "A group-valued obstruction predicts the exact integer objective deficit after composing balanced native transportation lifts, with a matching native optimum concentrated in transpositions.",
+  "falsifier": "A guarded balanced table whose exact original fixed-slot optimum differs, or a failure of optimum reconstruction in original named slots.",
+  "ordinary_control": "Exact cut-open two-origin integral shared-capacity flow, independent tiny native enumeration, and direct parity separation.",
+  "requested_review": "signed development-only admission",
+  "candidate_executable_written": false
+}

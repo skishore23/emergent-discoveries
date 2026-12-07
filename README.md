@@ -32,6 +32,7 @@ This repository publishes mathematical results and algorithms developed with Eme
 | What does a plane embedding reveal about parity lift when vertex degrees are odd? | [Plane parity boundaries](studies/plane-parity-boundaries/README.md) gives the exact joint dual correction and reconstructs native witnesses from directed dual circuits. |
 | When can named symbols exchange a whole unit without changing row or column totals? | [Native symbol exchange](studies/native-symbol-exchange/README.md) gives the exact integer order and connects unit exchange to the complete Latin 7/8 witness classification. |
 | Which exact penalties can occur above the best named assignment? | [Assignment penalty levels](studies/assignment-penalty-levels/README.md) uses capped terminal cut profiles for exact cost decisions and returns original assignments. |
+| How many named units can return to themselves after a periodic sequence of exact two-state transfers? | [Binary periodic transportation](studies/binary-periodic-transport/README.md) derives a sharp odd-cycle bound, forced aggregate routes and grouped named reconstruction. |
 
 ## Try a check
 

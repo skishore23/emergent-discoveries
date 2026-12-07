@@ -1,0 +1,40 @@
+{
+  "round": 1,
+  "number": 2,
+  "decision": "ACCEPT_FREEZE",
+  "status": "FROZEN",
+  "time_utc": "2026-12-07T03:10:09.525603+00:00",
+  "reviewer_role": "Codex independent mathematical and original decision coordinator",
+  "heldout_opened": false,
+  "freeze_sha256": "21fe29510abc946f967a038a0ca3a9177f2c2639e5380bed973f13d4dc549557",
+  "seed": 2107629,
+  "independent_sha256": {
+    "development.py": "1fb6f430963edc9352f90768753f7d765afcfcaa4f85c69c0982a49b6cd3b0f8",
+    "local_guard.py": "00110db0583efb4ed508caeec7d1f76c213196bce82fe3a7d9eb0439d019652a",
+    "periodic_cases.py": "117be212e05fc11d68b2229506bd87b10b3d2e01c910d4b18198ec4672410ba0",
+    "periodic_reference.py": "2c860a9504b6d72e0eed860caa1281384f340dbee81fdad7e2e082ee85f4b918",
+    "periodic_score.py": "fdb172cc3d16d66bfafa94050d49e1c069ea5aaf1d9c41340769bd728854807b"
+  },
+  "registered_groups": [
+    "zero and one live state",
+    "a common odd orbit and distinct odd types",
+    "mixed rewiring with imbalance",
+    "rotation and state gauge relabelings",
+    "original sampled named permutations",
+    "many compressed route components",
+    "long periods and counts with 60 decimal digits"
+  ],
+  "budget": {
+    "cases_max": 40,
+    "periods_max": 63,
+    "batch_size_bits_max": 240,
+    "independent_expand_at_most": 6,
+    "original_named_composition_work_max": 2000000,
+    "z3_timeout_milliseconds": 4500,
+    "independent_wall_seconds": 120,
+    "sampled_rss_limit_kib": 524288
+  },
+  "controls": "Separate original named wirings, sparse exact integer and rational two-origin models, established direct odd-cycle criterion, and original interval/forced-route replay. Long bulk cases use independent exact parity bounds and native interval certificates; native flow results there are mandatory only where registered.",
+  "decision_rule": "All guarded candidates must attain the exact optimum and reproduce the original transition counts and named slot bijections. Full integer/real and exhaustive checks are required where each is registered. Tight odd words determine the entire aggregate orbit multiset. Ordinary scalar equality is expected. No claim of novelty, causal discovery advantage or universal speed superiority.",
+  "worker_suite_after_freeze": "../control/heldout-packet.json"
+}
