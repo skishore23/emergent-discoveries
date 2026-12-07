@@ -31,6 +31,7 @@ This repository publishes mathematical results and algorithms developed with Eme
 | Can universal parity lift be hard even when each cut's worst disclosure is easy? | [Parity-dispatch hardness](studies/parity-dispatch-hardness/README.md) proves coNP-completeness on simple bipartite networks and lifts a MAX-CUT obstruction to original arc bits. |
 | What does a plane embedding reveal about parity lift when vertex degrees are odd? | [Plane parity boundaries](studies/plane-parity-boundaries/README.md) gives the exact joint dual correction and reconstructs native witnesses from directed dual circuits. |
 | When can named symbols exchange a whole unit without changing row or column totals? | [Native symbol exchange](studies/native-symbol-exchange/README.md) gives the exact integer order and connects unit exchange to the complete Latin 7/8 witness classification. |
+| Which exact penalties can occur above the best named assignment? | [Assignment penalty levels](studies/assignment-penalty-levels/README.md) uses capped terminal cut profiles for exact cost decisions and returns original assignments. |
 
 ## Try a check
 

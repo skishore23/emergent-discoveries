@@ -1,0 +1,61 @@
+{
+  "number": 3,
+  "round": 1,
+  "version": 1,
+  "status": "VERIFIED",
+  "decision": "CERTIFIED_EXACT_ASSIGNMENT_AND_BOUNDED_CUT_TRANSPORT",
+  "freeze_sha256": "681e0ace88b3b3b7be8d042752566a29101f42177c2b8d9b88225ba4d94734e3",
+  "packet_sha256": "8c92c347353ad7b5ce863c0904aca62c9084aac746a0cceea96c555433629611",
+  "researcher_packet_sha256": "d2b463eef80d698399cebafebe96f0f70cf4c17e48331032f297870f95734f4e",
+  "assignments": 19,
+  "bounded_demand_checks": 298,
+  "exact_level_checks": 119,
+  "guard_refusals": 4,
+  "infeasible_assignments": 2,
+  "literal_directed_terminal_cuts": 99,
+  "networks": 12,
+  "original_matching_witnesses": 124,
+  "original_network_lifts": 134,
+  "pairwise_connectivity_blind_to_joint_gap": true,
+  "z3_version": "4.16.0",
+  "independent_mechanism_counts": {
+    "profile": {
+      "cut_precomputation_calls": 3574,
+      "paid_nodes": 659,
+      "paid_vectors": 204,
+      "cut_queries": 204,
+      "route_calls": 45,
+      "cache_hits": 0
+    },
+    "cached-flow": {
+      "cut_precomputation_calls": 0,
+      "paid_nodes": 659,
+      "paid_vectors": 204,
+      "cut_queries": 0,
+      "route_calls": 204,
+      "cache_hits": 0
+    }
+  },
+  "distinguishing_original_example": {
+    "joint-cut-tight": {
+      "joint_terminal_cut": 1,
+      "named_route_for_supply_1_1_and_demand_1_1": null
+    },
+    "joint-cut-ample": {
+      "joint_terminal_cut": 2,
+      "named_route_for_supply_1_1_and_demand_1_1": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2
+      ]
+    }
+  },
+  "scope": "Exact bounded assignment and directed terminal equivalence, official verification only. Conventional reuse matched every native decision and required fewer total max-flow calls. No method, novelty or discovery advantage inferred.",
+  "actual_account_charges": null
+}

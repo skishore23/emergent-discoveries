@@ -1,0 +1,42 @@
+{
+  "round": 1,
+  "number": 2,
+  "decision": "ACCEPT_FREEZE",
+  "status": "FROZEN",
+  "time_utc": "2026-12-07T02:57:36.444646+00:00",
+  "reviewer_role": "Codex independent mathematical and original decision coordinator",
+  "heldout_opened": false,
+  "freeze_sha256": "681e0ace88b3b3b7be8d042752566a29101f42177c2b8d9b88225ba4d94734e3",
+  "seed": 20194367,
+  "independent_sha256": {
+    "assignment_cases.py": "a6a556d0dd2e06bb0b4e0e413a29e1e63de19a17ec60d44d7c3f022c9a301b93",
+    "assignment_reference.py": "c921ee9886961357bf42deb0e620aa8a5fb5cde47297ece00403dcc38995795e",
+    "assignment_score.py": "d064181cc921a50711da0d4c10fa22a1995def851fbb1dd4f0bdad1e365dc598",
+    "development.py": "aec5ac0d9078f79509bde0cf140ade971d8763de6416fd0b44beb896267ff595",
+    "local_guard.py": "00110db0583efb4ed508caeec7d1f76c213196bce82fe3a7d9eb0439d019652a"
+  },
+  "registered_groups": [
+    "joint directed capacity versus individually feasible pairwise routing",
+    "equal profiles across subdivision and parallel capacities",
+    "asymmetric saturated threshold",
+    "disconnected and zero/empty boundaries",
+    "assignment shared-cut conflict",
+    "ample disjoint capacity",
+    "parallel signed ties and original anchors",
+    "separately infeasible original assignments",
+    "signed prices",
+    "guard and budget refusals"
+  ],
+  "budget": {
+    "native_assignment_product_max": 200000,
+    "network_vertex_max": 12,
+    "balanced_demand_enumeration_work_max": 200000,
+    "z3_timeout_milliseconds": 3000,
+    "max_case_wall_seconds": 15,
+    "independent_wall_seconds": 120,
+    "sampled_rss_limit_kib": 524288
+  },
+  "controls": "Exact fresh native Z3 4.16.0 and original named assignment enumeration, anchor and nonnegative price replay, cached residual max-flow on the same paid choices, direct directed shore enumeration and separate native max-flow.",
+  "decision_rule": "All required cases must agree in every exact level, validated original matching, optimum potential, directed capped cut and bounded demand witness. Four separate out-of-scope cases must report a guard refusal. No comparative or mathematical priority claim.",
+  "worker_suite_after_freeze": "../control/heldout-packet.json"
+}

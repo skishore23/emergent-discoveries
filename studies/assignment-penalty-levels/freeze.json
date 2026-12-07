@@ -1,0 +1,43 @@
+{
+  "cycle": 20,
+  "version": 1,
+  "stage": "freeze",
+  "requested_review": "signed freeze approval and independent held-out release",
+  "development_review": "../control/review-01.json",
+  "nomination_sha256": "77b198edb5edf27544b66ee53ee99e381d8917cb0ad5a1576ab136888bf06b42",
+  "contract_sha256": "869d3478721914d6edc94909485790bb67468cf40b6e6a0ff09282c211394a19",
+  "sha256": {
+    "nomination.json": "77b198edb5edf27544b66ee53ee99e381d8917cb0ad5a1576ab136888bf06b42",
+    "contract-v1.md": "869d3478721914d6edc94909485790bb67468cf40b6e6a0ff09282c211394a19",
+    "proof.md": "745ce65a80eba44869feffc7ef057200f0f5a802e64f016f122a16eaafe78949",
+    "solver.py": "d43ebde54976f3de70813fecc5af9bbada36d6b897bb91988c47a5dda53b88e0",
+    "verify.py": "68eb984e728c09894d98bb0fe65a8c87c700200492c6eaf9e7c662a5f8c0b688",
+    "run.py": "0a61d52cbd94f1602efc946371fa28e1e9d5e8d6d78c710671c2fc82352256a5",
+    "measure.py": "616d78740556e11bf635e35b96848f69583f3a66f794349a68f87ce4795f22f4",
+    "reproduce.md": "307eb0c00bcfe37e92e7d2a92f21e31a5382da359d2d3accce32a3cb99f41374",
+    "resources.md": "e294061b1a0301a6426c9d0850317c6a09f45957b4b769d2ecf03eb6c7d77c1f",
+    "development.json": "fc3f8100fb038a6f8fbf3213a90c1cc515fb244e70fd0f1dab943be66d70950b",
+    "development-run/ledger.json": "60ed041c0bb0c3bdc05414ad5f3e54365c6624870994dcf7cc504ae80a5ae045",
+    "development-run-02/ledger.json": "2eb1d161411cd943ada9955f788aa04da9c2c5cb36c69a41d84b838048780eb5"
+  },
+  "entrypoint": "/opt/homebrew/bin/python3.13 -B run.py <suite.json> <new-output-directory>",
+  "input_schema": "reproduce.md",
+  "candidate": "solver.py profile",
+  "comparison": [
+    "solver.py reuse",
+    "verify.py native"
+  ],
+  "verifier": "verify.py verify",
+  "resources": "resources.md",
+  "decision_rules": "reproduce.md",
+  "development": {
+    "checked_cases": 9,
+    "exact_original_assignment_cases": 5,
+    "directed_network_cases": 4,
+    "verified_imbalances": 52,
+    "preliminary_failed_instrumentation_ledger": "development-run/ledger.json",
+    "ledger": "development-run-02/ledger.json",
+    "advantage_claim": false
+  },
+  "held_out_accessed": false
+}
