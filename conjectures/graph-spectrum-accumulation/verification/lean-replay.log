@@ -40,3 +40,40 @@ Building MetricProof
 'SpectralAccumulation.quantitativeOfTardif' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SpectralAccumulation.scopeOfTardif' depends on axioms: [propext, Classical.choice, Quot.sound]
 Separate kernel replay passed for MetricProof
+Building ConeSeparation
+'SpectralAccumulation.strictConeSeparation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Separate kernel replay passed for ConeSeparation
+Building Accumulation
+def SpectralAccumulation.scopeStatement : Prop :=
+∀ (G : AsymptoticSpectrumGraphs.Graph),
+  (∃ a b, G.graphᶜ.Adj a b) ↔
+    ∃ H,
+      AsymptoticSpectrumDistance.ConvergesTo H G ∧
+        (∀ (i : ℕ), 0 < AsymptoticSpectrumDistance.asympSpecDistance (H i) G) ∧
+          ∀ (i j : ℕ), i ≠ j → 0 < AsymptoticSpectrumDistance.asympSpecDistance (H i) (H j)
+SpectralAccumulation.finiteGraphAccumulation : SpectralAccumulation.scopeStatement
+'SpectralAccumulation.finiteGraphAccumulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Separate kernel replay passed for Accumulation
+Building DensitySpec
+Separate kernel replay passed for DensitySpec
+Building ShiftRank
+'SpectralAccumulation.shiftPowerRankLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralAccumulation.shiftSpectralLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Separate kernel replay passed for ShiftRank
+Building CanonicalExtension
+'SpectralAccumulation.canonicalExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralAccumulation.canonicalOnFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Separate kernel replay passed for CanonicalExtension
+Building ShiftFiniteBound
+'SpectralAccumulation.shiftFiniteBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Separate kernel replay passed for ShiftFiniteBound
+Building DensityCounterexample
+def SpectralAccumulation.densityCounterexampleStatement : Prop :=
+∀ (G : AsymptoticSpectrumGraphs.Graph),
+  1 / 2 ≤
+    AsymptoticSpectrumDistance.asympSpecDistanceInf (SpectralAccumulation.shiftConfusability 5)
+      (AsymptoticSpectrumInfiniteGraphs.graphToInfiniteGraph G)
+SpectralAccumulation.finiteGraphsNotDense : SpectralAccumulation.densityCounterexampleStatement
+'SpectralAccumulation.shiftConfusabilityCountable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralAccumulation.finiteGraphsNotDense' depends on axioms: [propext, Classical.choice, Quot.sound]
+Separate kernel replay passed for DensityCounterexample

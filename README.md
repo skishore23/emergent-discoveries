@@ -6,7 +6,8 @@ Emergent develops candidate mathematical results, counterexamples and executable
 
 | Question | Review status |
 | --- | --- |
-| [Finite graphs as limits in asymptotic spectrum distance](conjectures/graph-spectrum-accumulation/README.md) | Conjecture with a proof draft and exact finite replay. Independent proof review and Lean verification are pending. |
+| [Finite-graph accumulation in asymptotic spectrum distance](conjectures/graph-spectrum-accumulation/README.md) | Research checkpoint for Problem 7.4. The qualitative classification passes separate kernel replay. The stronger quantitative Lean comparison assumes Tardif’s formula. |
+| [Finite-graph density in asymptotic spectrum distance](conjectures/graph-spectrum-accumulation/DENSITY.md) | Research checkpoint for Problem 7.3. A countable counterexample at distance at least one half from every finite graph passes kernel replay. Independent publication review is pending. |
 | [Shannon capacity of the seven-cycle](conjectures/seven-cycle-capacity/README.md) | Exact computational certificate for a 700-coordinate code. Full Lean proof and outside reproduction are pending. [Replay](conjectures/seven-cycle-capacity/reproduction/README.md) · [Manuscript](conjectures/seven-cycle-capacity/reproduction/MANUSCRIPT.md) |
 | [Latin-square capacity](studies/latin-witness-capacity/README.md) | Lean-checked exact capacity from order three onward. |
 | [Two-ring repair](studies/two-assigned-ring-repair/README.md) | Lean-checked feasibility and simultaneous exact minima for swaps and changed slots. |

@@ -24,7 +24,8 @@ echo "Mathlib $mathlib"
 lake env lean --version
 
 for module in ConeSpec ConeProof FiniteCover PowerSpec PowerProof RateSpec RateProof \
-    PointSpec PointProof MetricSpec MetricProof; do
+    PointSpec PointProof MetricSpec MetricProof ConeSeparation Accumulation \
+    DensitySpec ShiftRank CanonicalExtension ShiftFiniteBound DensityCounterexample; do
   echo "Building $module"
   lake env lean -DwarningAsError=true --root="$sources" \
     -o "$scratch/$module.olean" "$sources/$module.lean" | tee "$scratch/$module.log"

@@ -1,8 +1,11 @@
-# Conjecture: Every finite noncomplete graph is an accumulation point in asymptotic spectrum distance
+# Conjecture: Quantitative cone separation in asymptotic spectrum distance
 
-The proposed answer to de Boer, Buys, and Zuiddam’s Problem 7.4 uses generalized Mycielski cones. Lean kernel replay verifies the uniform upper bound, convergence, and the isolated-case inequality in the authors’ graph model. The exact lower bound and full classification are verified conditional on Tardif’s fractional chromatic formula. Formalizing strict separation and obtaining independent review remain publication requirements. [Original problem](https://arxiv.org/html/2404.16763v2#S7)
+This research checkpoint includes pinned Lean source and separate kernel replay for two qualitative results in the graph model of de Boer, Buys, and Zuiddam. Independent publication review is pending. [Original questions](https://arxiv.org/html/2404.16763v2#S7)
 
-[Manuscript draft](MANUSCRIPT.md) · [Proof and priority audit](AUDIT.md) · [Approximation analysis](APPROXIMATION.md) · [Lean source and kernel replay](verification/README.md)
+- **Problem 7.4.** The empty graph and the class of nonempty complete graphs are the only isolated finite classes modulo asymptotic equivalence. The qualitative Lean proof uses strict cone separation without an assumption on the exact fractional chromatic increment. [Manuscript](MANUSCRIPT.md) · [Lean proof](verification/Accumulation.lean)
+- **Problem 7.3.** The complement of the categorical product of $K_5$ with the countable shift graph lies at distance at least $1/2$ from every finite graph. [Manuscript](DENSITY.md) · [Lean proof](verification/DensityCounterexample.lean)
+
+The stronger quantitative comparison below uses Tardif’s exact formula as an explicit Lean hypothesis. [Proof and priority audit](AUDIT.md) · [Approximation analysis](APPROXIMATION.md) · [Verification and replay](verification/README.md)
 
 ## Worked example
 
