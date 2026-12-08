@@ -19,6 +19,13 @@ The public example checker verifies the conflicts among the four displayed words
 
 The full replay rejected five mutations covering the blocker, the parity guard, the shared side book, and terminal separation. The complete certificate has a standalone replay using pinned upstream data. [Reproduction package](reproduction/README.md) · [Manuscript](reproduction/MANUSCRIPT.md)
 
+## Fifth-power search checkpoint
+
+A separate search for 368 words in five coordinates reached 367.
+Its worked 366-word example gives a starting code whose axial
+counts rule out every coordinate image of the shared core.
+[Search scope and standalone replay](fifth-power/README.md)
+
 ## Attribution
 
 The comparison and outer layout come from Alexander LaVerdi's pinned certificate. The construction uses product methods of Yu Gao, Pjotr Buys, Sven Polak, Jeroen Zuiddam, and Ravi Tandon, and the mixed-port separation framework implemented by Zach Sparks. Emergent contributed the paired repair, its guarded family, and an executable native replay of the candidate. [LaVerdi certificate](https://github.com/alexanderlvdi/verified-results/tree/c46e51b3626e2715a30a9e473239b3e1e921883b/19-shannon-capacity-c7) · [Gao](https://arxiv.org/abs/2607.27869) · [Buys–Polak–Zuiddam](https://arxiv.org/abs/2607.29681) · [Tandon](https://arxiv.org/abs/2608.30273) · [Sparks formalization](https://github.com/zpsparks2026/falsifai-c7-shannon-capacity/tree/d14e29922f5be45fedf54bc7a8b03427dbcdaa0a)
