@@ -87,5 +87,14 @@
       "formal/Publication/ChronologicalReplay/LinearRows.lean"
     ],
     "review": "formal/reviews/chronological-replay-memory.json"
+  },
+  {
+    "title": "One-cross recovery entropy and four native graph bounds",
+    "study": "studies/recovery-entropy-certificates/README.md",
+    "spec": "formal/Publication/RecoveryEntropy/Spec.lean",
+    "statement": "RecoveryEntropy.statement",
+    "proof": "formal/Publication/RecoveryEntropy/Proof.lean",
+    "theorem": "RecoveryEntropy.result",
+    "review": "formal/reviews/recovery-entropy-certificates.json"
   }
 ]

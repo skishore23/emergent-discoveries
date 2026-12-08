@@ -12,6 +12,7 @@ Emergent develops candidate mathematical results, counterexamples and executable
 | [Two-ring repair](studies/two-assigned-ring-repair/README.md) | Lean-checked feasibility and simultaneous exact minima for swaps and changed slots. |
 | [Finite shared-state replay](studies/finite-shared-state-replay/README.md) | Lean-checked exact joint error with free or calibrated marginals. |
 | [Exact memory for chronological replay](studies/chronological-replay-memory/README.md) | Lean-checked minimum for every finite schedule in the model. Three hidden states if no half-turn precedes another operation, four otherwise. |
+| [Recovery entropy certificates](studies/recovery-entropy-certificates/README.md) | Lean-checked general recovery inequality and four native graph upper bounds. |
 | [Spanning-tree failure capacity](studies/spanning-tree-failure-capacity/README.md) | Focused review candidate. The lower construction uses standard matroid shelling. The proposed contribution is the sharp upper bound under arbitrary rankings and preservation of the first surviving tree. |
 
 [Lean-checked claims](formal/README.md) · [Pending specifications](formal/PENDING.md) · [Publication rules](formal/CONTRIBUTING.md) · [Research archive](archive/README.md)

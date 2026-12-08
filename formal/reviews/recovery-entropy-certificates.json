@@ -1,0 +1,21 @@
+{
+  "decision": "APPROVED",
+  "proposer": "Codex / root formal implementation and specialist literature-review construction",
+  "statement_reviewer": "Independent Codex graph and scope review / general_scope_review",
+  "final_reviewer": "Independent Codex proof and significance review / general_release_review",
+  "approved_statement_commit": "63c8c175c32621a536848592a889d6b64d7d9017",
+  "claim": {
+    "title": "One-cross recovery entropy and four native graph bounds",
+    "study": "studies/recovery-entropy-certificates/README.md",
+    "spec": "formal/Publication/RecoveryEntropy/Spec.lean",
+    "statement": "RecoveryEntropy.statement",
+    "proof": "formal/Publication/RecoveryEntropy/Proof.lean",
+    "theorem": "RecoveryEntropy.result",
+    "review": "formal/reviews/recovery-entropy-certificates.json"
+  },
+  "spec_sha256": "ea7dc6b2fd693db12a2c20c2991084fcf048d7ddcc911d7aa6d1bd6ed48bdc20",
+  "proof_sha256": "11ae79ae504b697fecfe094b8f76b93bb09f8ee3b96f5d9e101380876a696624",
+  "readme_sha256": "4f458691aa37b2727bc0a1ae49ca74506cc552cfafbb3b4d7bbae56c3ee5248b",
+  "scope": "The general theorem uses a preserving involution and verifies parallel idempotence for symmetric neighborhood relations. The four native upper bounds are 38, 146, 34 and 39 on the antipodal folded 7-cube, antipodal folded 9-cube, Conway Hoffman–Singleton graph and sourced Gewirtz matrix. The graph data, involutions and exact recovery masks were independently checked. The all-dimension shadow construction is a reviewed written proof draft with separate formalization pending.",
+  "significance": "The four bounds improve the documented vertex-cover endpoints 42, 163, 35 and 40. The rule combines native closure and one submodular inequality, so the advance is a verifiable structural certificate rather than an improvement over the full Shannon relaxation. The coding consequences are bounds from a separate mathematical lift. Exact storage, priority and generic Shannon sufficiency are not asserted."
+}
