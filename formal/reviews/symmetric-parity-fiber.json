@@ -1,0 +1,31 @@
+{
+  "decision": "APPROVED",
+  "proposer": "Emergent Grand Research Mission / Cycles 41, 45, 47 and 49",
+  "statement_reviewer": "Codex coordinator / independent native scope review of Cycle 45 and the public statement pin",
+  "final_reviewer": "Codex coordinator / separate post-build semantic and significance review",
+  "scope": "The literal input matrix is indexed by all symmetric binary matrices and includes all binary shifts xxᵀ, including x = 0. The upper-triangle encoding is bijective, and the output entries keep the original diagonal row and column orientation, both subset transforms and the strict-upper support difference. All arithmetic and rank are over the binary field. The equality holds for each natural dimension and the public worked example agrees with the literal formula. After public import repackaging, a fresh strict build and separate kernel replay passed on the terminal proof.",
+  "significance": "Zabokritskiy's Proposition 6.1 identifies the native parity matrix and Equation (21) asks for its normalized rank. The invertible fiber and monomial transforms put its full rank into an exact diagonal-fiber matrix with explicit entries. This permits structural study of the inter-fiber blocks while preserving the full original parity problem. The statement proves equality and leaves the asymptotic rank question open.",
+  "approved_statement_commit": "e5829d764edb36cfee5580f91051859b3b1a6ec4",
+  "claim": {
+    "title": "Exact diagonal-fiber rank equivalence for native binary symmetric parity",
+    "study": "studies/symmetric-parity-fiber/README.md",
+    "spec": "formal/Publication/SymmetricParityFiber/Spec.lean",
+    "statement": "Emergent.SymmetricRank.NativeDiagonalFiberRankEquality",
+    "proof": "formal/Publication/SymmetricParityFiber/Proof.lean",
+    "theorem": "Emergent.SymmetricRank.nativeDiagonalFiberRankEquality_proved",
+    "support": [
+      "formal/Publication/SymmetricParityFiber/Cycle47BooleanZeta.lean",
+      "formal/Publication/SymmetricParityFiber/Cycle47NativeFiber.lean",
+      "formal/Publication/SymmetricParityFiber/Cycle49StrictUpper.lean"
+    ],
+    "review": "formal/reviews/symmetric-parity-fiber.json"
+  },
+  "spec_sha256": "c2997e60f9e7e1d89909832aea28cddbe7957f6de8707bcb382766668e855907",
+  "proof_sha256": "3f4517ff1e7e0eba0fdae2822475d890d4c4b73cc51b2d0de5592c91a0b6bdec",
+  "readme_sha256": "f3d00807eaeb7d7dad222981f13e419f5e2161c0e40d4f4a3c15fd9711746a19",
+  "support_sha256": {
+    "formal/Publication/SymmetricParityFiber/Cycle47BooleanZeta.lean": "9eddea7ea9981a89c784cb08c19032e1a6a097b7afdf9c86748631ee2a6f962c",
+    "formal/Publication/SymmetricParityFiber/Cycle47NativeFiber.lean": "9636213566ea3f2226e2334c838a3f19f88dc6efb1b77045d7a0b53b4093e534",
+    "formal/Publication/SymmetricParityFiber/Cycle49StrictUpper.lean": "5ea75e4790b2f69f45b9c42603617256b5ad32c8a09842e6c41bb333d3131adb"
+  }
+}
