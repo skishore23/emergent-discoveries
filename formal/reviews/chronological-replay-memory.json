@@ -1,0 +1,47 @@
+{
+  "claim": {
+    "title": "Exact memory for chronological replay",
+    "study": "studies/chronological-replay-memory/README.md",
+    "spec": "formal/Publication/ChronologicalReplaySpec.lean",
+    "statement": "ChronologicalReplay.Depth.statement",
+    "proof": "formal/Publication/ChronologicalReplayProof.lean",
+    "theorem": "ChronologicalReplay.Depth.result",
+    "support": [
+      "formal/Publication/ChronologicalReplay/AffineChart.lean",
+      "formal/Publication/ChronologicalReplay/DepthBridge.lean",
+      "formal/Publication/ChronologicalReplay/DepthDecision.lean",
+      "formal/Publication/ChronologicalReplay/DepthExclusion.lean",
+      "formal/Publication/ChronologicalReplay/DepthLift.lean",
+      "formal/Publication/ChronologicalReplay/DepthNative.lean",
+      "formal/Publication/ChronologicalReplay/DepthProof.lean",
+      "formal/Publication/ChronologicalReplay/FaceCount.lean",
+      "formal/Publication/ChronologicalReplay/Faces.lean",
+      "formal/Publication/ChronologicalReplay/Geometry.lean",
+      "formal/Publication/ChronologicalReplay/LinearRows.lean"
+    ],
+    "review": "formal/reviews/chronological-replay-memory.json"
+  },
+  "decision": "APPROVED",
+  "proposer": "Emergent research worker, chronological replay study",
+  "statement_reviewer": "Codex independent research coordinator",
+  "final_reviewer": "Codex independent research coordinator",
+  "scope": "Every finite schedule of the specified axis reflection and half-turn, and every real amplitude in (0, 1/2]. The original label is uniform over the two vertical midpoints and (a, 0). Each independent fair mark selects identity or the scheduled map. The exact objective is the joint law of the original label, all chronological marks and the four-valued terminal read. The model permits arbitrary normalized real time-dependent kernels, unused states and only the counted state between stages. The result proves a realization at the stated width and excludes every smaller natural width. The complete theorem, its decision procedure and the printed type were checked in the pinned public build after integrating the original proof.",
+  "significance": "The contribution is a sharp order-sensitive classification over the specified family and a certified schedule decision. It separates exact isolated cut factorizations from the memory needed for the whole chronological law. The nearest ordinary formulations are positive tensor trains and linked nested polygons; Tichavsky and Straka study order dependence of tensor-train dimensions. The exact global ordinary control agrees on disclosed cases. Priority, practical memory savings and a distinct research-workflow advantage remain open.",
+  "approved_statement_commit": "984421ec1cb89262d8ccd3e15df68f5360786304",
+  "spec_sha256": "2b58e9be766c5f437e3e1ef75473f5a16466b47219a775265ebd010f8bed6e2f",
+  "proof_sha256": "f876de237d88495b51b33a8c6da52a12e8b7c0e27325ba948948828486f90ce6",
+  "readme_sha256": "a5159e2b56adb90d04ee2bcfc850bad6fdcfccde7fbc2f35ec467f4c9b259461",
+  "support_sha256": {
+    "formal/Publication/ChronologicalReplay/AffineChart.lean": "9f3ac70b2aa3e50eb4c906299782abaacf24bc6017c40b2ffb7fd286c6e804d2",
+    "formal/Publication/ChronologicalReplay/DepthBridge.lean": "2ddcb91753efde2512156da9694bdd3c65453214381e697c419a76d84b46b85d",
+    "formal/Publication/ChronologicalReplay/DepthDecision.lean": "96be6c66664185cf8ed39d9f1fff13bd12111eae684f894b0286fb3ba76b7e69",
+    "formal/Publication/ChronologicalReplay/DepthExclusion.lean": "f42a7fbc2ed311b88a3d841315bb1f6062fb6df39ef8bd96c101537dcae5791d",
+    "formal/Publication/ChronologicalReplay/DepthLift.lean": "ed234cf18e24f003179b6014a49c453324fbe5c30ca634cfe7dbf0998de06a9d",
+    "formal/Publication/ChronologicalReplay/DepthNative.lean": "69bd3f4c917570f6af3eb16a779f8f124f9ab91fe3312ea003e7c4b4c614871c",
+    "formal/Publication/ChronologicalReplay/DepthProof.lean": "1541faf80069b8fb4f816de78f6884b54774432f3016f540915d396a90b6b39c",
+    "formal/Publication/ChronologicalReplay/FaceCount.lean": "ef68ec4f06a8fede74c13fc265d2c84aab4271ee4a27187ad91777c5626ab3bb",
+    "formal/Publication/ChronologicalReplay/Faces.lean": "ec3b9ac89f61f886089d6516b200827eec29cacbe6a2405e0f1e945a10a9196d",
+    "formal/Publication/ChronologicalReplay/Geometry.lean": "f109610c613982afc8a3484ff502e6974c5e1cd821d81ca7baf89d8164a8c729",
+    "formal/Publication/ChronologicalReplay/LinearRows.lean": "494134d9abfd11b299f0833567b45ba2ba0c88d63f56cced181b781bb7aef510"
+  }
+}

@@ -9,8 +9,11 @@ import Publication.ReplaySpec
 import Publication.ReplayProof
 import Publication.CalibrationSpec
 import Publication.CalibrationProof
+import Publication.ChronologicalReplaySpec
+import Publication.ChronologicalReplayProof
 
 #publication_check latinCapacity : LatinSpec.statement
 #publication_check twoRingRepair : RingSpec.statement
 #publication_check ReplaySpec.result : ReplaySpec.statement
 #publication_check CalibrationSpec.result : CalibrationSpec.statement
+#publication_check ChronologicalReplay.Depth.result : ChronologicalReplay.Depth.statement

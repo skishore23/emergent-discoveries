@@ -65,5 +65,27 @@
       "formal/Publication/Calibration/UpperThreshold.lean"
     ],
     "review": "formal/reviews/passive-force-calibration.json"
+  },
+  {
+    "title": "Exact memory for chronological replay",
+    "study": "studies/chronological-replay-memory/README.md",
+    "spec": "formal/Publication/ChronologicalReplaySpec.lean",
+    "statement": "ChronologicalReplay.Depth.statement",
+    "proof": "formal/Publication/ChronologicalReplayProof.lean",
+    "theorem": "ChronologicalReplay.Depth.result",
+    "support": [
+      "formal/Publication/ChronologicalReplay/AffineChart.lean",
+      "formal/Publication/ChronologicalReplay/DepthBridge.lean",
+      "formal/Publication/ChronologicalReplay/DepthDecision.lean",
+      "formal/Publication/ChronologicalReplay/DepthExclusion.lean",
+      "formal/Publication/ChronologicalReplay/DepthLift.lean",
+      "formal/Publication/ChronologicalReplay/DepthNative.lean",
+      "formal/Publication/ChronologicalReplay/DepthProof.lean",
+      "formal/Publication/ChronologicalReplay/FaceCount.lean",
+      "formal/Publication/ChronologicalReplay/Faces.lean",
+      "formal/Publication/ChronologicalReplay/Geometry.lean",
+      "formal/Publication/ChronologicalReplay/LinearRows.lean"
+    ],
+    "review": "formal/reviews/chronological-replay-memory.json"
   }
 ]
