@@ -8,3 +8,4 @@ This list is generated from the [publication manifest](claims.json). The archive
 - [Sharp deterministic force-probe count for a passive resistance](../studies/passive-force-calibration/README.md#lean-checked-claim)
 - [Exact memory for chronological replay](../studies/chronological-replay-memory/README.md#lean-checked-claim)
 - [One-cross recovery entropy and four native graph bounds](../studies/recovery-entropy-certificates/README.md#lean-checked-claim)
+- [Shannon storage upper bound of ten on the folded 5-cube](../studies/folded-cube-storage/README.md#lean-checked-claim)

@@ -1,0 +1,21 @@
+{
+  "decision": "APPROVED",
+  "proposer": "Codex / root research and formal implementation",
+  "statement_reviewer": "Independent Codex scope review / scope_review",
+  "final_reviewer": "Independent Codex publication review / publication_review",
+  "approved_statement_commit": "47892fe69727d17837d6a4c41d0ca28cc798e02a",
+  "claim": {
+    "title": "Shannon storage upper bound of ten on the folded 5-cube",
+    "study": "studies/folded-cube-storage/README.md",
+    "spec": "formal/Publication/FoldedCubeStorage/Spec.lean",
+    "statement": "FoldedCubeStorage.statement",
+    "proof": "formal/Publication/FoldedCubeStorage/Proof.lean",
+    "theorem": "FoldedCubeStorage.result",
+    "review": "formal/reviews/folded-cube-storage.json"
+  },
+  "spec_sha256": "f4a1d6c0c30d73ca1aa2cd1db5291b6016f7b6370d0cec598acdfa328f69490e",
+  "proof_sha256": "45785435c990c17ca405032bf16e6b8727bd7eec8c480228810e32af853daf3b",
+  "readme_sha256": "a12a34eaf368f9b27d585708580de0ded852136cc44b0cecedf01fd190e8e4d9",
+  "scope": "The native XOR adjacency describes the antipodal quotient of the five-cube. The theorem quantifies over all real Shannon-valid set functions and gives h of the full set at most ten. The proof averages a single verified translation, then uses native local recovery and one submodular inequality. Independent replay checked the masks, rank-six binary parity check, and all 8,008 ten-vertex closure cases. Coding, guessing, broadcast, and all-field fitting-rank statements are mathematical consequences in the reviewed prose.",
+  "significance": "Barg–Zémor give the binary entropy-ten witness, and Proposition 5.9(a) of Guessing Games on Triangle-Free Graphs gives the interval ten to eleven. The upper bound matches the known witness and excludes all sub-six block fitting rates. The reviewed claim asserts neither priority nor a zero-error Shannon capacity value."
+}

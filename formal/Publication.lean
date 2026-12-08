@@ -13,6 +13,8 @@ import Publication.ChronologicalReplaySpec
 import Publication.ChronologicalReplayProof
 import Publication.RecoveryEntropy.Spec
 import Publication.RecoveryEntropy.Proof
+import Publication.FoldedCubeStorage.Spec
+import Publication.FoldedCubeStorage.Proof
 
 #publication_check latinCapacity : LatinSpec.statement
 #publication_check twoRingRepair : RingSpec.statement
@@ -20,3 +22,4 @@ import Publication.RecoveryEntropy.Proof
 #publication_check CalibrationSpec.result : CalibrationSpec.statement
 #publication_check ChronologicalReplay.Depth.result : ChronologicalReplay.Depth.statement
 #publication_check RecoveryEntropy.result : RecoveryEntropy.statement
+#publication_check FoldedCubeStorage.result : FoldedCubeStorage.statement

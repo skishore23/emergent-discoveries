@@ -96,5 +96,14 @@
     "proof": "formal/Publication/RecoveryEntropy/Proof.lean",
     "theorem": "RecoveryEntropy.result",
     "review": "formal/reviews/recovery-entropy-certificates.json"
+  },
+  {
+    "title": "Shannon storage upper bound of ten on the folded 5-cube",
+    "study": "studies/folded-cube-storage/README.md",
+    "spec": "formal/Publication/FoldedCubeStorage/Spec.lean",
+    "statement": "FoldedCubeStorage.statement",
+    "proof": "formal/Publication/FoldedCubeStorage/Proof.lean",
+    "theorem": "FoldedCubeStorage.result",
+    "review": "formal/reviews/folded-cube-storage.json"
   }
 ]
