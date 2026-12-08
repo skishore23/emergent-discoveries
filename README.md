@@ -6,6 +6,7 @@ Emergent develops candidate mathematical results, counterexamples and executable
 
 | Question | Review status |
 | --- | --- |
+| [Shannon capacity of the seven-cycle](conjectures/seven-cycle-capacity/README.md) | Conjectured lower bound from a replayed 700-coordinate certificate. Full Lean proof and outside reproduction are pending. |
 | [Latin-square capacity](studies/latin-witness-capacity/README.md) | Lean-checked exact capacity from order three onward. |
 | [Two-ring repair](studies/two-assigned-ring-repair/README.md) | Lean-checked feasibility and simultaneous exact minima for swaps and changed slots. |
 | [Finite shared-state replay](studies/finite-shared-state-replay/README.md) | Lean-checked exact joint error with free or calibrated marginals. |
