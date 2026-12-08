@@ -1,0 +1,23 @@
+{
+  "status": "public development candidate awaiting independent freeze",
+  "base": "pinned LaV key-9 side book before singleton repair",
+  "contexts": {
+    "columns_zero_based": [0, 1, 2, 3, 6, 7, 8],
+    "factor_ids": [0, 0, 0, 0, 1, 6, 2],
+    "predicate": "Every point has exactly one neighborhood flag after T_L; an odd number have the second flag",
+    "count": 65022604413264,
+    "includes_cycle05_context": true
+  },
+  "variable_columns_zero_based": [4, 5],
+  "delete": [
+    {"row": 136, "packed_pair": [14733, 16046]},
+    {"row": 137, "packed_pair": [10219, 13358]}
+  ],
+  "insert": [
+    {"row": 136, "packed_pair": [2385, 16040]},
+    {"row": 137, "packed_pair": [12277, 13358]}
+  ],
+  "exact_Q9_after": "44484967401815562438501",
+  "exact_J9_after": "121990576607648565809135",
+  "outer_layout": "unchanged, all occurrences use the same candidate book"
+}

@@ -1,0 +1,7 @@
+{
+  "incorrect_blocker": {"row": 136, "packed_pair": [14733, 15910]},
+  "even_context": [983, 45, 45, 45, 37, 6110, 24],
+  "all_neutral_context": [45, 45, 45, 45, 37, 10708, 24],
+  "missing_flat_consumer": {"node": 31, "branch": "H", "wrong_book": "original-LaV-key-9"},
+  "terminal_separation": {"parent": 0, "overwrite_tail_index": 1, "copy_tail_index": 0}
+}

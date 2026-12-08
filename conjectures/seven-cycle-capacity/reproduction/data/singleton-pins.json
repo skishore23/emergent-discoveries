@@ -1,0 +1,16 @@
+{
+  "files": {
+    "benchmark/candidate_cert.json": "3aa1f36224fde842e3fcc11080e424b014ba68ab3d62e0e1eefe14c721a5b854",
+    "benchmark/upstream/data/bpz_seed.json": "fc10630c2b33803fbac4987fb3d195cfa0c7af308e1cc46a66a0f39e74fdc5e8",
+    "benchmark/upstream/data/exchanges.txt": "6c51c1bb85045e7afb575f1d570ea9e13ac52211375a646f854b645b3c9be131",
+    "benchmark/upstream/data/rectangles.json.gz": "3ce42a57757da666b9ed07b705b023d28907be6bf02f97636f247e7f3092055c",
+    "benchmark/upstream/data/rules.json": "074adea9b28907e5a14cb40a1f7f34509e6c0a99d103ad915cd8c6044e479e80",
+    "benchmark/upstream/data/side_codes.json.gz": "f2ea7024449d3ead04400230b39c5fbca54c667844a1a52c4d360a3e3e392db1",
+    "data/singleton-comparison.json": "fe6a7a83be979c67914c581c49387b6bef466cb6b230db5323eec66385ec87e5",
+    "work/base-audit-04.py": "a6a02aac996c505116b8c7387adf02aef836c1353f75d8c408bc225ab2bbdd25",
+    "work/corruptions-05.json": "7a3b04d3bab502d262a83fe3a9974faba4920cd11ce7fd263603dfd51fd20d58",
+    "work/membership-05.json": "48594a715dd7ca2a46b51269e913c68bb3a78d523d06c9e997f21487dedf1dbb",
+    "work/verify-repair-03.py": "5c2524fd2233b53a5f3e8bde80013e2b1e55ffaa7878befb34a2a87985a42b90",
+    "work/witness-03.json": "56b4377863001b99bd6bb76524c7c5fb16e79daa57737cd23ba2e2cd6f41686f"
+  }
+}

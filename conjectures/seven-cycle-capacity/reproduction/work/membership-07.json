@@ -1,0 +1,1461 @@
+{
+  "parent": 102,
+  "tail": 17,
+  "blocks": [
+    {
+      "token": 17,
+      "packed": [
+        24,
+        37,
+        37,
+        37,
+        37,
+        37,
+        37,
+        37
+      ],
+      "path": {
+        "term": 0,
+        "path": {
+          "product": [
+            {
+              "term": 0,
+              "path": {
+                "product": [
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "term": 0,
+                                      "path": {
+                                        "product": [
+                                          {
+                                            "term": 0,
+                                            "path": {
+                                              "product": [
+                                                {
+                                                  "factor": 2
+                                                },
+                                                {
+                                                  "factor": 1
+                                                }
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "factor": 1
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "factor": 1
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "factor": 1
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "factor": 1
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "factor": 1
+                  }
+                ]
+              }
+            },
+            {
+              "factor": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "token": 37,
+      "packed": [
+        1553,
+        37,
+        37,
+        37,
+        37,
+        37,
+        37,
+        37,
+        37,
+        37,
+        37,
+        37,
+        37,
+        37,
+        37,
+        37
+      ],
+      "path": {
+        "term": 0,
+        "path": {
+          "product": [
+            {
+              "term": 0,
+              "path": {
+                "product": [
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "factor": 5
+                                    },
+                                    {
+                                      "factor": 1
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "factor": 1
+                                    },
+                                    {
+                                      "factor": 1
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "factor": 1
+                              },
+                              {
+                                "factor": 1
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "factor": 1
+                              },
+                              {
+                                "factor": 1
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "factor": 1
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "term": 0,
+              "path": {
+                "product": [
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "term": 0,
+                                      "path": {
+                                        "product": [
+                                          {
+                                            "term": 0,
+                                            "path": {
+                                              "product": [
+                                                {
+                                                  "factor": 1
+                                                },
+                                                {
+                                                  "factor": 1
+                                                }
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "factor": 1
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "factor": 1
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "factor": 1
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "factor": 1
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "factor": 1
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "token": 45,
+      "packed": [
+        5152,
+        6877,
+        6877,
+        6877,
+        6110,
+        16046,
+        6533,
+        15910,
+        5848,
+        972,
+        37
+      ],
+      "path": {
+        "term": 1,
+        "path": {
+          "product": [
+            {
+              "row": "guarded-family",
+              "repaired_row": 137,
+              "context": [
+                56,
+                45,
+                45,
+                45,
+                37,
+                6110,
+                24
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                2,
+                2,
+                1,
+                2,
+                1
+              ]
+            },
+            {
+              "term": 0,
+              "path": {
+                "product": [
+                  {
+                    "factor": 3
+                  },
+                  {
+                    "factor": 1
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "token": 0,
+      "packed": [
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "path": {
+        "term": 0,
+        "path": {
+          "product": [
+            {
+              "term": 0,
+              "path": {
+                "product": [
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "term": 0,
+                                      "path": {
+                                        "product": [
+                                          {
+                                            "term": 0,
+                                            "path": {
+                                              "product": [
+                                                {
+                                                  "factor": 0
+                                                },
+                                                {
+                                                  "factor": 0
+                                                }
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "factor": 0
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "factor": 0
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "factor": 0
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "factor": 0
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "factor": 0
+                  }
+                ]
+              }
+            },
+            {
+              "factor": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "token": 3,
+      "packed": [
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "path": {
+        "term": 0,
+        "path": {
+          "product": [
+            {
+              "term": 0,
+              "path": {
+                "product": [
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "factor": 0
+                                    },
+                                    {
+                                      "factor": 0
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "factor": 0
+                                    },
+                                    {
+                                      "factor": 0
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "factor": 0
+                              },
+                              {
+                                "factor": 0
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "factor": 0
+                              },
+                              {
+                                "factor": 0
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "factor": 0
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "term": 0,
+              "path": {
+                "product": [
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "term": 0,
+                                      "path": {
+                                        "product": [
+                                          {
+                                            "term": 0,
+                                            "path": {
+                                              "product": [
+                                                {
+                                                  "factor": 0
+                                                },
+                                                {
+                                                  "factor": 0
+                                                }
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "factor": 0
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "factor": 0
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "factor": 0
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "factor": 0
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "factor": 0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "token": 4,
+      "packed": [
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "path": {
+        "term": 0,
+        "path": {
+          "product": [
+            {
+              "term": 0,
+              "path": {
+                "product": [
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "term": 0,
+                                      "path": {
+                                        "product": [
+                                          {
+                                            "term": 0,
+                                            "path": {
+                                              "product": [
+                                                {
+                                                  "term": 0,
+                                                  "path": {
+                                                    "product": [
+                                                      {
+                                                        "term": 0,
+                                                        "path": {
+                                                          "product": [
+                                                            {
+                                                              "factor": 0
+                                                            },
+                                                            {
+                                                              "factor": 0
+                                                            }
+                                                          ]
+                                                        }
+                                                      },
+                                                      {
+                                                        "factor": 0
+                                                      }
+                                                    ]
+                                                  }
+                                                },
+                                                {
+                                                  "factor": 0
+                                                }
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "factor": 0
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "factor": 0
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "factor": 0
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "factor": 0
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "factor": 0
+                  }
+                ]
+              }
+            },
+            {
+              "term": 0,
+              "path": {
+                "product": [
+                  {
+                    "factor": 0
+                  },
+                  {
+                    "factor": 0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "token": 5,
+      "packed": [
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "path": {
+        "term": 0,
+        "path": {
+          "product": [
+            {
+              "term": 0,
+              "path": {
+                "product": [
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "term": 0,
+                                      "path": {
+                                        "product": [
+                                          {
+                                            "term": 0,
+                                            "path": {
+                                              "product": [
+                                                {
+                                                  "term": 0,
+                                                  "path": {
+                                                    "product": [
+                                                      {
+                                                        "factor": 0
+                                                      },
+                                                      {
+                                                        "factor": 0
+                                                      }
+                                                    ]
+                                                  }
+                                                },
+                                                {
+                                                  "factor": 0
+                                                }
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "factor": 0
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "factor": 0
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "factor": 0
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "factor": 0
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "factor": 0
+                  }
+                ]
+              }
+            },
+            {
+              "term": 0,
+              "path": {
+                "product": [
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "term": 0,
+                                      "path": {
+                                        "product": [
+                                          {
+                                            "factor": 0
+                                          },
+                                          {
+                                            "factor": 0
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "term": 0,
+                                      "path": {
+                                        "product": [
+                                          {
+                                            "factor": 0
+                                          },
+                                          {
+                                            "factor": 0
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "factor": 0
+                                    },
+                                    {
+                                      "factor": 0
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "factor": 0
+                                    },
+                                    {
+                                      "factor": 0
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "factor": 0
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "term": 0,
+                                      "path": {
+                                        "product": [
+                                          {
+                                            "term": 0,
+                                            "path": {
+                                              "product": [
+                                                {
+                                                  "term": 0,
+                                                  "path": {
+                                                    "product": [
+                                                      {
+                                                        "factor": 0
+                                                      },
+                                                      {
+                                                        "factor": 0
+                                                      }
+                                                    ]
+                                                  }
+                                                },
+                                                {
+                                                  "factor": 0
+                                                }
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "factor": 0
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "factor": 0
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "factor": 0
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "factor": 0
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "term": 0,
+              "path": {
+                "product": [
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "term": 0,
+                                      "path": {
+                                        "product": [
+                                          {
+                                            "term": 0,
+                                            "path": {
+                                              "product": [
+                                                {
+                                                  "term": 0,
+                                                  "path": {
+                                                    "product": [
+                                                      {
+                                                        "term": 0,
+                                                        "path": {
+                                                          "product": [
+                                                            {
+                                                              "term": 0,
+                                                              "path": {
+                                                                "product": [
+                                                                  {
+                                                                    "factor": 0
+                                                                  },
+                                                                  {
+                                                                    "factor": 0
+                                                                  }
+                                                                ]
+                                                              }
+                                                            },
+                                                            {
+                                                              "factor": 0
+                                                            }
+                                                          ]
+                                                        }
+                                                      },
+                                                      {
+                                                        "factor": 0
+                                                      }
+                                                    ]
+                                                  }
+                                                },
+                                                {
+                                                  "factor": 0
+                                                }
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "factor": 0
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "factor": 0
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "factor": 0
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "factor": 0
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "factor": 0
+                        },
+                        {
+                          "factor": 0
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "token": 46,
+      "packed": [
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "path": {
+        "term": 0,
+        "path": {
+          "product": [
+            {
+              "term": 0,
+              "path": {
+                "product": [
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "term": 0,
+                                      "path": {
+                                        "product": [
+                                          {
+                                            "term": 0,
+                                            "path": {
+                                              "product": [
+                                                {
+                                                  "factor": 0
+                                                },
+                                                {
+                                                  "factor": 0
+                                                }
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "factor": 0
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "factor": 0
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "factor": 0
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "factor": 0
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "factor": 0
+                  }
+                ]
+              }
+            },
+            {
+              "factor": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "token": 6,
+      "packed": [
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "path": {
+        "term": 0,
+        "path": {
+          "product": [
+            {
+              "term": 0,
+              "path": {
+                "product": [
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "term": 0,
+                                      "path": {
+                                        "product": [
+                                          {
+                                            "factor": 0
+                                          },
+                                          {
+                                            "factor": 0
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "factor": 0
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "factor": 0
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "factor": 0
+                              },
+                              {
+                                "factor": 0
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "factor": 0
+                              },
+                              {
+                                "factor": 0
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "factor": 0
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "term": 0,
+              "path": {
+                "product": [
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "term": 0,
+                                      "path": {
+                                        "product": [
+                                          {
+                                            "term": 0,
+                                            "path": {
+                                              "product": [
+                                                {
+                                                  "factor": 0
+                                                },
+                                                {
+                                                  "factor": 0
+                                                }
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "factor": 0
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "factor": 0
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "factor": 0
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "factor": 0
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "factor": 0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "token": 47,
+      "packed": [
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "path": {
+        "term": 0,
+        "path": {
+          "product": [
+            {
+              "term": 0,
+              "path": {
+                "product": [
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "term": 0,
+                          "path": {
+                            "product": [
+                              {
+                                "term": 0,
+                                "path": {
+                                  "product": [
+                                    {
+                                      "term": 0,
+                                      "path": {
+                                        "product": [
+                                          {
+                                            "term": 0,
+                                            "path": {
+                                              "product": [
+                                                {
+                                                  "term": 0,
+                                                  "path": {
+                                                    "product": [
+                                                      {
+                                                        "factor": 0
+                                                      },
+                                                      {
+                                                        "factor": 0
+                                                      }
+                                                    ]
+                                                  }
+                                                },
+                                                {
+                                                  "factor": 0
+                                                }
+                                              ]
+                                            }
+                                          },
+                                          {
+                                            "factor": 0
+                                          }
+                                        ]
+                                      }
+                                    },
+                                    {
+                                      "factor": 0
+                                    }
+                                  ]
+                                }
+                              },
+                              {
+                                "factor": 0
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "factor": 0
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "term": 0,
+                    "path": {
+                      "product": [
+                        {
+                          "factor": 0
+                        },
+                        {
+                          "factor": 0
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "term": 0,
+              "path": {
+                "product": [
+                  {
+                    "factor": 0
+                  },
+                  {
+                    "factor": 0
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "word": "3300025000250002500025000250002500025000643402500025000250002500025000250002500025000250002500025000250002500025000250000101232062320623206264532235462205264246320326552025000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000360003600036000"
+}

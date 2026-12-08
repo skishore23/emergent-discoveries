@@ -1,0 +1,39 @@
+{
+  "number": 1,
+  "round": 1,
+  "version": 1,
+  "nomination_version": 1,
+  "status": "ADMITTED",
+  "decision": "ADMIT",
+  "verdict": "ADMIT_SPARSE_THREE_LEDGER_COMPILER_AND_EXACT_REFINEMENT",
+  "reviewer_role": "Codex independent mathematical and original decision coordinator",
+  "reviewed_at_utc": "2026-12-07T03:50:50.942505+00:00",
+  "contract_sha256": "3a345980fcaecf3c8dbcfc15103163595f0832290f46ba5dc3fc4a5ef27baeba",
+  "nomination_sha256": "d89c0216187894898b44606d4c72bfa46ab5771557403cf30a9974f35c2d3f37",
+  "heldout_supplied": false,
+  "independent_development": {
+    "original_named_cells": 16,
+    "unique_rational_coordinates": [
+      "1/4",
+      "1/2"
+    ],
+    "pairwise_scale_one_witnesses": 3,
+    "direct_original_joint_scale_checks": 8,
+    "least_positive_scale": 4
+  },
+  "scope": "Exploratory explicit unary compiler into sparse named axial margins, exact least denominator and binary-layer lifts. Existing transportation universality and large-denominator results remain credited. Exact elimination and native warm controls see all input. No priority or comparative advantage established.",
+  "proof_obligations": [
+    "Transportation universality, including axial faces, arbitrary denominators, and exponential denominators in axial transportation are established. State the restriction that is actually shown here: explicit named sparse allowed cells, row and column degree two with quotas one, main/mirror complement, and third bin degree three for the dyadic family or four for arbitrary binary digits.",
+    "Verify that every compiled cell belongs to one original row, column and bin. Include unary signed coefficients with both signs, zero variables, empty legitimate equations and guarded impossible quotas. Show that every variable has an unused matching bin enforcing complement between the main and mirror cycles.",
+    "For an unread row j with negative multiplicity c minus, the real main bin quota is the right-hand side plus c minus. Opposite mirror values automatically satisfy the complementary bin. Prove the whole box bijection and lossless named count/layer reconstruction in both directions at each positive integer scale.",
+    "Every pair of admitted real-feasible ledgers has an actual scale-one solution by ordinary bipartite integral flow on the original allowed cells. Check all three original pair witnesses, plus an independent rational formed from the whole original stencil and direct original integer feasibility at nonmultiples and multiples.",
+    "Be precise that individual binary layer counts are unconstrained except occupancy, and quotas refer to aggregate counts across layers. Keep intervals compact and charge full materialization only if performed. Do not infer equivalence of the full pairwise feasible sets from pair feasibility.",
+    "Use exact original elimination, ordinary pair flow, and exact integer SMT with native named reconstruction before making any claim. Freeze ledger/row caps and scale bit lengths first, with independent source groups."
+  ],
+  "ordinary_references": [
+    "https://doi.org/10.1137/040610623",
+    "https://arxiv.org/abs/0907.1186",
+    "https://doi.org/10.4213/dm445",
+    "https://www.sciencedirect.com/science/article/pii/S0377221707006674"
+  ]
+}

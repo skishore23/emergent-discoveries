@@ -1,0 +1,19 @@
+{
+  "files": {
+    "benchmark/candidate_cert.json": "3aa1f36224fde842e3fcc11080e424b014ba68ab3d62e0e1eefe14c721a5b854",
+    "benchmark/upstream/data/bpz_seed.json": "fc10630c2b33803fbac4987fb3d195cfa0c7af308e1cc46a66a0f39e74fdc5e8",
+    "benchmark/upstream/data/exchanges.txt": "6c51c1bb85045e7afb575f1d570ea9e13ac52211375a646f854b645b3c9be131",
+    "benchmark/upstream/data/rectangles.json.gz": "3ce42a57757da666b9ed07b705b023d28907be6bf02f97636f247e7f3092055c",
+    "benchmark/upstream/data/rules.json": "074adea9b28907e5a14cb40a1f7f34509e6c0a99d103ad915cd8c6044e479e80",
+    "benchmark/upstream/data/side_codes.json.gz": "f2ea7024449d3ead04400230b39c5fbca54c667844a1a52c4d360a3e3e392db1",
+    "data/independent-incidence.json": "895f94baac1e17ce2be97ea5a2bc4a6fc18c3a61717228b8539c5275879165e7",
+    "data/singleton-pins.json": "61158653888f146d079c2b8e6b43ac394f924e28f5f619ea4f059fde7fd8a9c4",
+    "work/corruptions-07.json": "46e56137f81c98fba0a172e60caeb9f15f7120579dffde7eab5ccc0814f3b6ec",
+    "work/family-candidate-06.json": "c9252c196a9c5e78dea52baf3f55aead25743173501db72e2c99bc92c9d8da45",
+    "work/family-certificate-07.json": "4508d79ed5f3dc58eaf5dcae963c6e42c64697f39d3d31cec9ccc5811d97eca8",
+    "work/membership-05.json": "48594a715dd7ca2a46b51269e913c68bb3a78d523d06c9e997f21487dedf1dbb",
+    "work/membership-07.json": "7b8f7d18878f5322c567e2c72f3d319d137ecb7ddb0ea699cbfdd216794eb968",
+    "work/native-05.py": "35b64aff023835871bd5931da66bb012f2a3f0f2127e7bb910e76fe56c548ba0",
+    "work/polynomial-06.json": "0c10321d1bd76e83fca0376cd8b55e6ee154e6b6b2c40e8746134248dd48b94b"
+  }
+}

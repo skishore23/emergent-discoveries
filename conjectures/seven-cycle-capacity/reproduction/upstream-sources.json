@@ -1,0 +1,26 @@
+{
+  "candidate_cert.json": {
+    "sha256": "3aa1f36224fde842e3fcc11080e424b014ba68ab3d62e0e1eefe14c721a5b854",
+    "url": "https://raw.githubusercontent.com/alexanderlvdi/verified-results/c46e51b3626e2715a30a9e473239b3e1e921883b/19-shannon-capacity-c7/candidate_cert.json"
+  },
+  "upstream/data/bpz_seed.json": {
+    "sha256": "fc10630c2b33803fbac4987fb3d195cfa0c7af308e1cc46a66a0f39e74fdc5e8",
+    "url": "https://raw.githubusercontent.com/alexanderlvdi/verified-results/c46e51b3626e2715a30a9e473239b3e1e921883b/19-shannon-capacity-c7/upstream/data/bpz_seed.json"
+  },
+  "upstream/data/exchanges.txt": {
+    "sha256": "6c51c1bb85045e7afb575f1d570ea9e13ac52211375a646f854b645b3c9be131",
+    "url": "https://raw.githubusercontent.com/alexanderlvdi/verified-results/c46e51b3626e2715a30a9e473239b3e1e921883b/19-shannon-capacity-c7/upstream/data/exchanges.txt"
+  },
+  "upstream/data/rectangles.json.gz": {
+    "sha256": "3ce42a57757da666b9ed07b705b023d28907be6bf02f97636f247e7f3092055c",
+    "url": "https://raw.githubusercontent.com/alexanderlvdi/verified-results/c46e51b3626e2715a30a9e473239b3e1e921883b/19-shannon-capacity-c7/upstream/data/rectangles.json.gz"
+  },
+  "upstream/data/rules.json": {
+    "sha256": "074adea9b28907e5a14cb40a1f7f34509e6c0a99d103ad915cd8c6044e479e80",
+    "url": "https://raw.githubusercontent.com/alexanderlvdi/verified-results/c46e51b3626e2715a30a9e473239b3e1e921883b/19-shannon-capacity-c7/upstream/data/rules.json"
+  },
+  "upstream/data/side_codes.json.gz": {
+    "sha256": "f2ea7024449d3ead04400230b39c5fbca54c667844a1a52c4d360a3e3e392db1",
+    "url": "https://raw.githubusercontent.com/alexanderlvdi/verified-results/c46e51b3626e2715a30a9e473239b3e1e921883b/19-shannon-capacity-c7/upstream/data/side_codes.json.gz"
+  }
+}

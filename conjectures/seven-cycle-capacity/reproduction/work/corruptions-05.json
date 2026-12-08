@@ -1,0 +1,6 @@
+{
+  "retained_blocker": {"restore_deleted_row": 136},
+  "wrong_phase": {"fixture_slot": 2, "flag_index": 0, "xor": 1},
+  "bad_frame": {"raw_node": 38, "neutral_source": 19},
+  "failed_terminal_separation": {"parent": 0, "overwrite_tail_index": 1, "copy_tail_index": 0}
+}
