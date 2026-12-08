@@ -1,0 +1,34 @@
+# Nonisolated points in the asymptotic spectrum distance of finite graphs
+
+**Manuscript draft.** The cone construction and application to Problem 7.4 originated in a Codex analysis for Emergent, recorded in commit cb470c95a. The present reconstruction uses the classical generalized Mycielski construction, Tardif’s fractional coloring theorem, and the graph spectrum of Zuiddam as developed metrically by de Boer, Buys, and Zuiddam. This draft has an internal proof audit. Independent human review and the full Lean publication gate remain pending.
+
+For a zero-error channel with confusability graph $C_7$, the symbols $0$ and $2$ are distinguishable. In the three-layer cone on the distinguishability graph $\overline{C_7}$, suppress layer 1. The sender and receiver can agree to read layer 0 by its original label, layer 2 as $0$, and the apex as $2$. For instance the two words sharing first symbol $(2,0)$ and ending in the apex and $(4,2)$ respectively still differ in a distinguishing coordinate. Every auxiliary symbol is kept in three of the four possible cuts. A finite covering of products of cuts extends this observation to all words at a controlled rate.
+
+## The finite accumulation theorem
+
+Write $G\le H$ if there is a homomorphism $\overline G\to\overline H$, and write $E_k$ for the edgeless graph of order $k$. Let $d$ be the supremum of the absolute difference of graph evaluations over the graph spectrum $\mathcal X$. Theorem 2.1 and Remark 2.5 of de Boer–Buys–Zuiddam identify the metric points precisely with the equivalence classes for two-sided asymptotic cohomomorphism. [Definitions and Problem 7.4](https://arxiv.org/html/2404.16763v2#S2.SS3)
+
+**Theorem.** Suppose $G$ is a finite simple graph with two distinct nonadjacent vertices. Put $X=\overline G$, $H_r=\overline{M_r(X)}$ and $t=\chi_f(X)$ for $r\ge1$. Then
+
+$$
+G\le H_{r+1}\le H_r,\qquad
+\frac{1}{\sum_{j=0}^{r-1}(t-1)^j}\le d(H_r,G)\le \frac{t}{r}.
+$$
+
+The $H_r$ represent pairwise different metric points. The isolated metric points are the empty graph and the class of nonempty complete graphs.
+
+**Proof.** The distinguishability graph $M_r(X)$ has layers $V(X)\times\{0,\ldots,r-1\}$ and one apex in band $r$. Layer 0 keeps all edges of $X$. Between consecutive layers the edges follow adjacency in $X$, and the apex joins the entire last layer. The base layer embeds as an induced copy of $X$. The bonding map passes from height $r+1$ to height $r$, maps a layer index $i$ to $\max(0,i-1)$, preserves vertex labels and fixes the apex. The only adjacent layers it identifies are layers 0 and 1, whose between-layer edges become base edges. The top-to-apex edges map to top-to-apex edges.
+
+Choose an edge $ab$ of $X$. After withholding any band $k<r$, map retained vertices below $k$ by their original labels and those above $k$ by parity to $a,b$. There is no edge between these two retained parts. The only surviving within-layer edges are in layer 0 when retained, and all surviving edges in the upper part join consecutive layers, including the apex. After withholding the apex alone, project by the original labels. Each map preserves distinguishability and hence sends distinct vertices of any independent code to distinct vertices. Each vertex survives exactly $r$ out of the $r+1$ maps.
+
+Fix length $n$ and choose its cuts coordinatewise. Each word survives with probability $p^n$, for $p=r/(r+1)$. Even for a large base graph the coverage of all words is determined by just the $(r+1)^n$ possible **band words**. If we sample $T$ independent sequences of cuts, the expected uncovered band words are at most $(r+1)^n(1-p^n)^T$. With $T=\lceil p^{-n}n\log(r+1)\rceil+1$, this is strictly below one. Hence some list of $T$ sequences covers every word. Map each word to its first covering sequence and the corresponding coordinatewise image in $G^{\boxtimes n}$. Words assigned to the same sequence preserve a distinguishing coordinate. Words assigned to different sequences are distinguishable because their image components are disjoint. This proves $H_r^{\boxtimes n}\le E_T\boxtimes G^{\boxtimes n}$.
+
+Every spectral point therefore satisfies $F(G)\le F(H_r)\le (1+1/r)F(G)$, using $T^{1/n}\to 1/p$, and $\max_F F(G)=t$. For separation, Tardif’s theorem gives $\chi_f(M_r(X))=t+1/\sum_{j=0}^{r-1}(t-1)^j$. Fractional clique cover realizes this difference as a spectral point. Since $X$ has an edge, $t\ge2$ and the positive increment strictly decreases with $r$. Empty and nonempty complete graphs have constant spectral evaluations 0 and 1, respectively. Every other graph dominates $E_2$, so all of its spectral evaluations are at least 2. This proves the asserted isolation and the convergence to every remaining point. $\square$ [Tardif’s cone theorem](https://onlinelibrary.wiley.com/doi/abs/10.1002/jgt.1025) · [Formula and cone conventions](https://arxiv.org/html/2507.09811v1#S1)
+
+Thus the literal universal question in Problem 7.4 has two isolated exceptions in the authors’ metric space. Vrana already records the spectral gap between the unit and noncomplete graphs. All other finite graphs admit a sequence of distinct points tending to them from above in the cohomomorphism order. The factor is sharp in order for bipartite $X$ with an edge. In that case $X$ is homomorphically equivalent to $K_2$, its confusability spectrum is identically 2, and the distance is exactly $1/r$ by the Tardif formula and the maximality of fractional clique cover. If the distinguishability graph is edgeless, there is no edge $ab$ for the cut construction. [Vrana, 2026, §5.4](https://arxiv.org/html/2609.31021v1#S5.SS4)
+
+## Scope of the contribution
+
+The paper’s fraction-graph construction already supplies accumulation at fraction graphs and their products. Its proof uses vertex transitivity and a cover by translates of a retained set. The proof above uses a different family of partial homomorphisms with uniform vertex coverage. Tardif’s result supplies separation. It does not give the upper comparison simultaneously over the spectrum. The fractional covering and tensor-power argument has clear precedents in Lovász–Stein, Vrana, and Christandl–Fawzi–Ta–Zuiddam. The contribution being assessed is their application through the cone cuts to an arbitrary finite base, yielding the classification. [Vrana, Lemma 3.1](https://arxiv.org/abs/1903.01857) · [Fractional covers of induced subgraphs, v1 §3.4](https://arxiv.org/pdf/2104.01130v1) · [Original vertex-transitive comparison](https://arxiv.org/html/2404.16763v2#S2.SS5)
+
+The cone graphs can grow while their spectrum approaches that of the base. The construction gives a uniform comparison and a finite code transfer, while exact Shannon capacity of either side may still be unknown. It establishes neither a new bound below theta for $C_7$ nor an effective algorithm for finite-graph Shannon capacity.

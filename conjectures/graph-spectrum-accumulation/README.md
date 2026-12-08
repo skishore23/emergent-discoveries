@@ -1,6 +1,8 @@
 # Conjecture: Every finite noncomplete graph is an accumulation point in asymptotic spectrum distance
 
-The proposed answer to de Boer, Buys, and Zuiddam’s Problem 7.4 uses generalized Mycielski cones. A proof draft and exact tests are below. Independent review, scholarly priority, and Lean verification are pending. [Original problem](https://arxiv.org/html/2404.16763v2#S7)
+The proposed answer to de Boer, Buys, and Zuiddam’s Problem 7.4 uses generalized Mycielski cones. Lean kernel replay verifies the uniform upper bound, convergence, and the isolated-case inequality in the authors’ graph model. The exact lower bound and full classification are verified conditional on Tardif’s fractional chromatic formula. Formalizing strict separation and obtaining independent review remain publication requirements. [Original problem](https://arxiv.org/html/2404.16763v2#S7)
+
+[Manuscript draft](MANUSCRIPT.md) · [Proof and priority audit](AUDIT.md) · [Approximation analysis](APPROXIMATION.md) · [Lean source and kernel replay](verification/README.md)
 
 ## Worked example
 
