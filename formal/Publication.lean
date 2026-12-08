@@ -11,9 +11,12 @@ import Publication.CalibrationSpec
 import Publication.CalibrationProof
 import Publication.ChronologicalReplaySpec
 import Publication.ChronologicalReplayProof
+import Publication.FoldedCubeStorage.Spec
+import Publication.FoldedCubeStorage.Proof
 
 #publication_check latinCapacity : LatinSpec.statement
 #publication_check twoRingRepair : RingSpec.statement
 #publication_check ReplaySpec.result : ReplaySpec.statement
 #publication_check CalibrationSpec.result : CalibrationSpec.statement
 #publication_check ChronologicalReplay.Depth.result : ChronologicalReplay.Depth.statement
+#publication_check FoldedCubeStorage.result : FoldedCubeStorage.statement
