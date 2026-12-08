@@ -77,3 +77,58 @@ SpectralAccumulation.finiteGraphsNotDense : SpectralAccumulation.densityCountere
 'SpectralAccumulation.shiftConfusabilityCountable' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SpectralAccumulation.finiteGraphsNotDense' depends on axioms: [propext, Classical.choice, Quot.sound]
 Separate kernel replay passed for DensityCounterexample
+Building PentagonAlignmentSpec
+Separate kernel replay passed for PentagonAlignmentSpec
+Building PentagonAlignment
+'SpectralAccumulation.PentagonAlignment.orderedPreservationForcesMissing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+def SpectralAccumulation.PentagonAlignment.preserves : {n : ℕ} →
+  Finset (SpectralAccumulation.PentagonAlignment.Word n) →
+    (SpectralAccumulation.PentagonAlignment.Word n → Fin n → ℝ) → Prop :=
+fun {n} D score =>
+  ∀ x ∈ D,
+    ∀ y ∈ D,
+      (∃ i, y i = x i + 2 ∨ x i = y i + 2) →
+        ∃ i, SpectralAccumulation.PentagonAlignment.orderedDistinction (x i) (y i) (score x i) (score y i)
+def SpectralAccumulation.PentagonAlignment.orderedDistinction : SpectralAccumulation.PentagonAlignment.Letter →
+  SpectralAccumulation.PentagonAlignment.Letter → ℝ → ℝ → Prop :=
+fun a b u v => b = a + 2 ∧ u < v ∨ a = b + 2 ∧ v < u
+def SpectralAccumulation.PentagonAlignment.exponentialBound : Prop :=
+∀ (n : ℕ) (D : Finset (SpectralAccumulation.PentagonAlignment.Word n))
+  (score : SpectralAccumulation.PentagonAlignment.Word n → Fin n → ℝ),
+  SpectralAccumulation.PentagonAlignment.preserves D score → D.card ≤ 4 ^ n
+def SpectralAccumulation.PentagonAlignment.attainedBound : Prop :=
+∀ (n : ℕ), ∃ D score, SpectralAccumulation.PentagonAlignment.preserves D score ∧ D.card = 4 ^ n
+SpectralAccumulation.PentagonAlignment.alignedPentagonBound : SpectralAccumulation.PentagonAlignment.exponentialBound
+'SpectralAccumulation.PentagonAlignment.alignedPentagonBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+SpectralAccumulation.PentagonAlignment.alignedPentagonAttains : SpectralAccumulation.PentagonAlignment.attainedBound
+'SpectralAccumulation.PentagonAlignment.alignedPentagonAttains' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Separate kernel replay passed for PentagonAlignment
+Building PentagonCircleSpec
+Separate kernel replay passed for PentagonCircleSpec
+Building PentagonCircle
+def SpectralAccumulation.PentagonAlignment.alignedCohom : {n : ℕ} →
+  Finset (SpectralAccumulation.PentagonAlignment.Word n) →
+    (SpectralAccumulation.PentagonAlignment.Word n → Fin n → ℝ) → Prop :=
+fun {n} D score =>
+  IsCohom (SimpleGraph.induce (↑D) (SpectralAccumulation.PentagonAlignment.pentagon.strongPower n))
+    (SpectralAccumulation.PentagonAlignment.closedPentagon.strongPower n)
+    (SpectralAccumulation.PentagonAlignment.alignedMap D score)
+def SpectralAccumulation.PentagonAlignment.circlePoint : SpectralAccumulation.PentagonAlignment.Letter →
+  ℝ → AsymptoticSpectrumDistance.Circle :=
+fun a t => ↑((↑↑a + t) / 5)
+def SpectralAccumulation.PentagonAlignment.circleMaximum : Prop :=
+(∀ (n : ℕ) (D : Finset (SpectralAccumulation.PentagonAlignment.Word n))
+    (score : SpectralAccumulation.PentagonAlignment.Word n → Fin n → ℝ),
+    SpectralAccumulation.PentagonAlignment.unitScores score →
+      SpectralAccumulation.PentagonAlignment.alignedCohom D score → D.card ≤ 4 ^ n) ∧
+  ∀ (n : ℕ),
+    ∃ D score,
+      SpectralAccumulation.PentagonAlignment.unitScores score ∧
+        SpectralAccumulation.PentagonAlignment.alignedCohom D score ∧ D.card = 4 ^ n
+SpectralAccumulation.PentagonAlignment.alignedCircleMaximum : SpectralAccumulation.PentagonAlignment.circleMaximum
+'SpectralAccumulation.PentagonAlignment.alignedCircleMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Separate kernel replay passed for PentagonCircle
