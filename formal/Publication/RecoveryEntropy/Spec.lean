@@ -43,6 +43,11 @@ def foldedSevenNeighbors (u : Fin 64) : Finset (Fin 64) :=
   Finset.univ.filter fun v =>
     (u.val ^^^ v.val) ∈ ([1, 2, 4, 8, 16, 32, 63] : List Nat)
 
+/-- Antipodal quotient of the nine-cube in eight-bit coordinates. -/
+def foldedNineNeighbors (u : Fin 256) : Finset (Fin 256) :=
+  Finset.univ.filter fun v =>
+    (u.val ^^^ v.val) ∈ ([1, 2, 4, 8, 16, 32, 64, 128, 255] : List Nat)
+
 /-- Conway's two families of five-cycles, with cross edges indexed by j + ik. -/
 def conwayAdjacent (u v : Fin 50) : Prop :=
   let x := min u.val v.val
@@ -86,13 +91,14 @@ def gewirtzNeighbors (u : Fin 56) : Finset (Fin 56) :=
   maskSet 56 gewirtzRows[u.val]!
 
 def NativeBounds : Prop :=
-  (∀ h, Valid foldedSevenNeighbors h → h Finset.univ ≤ 41) ∧
+  (∀ h, Valid foldedSevenNeighbors h → h Finset.univ ≤ 38) ∧
+  (∀ h, Valid foldedNineNeighbors h → h Finset.univ ≤ 146) ∧
   (∀ h, Valid hoffmanSingletonNeighbors h → h Finset.univ ≤ 34) ∧
   (∀ h, Valid gewirtzNeighbors h → h Finset.univ ≤ 39)
 
 
 /-- One recovery inequality for any finite system with a preserving involution,
-parallel closure for symmetric neighborhoods, and three native upper bounds. -/
+parallel closure for symmetric neighborhoods, and four native upper bounds. -/
 def statement : Prop :=
   (∀ (W : Type) [Fintype W] [DecidableEq W], InvolutionBound (V := W)) ∧
   (∀ (W : Type) [DecidableEq W], ParallelIdempotence (V := W)) ∧
