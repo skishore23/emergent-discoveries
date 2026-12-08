@@ -1,9 +1,10 @@
 # Conjecture: Quantitative cone separation in asymptotic spectrum distance
 
-This research checkpoint includes pinned Lean source and separate kernel replay for two qualitative results in the graph model of de Boer, Buys, and Zuiddam. Independent publication review is pending. [Original questions](https://arxiv.org/html/2404.16763v2#S7)
+This research checkpoint includes pinned Lean source and separate kernel replay for the following results in the graph model of de Boer, Buys, and Zuiddam. Independent publication review is pending. [Original questions](https://arxiv.org/html/2404.16763v2#S7)
 
 - **Problem 7.4.** The empty graph and the class of nonempty complete graphs are the only isolated finite classes modulo asymptotic equivalence. The qualitative Lean proof uses strict cone separation without an assumption on the exact fractional chromatic increment. [Manuscript](MANUSCRIPT.md) · [Lean proof](verification/Accumulation.lean)
 - **Problem 7.3.** The complement of the categorical product of $K_5$ with the countable shift graph lies at distance at least $1/2$ from every finite graph. [Manuscript](DENSITY.md) · [Lean proof](verification/DensityCounterexample.lean)
+- **Problem 7.1 research checkpoint.** The maximum domain for a pentagon map that keeps the original bins is exactly $4^n$ in block length $n$. The statement passes separate kernel replay in the authors’ graph model. The unrestricted left-continuity problem remains open. [Manuscript](LEFT-CONTINUITY.md) · [Lean statement](verification/PentagonCircleSpec.lean)
 
 The stronger quantitative comparison below uses Tardif’s exact formula as an explicit Lean hypothesis. [Proof and priority audit](AUDIT.md) · [Approximation analysis](APPROXIMATION.md) · [Verification and replay](verification/README.md)
 

@@ -25,13 +25,36 @@ lake env lean --version
 
 for module in ConeSpec ConeProof FiniteCover PowerSpec PowerProof RateSpec RateProof \
     PointSpec PointProof MetricSpec MetricProof ConeSeparation Accumulation \
-    DensitySpec ShiftRank CanonicalExtension ShiftFiniteBound DensityCounterexample; do
+    DensitySpec ShiftRank CanonicalExtension ShiftFiniteBound DensityCounterexample \
+    PentagonAlignmentSpec PentagonAlignment PentagonCircleSpec PentagonCircle; do
   echo "Building $module"
   lake env lean -DwarningAsError=true --root="$sources" \
     -o "$scratch/$module.olean" "$sources/$module.lean" | tee "$scratch/$module.log"
-  if sed -n 's/.*depends on axioms: \[\(.*\)\]/\1/p' "$scratch/$module.log" |
-    tr ',' '\n' | sed 's/^ *//;s/ *$//' | grep -Env '^(propext|Classical\.choice|Quot\.sound)$'; then
-    echo "Unexpected axiom in $module" >&2
+  if ! awk '
+    /depends on axioms: \[/ {
+      if (reading) invalid = 1
+      sub(/^.*depends on axioms: \[/, "")
+      reading = 1
+      axioms = ""
+    }
+    reading {
+      axioms = axioms " " $0
+      if (index($0, "]")) {
+        sub(/\].*$/, "", axioms)
+        gsub(/[[:space:]]/, "", axioms)
+        count = split(axioms, names, ",")
+        for (i = 1; i <= count; i++) {
+          if (names[i] !~ /^(propext|Classical\.choice|Quot\.sound)$/) {
+            print "Unexpected axiom: " names[i] > "/dev/stderr"
+            invalid = 1
+          }
+        }
+        reading = 0
+      }
+    }
+    END { if (invalid || reading) exit 1 }
+  ' "$scratch/$module.log"; then
+    echo "Axiom check failed for $module" >&2
     exit 1
   fi
   lake env leanchecker "$module"
