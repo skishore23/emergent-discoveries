@@ -15,6 +15,10 @@ import Publication.RecoveryEntropy.Spec
 import Publication.RecoveryEntropy.Proof
 import Publication.FoldedCubeStorage.Spec
 import Publication.FoldedCubeStorage.Proof
+import Publication.NativeFiveHalves.Spec
+import Publication.NativeFiveHalves.Proof
+import Publication.SymmetricParityFiber.Spec
+import Publication.SymmetricParityFiber.Proof
 
 #publication_check latinCapacity : LatinSpec.statement
 #publication_check twoRingRepair : RingSpec.statement
@@ -23,3 +27,5 @@ import Publication.FoldedCubeStorage.Proof
 #publication_check ChronologicalReplay.Depth.result : ChronologicalReplay.Depth.statement
 #publication_check RecoveryEntropy.result : RecoveryEntropy.statement
 #publication_check FoldedCubeStorage.result : FoldedCubeStorage.statement
+#publication_check Emergent.BoundedFanIn.FiveHalvesCertificate.sumDeletionFiveHalvesNoNOutputs_proved : Emergent.BoundedFanIn.SumDeletionFiveHalvesNoNOutputs
+#publication_check Emergent.SymmetricRank.nativeDiagonalFiberRankEquality_proved : Emergent.SymmetricRank.NativeDiagonalFiberRankEquality

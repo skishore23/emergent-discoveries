@@ -9,3 +9,5 @@ This list is generated from the [publication manifest](claims.json). The archive
 - [Exact memory for chronological replay](../studies/chronological-replay-memory/README.md#lean-checked-claim)
 - [One-cross recovery entropy and four native graph bounds](../studies/recovery-entropy-certificates/README.md#lean-checked-claim)
 - [Shannon storage upper bound of ten on the folded 5-cube](../studies/folded-cube-storage/README.md#lean-checked-claim)
+- [A whole-word obstruction for the native five-halves sum-deletion chart](../studies/native-five-halves-obstruction/README.md#lean-checked-claim)
+- [Exact diagonal-fiber rank equivalence for native binary symmetric parity](../studies/symmetric-parity-fiber/README.md#lean-checked-claim)

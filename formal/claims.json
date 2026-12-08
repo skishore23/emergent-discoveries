@@ -105,5 +105,49 @@
     "proof": "formal/Publication/FoldedCubeStorage/Proof.lean",
     "theorem": "FoldedCubeStorage.result",
     "review": "formal/reviews/folded-cube-storage.json"
+  },
+  {
+    "title": "A whole-word obstruction for the native five-halves sum-deletion chart",
+    "study": "studies/native-five-halves-obstruction/README.md",
+    "spec": "formal/Publication/NativeFiveHalves/Spec.lean",
+    "statement": "Emergent.BoundedFanIn.SumDeletionFiveHalvesNoNOutputs",
+    "proof": "formal/Publication/NativeFiveHalves/Proof.lean",
+    "theorem": "Emergent.BoundedFanIn.FiveHalvesCertificate.sumDeletionFiveHalvesNoNOutputs_proved",
+    "support": [
+      "formal/Publication/NativeFiveHalves/Cycle28SumDeletionStatement.lean",
+      "formal/Publication/NativeFiveHalves/Cycle30NativeArcs.lean",
+      "formal/Publication/NativeFiveHalves/Cycle30SumDeletionGeometry.lean",
+      "formal/Publication/NativeFiveHalves/Cycle35FixedDigitSection.lean",
+      "formal/Publication/NativeFiveHalves/Cycle35NativeClique.lean",
+      "formal/Publication/NativeFiveHalves/Cycle35NativeCoverCost.lean",
+      "formal/Publication/NativeFiveHalves/Cycle35UntouchedRetention.lean",
+      "formal/Publication/NativeFiveHalves/Cycle37BalancedProjection.lean",
+      "formal/Publication/NativeFiveHalves/Cycle37BoxMatrixBridge.lean",
+      "formal/Publication/NativeFiveHalves/Cycle37CyclicPolynomial.lean",
+      "formal/Publication/NativeFiveHalves/Cycle37DeletedDemand.lean",
+      "formal/Publication/NativeFiveHalves/Cycle37NativeCyclicAlgebra.lean",
+      "formal/Publication/NativeFiveHalves/Cycle37NativeOrbits.lean",
+      "formal/Publication/NativeFiveHalves/Cycle37StrictBoxWeights.lean",
+      "formal/Publication/NativeFiveHalves/Cycle39NativeBoxOffsets.lean",
+      "formal/Publication/NativeFiveHalves/Cycle39NativeSumMultiplicity.lean",
+      "formal/Publication/NativeFiveHalves/Cycle62NativeCertificate.lean",
+      "formal/Publication/NativeFiveHalves/Cycle62SignedInverse.lean",
+      "formal/Publication/NativeFiveHalves/Cycle62WeightedArcs.lean"
+    ],
+    "review": "formal/reviews/native-five-halves-obstruction.json"
+  },
+  {
+    "title": "Exact diagonal-fiber rank equivalence for native binary symmetric parity",
+    "study": "studies/symmetric-parity-fiber/README.md",
+    "spec": "formal/Publication/SymmetricParityFiber/Spec.lean",
+    "statement": "Emergent.SymmetricRank.NativeDiagonalFiberRankEquality",
+    "proof": "formal/Publication/SymmetricParityFiber/Proof.lean",
+    "theorem": "Emergent.SymmetricRank.nativeDiagonalFiberRankEquality_proved",
+    "support": [
+      "formal/Publication/SymmetricParityFiber/Cycle47BooleanZeta.lean",
+      "formal/Publication/SymmetricParityFiber/Cycle47NativeFiber.lean",
+      "formal/Publication/SymmetricParityFiber/Cycle49StrictUpper.lean"
+    ],
+    "review": "formal/reviews/symmetric-parity-fiber.json"
   }
 ]
