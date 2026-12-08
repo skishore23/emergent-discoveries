@@ -10,6 +10,8 @@ $$
 
 This is $n/2+(1+o(1))n/(\pi k)$. The ordinary vertex-cover upper bound has an excess of order $n/\sqrt{k}$. The known binary storage codes give a lower bound of $n/2+2^{k-1}$. [Folded-cube storage codes, Proposition 4](https://arxiv.org/abs/2110.02378)
 
+The exact dimension for every translation-invariant scalar rule in characteristic two is available as a separate kernel-verified checkpoint. [Scalar classification](scalar/README.md)
+
 ## Why the construction transfers
 
 Work in the $2k$-cube with the usual edges that flip a single bit and one additional edge at each word joining its complement $c$. This is the antipodal quotient of the original $(2k+1)$-cube. Divide the $2k$ positions in two halves, then flip all bits in the second half to choose coordinates. In these coordinates let $w$ be Hamming weight. Complement sends $w$ to $2k-w$, and parity in the original coordinates is $w+k$ modulo two.

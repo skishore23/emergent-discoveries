@@ -1,0 +1,54 @@
+FoldedCubeStatementRev2.lean: OK
+TwoCosetStatement.lean: OK
+Cycle07FourChannel.lean: OK
+Cycle07NativeSplit.lean: OK
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Building FoldedCubeStatementRev2
+Building TwoCosetStatement
+Building Cycle04Proof
+'Emergent.FoldedCube.Rev2.fitting_apply_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Emergent.FoldedCube.Rev2.guardedFitting_apply_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Emergent.FoldedCube.Rev2.scalar_mem_storageSpace_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Emergent.FoldedCube.Rev2.guardedFitting_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Emergent.FoldedCube.Rev2.finrank_ker_eq_zero_of_square_ne_zero_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Emergent.FoldedCube.Rev2.finrank_le_two_mul_ker_of_square_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Building Cycle04ScalarSquare
+'Emergent.FoldedCube.Rev2.fitting_as_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Emergent.FoldedCube.Rev2.weightedShift_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Cycle04ScalarSquare.0.Emergent.FoldedCube.Rev2.end_sum_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Emergent.FoldedCube.Rev2.fitting_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Emergent.FoldedCube.Rev2.scalar_dimension_of_nonzero_augmentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Emergent.FoldedCube.Rev2.scalar_dimension_lower_of_zero_augmentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Building Cycle05Commutator
+'Emergent.FoldedCube.Rev2.anti_weightedShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Emergent.FoldedCube.Rev2.range_eq_ker_of_anti_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Emergent.FoldedCube.Rev2.scalar_dimension_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Emergent.FoldedCube.Rev2.scalarDimension_iff_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Cycle07FourChannel
+'Emergent.FoldedCube.Rev2.uniformChannel_ker_iff' depends on axioms: [propext, Quot.sound]
+'Emergent.FoldedCube.Rev2.uniformChannelKernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Cycle07NativeSplit
+'_private.Cycle07NativeSplit.0.Emergent.FoldedCube.Rev2.split_intertwines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Emergent.FoldedCube.Rev2.uniform_dimension_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Emergent.FoldedCube.Rev2.scalarDimension_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+Separate kernel replay passed for Cycle07FourChannel
+Separate kernel replay passed for Cycle07NativeSplit
+def Emergent.FoldedCube.Rev2.ScalarDimension : Prop :=
+∀ (k : ℕ),
+  2 ≤ k →
+    ∀ (K : Type) [inst : Field K] [CharP K 2] (a : Fin (2 * k) → K) (b : K),
+      Module.finrank K ↥(Emergent.FoldedCube.Rev2.storageSpace k K a b) =
+        if 1 + ∑ i, a i + b ≠ 0 then 0 else if ∃ i, a i ≠ b then 2 ^ (2 * k - 1) else 2 ^ (2 * k - 1) + 2 ^ (k - 1)
+Emergent.FoldedCube.Rev2.scalarDimension_proved : Emergent.FoldedCube.Rev2.ScalarDimension
