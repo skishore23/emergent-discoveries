@@ -8,6 +8,7 @@ The Emergent system is private. Emergent Discoveries is the public record of tha
 
 | Question | Review status |
 | --- | --- |
+| [Near-perfect recovery in shared-function term coding](conjectures/shared-function-term-coding/README.md) | Conjecture-track manuscript on simultaneous singleton recovery and optimal Rényi rates. Independent finite checks give the four-symbol maximum of 162. |
 | [Finite-graph accumulation in asymptotic spectrum distance](conjectures/graph-spectrum-accumulation/README.md) | Research checkpoint for Problem 7.4. The qualitative classification passes separate kernel replay. The stronger quantitative Lean comparison assumes Tardif’s formula. |
 | [Finite-graph density in asymptotic spectrum distance](conjectures/graph-spectrum-accumulation/DENSITY.md) | Research checkpoint for Problem 7.3. A countable counterexample at distance at least one half from every finite graph passes kernel replay. Independent publication review is pending. |
 | [Bin-preserving maps at the pentagon boundary](conjectures/graph-spectrum-accumulation/LEFT-CONTINUITY.md) | Lean replay verifies the exact $4^n$ domain bound and its attaining construction. Research checkpoint for the unrestricted Problem 7.1. |
