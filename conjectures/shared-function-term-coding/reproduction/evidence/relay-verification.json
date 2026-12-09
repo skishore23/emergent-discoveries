@@ -1,0 +1,324 @@
+{
+  "finite_witnesses": [
+    [
+      {
+        "alphabet": 2,
+        "tables_scored": 6,
+        "image": 10,
+        "fiber_histogram": {
+          "1": 9,
+          "7": 1
+        },
+        "table": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "alphabet": 3,
+        "tables_scored": 710,
+        "image": 51,
+        "fiber_histogram": {
+          "1": 36,
+          "2": 12,
+          "7": 3
+        },
+        "table": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "alphabet": 4,
+        "tables_scored": 7493397,
+        "image": 162,
+        "fiber_histogram": {
+          "1": 128,
+          "2": 6,
+          "3": 16,
+          "4": 4,
+          "5": 4,
+          "8": 4
+        },
+        "table": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3,
+            0
+          ],
+          [
+            2,
+            3,
+            1,
+            3
+          ]
+        ]
+      }
+    ],
+    [
+      {
+        "alphabet": 2,
+        "tables_scored": 7,
+        "image": 10,
+        "fiber_histogram": {
+          "1": 9,
+          "7": 1
+        },
+        "table": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "alphabet": 3,
+        "tables_scored": 1415,
+        "image": 51,
+        "fiber_histogram": {
+          "1": 36,
+          "2": 12,
+          "7": 3
+        },
+        "table": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "alphabet": 4,
+        "tables_scored": 26212971,
+        "image": 162,
+        "fiber_histogram": {
+          "1": 128,
+          "2": 6,
+          "3": 16,
+          "4": 4,
+          "5": 4,
+          "8": 4
+        },
+        "table": [
+          [
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3,
+            1
+          ],
+          [
+            1,
+            3,
+            0,
+            3
+          ]
+        ]
+      }
+    ]
+  ],
+  "field_checks": [
+    {
+      "q": 2,
+      "rows": 2,
+      "columns": 2,
+      "image": 10,
+      "singleton_outputs": 9,
+      "decoded_with_first_pair_guard": 0,
+      "quadratic_image": 1,
+      "affine_shared": 8,
+      "known_shared_upper": 10,
+      "independent_operations": 16
+    },
+    {
+      "q": 3,
+      "rows": 2,
+      "columns": 2,
+      "image": 33,
+      "singleton_outputs": 0,
+      "decoded_with_first_pair_guard": 0,
+      "quadratic_image": 51,
+      "affine_shared": 27,
+      "known_shared_upper": 51,
+      "independent_operations": 81
+    },
+    {
+      "q": 3,
+      "rows": 2,
+      "columns": 3,
+      "image": 105,
+      "singleton_outputs": 0,
+      "decoded_with_first_pair_guard": 0
+    },
+    {
+      "q": 3,
+      "rows": 3,
+      "columns": 2,
+      "image": 105,
+      "singleton_outputs": 0,
+      "decoded_with_first_pair_guard": 0
+    },
+    {
+      "q": 4,
+      "rows": 2,
+      "columns": 2,
+      "image": 124,
+      "singleton_outputs": 78,
+      "decoded_with_first_pair_guard": 72,
+      "quadratic_image": 8,
+      "affine_shared": 64,
+      "known_shared_upper": 172,
+      "independent_operations": 256
+    },
+    {
+      "q": 4,
+      "rows": 2,
+      "columns": 3,
+      "image": 556,
+      "singleton_outputs": 366,
+      "decoded_with_first_pair_guard": 288
+    },
+    {
+      "q": 4,
+      "rows": 3,
+      "columns": 2,
+      "image": 652,
+      "singleton_outputs": 546,
+      "decoded_with_first_pair_guard": 288
+    },
+    {
+      "q": 5,
+      "rows": 2,
+      "columns": 2,
+      "image": 265,
+      "singleton_outputs": 168,
+      "decoded_with_first_pair_guard": 160,
+      "quadratic_image": 365,
+      "affine_shared": 125,
+      "known_shared_upper": 445,
+      "independent_operations": 625
+    },
+    {
+      "q": 5,
+      "rows": 2,
+      "columns": 3,
+      "image": 1465,
+      "singleton_outputs": 968,
+      "decoded_with_first_pair_guard": 800
+    },
+    {
+      "q": 5,
+      "rows": 3,
+      "columns": 2,
+      "image": 1825,
+      "singleton_outputs": 1512,
+      "decoded_with_first_pair_guard": 800
+    },
+    {
+      "q": 7,
+      "rows": 2,
+      "columns": 2,
+      "image": 1225,
+      "singleton_outputs": 1008,
+      "decoded_with_first_pair_guard": 1008,
+      "quadratic_image": 1351,
+      "affine_shared": 343,
+      "known_shared_upper": 1855,
+      "independent_operations": 2401
+    },
+    {
+      "q": 8,
+      "rows": 2,
+      "columns": 2,
+      "image": 2584,
+      "singleton_outputs": 2352,
+      "decoded_with_first_pair_guard": 2352,
+      "quadratic_image": 64,
+      "affine_shared": 512,
+      "known_shared_upper": 3256,
+      "independent_operations": 4096
+    },
+    {
+      "q": 9,
+      "rows": 2,
+      "columns": 2,
+      "image": 3825,
+      "singleton_outputs": 3456,
+      "decoded_with_first_pair_guard": 3456,
+      "quadratic_image": 3609,
+      "affine_shared": 729,
+      "known_shared_upper": 5337,
+      "independent_operations": 6561
+    },
+    {
+      "q": 11,
+      "rows": 2,
+      "columns": 2,
+      "image": 9361,
+      "singleton_outputs": 8800,
+      "decoded_with_first_pair_guard": 8800,
+      "quadratic_image": 7931,
+      "affine_shared": 1331,
+      "known_shared_upper": 12331,
+      "independent_operations": 14641
+    }
+  ]
+}

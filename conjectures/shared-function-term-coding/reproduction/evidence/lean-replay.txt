@@ -1,0 +1,9 @@
+Lean 4.30.0; Mathlib c5ea00351c28e24afc9f0f84379aa41082b1188f
+1a2068ba72d6346b8cfbf00da7c7887d9973a951a72286bfb69a61935a8a5ad6  RelaySpec.lean
+ef561559790b2baab8019695e760d3d7310be7c415e6fe3f9326d5351f9fa71a  RelayProof.lean
+RelaySpec kernel replay passed
+def SharedRelay.ReciprocalSingletonRecovery.{u_1} : (K : Type u_1) → [Field K] → Prop :=
+fun K [Field K] => ∀ (u v : K × K × K × K), hasGoodRowsAndColumns u → output reciprocal u = output reciprocal v → u = v
+'SharedRelay.reciprocalSingletonRecovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+RelayProof kernel replay passed
+Axiom allowlist passed
