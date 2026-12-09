@@ -1,0 +1,2824 @@
+{
+  "candidate_count": 1728,
+  "candidate_ordinal": 158,
+  "certificates": [
+    {
+      "planes": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          -1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          -4,
+          0
+        ],
+        [
+          1,
+          0,
+          -2,
+          0
+        ],
+        [
+          1,
+          0,
+          -2,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          -4
+        ],
+        [
+          1,
+          0,
+          0,
+          -2
+        ],
+        [
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          4
+        ],
+        [
+          1,
+          0,
+          2,
+          -2
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          4,
+          0
+        ]
+      ],
+      "vertices": [
+        [
+          "0",
+          "-1/2",
+          "-1/2"
+        ],
+        [
+          "0",
+          "-1/2",
+          "-1/4"
+        ],
+        [
+          "0",
+          "-1/2",
+          "0"
+        ],
+        [
+          "0",
+          "-1/2",
+          "1/4"
+        ],
+        [
+          "0",
+          "-1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "-1/4",
+          "-1/2"
+        ],
+        [
+          "0",
+          "-1/4",
+          "-1/4"
+        ],
+        [
+          "0",
+          "-1/4",
+          "0"
+        ],
+        [
+          "0",
+          "-1/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "0",
+          "-1/4"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1/4",
+          "-1/2"
+        ],
+        [
+          "0",
+          "1/4",
+          "-1/4"
+        ],
+        [
+          "0",
+          "1/2",
+          "-1/2"
+        ],
+        [
+          "1/4",
+          "-1/4",
+          "1/2"
+        ],
+        [
+          "1/4",
+          "0",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "1/4",
+          "0"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "-1/4"
+        ],
+        [
+          "1/2",
+          "0",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1/4",
+          "1/4"
+        ],
+        [
+          "1/2",
+          "1/2",
+          "0"
+        ],
+        [
+          "3/4",
+          "1/4",
+          "1/2"
+        ],
+        [
+          "3/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "1",
+          "-1/2",
+          "-1/2"
+        ],
+        [
+          "1",
+          "-1/2",
+          "-1/4"
+        ],
+        [
+          "1",
+          "-1/2",
+          "0"
+        ],
+        [
+          "1",
+          "-1/2",
+          "1/4"
+        ],
+        [
+          "1",
+          "-1/2",
+          "1/2"
+        ],
+        [
+          "1",
+          "-1/4",
+          "-1/2"
+        ],
+        [
+          "1",
+          "-1/4",
+          "-1/4"
+        ],
+        [
+          "1",
+          "-1/4",
+          "0"
+        ],
+        [
+          "1",
+          "-1/4",
+          "1/4"
+        ],
+        [
+          "1",
+          "-1/4",
+          "1/2"
+        ],
+        [
+          "1",
+          "0",
+          "-1/2"
+        ],
+        [
+          "1",
+          "0",
+          "-1/4"
+        ],
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "1/4"
+        ],
+        [
+          "1",
+          "0",
+          "1/2"
+        ],
+        [
+          "1",
+          "1/4",
+          "-1/2"
+        ],
+        [
+          "1",
+          "1/4",
+          "-1/4"
+        ],
+        [
+          "1",
+          "1/4",
+          "0"
+        ],
+        [
+          "1",
+          "1/4",
+          "1/4"
+        ],
+        [
+          "1",
+          "1/4",
+          "1/2"
+        ],
+        [
+          "1",
+          "1/2",
+          "-1/2"
+        ],
+        [
+          "1",
+          "1/2",
+          "-1/4"
+        ],
+        [
+          "1",
+          "1/2",
+          "0"
+        ],
+        [
+          "1",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "1",
+          "1/2",
+          "1/2"
+        ]
+      ]
+    },
+    {
+      "planes": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          -4,
+          0
+        ],
+        [
+          1,
+          0,
+          -2,
+          -2
+        ],
+        [
+          1,
+          0,
+          -2,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -4
+        ],
+        [
+          1,
+          0,
+          0,
+          -2
+        ],
+        [
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          4
+        ],
+        [
+          1,
+          0,
+          2,
+          -2
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          4,
+          0
+        ]
+      ],
+      "vertices": [
+        [
+          "0",
+          "-1/2",
+          "-1/2"
+        ],
+        [
+          "0",
+          "-1/2",
+          "-1/4"
+        ],
+        [
+          "0",
+          "-1/2",
+          "0"
+        ],
+        [
+          "0",
+          "-1/2",
+          "1/4"
+        ],
+        [
+          "0",
+          "-1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "-1/4",
+          "-1/2"
+        ],
+        [
+          "0",
+          "-1/4",
+          "-1/4"
+        ],
+        [
+          "0",
+          "-1/4",
+          "0"
+        ],
+        [
+          "0",
+          "-1/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "0",
+          "-1/4"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1/4",
+          "-1/2"
+        ],
+        [
+          "0",
+          "1/4",
+          "-1/4"
+        ],
+        [
+          "0",
+          "1/2",
+          "-1/2"
+        ],
+        [
+          "1/4",
+          "-1/4",
+          "1/2"
+        ],
+        [
+          "1/4",
+          "0",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "1/4",
+          "0"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "-1/4"
+        ],
+        [
+          "1/2",
+          "0",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1/4",
+          "1/4"
+        ],
+        [
+          "1/2",
+          "1/2",
+          "0"
+        ],
+        [
+          "3/4",
+          "1/4",
+          "1/2"
+        ],
+        [
+          "3/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "1",
+          "-1/2",
+          "-1/2"
+        ],
+        [
+          "1",
+          "-1/2",
+          "-1/4"
+        ],
+        [
+          "1",
+          "-1/2",
+          "0"
+        ],
+        [
+          "1",
+          "-1/2",
+          "1/4"
+        ],
+        [
+          "1",
+          "-1/2",
+          "1/2"
+        ],
+        [
+          "1",
+          "-1/4",
+          "-1/2"
+        ],
+        [
+          "1",
+          "-1/4",
+          "-1/4"
+        ],
+        [
+          "1",
+          "-1/4",
+          "0"
+        ],
+        [
+          "1",
+          "-1/4",
+          "1/4"
+        ],
+        [
+          "1",
+          "-1/4",
+          "1/2"
+        ],
+        [
+          "1",
+          "0",
+          "-1/2"
+        ],
+        [
+          "1",
+          "0",
+          "-1/4"
+        ],
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "1/4"
+        ],
+        [
+          "1",
+          "0",
+          "1/2"
+        ],
+        [
+          "1",
+          "1/4",
+          "-1/2"
+        ],
+        [
+          "1",
+          "1/4",
+          "-1/4"
+        ],
+        [
+          "1",
+          "1/4",
+          "0"
+        ],
+        [
+          "1",
+          "1/4",
+          "1/4"
+        ],
+        [
+          "1",
+          "1/4",
+          "1/2"
+        ],
+        [
+          "1",
+          "1/2",
+          "-1/2"
+        ],
+        [
+          "1",
+          "1/2",
+          "-1/4"
+        ],
+        [
+          "1",
+          "1/2",
+          "0"
+        ],
+        [
+          "1",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "1",
+          "1/2",
+          "1/2"
+        ]
+      ]
+    },
+    {
+      "planes": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          -1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          -4,
+          0
+        ],
+        [
+          1,
+          0,
+          -2,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -4
+        ],
+        [
+          1,
+          0,
+          0,
+          -2
+        ],
+        [
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          4
+        ],
+        [
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          4,
+          0
+        ]
+      ],
+      "vertices": [
+        [
+          "0",
+          "-1/2",
+          "-1/2"
+        ],
+        [
+          "0",
+          "-1/2",
+          "-1/4"
+        ],
+        [
+          "0",
+          "-1/2",
+          "0"
+        ],
+        [
+          "0",
+          "-1/2",
+          "1/4"
+        ],
+        [
+          "0",
+          "-1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "-1/4",
+          "-1/2"
+        ],
+        [
+          "0",
+          "-1/4",
+          "-1/4"
+        ],
+        [
+          "0",
+          "-1/4",
+          "0"
+        ],
+        [
+          "0",
+          "-1/4",
+          "1/4"
+        ],
+        [
+          "0",
+          "0",
+          "-1/2"
+        ],
+        [
+          "0",
+          "0",
+          "-1/4"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1/4",
+          "-1/2"
+        ],
+        [
+          "0",
+          "1/4",
+          "-1/4"
+        ],
+        [
+          "0",
+          "1/2",
+          "-1/2"
+        ],
+        [
+          "1/4",
+          "-1/4",
+          "1/2"
+        ],
+        [
+          "1/4",
+          "0",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "1/4",
+          "0"
+        ],
+        [
+          "1/4",
+          "1/2",
+          "-1/4"
+        ],
+        [
+          "1/2",
+          "0",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1/4",
+          "1/4"
+        ],
+        [
+          "1/2",
+          "1/2",
+          "0"
+        ],
+        [
+          "3/4",
+          "1/4",
+          "1/2"
+        ],
+        [
+          "3/4",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "1",
+          "-1/2",
+          "-1/2"
+        ],
+        [
+          "1",
+          "-1/2",
+          "-1/4"
+        ],
+        [
+          "1",
+          "-1/2",
+          "0"
+        ],
+        [
+          "1",
+          "-1/2",
+          "1/4"
+        ],
+        [
+          "1",
+          "-1/2",
+          "1/2"
+        ],
+        [
+          "1",
+          "-1/4",
+          "-1/2"
+        ],
+        [
+          "1",
+          "-1/4",
+          "-1/4"
+        ],
+        [
+          "1",
+          "-1/4",
+          "0"
+        ],
+        [
+          "1",
+          "-1/4",
+          "1/4"
+        ],
+        [
+          "1",
+          "-1/4",
+          "1/2"
+        ],
+        [
+          "1",
+          "0",
+          "-1/2"
+        ],
+        [
+          "1",
+          "0",
+          "-1/4"
+        ],
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "1/4"
+        ],
+        [
+          "1",
+          "0",
+          "1/2"
+        ],
+        [
+          "1",
+          "1/4",
+          "-1/2"
+        ],
+        [
+          "1",
+          "1/4",
+          "-1/4"
+        ],
+        [
+          "1",
+          "1/4",
+          "0"
+        ],
+        [
+          "1",
+          "1/4",
+          "1/4"
+        ],
+        [
+          "1",
+          "1/4",
+          "1/2"
+        ],
+        [
+          "1",
+          "1/2",
+          "-1/2"
+        ],
+        [
+          "1",
+          "1/2",
+          "-1/4"
+        ],
+        [
+          "1",
+          "1/2",
+          "0"
+        ],
+        [
+          "1",
+          "1/2",
+          "1/4"
+        ],
+        [
+          "1",
+          "1/2",
+          "1/2"
+        ]
+      ]
+    }
+  ],
+  "cpu_ns": 98802000,
+  "elapsed_ns": 98849958,
+  "mode": "single-pair",
+  "rejected": [
+    {
+      "case": 1,
+      "ordinal": 1,
+      "source": "new",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 2,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 3,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 4,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 5,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 6,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 7,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 8,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 9,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 10,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 11,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 12,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 13,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 14,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 15,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 16,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 17,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 18,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 19,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 20,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 21,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 22,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 23,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 24,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 25,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 26,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 27,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 28,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 29,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 30,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 31,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 32,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 33,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 34,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 35,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 36,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 37,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 38,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 39,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 40,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 41,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 42,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 43,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 44,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 45,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 46,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 47,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 48,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 49,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 50,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 51,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 52,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 53,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 54,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 55,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 56,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 57,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 58,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 59,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 60,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 61,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 62,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 63,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 64,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 65,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 66,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 67,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 68,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 69,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 70,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 71,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 72,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 73,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 74,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 75,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 76,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 77,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 78,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 79,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 80,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 81,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 82,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 83,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 84,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 85,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 86,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 87,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 88,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 89,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 90,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 91,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 92,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 93,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 94,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 95,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 96,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 97,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 98,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 99,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 100,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 101,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 102,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 103,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 104,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 105,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 106,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 107,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 108,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 109,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 110,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 111,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 112,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 113,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 114,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 115,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 116,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 117,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 118,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 119,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 120,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 121,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 122,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 123,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 124,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 125,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 126,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 127,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 128,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 129,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 130,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 131,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 132,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 133,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 134,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 135,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 136,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 137,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 138,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 139,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 140,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 141,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 142,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 143,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 1,
+      "ordinal": 144,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 2,
+      "ordinal": 145,
+      "source": "new",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 2,
+      "ordinal": 146,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 2,
+      "ordinal": 147,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 2,
+      "ordinal": 148,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 2,
+      "ordinal": 149,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 2,
+      "ordinal": 150,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 2,
+      "ordinal": 151,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 2,
+      "ordinal": 152,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 2,
+      "ordinal": 153,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 2,
+      "ordinal": 154,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 2,
+      "ordinal": 155,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 2,
+      "ordinal": 156,
+      "source": "remembered",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "1/8",
+        "-1/8"
+      ]
+    },
+    {
+      "case": 2,
+      "ordinal": 157,
+      "source": "new",
+      "total_length": "1/2",
+      "vertex": [
+        "0",
+        "-1/8",
+        "1/8"
+      ]
+    }
+  ],
+  "retain_witnesses": true,
+  "table": [
+    [
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  ],
+  "totals": {
+    "complete_checks": 11,
+    "feasible_vertices_checked": 477,
+    "remembered_checks": 171,
+    "tables": 158
+  }
+}

@@ -1,0 +1,12 @@
+4.36.0
+'StructuralRounding.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+Separate kernel replay passed for Publication.StructuralRounding.Proof
+'Emergent.RepresentationObstruction.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Emergent.RepresentationObstruction.exact_path_labels' depends on axioms: [propext]
+'Emergent.RepresentationObstruction.exact_obstruction_language' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Separate kernel replay passed for Publication.PhaseQuotient.Proof
+Separate kernel replay passed for Methods41Rounding
+Separate kernel replay passed for Methods43Native
+Separate kernel replay passed for Methods45Transport

@@ -1,0 +1,124 @@
+{
+  "metadata": [
+    "# lexicon\t234454\tqueries\t526\tindex_bytes\t1197894\tindex_ns\t57485500",
+    "# deletion\tradius\t1\tbytes\t28525728\tbuild_ns\t65629166",
+    "# bucket\tradius\t1\tbytes\t6284022\tbuild_ns\t14220291\tgroups\t52023",
+    "# worked\tabilitey\t1\tability",
+    "# deletion\tradius\t2\tbytes\t98761536\tbuild_ns\t168624833",
+    "# bucket\tradius\t2\tbytes\t10237014\tbuild_ns\t24929833\tgroups\t52023",
+    "# worked\tabilitey\t2\tabelite ability agility anility hability lability"
+  ],
+  "radius": {
+    "1": {
+      "queries_across_passes": 1578,
+      "timings": {
+        "bucket_fixed_scan": {
+          "mean_ns": 11015.26742712294,
+          "median_ns": 2417.0,
+          "p95_ns": 50292
+        },
+        "bucket_fixed_share": {
+          "mean_ns": 15333.006337135615,
+          "median_ns": 6917.0,
+          "p95_ns": 51709
+        },
+        "bucket_scan": {
+          "mean_ns": 20951.14131812421,
+          "median_ns": 8000.0,
+          "p95_ns": 67000
+        },
+        "bucket_share": {
+          "mean_ns": 20935.569708491763,
+          "median_ns": 11000.0,
+          "p95_ns": 60792
+        },
+        "deletion": {
+          "mean_ns": 5873.054499366286,
+          "median_ns": 4708.5,
+          "p95_ns": 13000
+        },
+        "fst_build_only": {
+          "mean_ns": 6620.3124207858045,
+          "median_ns": 5917.0,
+          "p95_ns": 12042
+        },
+        "fst_enum_only": {
+          "mean_ns": 40032.738910012675,
+          "median_ns": 35729.5,
+          "p95_ns": 67334
+        },
+        "fst_local": {
+          "mean_ns": 112048.24081115336,
+          "median_ns": 98249.5,
+          "p95_ns": 161625
+        },
+        "fst_parametric": {
+          "mean_ns": 46653.05133079848,
+          "median_ns": 41875.5,
+          "p95_ns": 77541
+        },
+        "scan": {
+          "mean_ns": 1149708.4892268695,
+          "median_ns": 1147916.5,
+          "p95_ns": 1474792
+        }
+      }
+    },
+    "2": {
+      "queries_across_passes": 1578,
+      "timings": {
+        "bucket_fixed_scan": {
+          "mean_ns": 156092.45500633714,
+          "median_ns": 153958.0,
+          "p95_ns": 282875
+        },
+        "bucket_fixed_share": {
+          "mean_ns": 199066.15082382763,
+          "median_ns": 195375.0,
+          "p95_ns": 337000
+        },
+        "bucket_scan": {
+          "mean_ns": 212245.88022813687,
+          "median_ns": 196479.0,
+          "p95_ns": 384417
+        },
+        "bucket_share": {
+          "mean_ns": 227153.44803548796,
+          "median_ns": 216395.5,
+          "p95_ns": 382167
+        },
+        "deletion": {
+          "mean_ns": 33359.44930291508,
+          "median_ns": 29437.5,
+          "p95_ns": 66167
+        },
+        "fst_build_only": {
+          "mean_ns": 24983.105830164764,
+          "median_ns": 17292.0,
+          "p95_ns": 31250
+        },
+        "fst_enum_only": {
+          "mean_ns": 313236.02915082383,
+          "median_ns": 307687.5,
+          "p95_ns": 411792
+        },
+        "fst_local": {
+          "mean_ns": 1079797.086818758,
+          "median_ns": 1044395.5,
+          "p95_ns": 1708084
+        },
+        "fst_parametric": {
+          "mean_ns": 338219.1349809886,
+          "median_ns": 324833.5,
+          "p95_ns": 436625
+        },
+        "scan": {
+          "mean_ns": 3222879.0956907477,
+          "median_ns": 3480708.0,
+          "p95_ns": 4327583
+        }
+      }
+    }
+  },
+  "trace_sha256": "2806cc45752c1e7c69e6915582aabd1a3d85243b222bdcb07caf7b7d29bab3c5"
+}

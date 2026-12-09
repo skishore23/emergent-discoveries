@@ -1,0 +1,21 @@
+{
+  "decision": "APPROVED",
+  "proposer": "Emergent / original optional-edge obstruction formalization",
+  "statement_reviewer": "Codex coordinator / separate scope review before public proof import",
+  "final_reviewer": "Codex coordinator / post-build semantic and significance audit",
+  "scope": "Native and optional edges depend on exactly the same retained set. The obstruction pairs a labelled path in the augmented graph with native nonreachability. The theorem states a two-way characterization of reachability preservation for every retained set. The native identification specialization, finite antichain enumeration, and maximum number of marks are separate statements.",
+  "significance": "A single original action and a labelled path can reject every quotient enabling the same extra edges. This specifies the exact constraint family on safe identifications. Ordinary theory-guided refinement is a close analogue, and the measured maximum-coverage policy did not beat ordinary exact recovery. The mark-count result remains pending formalization.",
+  "approved_statement_commit": "babf6beb3e0c2b67f5daa7cd6aa58e94738ec882",
+  "claim": {
+    "title": "Exact reachability obstructions for optional phase identifications",
+    "study": "studies/phase-quotient-obstruction/README.md",
+    "spec": "formal/Publication/PhaseQuotient/Spec.lean",
+    "statement": "Emergent.RepresentationObstruction.statement",
+    "proof": "formal/Publication/PhaseQuotient/Proof.lean",
+    "theorem": "Emergent.RepresentationObstruction.result",
+    "review": "formal/reviews/phase-quotient-obstruction.json"
+  },
+  "spec_sha256": "c205a9ee220cc833cb79de43b85d1b476de3bb643e7696fd84b7f08e7de86bfa",
+  "proof_sha256": "ae5ac70ab192faf468df790807a327203f76e24ae96d34611c44f99454a30add",
+  "readme_sha256": "7ad1d393b9f04314d08a38d2455eb20da0b55a4332f32bcab39abad4457e82a1"
+}
