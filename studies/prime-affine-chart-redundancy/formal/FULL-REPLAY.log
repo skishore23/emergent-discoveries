@@ -1,0 +1,40 @@
+Lean 4.36.0, Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+ZMod.instField p
+Pi.finite
+Module.IsNoetherian.finite (ZMod p) ↥V
+def PrimeAffine.statement : Prop :=
+∀ (p q n m : ℕ) [inst : Fact (Nat.Prime p)],
+  2 ≤ q →
+    2 * q < p →
+      ∀ (x₀ : PrimeAffine.Word p n) (V : Submodule (ZMod p) (PrimeAffine.Word p n)) (b : PrimeAffine.Word p m)
+        (L : ↥V →ₗ[ZMod p] PrimeAffine.Word p m) (offset : PrimeAffine.Domain x₀ V → Fin m → ℝ),
+        PrimeAffine.Preserves q b L offset →
+          have d := Module.finrank (ZMod p) ↥V;
+          d ≤ m ∧ m + 4 * p * q * d ≤ 4 * p * q * m
+def PrimeAffine.matrixStatement : Prop :=
+∀ (p q n m r : ℕ) [inst : Fact (Nat.Prime p)],
+  2 ≤ q →
+    2 * q < p →
+      ∀ (A : PrimeAffine.Word p m →ₗ[ZMod p] PrimeAffine.Word p r)
+        (Λ : PrimeAffine.Word p m →ₗ[ZMod p] PrimeAffine.Word p n),
+        (∀ (w : PrimeAffine.Word p m), A w = 0 → Λ w = 0 → w = 0) →
+          (∀ (w : PrimeAffine.Word p m),
+              A w = 0 → PrimeAffine.AtMostOneThreshold q w → ∀ (i : Fin n), PrimeAffine.cyclicDistance (Λ w i) < q) →
+            m ≤ 4 * p * q * r
+'PrimeAffine.statement_of_matrixStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeAffine.matrix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeAffine.affine_width_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom allowlist passed for both theorems
+PrimeAffineSpec kernel replay passed
+ScopeReplay kernel replay passed
+PrimeAffineGeometry kernel replay passed
+PrimeAffineReduction kernel replay passed
+PrimeAffineGreedy kernel replay passed
+PrimeAffineSigned kernel replay passed
+PrimeAffineRounds kernel replay passed
+PrimeAffineRelations kernel replay passed
+PrimeAffineRank kernel replay passed
+PrimeAffineLift kernel replay passed
+PrimeAffineMatrix kernel replay passed
+PrimeAffineProof kernel replay passed
+Formal claims generated from the rebuilt proofs
