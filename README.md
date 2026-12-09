@@ -1,8 +1,8 @@
 # Emergent Discoveries
 
-Emergent is an AI-assisted research system for mathematical discovery. It proposes conjectures, searches for proofs and counterexamples, and explores whether the same mathematical ideas can solve other problems.
+Emergent is an autonomous scientific research system that uses frontier reasoning models, persistent mathematical knowledge, computational experimentation and formal verification to discover new mathematics and algorithms. It proposes conjectures, searches for proofs and counterexamples, and explores whether the same mathematical ideas can solve other problems.
 
-Emergent Discoveries is the public record of that research. It collects results checked by the Lean proof assistant, open conjectures, and research notes with code and data for reproducing computations. Each study identifies the scope of its evidence, from individual examples to general proofs.
+The Emergent system is private. Emergent Discoveries is the public record of that research. It collects results checked by the Lean proof assistant, open conjectures, and research notes with code and data for reproducing computations. Each study identifies the scope of its evidence, from individual examples to general proofs.
 
 ## Current focus
 
