@@ -1,0 +1,11 @@
+Lean 4.36.0, Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+'OneCoordinate.statement_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom allowlist passed
+OneCoordinateSpec kernel replay passed
+ScopeReplay kernel replay passed
+OneCoordinateCircle kernel replay passed
+OneCoordinateBoxes kernel replay passed
+OneCoordinateAnchors kernel replay passed
+OneCoordinateLower kernel replay passed
+OneCoordinateProof kernel replay passed
+Formal claim generated from the rebuilt proof
