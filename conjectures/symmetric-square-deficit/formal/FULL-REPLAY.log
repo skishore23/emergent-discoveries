@@ -1,0 +1,9 @@
+Lean 4.36.0, Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+'SymmetricSquare.symmetricSquare_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+SymmetricSquareSpec kernel replay passed
+FiniteDeficit kernel replay passed
+SquareCounts kernel replay passed
+OppositeCount kernel replay passed
+SquareOrbits kernel replay passed
+SymmetricSquareProof kernel replay passed
+Formal claim generated from the rebuilt proof

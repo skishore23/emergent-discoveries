@@ -2,8 +2,9 @@
 
 > **Research manuscript for review.** The general statements below are
 > conjecture-track claims with proposed proofs. The formal replay covers the
-> guarded unique-recovery lemma for the original reciprocal table. Independent
-> review of the complete manuscript and publication priority is pending.
+> guarded unique-recovery lemma for the original reciprocal table. This
+> revision incorporates an independent mathematical review. Full formal
+> verification and publication priority remain pending.
 
 ## 1. Model and worked example
 
@@ -62,8 +63,9 @@ is $1$, and the remaining $s-1$ nonzero entries are square roots of $1$.
 This counts $W_r$ exceptional directions. Each loses $q-2$ lines by
 collapsing its $q-1$ nonzero vectors into a single line. Every other
 direction preserves all its lines. This proves the formula and classifies
-all nonconstant output fibers. Each has size one or $q-1$, with the
-latter size coming exactly from the exceptional directions.
+all nonconstant output fibers. Exceptional directions have fiber size
+$q-1$ and other directions have fiber size one. In the binary field
+every direction is exceptional and those numerical sizes coincide.
 
 ### Original-input recovery
 
@@ -74,11 +76,11 @@ Compute $m=(d-c)/(b-a)$ and $e=c-ma$. These are $x_2/x_1$ and
 $(m^{-1}-m)/x_1$, using $x_1,x_2$ for the chosen rows. Since $m\ne\pm1$,
 recover $x_1=(m^{-1}-m)/e$. Recover every $y_j$ by inverting the chosen
 row and then every $x_i$ by dividing its output difference by the
-two chosen columns' recovered input difference. The other preimage of a
-good output could have used repeated or zero inputs only if it produced the
-same two line points and the same $m,e$. In the selected two rows both output
-differences are nonzero, so such a preimage would itself be subject to the
-same reconstruction. The Lean result checks the four-term statement against
+two chosen columns' recovered input difference. In a competing preimage,
+the nonzero output differences force nonzero inputs in the selected rows
+and unequal inputs in the selected columns. The observed slope forces
+unequal squares in those two rows. The reconstruction therefore applies
+to every competing preimage. The Lean result checks the four-term statement against
 an unrestricted second preimage. [Statement](reproduction/RelaySpec.lean) · [Proof](reproduction/RelayProof.lean)
 
 ### A sharp count with prescribed slopes in characteristic two
@@ -115,12 +117,14 @@ $$
 q^{r+k}-D_{q;r,k}\ \le\
 q^{r+1}-q^r + [1+(q-2)W_r](q^k-q).
 $$
-Together these yield the density law in the report. When $r>k$, the
-leading term on both sides is $q^{r+1}$ with coefficient one. For $k>r$
+For fixed $r>k$, both bounds have leading term $q^{r+1}$ with
+coefficient one. For $k>r$
 transpose the entire construction, using the one table \(f^\mathsf{T}(x,y)
-=f(y,x)\). Uniformly for square grids at $r=k=2$, the deficit is at least
+=f(y,x)\). For $r=k=2$, the deficit is at least
 $2q^3-O(q^2)$ and at most $4q^3+O(q^2)$ in characteristic two or
-$5q^3+O(q^2)$ otherwise. The square leading constant is unresolved.
+$5q^3+O(q^2)$ otherwise. The [trace-shift construction](TRACE-SHIFT.md) improves the
+characteristic-two upper coefficient to three. The sharp square leading
+coefficient remains open.
 
 For each sufficiently large $n$, embed a prime field of order
 $p\in[n-n^{0.525},n]$ and extend the table arbitrarily elsewhere. This
@@ -134,8 +138,8 @@ the all-zero output. This distinguishes density and typical recoverability
 from a worst-case recovery guarantee. [Short-interval theorem](https://doi.org/10.1112/plms/83.3.532) ·
 [Original finite-alphabet obstruction](https://arxiv.org/html/1012.5224v3#S6)
 
-Giving each output its own symbol lets the four cells of the upper-left
-square project the four different inputs, and the remaining rows and columns
+Allowing a separate table at each position lets the four cells of the
+upper-left square project the four different inputs, and the remaining rows and columns
 can expose their inputs in the first column and row. The resulting image
 has size $n^{r+k}$ at every $n$. Shared scalar-affine rules
 $g(x,y)=a x+b y+c$ lose a full power: the image has at most $n^{r+k-1}$
@@ -205,8 +209,9 @@ over the four input and four output coordinates. Therefore the singleton
 fraction tends to one over arbitrary alphabet sizes.
 [Prime interval bound](https://doi.org/10.1112/plms/83.3.532)
 
-For a relay on $n$ symbols, let $b_z$ denote the size of output fiber
-$z$. For any fixed $\alpha>1$, the restricted and compressed construction
+For a relay on $n\ge2$ symbols, sample uniformly from the $n^4$
+ordered inputs. If $b_z$ is the size of output fiber $z$, its probability
+is $b_z/n^4$. Divide entropy by $\log n$. For any fixed $\alpha>1$, the restricted and compressed construction
 above has
 $$
 \sum_z b_z^\alpha=O_\alpha(n^4+n^{2+\alpha}).
@@ -218,7 +223,7 @@ of inputs is $n^4$, and the $n^3$ inputs with equal rows concentrate in
 at most $n^2$ outputs, so convexity gives a moment of at least
 $n^{2+\alpha}$. The same concentration gives a maximum fiber at least $n$.
 
-It follows that the normalized Rényi entropy of this single construction
+For every fixed order, the normalized Rényi entropy of this construction
 tends to $4$ for $0\le\alpha\le2$, to
 $(3\alpha-2)/(\alpha-1)$ for $2<\alpha<\infty$, and to $3$ for min-entropy.
 For the low orders use monotonicity from order two and the common input
@@ -243,8 +248,11 @@ Both exhaustions give $D_2=10$, $D_3=51$, and $D_4=162$.
 
 One maximizing four-symbol table has rows $0011$, $0223$, $1230$,
 and $2313$. The second search found a different maximizing table.
-The first two maxima are published. The four-symbol value reproduces
-an exposed preliminary computation. Its publication priority remains open.
+Riis poses this exact image-maximization problem and gives $D_2=10$
+and $D_3=51$ in §8.4. The two exhaustions here establish $D_4=162$.
+The value 162 was an internal candidate before these checks. Its publication
+priority remains unconfirmed. Each cover size counts scored tables and may
+include multiple members of an orbit.
 [Riis, first version §8.4](https://arxiv.org/html/2601.16614v1#S8.SS4) ·
 [Finite receipts](reproduction/evidence/relay-verification.json)
 
@@ -268,6 +276,11 @@ the original map over every ordered quadruple, including repeated inputs.
 [First search](reproduction/relay_exact.cpp) · [Second search](reproduction/relay_replay.cpp) ·
 [Witness verifier](reproduction/verify_relay.py)
 
+A five-symbol witness raises the lower bound to $D_5\ge399$. Two
+restricted exhaustive checks give a maximum of 365 when every row is a
+permutation. The unrestricted five-symbol maximum remains open.
+[Five-symbol evidence and reproduction](FIVE-SYMBOL-RELAY.md)
+
 ## 4. Relationship to earlier work
 
 Riis and Gadouleau give the original shared relay, the finite
@@ -287,8 +300,9 @@ dispersion and studies how algebraic presentation changes capacity.
 The rectangular problem here fixes the argument positions and the
 shared table in the original semantics. The claimed leading deficit
 for unequal sides is over finite fields, and the square leading
-coefficient remains open. Independent literature review is needed
-before asserting priority for the exact rectangular formulas or the
-simultaneous singleton-density and entropy construction.
+coefficient remains open. The source comparison establishes shared-relay antecedents, including
+the finite image bound and earlier optimal entropy rates. Priority for
+the exact rectangular formulas and the simultaneous singleton-density
+and entropy construction remains open.
 [Term-coding sandwich and presentation dependence](https://arxiv.org/abs/2601.16614v2) ·
 [Exact and asymptotic decision problems](https://arxiv.org/abs/2602.08110v2)

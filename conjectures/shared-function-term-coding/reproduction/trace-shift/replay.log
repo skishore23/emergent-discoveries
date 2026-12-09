@@ -1,0 +1,9 @@
+Lean 4.36.0; Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+'TraceShiftRelay.statement_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom allowlist passed
+TraceShiftSpec kernel replay passed
+TraceShiftAlgebra kernel replay passed
+TraceShiftGeometry kernel replay passed
+TraceShiftCount kernel replay passed
+TraceShiftProof kernel replay passed
+Formal claim generated from the rebuilt proof

@@ -18,13 +18,15 @@ entropy rates. At 11 symbols, all 14,641 ordered inputs can be checked.
 The manuscript also gives proposed proofs for the exact reciprocal image
 formula on complete rectangular grids and the leading information-loss
 coefficient when the two sides have different sizes over finite fields.
-Two exhaustive implementations confirmed the exposed four-symbol value
-$D_4=162$ and reproduced the published two- and three-symbol values.
+Two exhaustive implementations establish $D_4=162$ and reproduce the
+published two- and three-symbol values. A five-symbol table gives
+$D_5\ge399$. The exact five-symbol maximum is 365 with permutation rows.
+[Five-symbol evidence](FIVE-SYMBOL-RELAY.md) · [Trace-shift construction](TRACE-SHIFT.md)
 [Manuscript](MANUSCRIPT.md) · [Reproduction](reproduction/README.md)
 
 **Review status.** The pinned Lean check covers guarded unique recovery
 for the original reciprocal table. The rectangular counts, modified table,
-and asymptotic entropy arguments are manuscript claims with finite checks.
-Publication priority and independent review of the complete argument are
-pending. [Lean replay receipt](reproduction/evidence/lean-replay.txt) ·
+and asymptotic entropy arguments have paper proofs and finite checks.
+Full formalization and external review remain pending. Publication priority
+for $D_4$ is unconfirmed. [Lean replay receipt](reproduction/evidence/lean-replay.txt) ·
 [Fiber counts](reproduction/evidence/fiber-tails.json)

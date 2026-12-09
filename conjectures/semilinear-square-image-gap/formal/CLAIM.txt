@@ -1,0 +1,19 @@
+def SemilinearSquare.localTable.{u} : {K : Type u} →
+  [Field K] → {m : ℕ} → (K → K) → (K → K) → (K → Fin m) → K → K → K :=
+fun {K} [Field K] {m} a b e x y => a x * y ^ 2 ^ ↑(e x) + b x
+def SemilinearSquare.output.{u} : {K : Type u} → (K → K → K) → SemilinearSquare.Square K → SemilinearSquare.Square K :=
+fun {K} f input =>
+  match input with
+  | ((x₁, x₂), y₁, y₂) => ((f x₁ y₁, f x₁ y₂), f x₂ y₁, f x₂ y₂)
+def SemilinearSquare.deficit.{u} : {K : Type u} → [Fintype K] → [DecidableEq K] → (K → K → K) → ℕ :=
+fun {K} [Fintype K] [DecidableEq K] f => Fintype.card K ^ 4 - (SemilinearSquare.image f).card
+def SemilinearSquare.statement.{u} : Prop :=
+∃ C,
+  ∀ (m q : ℕ) (K : Type u) [inst : Field K] [inst_1 : Fintype K] [inst_2 : DecidableEq K] [CharP K 2] (a b : K → K)
+    (e : K → Fin m) (s : ℕ),
+    Fintype.card K = q →
+      q = 2 ^ m →
+        (∀ (x : K), a x ≠ 0) →
+          q ≤ s ^ 4 →
+            5 * q ^ 3 ≤ 2 * SemilinearSquare.deficit (SemilinearSquare.localTable a b e) + C * (m + 1) ^ 2 * s ^ 11
+SemilinearSquare.statement_proof.{u} : SemilinearSquare.statement

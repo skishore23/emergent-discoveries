@@ -1,0 +1,12 @@
+def CycleCollision.collisionCount : {n : ℕ} → (Fin n → Fin n → Fin n) → ℕ → ℕ :=
+fun {n} f l => {inputs | CycleCollision.output f inputs.1 = CycleCollision.output f inputs.2}.card
+def CycleCollision.output : {n l : ℕ} →
+  (Fin n → Fin n → Fin n) → CycleCollision.Assignment n l → Fin l → Fin n × Fin n :=
+fun {n l} f input i => (f (input.1 i) (input.2 i), f (input.1 (CycleCollision.next i)) (input.2 i))
+def CycleCollision.statement : Prop :=
+∀ (n l s : ℕ) (f : Fin n → Fin n → Fin n),
+  2 ≤ n →
+    2 ≤ l →
+      n - 1 ≤ s ^ 2 →
+        n ^ (2 * l) * (n - 1 - 2 * s) ^ (2 * l) ≤ (n - 1) ^ (2 * l) * (CycleCollision.collisionCount f l - n ^ (2 * l))
+CycleCollision.statement_proof : CycleCollision.statement

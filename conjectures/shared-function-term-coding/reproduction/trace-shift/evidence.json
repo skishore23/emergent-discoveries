@@ -1,0 +1,639 @@
+{
+  "2": {
+    "characteristic": 2,
+    "line_modulus": [
+      0,
+      1
+    ],
+    "literal_modulus": [
+      0,
+      1
+    ],
+    "line_check": {
+      "shift": 1,
+      "lines": 2,
+      "decoded_column_examples": 0,
+      "singleton_nonconstant": 0
+    },
+    "literal_check": {
+      "shift": 1,
+      "tables": {
+        "trace_shift": {
+          "image": 8,
+          "histogram": {
+            "2": 8
+          },
+          "singleton_nonconstant": 0
+        },
+        "reciprocal": {
+          "image": 10,
+          "histogram": {
+            "1": 9,
+            "7": 1
+          },
+          "singleton_nonconstant": 6
+        },
+        "quadratic": {
+          "image": 1,
+          "histogram": {
+            "16": 1
+          },
+          "singleton_nonconstant": 0
+        }
+      }
+    },
+    "deficit": 8
+  },
+  "3": {
+    "characteristic": 3,
+    "line_modulus": [
+      0,
+      1
+    ],
+    "literal_modulus": [
+      0,
+      1
+    ],
+    "line_check": {
+      "shift": 1,
+      "lines": 3,
+      "decoded_column_examples": 0,
+      "singleton_nonconstant": 0
+    },
+    "literal_check": {
+      "shift": 1,
+      "tables": {
+        "trace_shift": {
+          "image": 27,
+          "histogram": {
+            "3": 27
+          },
+          "singleton_nonconstant": 0
+        },
+        "reciprocal": {
+          "image": 33,
+          "histogram": {
+            "2": 32,
+            "17": 1
+          },
+          "singleton_nonconstant": 0
+        },
+        "quadratic": {
+          "image": 51,
+          "histogram": {
+            "1": 36,
+            "2": 12,
+            "7": 3
+          },
+          "singleton_nonconstant": 36
+        }
+      }
+    },
+    "deficit": 54
+  },
+  "4": {
+    "characteristic": 2,
+    "line_modulus": [
+      1,
+      1,
+      1
+    ],
+    "literal_modulus": [
+      1,
+      1,
+      1
+    ],
+    "line_check": {
+      "shift": 2,
+      "lines": 10,
+      "decoded_column_examples": 32,
+      "singleton_nonconstant": 96
+    },
+    "literal_check": {
+      "shift": 2,
+      "tables": {
+        "trace_shift": {
+          "image": 136,
+          "histogram": {
+            "1": 96,
+            "2": 8,
+            "4": 24,
+            "6": 8
+          },
+          "singleton_nonconstant": 96
+        },
+        "reciprocal": {
+          "image": 124,
+          "histogram": {
+            "1": 78,
+            "3": 36,
+            "5": 9,
+            "25": 1
+          },
+          "singleton_nonconstant": 72
+        },
+        "quadratic": {
+          "image": 8,
+          "histogram": {
+            "32": 8
+          },
+          "singleton_nonconstant": 0
+        }
+      }
+    },
+    "deficit": 120
+  },
+  "5": {
+    "characteristic": 5,
+    "line_modulus": [
+      0,
+      1
+    ],
+    "literal_modulus": [
+      0,
+      1
+    ],
+    "line_check": {
+      "shift": 1,
+      "lines": 5,
+      "decoded_column_examples": 0,
+      "singleton_nonconstant": 0
+    },
+    "literal_check": {
+      "shift": 1,
+      "tables": {
+        "trace_shift": {
+          "image": 125,
+          "histogram": {
+            "5": 125
+          },
+          "singleton_nonconstant": 0
+        },
+        "reciprocal": {
+          "image": 265,
+          "histogram": {
+            "1": 168,
+            "4": 80,
+            "6": 16,
+            "41": 1
+          },
+          "singleton_nonconstant": 160
+        },
+        "quadratic": {
+          "image": 365,
+          "histogram": {
+            "1": 240,
+            "2": 80,
+            "4": 40,
+            "13": 5
+          },
+          "singleton_nonconstant": 240
+        }
+      }
+    },
+    "deficit": 500
+  },
+  "7": {
+    "characteristic": 7,
+    "line_modulus": [
+      0,
+      1
+    ],
+    "literal_modulus": [
+      0,
+      1
+    ],
+    "line_check": {
+      "shift": 1,
+      "lines": 7,
+      "decoded_column_examples": 0,
+      "singleton_nonconstant": 0
+    },
+    "literal_check": {
+      "shift": 1,
+      "tables": {
+        "trace_shift": {
+          "image": 343,
+          "histogram": {
+            "7": 343
+          },
+          "singleton_nonconstant": 0
+        },
+        "reciprocal": {
+          "image": 1225,
+          "histogram": {
+            "1": 1008,
+            "3": 24,
+            "6": 168,
+            "10": 24,
+            "73": 1
+          },
+          "singleton_nonconstant": 1008
+        },
+        "quadratic": {
+          "image": 1351,
+          "histogram": {
+            "1": 756,
+            "2": 504,
+            "6": 84,
+            "19": 7
+          },
+          "singleton_nonconstant": 756
+        }
+      }
+    },
+    "deficit": 2058
+  },
+  "8": {
+    "characteristic": 2,
+    "line_modulus": [
+      1,
+      1,
+      0,
+      1
+    ],
+    "literal_modulus": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "line_check": {
+      "shift": 1,
+      "lines": 50,
+      "decoded_column_examples": 384,
+      "singleton_nonconstant": 2688
+    },
+    "literal_check": {
+      "shift": 1,
+      "tables": {
+        "trace_shift": {
+          "image": 2864,
+          "histogram": {
+            "1": 2688,
+            "6": 48,
+            "8": 112,
+            "14": 16
+          },
+          "singleton_nonconstant": 2688
+        },
+        "reciprocal": {
+          "image": 2584,
+          "histogram": {
+            "1": 2352,
+            "5": 42,
+            "7": 168,
+            "13": 21,
+            "85": 1
+          },
+          "singleton_nonconstant": 2352
+        },
+        "quadratic": {
+          "image": 64,
+          "histogram": {
+            "64": 64
+          },
+          "singleton_nonconstant": 0
+        }
+      }
+    },
+    "deficit": 1232
+  },
+  "9": {
+    "characteristic": 3,
+    "line_modulus": [
+      1,
+      0,
+      1
+    ],
+    "literal_modulus": [
+      2,
+      1,
+      1
+    ],
+    "line_check": {
+      "shift": 1,
+      "lines": 57,
+      "decoded_column_examples": 486,
+      "singleton_nonconstant": 3888
+    },
+    "literal_check": {
+      "shift": 1,
+      "tables": {
+        "trace_shift": {
+          "image": 4185,
+          "histogram": {
+            "1": 3888,
+            "6": 54,
+            "9": 216,
+            "15": 27
+          },
+          "singleton_nonconstant": 3888
+        },
+        "reciprocal": {
+          "image": 3825,
+          "histogram": {
+            "1": 3456,
+            "5": 48,
+            "8": 288,
+            "14": 32,
+            "113": 1
+          },
+          "singleton_nonconstant": 3456
+        },
+        "quadratic": {
+          "image": 3609,
+          "histogram": {
+            "1": 1728,
+            "2": 1728,
+            "8": 144,
+            "25": 9
+          },
+          "singleton_nonconstant": 1728
+        }
+      }
+    },
+    "deficit": 2376
+  },
+  "11": {
+    "characteristic": 11,
+    "line_modulus": [
+      0,
+      1
+    ],
+    "literal_modulus": [
+      0,
+      1
+    ],
+    "line_check": {
+      "shift": 1,
+      "lines": 11,
+      "decoded_column_examples": 0,
+      "singleton_nonconstant": 0
+    },
+    "literal_check": {
+      "shift": 1,
+      "tables": {
+        "trace_shift": {
+          "image": 1331,
+          "histogram": {
+            "11": 1331
+          },
+          "singleton_nonconstant": 0
+        },
+        "reciprocal": {
+          "image": 9361,
+          "histogram": {
+            "1": 8800,
+            "7": 80,
+            "10": 440,
+            "18": 40,
+            "161": 1
+          },
+          "singleton_nonconstant": 8800
+        },
+        "quadratic": {
+          "image": 7931,
+          "histogram": {
+            "1": 3300,
+            "2": 4400,
+            "10": 220,
+            "31": 11
+          },
+          "singleton_nonconstant": 3300
+        }
+      }
+    },
+    "deficit": 13310
+  },
+  "16": {
+    "characteristic": 2,
+    "line_modulus": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "literal_modulus": [
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "line_check": {
+      "shift": 8,
+      "lines": 226,
+      "decoded_column_examples": 3584,
+      "singleton_nonconstant": 53760
+    },
+    "literal_check": {
+      "shift": 2,
+      "tables": {
+        "trace_shift": {
+          "image": 54496,
+          "histogram": {
+            "1": 53760,
+            "14": 224,
+            "16": 480,
+            "30": 32
+          },
+          "singleton_nonconstant": 53760
+        },
+        "reciprocal": {
+          "image": 51376,
+          "histogram": {
+            "1": 50400,
+            "13": 210,
+            "15": 720,
+            "29": 45,
+            "301": 1
+          },
+          "singleton_nonconstant": 50400
+        },
+        "quadratic": {
+          "image": 512,
+          "histogram": {
+            "128": 512
+          },
+          "singleton_nonconstant": 0
+        }
+      }
+    },
+    "deficit": 11040
+  },
+  "25": {
+    "characteristic": 5,
+    "line_modulus": [
+      2,
+      0,
+      1
+    ],
+    "literal_modulus": [
+      1,
+      1,
+      1
+    ],
+    "line_check": {
+      "shift": 1,
+      "lines": 505,
+      "decoded_column_examples": 12500,
+      "singleton_nonconstant": 300000
+    },
+    "literal_check": {
+      "shift": 1,
+      "tables": {
+        "trace_shift": {
+          "image": 303625,
+          "histogram": {
+            "1": 300000,
+            "20": 500,
+            "25": 3000,
+            "45": 125
+          },
+          "singleton_nonconstant": 300000
+        },
+        "reciprocal": {
+          "image": 319825,
+          "histogram": {
+            "1": 316800,
+            "21": 528,
+            "24": 2400,
+            "46": 96,
+            "721": 1
+          },
+          "singleton_nonconstant": 316800
+        },
+        "quadratic": {
+          "image": 202825,
+          "histogram": {
+            "1": 43200,
+            "2": 158400,
+            "24": 1200,
+            "73": 25
+          },
+          "singleton_nonconstant": 43200
+        }
+      }
+    },
+    "deficit": 87000
+  },
+  "27": {
+    "characteristic": 3,
+    "line_modulus": [
+      1,
+      2,
+      0,
+      1
+    ],
+    "literal_modulus": [
+      2,
+      2,
+      0,
+      1
+    ],
+    "line_check": {
+      "shift": 9,
+      "lines": 651,
+      "decoded_column_examples": 17496,
+      "singleton_nonconstant": 454896
+    },
+    "literal_check": {
+      "shift": 9,
+      "tables": {
+        "trace_shift": {
+          "image": 457731,
+          "histogram": {
+            "1": 454896,
+            "24": 648,
+            "27": 2106,
+            "51": 81
+          },
+          "singleton_nonconstant": 454896
+        },
+        "reciprocal": {
+          "image": 441585,
+          "histogram": {
+            "1": 438048,
+            "23": 624,
+            "26": 2808,
+            "50": 104,
+            "833": 1
+          },
+          "singleton_nonconstant": 438048
+        },
+        "quadratic": {
+          "image": 275211,
+          "histogram": {
+            "1": 54756,
+            "2": 219024,
+            "26": 1404,
+            "79": 27
+          },
+          "singleton_nonconstant": 54756
+        }
+      }
+    },
+    "deficit": 73710
+  },
+  "32": {
+    "characteristic": 2,
+    "line_modulus": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "literal_modulus": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "line_check": {
+      "shift": 1,
+      "lines": 962,
+      "decoded_column_examples": 30720,
+      "singleton_nonconstant": 952320
+    },
+    "literal_check": {
+      "shift": 1,
+      "tables": {
+        "trace_shift": {
+          "image": 955328,
+          "histogram": {
+            "1": 952320,
+            "30": 960,
+            "32": 1984,
+            "62": 64
+          },
+          "singleton_nonconstant": 952320
+        },
+        "reciprocal": {
+          "image": 926560,
+          "histogram": {
+            "1": 922560,
+            "29": 930,
+            "31": 2976,
+            "61": 93,
+            "1117": 1
+          },
+          "singleton_nonconstant": 922560
+        },
+        "quadratic": {
+          "image": 4096,
+          "histogram": {
+            "256": 4096
+          },
+          "singleton_nonconstant": 0
+        }
+      }
+    },
+    "deficit": 93248
+  }
+}

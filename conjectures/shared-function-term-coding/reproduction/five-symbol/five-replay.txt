@@ -1,0 +1,2 @@
+permutation-rows 365 7940751
+invertible-affine 365 3876

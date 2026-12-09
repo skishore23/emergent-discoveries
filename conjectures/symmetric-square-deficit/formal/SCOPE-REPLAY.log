@@ -1,0 +1,13 @@
+SHA2-256(../control/SymmetricSquareSpecFocused.lean)= 026853a2e40ee21d86e0909744926f8fb14579af2a53d39e234ee95be0800a3e
+SHA2-256(symmetric-square-lean-check/SymmetricSquareSpecFocused.lean)= 026853a2e40ee21d86e0909744926f8fb14579af2a53d39e234ee95be0800a3e
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+def SymmetricSquare.orderedOutput : {n : ℕ} →
+  (Fin n → Fin n → Fin n) → Fin n × Fin n × Fin n × Fin n → Fin n × Fin n × Fin n × Fin n :=
+fun {n} f input =>
+  match input with
+  | (x, z, y, w) => (f x y, f x w, f z y, f z w)
+def SymmetricSquare.imageDeficit : {n : ℕ} → (Fin n → Fin n → Fin n) → ℕ :=
+fun {n} f => n ^ 4 - (Finset.image (SymmetricSquare.orderedOutput f) Finset.univ).card
+def SymmetricSquare.DeficitBound : Prop :=
+∀ (n : ℕ) (f : Fin n → Fin n → Fin n),
+  (∀ (x y : Fin n), f x y = f y x) → 3 * n ^ 4 + 2 * n ^ 2 ≤ (n + 1) * SymmetricSquare.imageDeficit f + 7 * n ^ 3

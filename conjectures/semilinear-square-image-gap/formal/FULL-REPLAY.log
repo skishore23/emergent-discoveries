@@ -1,0 +1,16 @@
+Lean 4.36.0; Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+'SemilinearSquare.statement_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom allowlist passed
+SemilinearSquareSpec kernel replay passed
+SemilinearSquareField kernel replay passed
+SemilinearSquareCombinatorics kernel replay passed
+SemilinearSquareRelatives kernel replay passed
+SemilinearSquareTranslations kernel replay passed
+SemilinearSquareArithmetic kernel replay passed
+SemilinearSquareCollisions kernel replay passed
+SemilinearSquareVariance kernel replay passed
+SemilinearSquareIncidenceMoments kernel replay passed
+SemilinearSquareBudget kernel replay passed
+SemilinearSquareBuckets kernel replay passed
+SemilinearSquareCoverage kernel replay passed
+Formal claim generated from the rebuilt proof

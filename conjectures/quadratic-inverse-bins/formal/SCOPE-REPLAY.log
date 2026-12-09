@@ -1,0 +1,30 @@
+def QuadraticInverse.position : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    (ArbitraryAffine.Domain D → ArbitraryAffine.Word p m) →
+      (ArbitraryAffine.Domain D → Fin m → ℝ) → ArbitraryAffine.Domain D → Fin m → ℝ :=
+fun {p n m} {D} b offset x j => ↑(b x j).val / ↑p + offset x j
+def QuadraticInverse.Preserves : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    ℕ → (ArbitraryAffine.Domain D → ArbitraryAffine.Word p m) → (ArbitraryAffine.Domain D → Fin m → ℝ) → Prop :=
+fun {p n m} {D} q b offset =>
+  (∀ (x : ArbitraryAffine.Domain D) (j : Fin m), 0 ≤ offset x j ∧ offset x j < 1 / ↑p) ∧
+    ∀ (x y : ArbitraryAffine.Domain D),
+      ArbitraryAffine.NativeDistinguishable q ↑x ↑y →
+        ∃ j,
+          ↑q / ↑p < |QuadraticInverse.position b offset x j - QuadraticInverse.position b offset y j| ∧
+            |QuadraticInverse.position b offset x j - QuadraticInverse.position b offset y j| < 1 - ↑q / ↑p
+def QuadraticInverse.HasQuadraticInverse : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} → (ArbitraryAffine.Domain D → ArbitraryAffine.Word p m) → Prop :=
+fun {p n m} {D} b => ∃ Q M a, ∀ (x : ArbitraryAffine.Domain D), (Q (b x)) (b x) + M (b x) + a = ↑x
+def QuadraticInverse.statement : Prop :=
+∀ (p q : ℕ) [Fact (Nat.Prime p)],
+  2 ≤ q →
+    2 * q < p →
+      ∃ L,
+        1 ≤ L ∧
+          ∀ (n m : ℕ),
+            L * m ≤ (L + 1) * n →
+              ∀ (D : Finset (ArbitraryAffine.Word p n)) (b : ArbitraryAffine.Domain D → ArbitraryAffine.Word p m)
+                (offset : ArbitraryAffine.Domain D → Fin m → ℝ),
+                QuadraticInverse.HasQuadraticInverse b →
+                  QuadraticInverse.Preserves q b offset → D.card ^ L * 2 ^ n ≤ p ^ (L * n)

@@ -1,6 +1,6 @@
 # Emergent Discoveries
 
-Emergent is an autonomous scientific research system that uses frontier reasoning models, persistent mathematical knowledge, computational experimentation and formal verification to discover new mathematics and algorithms. It proposes conjectures, searches for proofs and counterexamples, and explores whether the same mathematical ideas can solve other problems.
+Emergent is an AI-assisted scientific research system that uses frontier reasoning models, persistent mathematical knowledge, computational experimentation and formal verification to discover new mathematics and algorithms. It proposes conjectures, searches for proofs and counterexamples, and explores whether the same mathematical ideas can solve other problems.
 
 The Emergent system is private. Emergent Discoveries is the public record of that research. It collects results checked by the Lean proof assistant, open conjectures, and research notes with code and data for reproducing computations. Each study identifies the scope of its evidence, from individual examples to general proofs.
 
@@ -9,7 +9,7 @@ The Emergent system is private. Emergent Discoveries is the public record of tha
 | Question | Review status |
 | --- | --- |
 | [Topology Grand Challenge](conjectures/topology-grand-challenge/README.md) | Conjecture-track manuscripts on the Berner–Juhász game, tiling dynamics, and Bohr-closed polynomial ranges, with Lean statements and reproducible checks. |
-| [Near-perfect recovery in shared-function term coding](conjectures/shared-function-term-coding/README.md) | Conjecture-track manuscript on simultaneous singleton recovery and optimal Rényi rates. Independent finite checks give the four-symbol maximum of 162. |
+| [Near-perfect recovery in shared-function term coding](conjectures/shared-function-term-coding/README.md) | Conjecture-track manuscript on simultaneous singleton recovery and optimal Rényi rates. Exhaustive finite checks give the four-symbol maximum of 162. A five-symbol table gives 399 distinct outputs. |
 | [Finite-graph accumulation in asymptotic spectrum distance](conjectures/graph-spectrum-accumulation/README.md) | Research checkpoint for Problem 7.4. The qualitative classification passes separate kernel replay. The stronger quantitative Lean comparison assumes Tardif’s formula. |
 | [Finite-graph density in asymptotic spectrum distance](conjectures/graph-spectrum-accumulation/DENSITY.md) | Research checkpoint for Problem 7.3. A countable counterexample at distance at least one half from every finite graph passes kernel replay. Independent publication review is pending. |
 | [Bin-preserving maps at the pentagon boundary](conjectures/graph-spectrum-accumulation/LEFT-CONTINUITY.md) | Lean replay verifies the exact $4^n$ domain bound and its attaining construction. Research checkpoint for the unrestricted Problem 7.1. |
@@ -28,6 +28,11 @@ The Emergent system is private. Emergent Discoveries is the public record of tha
 | [Spanning-tree failure capacity](studies/spanning-tree-failure-capacity/README.md) | Focused review candidate. The lower construction uses standard matroid shelling. The proposed contribution is the sharp upper bound under arbitrary rankings and preservation of the first surviving tree. |
 
 [Lean-checked claims](formal/README.md) · [Pending specifications](formal/PENDING.md) · [Publication rules](formal/CONTRIBUTING.md) · [Research archive](archive/README.md)
+
+## Research manuscripts for review
+
+- Shared tables and even cycles. [Universal collision bound](conjectures/shared-table-cycle-collisions/README.md) · [Joint recovery and collision moments](conjectures/joint-cycle-singleton-moment/README.md) · [Semilinear square image bound](conjectures/semilinear-square-image-gap/README.md) · [Symmetric square image bound](conjectures/symmetric-square-deficit/README.md)
+- Circle charts and inverse bins. [One-coordinate pentagon chart](conjectures/one-coordinate-pentagon-chart/README.md) · [Prime affine chart redundancy](conjectures/prime-affine-chart-redundancy/README.md) · [Affine bins on arbitrary domains](conjectures/arbitrary-domain-affine-bins/README.md) · [Sparse inverse bins](conjectures/pentagon-sparse-inverse/README.md) · [Quadratic inverse bins](conjectures/quadratic-inverse-bins/README.md) · [Unary-sum inverse decoders](conjectures/pentagon-unary-sums/README.md)
 
 ## Corrections and comparisons
 

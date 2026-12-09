@@ -1,0 +1,28 @@
+def SparseInverse.NativeDistinguishable : {n : ℕ} → SparseInverse.Word n → SparseInverse.Word n → Prop :=
+fun {n} x y => ∃ i, 2 ≤ SparseInverse.cyclicDistance (y i - x i)
+def SparseInverse.Preserves : {n m : ℕ} →
+  {D : Finset (SparseInverse.Word n)} →
+    (SparseInverse.Domain D → SparseInverse.Word m) → (SparseInverse.Domain D → Fin m → ℝ) → Prop :=
+fun {n m} {D} b offset =>
+  (∀ (x : SparseInverse.Domain D) (j : Fin m), 0 ≤ offset x j ∧ offset x j < 1 / 5) ∧
+    ∀ (x y : SparseInverse.Domain D),
+      SparseInverse.NativeDistinguishable ↑x ↑y →
+        ∃ j,
+          2 / 5 < |SparseInverse.position b offset x j - SparseInverse.position b offset y j| ∧
+            |SparseInverse.position b offset x j - SparseInverse.position b offset y j| < 1 - 2 / 5
+def SparseInverse.LocallyDetermined : {n m : ℕ} →
+  {D : Finset (SparseInverse.Word n)} → ℕ → (SparseInverse.Domain D → SparseInverse.Word m) → Prop :=
+fun {n m} {D} K b =>
+  ∀ (i : Fin n), ∃ J, J.card ≤ K ∧ ∀ (x y : SparseInverse.Domain D), (∀ j ∈ J, b x j = b y j) → ↑x i = ↑y i
+def SparseInverse.L : ℕ → ℕ :=
+fun K => 1000000 * (K + 1) ^ 2 * 10 ^ K
+def SparseInverse.statement : Prop :=
+∀ (K n m : ℕ),
+  1 ≤ K →
+    SparseInverse.L K * m ≤ (SparseInverse.L K + 1) * n →
+      ∀ (D : Finset (SparseInverse.Word n)) (b : SparseInverse.Domain D → SparseInverse.Word m)
+        (offset : SparseInverse.Domain D → Fin m → ℝ),
+        Function.Injective b →
+          SparseInverse.LocallyDetermined K b →
+            SparseInverse.Preserves b offset → D.card ^ SparseInverse.L K * 2 ^ n ≤ 5 ^ (SparseInverse.L K * n)
+SparseInverse.sparse_inverse_bound : SparseInverse.statement

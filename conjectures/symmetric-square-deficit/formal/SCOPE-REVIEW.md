@@ -1,0 +1,23 @@
+# Symmetric-square scope admission
+
+**Admit the focused candidate as the statement for formalization.** The source under review is the exact unpinned `SymmetricSquareSpec.lean`, SHA-256 `026853a2e40ee21d86e0909744926f8fb14579af2a53d39e234ee95be0800a3e`. The original umbrella candidate `../control/SymmetricSquareSpec.lean` had SHA-256 `3877ba061a414fc7a1a3c68dc7f61a6d2ce190c1d61f1f0f962aef948e2dbe1b`. The umbrella runs did not yield a completed Lean check. The three focused imports resolve, and the literal pointwise premise expresses the same binary symmetry as the original `Function.Symmetric f`.
+
+I confirmed byte equality with `cmp`. The exact copy elaborated with Lean 4.36.0, commit `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`, using `-j1 -DwarningAsError=true` and the pinned dependency paths in `../control/paths`. A separate stdin invocation with the exact bytes followed by three `#print` commands also exited zero. The [verification log](SCOPE-REPLAY.log) records both hashes and all three printed declarations. `DeficitBound : Prop` defines a proposition awaiting a proof.
+
+## Map and arithmetic
+
+The input is the right-nested product of four copies of Fin n, ordered (x,z,y,w), with rows first. The four sender edges (x,y), (x,w), (z,y), (z,w) receive the same table f and produce the literal row-major output in that order. Finset.univ includes repeated labels. Finset.image identifies identical ordered words. The image cardinality is at most the source cardinality n⁴, so Nat subtraction gives the ordinary deficit Δ exactly. The printed premise binds x and y over Fin n and requires f(x,y)=f(y,x) on the common alphabet.
+
+For n>1 the final finite bound from the independently reviewed count is Δ ≥ B+(n⁴−6n³+4n²−n)/(n+1), with B=2n³−3n²+n and the division interpreted in the rationals. Multiplying by the positive n+1 and collecting gives (n+1)Δ ≥ 3n⁴−7n³+2n². Moving the negative term to the other side gives precisely the printed Nat statement, with no rounding or additional truncation. At n=0 the fourfold product and its image are empty, and the inequality is 0≤0. At n=1 the domain and image are singletons and the inequality is 5≤7. The rational expression also holds in these cases, with right-hand sides 0 and −1.
+
+## Independent count
+
+For an input subset U write e(U)=|U|−|F(U)|. This is nonnegative, monotone under restriction, and superadditive on disjoint input sets by subadditivity of image cardinality. Let I be the inputs with both pairs distinct. The complement has 2n³−n² inputs and at most 2n²−n outputs, since the equal-row and equal-column patterns each have n² words and share n constant words. Hence δ=Δ−B≥e(I).
+
+Let R and C count ordered equal-symbol pairs in common rows and columns with distinct varying labels. The top-wall inputs in I number (n−1)R and the left-wall inputs number (n−1)C. Each wall has at most n³ possible outputs, giving (n−1)R,(n−1)C≤n³+δ. Across the whole input domain the off-diagonal equality holds on ∑m_s²≥n³ inputs, where ∑m_s=n². The repeated-row and repeated-column parts have n²+R and n²+C inputs and intersect in exactly n² inputs. The off-diagonal equality locus A within I therefore has size at least n³−n²−R−C. Column reversal bijects A with the main-diagonal equality locus H. The author's roadmap interchanges these two labels and uses the corresponding interchanged involutions.
+
+For output (a,b,c,d), transposition (x,z,y,w)↦(y,w,x,z) sends the word to (a,c,b,d) and preserves the word on A. Its I-fixed inputs satisfy x=y and z=w, giving n(n−1) choices. Anti-transposition (x,z,y,w)↦(w,y,z,x) sends the word to (d,b,c,a) and preserves it on H. Its I-fixed inputs satisfy x=w and z=y, again giving n(n−1). Each permutation squares to the identity and preserves both predicates, so the respective orbits apply on A∖H and H∖A. Each two-element orbit contributes at least one unit of excess.
+
+The intersection J=A∩H has output capacity n² because the words have form (a,b,b,a). The two orbit lower bounds together subtract |J|, and the lower bound |J|−n² for the intersection restores |J| in full. Explicitly, e(I)≥(|A|−|J|−n(n−1))/2+(|H|−|J|−n(n−1))/2+|J|−n²=|A|−2n²+n. This uses signed or rational lower bounds, or a doubled inequality to avoid fractions. Thus δ≥n³−3n²+n−R−C. Multiply by n−1 for n>1 and use the two wall bounds to obtain (n+1)δ≥n⁴−6n³+4n²−n, then add (n+1)B.
+
+The proof obligations are the finite cardinality and image lemmas, the signed arithmetic bridge, the symbol-square and wall counts, inclusion–exclusion, and the involution and disjoint-excess arguments. The declaration covers the exact finite symmetry theorem. The approximate and multiple-wall results are separate paper statements.
