@@ -1,0 +1,25 @@
+Lean 4.36.0, Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+'JointCycle.statement_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom allowlist passed
+JointCycleSpec kernel replay passed
+JointCycleField kernel replay passed
+JointCycleAffine kernel replay passed
+JointCycleBranches kernel replay passed
+JointCycleGood kernel replay passed
+JointCycleIdentity kernel replay passed
+JointCycleGoodCount kernel replay passed
+JointCycleWeights kernel replay passed
+JointCycleLinearWeights kernel replay passed
+JointCycleHyperplane kernel replay passed
+JointCycleParameterCount kernel replay passed
+JointCyclePolynomial kernel replay passed
+JointCycleMultiplier kernel replay passed
+JointCycleMixedCount kernel replay passed
+JointCycleMoment kernel replay passed
+JointCycleBranchMass kernel replay passed
+JointCyclePartition kernel replay passed
+JointCycleGoodAggregate kernel replay passed
+JointCycleGoodArithmetic kernel replay passed
+JointCycleBranchAggregate kernel replay passed
+JointCycleNative kernel replay passed
+Formal claim generated from the rebuilt proof
