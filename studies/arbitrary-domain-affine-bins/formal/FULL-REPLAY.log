@@ -1,0 +1,83 @@
+Lean 4.36.0, Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+@[reducible] def ArbitraryAffine.Domain : {p n : ℕ} → Finset (ArbitraryAffine.Word p n) → Type :=
+fun {p n} D => ↥D
+def ArbitraryAffine.cyclicDistance : {p : ℕ} → ZMod p → ℕ :=
+fun {p} a => min a.val (p - a.val)
+def ArbitraryAffine.NativeDistinguishable : {p n : ℕ} →
+  ℕ → ArbitraryAffine.Word p n → ArbitraryAffine.Word p n → Prop :=
+fun {p n} q x y => ∃ i, q ≤ ArbitraryAffine.cyclicDistance (y i - x i)
+def ArbitraryAffine.bin : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    ArbitraryAffine.Word p m →
+      (ArbitraryAffine.Word p n →ₗ[ZMod p] ArbitraryAffine.Word p m) →
+        ArbitraryAffine.Domain D → ArbitraryAffine.Word p m :=
+fun {p n m} {D} b L x => b + L ↑x
+def ArbitraryAffine.position : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    ArbitraryAffine.Word p m →
+      (ArbitraryAffine.Word p n →ₗ[ZMod p] ArbitraryAffine.Word p m) →
+        (ArbitraryAffine.Domain D → Fin m → ℝ) → ArbitraryAffine.Domain D → Fin m → ℝ :=
+fun {p n m} {D} b L offset x i => ↑(ArbitraryAffine.bin b L x i).val / ↑p + offset x i
+def ArbitraryAffine.Preserves : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    ℕ →
+      ArbitraryAffine.Word p m →
+        (ArbitraryAffine.Word p n →ₗ[ZMod p] ArbitraryAffine.Word p m) →
+          (ArbitraryAffine.Domain D → Fin m → ℝ) → Prop :=
+fun {p n m} {D} q b L offset =>
+  (∀ (x : ArbitraryAffine.Domain D) (i : Fin m), 0 ≤ offset x i ∧ offset x i < 1 / ↑p) ∧
+    ∀ (x y : ArbitraryAffine.Domain D),
+      ArbitraryAffine.NativeDistinguishable q ↑x ↑y →
+        ∃ i,
+          ↑q / ↑p < |ArbitraryAffine.position b L offset x i - ArbitraryAffine.position b L offset y i| ∧
+            |ArbitraryAffine.position b L offset x i - ArbitraryAffine.position b L offset y i| < 1 - ↑q / ↑p
+def ArbitraryAffine.K : ℕ → ℕ :=
+fun p => 160 * p ^ 3
+def ArbitraryAffine.squareStatement : Prop :=
+∀ (p q n : ℕ) [inst : Fact (Nat.Prime p)],
+  2 ≤ q →
+    2 * q < p →
+      ∀ (D : Finset (ArbitraryAffine.Word p n)) (b : ArbitraryAffine.Word p n)
+        (L : ArbitraryAffine.Word p n ≃ₗ[ZMod p] ArbitraryAffine.Word p n)
+        (offset : ArbitraryAffine.Domain D → Fin n → ℝ),
+        ArbitraryAffine.Preserves q b (↑L) offset → D.card ^ ArbitraryAffine.K p * p ^ n ≤ p ^ (ArbitraryAffine.K p * n)
+def ArbitraryAffine.rectangularStatement : Prop :=
+∀ (p q n m : ℕ) [inst : Fact (Nat.Prime p)],
+  2 ≤ q →
+    2 * q < p →
+      ∀ (D : Finset (ArbitraryAffine.Word p n)) (b : ArbitraryAffine.Word p m)
+        (L : ArbitraryAffine.Word p n →ₗ[ZMod p] ArbitraryAffine.Word p m)
+        (offset : ArbitraryAffine.Domain D → Fin m → ℝ),
+        ArbitraryAffine.Preserves q b L offset →
+          D.card ^ (2 * ArbitraryAffine.K p) * p ^ n * q ^ (ArbitraryAffine.K p * m) ≤
+            p ^ (ArbitraryAffine.K p * (n + m)) * q ^ (ArbitraryAffine.K p * n)
+'ArbitraryAffine.minor_product_window_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryAffine.matched_correction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryAffine.rank_fiber_clique_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryAffine.select_and_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryAffine.rectangular_of_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryAffine.square_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryAffine.square_of_matrix_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryAffine.rectangular_of_matrix_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryAffine.square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArbitraryAffine.rectangular_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom allowlist passed for both theorems
+PrimeAffineSpec kernel replay passed
+PrimeAffineGeometry kernel replay passed
+ArbitraryAffineSpec kernel replay passed
+ArbitraryAffineWindows kernel replay passed
+ArbitraryAffineOneLetter kernel replay passed
+ArbitraryAffineWindowCount kernel replay passed
+ArbitraryAffineMatched kernel replay passed
+ArbitraryAffineRestrictions kernel replay passed
+CountingEnergy kernel replay passed
+ArbitraryAffineMinorBound kernel replay passed
+ArbitraryAffineInformation kernel replay passed
+ArbitraryAffineMatchedBranch kernel replay passed
+ArbitraryAffineSquareArithmetic kernel replay passed
+ArbitraryAffineRectangular kernel replay passed
+ArbitraryAffineConditional kernel replay passed
+MaximalMinors kernel replay passed
+ArbitraryAffineSmallMinor kernel replay passed
+ArbitraryAffineProof kernel replay passed
+Formal claims generated from the rebuilt proofs
