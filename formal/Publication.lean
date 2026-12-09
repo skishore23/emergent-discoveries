@@ -19,6 +19,10 @@ import Publication.NativeFiveHalves.Spec
 import Publication.NativeFiveHalves.Proof
 import Publication.SymmetricParityFiber.Spec
 import Publication.SymmetricParityFiber.Proof
+import Publication.StructuralRounding.Spec
+import Publication.StructuralRounding.Proof
+import Publication.PhaseQuotient.Spec
+import Publication.PhaseQuotient.Proof
 
 #publication_check latinCapacity : LatinSpec.statement
 #publication_check twoRingRepair : RingSpec.statement
@@ -29,3 +33,5 @@ import Publication.SymmetricParityFiber.Proof
 #publication_check FoldedCubeStorage.result : FoldedCubeStorage.statement
 #publication_check Emergent.BoundedFanIn.FiveHalvesCertificate.sumDeletionFiveHalvesNoNOutputs_proved : Emergent.BoundedFanIn.SumDeletionFiveHalvesNoNOutputs
 #publication_check Emergent.SymmetricRank.nativeDiagonalFiberRankEquality_proved : Emergent.SymmetricRank.NativeDiagonalFiberRankEquality
+#publication_check StructuralRounding.result : StructuralRounding.statement
+#publication_check Emergent.RepresentationObstruction.result : Emergent.RepresentationObstruction.statement

@@ -4,6 +4,8 @@ These are historical research notes and computational evidence. Their original r
 
 The archive includes negative results, comparator ties and corrections. Dependency-specific reproduction commands live with each note. Read the [current research focus](../README.md) before relying on a claim.
 
+The [structural rounding evidence bundle](rounding-research/README.md) includes exact synthesis software, native factor-recovery comparisons, and the archived directed-triangle and dictionary retrieval studies.
+
 | Question | Result |
 | --- | --- |
 | How many leaves does it take to force a particular label at the root of a binary tree? | [Fibonacci bounds for binary-tree cuts](../studies/binary-tree-cuts/README.md) gives sharp bounds at powers of two and uses them to compare tree shapes. |
