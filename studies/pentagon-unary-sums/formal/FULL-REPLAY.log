@@ -1,0 +1,265 @@
+Lean 4.36.0, Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+@[reducible] def ArbitraryAffine.Domain : {p n : ℕ} → Finset (ArbitraryAffine.Word p n) → Type :=
+fun {p n} D => ↥D
+def ArbitraryAffine.cyclicDistance : {p : ℕ} → ZMod p → ℕ :=
+fun {p} a => min a.val (p - a.val)
+def ArbitraryAffine.NativeDistinguishable : {p n : ℕ} →
+  ℕ → ArbitraryAffine.Word p n → ArbitraryAffine.Word p n → Prop :=
+fun {p n} q x y => ∃ i, q ≤ ArbitraryAffine.cyclicDistance (y i - x i)
+def ArbitraryAffine.bin : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    ArbitraryAffine.Word p m →
+      (ArbitraryAffine.Word p n →ₗ[ZMod p] ArbitraryAffine.Word p m) →
+        ArbitraryAffine.Domain D → ArbitraryAffine.Word p m :=
+fun {p n m} {D} b L x => b + L ↑x
+def ArbitraryAffine.position : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    ArbitraryAffine.Word p m →
+      (ArbitraryAffine.Word p n →ₗ[ZMod p] ArbitraryAffine.Word p m) →
+        (ArbitraryAffine.Domain D → Fin m → ℝ) → ArbitraryAffine.Domain D → Fin m → ℝ :=
+fun {p n m} {D} b L offset x i => ↑(ArbitraryAffine.bin b L x i).val / ↑p + offset x i
+def ArbitraryAffine.Preserves : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    ℕ →
+      ArbitraryAffine.Word p m →
+        (ArbitraryAffine.Word p n →ₗ[ZMod p] ArbitraryAffine.Word p m) →
+          (ArbitraryAffine.Domain D → Fin m → ℝ) → Prop :=
+fun {p n m} {D} q b L offset =>
+  (∀ (x : ArbitraryAffine.Domain D) (i : Fin m), 0 ≤ offset x i ∧ offset x i < 1 / ↑p) ∧
+    ∀ (x y : ArbitraryAffine.Domain D),
+      ArbitraryAffine.NativeDistinguishable q ↑x ↑y →
+        ∃ i,
+          ↑q / ↑p < |ArbitraryAffine.position b L offset x i - ArbitraryAffine.position b L offset y i| ∧
+            |ArbitraryAffine.position b L offset x i - ArbitraryAffine.position b L offset y i| < 1 - ↑q / ↑p
+def ArbitraryAffine.K : ℕ → ℕ :=
+fun p => 160 * p ^ 3
+def ArbitraryAffine.squareStatement : Prop :=
+∀ (p q n : ℕ) [inst : Fact (Nat.Prime p)],
+  2 ≤ q →
+    2 * q < p →
+      ∀ (D : Finset (ArbitraryAffine.Word p n)) (b : ArbitraryAffine.Word p n)
+        (L : ArbitraryAffine.Word p n ≃ₗ[ZMod p] ArbitraryAffine.Word p n)
+        (offset : ArbitraryAffine.Domain D → Fin n → ℝ),
+        ArbitraryAffine.Preserves q b (↑L) offset → D.card ^ ArbitraryAffine.K p * p ^ n ≤ p ^ (ArbitraryAffine.K p * n)
+def ArbitraryAffine.rectangularStatement : Prop :=
+∀ (p q n m : ℕ) [inst : Fact (Nat.Prime p)],
+  2 ≤ q →
+    2 * q < p →
+      ∀ (D : Finset (ArbitraryAffine.Word p n)) (b : ArbitraryAffine.Word p m)
+        (L : ArbitraryAffine.Word p n →ₗ[ZMod p] ArbitraryAffine.Word p m)
+        (offset : ArbitraryAffine.Domain D → Fin m → ℝ),
+        ArbitraryAffine.Preserves q b L offset →
+          D.card ^ (2 * ArbitraryAffine.K p) * p ^ n * q ^ (ArbitraryAffine.K p * m) ≤
+            p ^ (ArbitraryAffine.K p * (n + m)) * q ^ (ArbitraryAffine.K p * n)
+def QuadraticInverse.position : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    (ArbitraryAffine.Domain D → ArbitraryAffine.Word p m) →
+      (ArbitraryAffine.Domain D → Fin m → ℝ) → ArbitraryAffine.Domain D → Fin m → ℝ :=
+fun {p n m} {D} b offset x j => ↑(b x j).val / ↑p + offset x j
+def QuadraticInverse.Preserves : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    ℕ → (ArbitraryAffine.Domain D → ArbitraryAffine.Word p m) → (ArbitraryAffine.Domain D → Fin m → ℝ) → Prop :=
+fun {p n m} {D} q b offset =>
+  (∀ (x : ArbitraryAffine.Domain D) (j : Fin m), 0 ≤ offset x j ∧ offset x j < 1 / ↑p) ∧
+    ∀ (x y : ArbitraryAffine.Domain D),
+      ArbitraryAffine.NativeDistinguishable q ↑x ↑y →
+        ∃ j,
+          ↑q / ↑p < |QuadraticInverse.position b offset x j - QuadraticInverse.position b offset y j| ∧
+            |QuadraticInverse.position b offset x j - QuadraticInverse.position b offset y j| < 1 - ↑q / ↑p
+def QuadraticInverse.HasQuadraticInverse : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} → (ArbitraryAffine.Domain D → ArbitraryAffine.Word p m) → Prop :=
+fun {p n m} {D} b => ∃ Q M a, ∀ (x : ArbitraryAffine.Domain D), (Q (b x)) (b x) + M (b x) + a = ↑x
+def QuadraticInverse.statement : Prop :=
+∀ (p q : ℕ) [Fact (Nat.Prime p)],
+  2 ≤ q →
+    2 * q < p →
+      ∃ L,
+        1 ≤ L ∧
+          ∀ (n m : ℕ),
+            L * m ≤ (L + 1) * n →
+              ∀ (D : Finset (ArbitraryAffine.Word p n)) (b : ArbitraryAffine.Domain D → ArbitraryAffine.Word p m)
+                (offset : ArbitraryAffine.Domain D → Fin m → ℝ),
+                QuadraticInverse.HasQuadraticInverse b →
+                  QuadraticInverse.Preserves q b offset → D.card ^ L * 2 ^ n ≤ p ^ (L * n)
+@[reducible] def SparseInverse.Word : ℕ → Type :=
+fun n => Fin n → ZMod 5
+@[reducible] def SparseInverse.Domain : {n : ℕ} → Finset (SparseInverse.Word n) → Type :=
+fun {n} D => ↥D
+def SparseInverse.cyclicDistance : ZMod 5 → ℕ :=
+fun a => min a.val (5 - a.val)
+def SparseInverse.NativeDistinguishable : {n : ℕ} → SparseInverse.Word n → SparseInverse.Word n → Prop :=
+fun {n} x y => ∃ i, 2 ≤ SparseInverse.cyclicDistance (y i - x i)
+def SparseInverse.position : {n m : ℕ} →
+  {D : Finset (SparseInverse.Word n)} →
+    (SparseInverse.Domain D → SparseInverse.Word m) →
+      (SparseInverse.Domain D → Fin m → ℝ) → SparseInverse.Domain D → Fin m → ℝ :=
+fun {n m} {D} b offset x j => ↑(b x j).val / 5 + offset x j
+def SparseInverse.Preserves : {n m : ℕ} →
+  {D : Finset (SparseInverse.Word n)} →
+    (SparseInverse.Domain D → SparseInverse.Word m) → (SparseInverse.Domain D → Fin m → ℝ) → Prop :=
+fun {n m} {D} b offset =>
+  (∀ (x : SparseInverse.Domain D) (j : Fin m), 0 ≤ offset x j ∧ offset x j < 1 / 5) ∧
+    ∀ (x y : SparseInverse.Domain D),
+      SparseInverse.NativeDistinguishable ↑x ↑y →
+        ∃ j,
+          2 / 5 < |SparseInverse.position b offset x j - SparseInverse.position b offset y j| ∧
+            |SparseInverse.position b offset x j - SparseInverse.position b offset y j| < 1 - 2 / 5
+def SparseInverse.LocallyDetermined : {n m : ℕ} →
+  {D : Finset (SparseInverse.Word n)} → ℕ → (SparseInverse.Domain D → SparseInverse.Word m) → Prop :=
+fun {n m} {D} K b =>
+  ∀ (i : Fin n), ∃ J, J.card ≤ K ∧ ∀ (x y : SparseInverse.Domain D), (∀ j ∈ J, b x j = b y j) → ↑x i = ↑y i
+def SparseInverse.L : ℕ → ℕ :=
+fun K => 1000000 * (K + 1) ^ 2 * 10 ^ K
+def SparseInverse.statement : Prop :=
+∀ (K n m : ℕ),
+  1 ≤ K →
+    SparseInverse.L K * m ≤ (SparseInverse.L K + 1) * n →
+      ∀ (D : Finset (SparseInverse.Word n)) (b : SparseInverse.Domain D → SparseInverse.Word m)
+        (offset : SparseInverse.Domain D → Fin m → ℝ),
+        Function.Injective b →
+          SparseInverse.LocallyDetermined K b →
+            SparseInverse.Preserves b offset → D.card ^ SparseInverse.L K * 2 ^ n ≤ 5 ^ (SparseInverse.L K * n)
+'SparseInverse.scalar_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseInverse.scalar_classification_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseInverse.sparse_inverse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+def QuadraticInverse.Preserves : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    ℕ → (ArbitraryAffine.Domain D → ArbitraryAffine.Word p m) → (ArbitraryAffine.Domain D → Fin m → ℝ) → Prop :=
+fun {p n m} {D} q b offset =>
+  (∀ (x : ArbitraryAffine.Domain D) (j : Fin m), 0 ≤ offset x j ∧ offset x j < 1 / ↑p) ∧
+    ∀ (x y : ArbitraryAffine.Domain D),
+      ArbitraryAffine.NativeDistinguishable q ↑x ↑y →
+        ∃ j,
+          ↑q / ↑p < |QuadraticInverse.position b offset x j - QuadraticInverse.position b offset y j| ∧
+            |QuadraticInverse.position b offset x j - QuadraticInverse.position b offset y j| < 1 - ↑q / ↑p
+def QuadraticInverse.position : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    (ArbitraryAffine.Domain D → ArbitraryAffine.Word p m) →
+      (ArbitraryAffine.Domain D → Fin m → ℝ) → ArbitraryAffine.Domain D → Fin m → ℝ :=
+fun {p n m} {D} b offset x j => ↑(b x j).val / ↑p + offset x j
+def QuadraticInverse.HasQuadraticInverse : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} → (ArbitraryAffine.Domain D → ArbitraryAffine.Word p m) → Prop :=
+fun {p n m} {D} b => ∃ Q M a, ∀ (x : ArbitraryAffine.Domain D), (Q (b x)) (b x) + M (b x) + a = ↑x
+def ArbitraryAffine.NativeDistinguishable : {p n : ℕ} →
+  ℕ → ArbitraryAffine.Word p n → ArbitraryAffine.Word p n → Prop :=
+fun {p n} q x y => ∃ i, q ≤ ArbitraryAffine.cyclicDistance (y i - x i)
+def ArbitraryAffine.cyclicDistance : {p : ℕ} → ZMod p → ℕ :=
+fun {p} a => min a.val (p - a.val)
+def RelabeledInverse.unaryDecoder : {p n m : ℕ} →
+  ArbitraryAffine.Word p n → RelabeledInverse.UnaryTerms p n m → ArbitraryAffine.Word p m → ArbitraryAffine.Word p n :=
+fun {p n m} a g y => a + ∑ j, g j (y j)
+def RelabeledInverse.HasUnarySumInverse : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} → (ArbitraryAffine.Domain D → ArbitraryAffine.Word p m) → Prop :=
+fun {p n m} {D} b => ∃ a g, ∀ (x : ArbitraryAffine.Domain D), RelabeledInverse.unaryDecoder a g (b x) = ↑x
+def RelabeledInverse.relabelBins : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    (Fin m → ZMod p ≃ ZMod p) →
+      (ArbitraryAffine.Domain D → ArbitraryAffine.Word p m) → ArbitraryAffine.Domain D → ArbitraryAffine.Word p m :=
+fun {p n m} {D} π b x j => (π j) (b x j)
+def RelabeledInverse.HasRelabeledQuadraticInverse : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} → (ArbitraryAffine.Domain D → ArbitraryAffine.Word p m) → Prop :=
+fun {p n m} {D} b => ∃ π, QuadraticInverse.HasQuadraticInverse (RelabeledInverse.relabelBins π b)
+def RelabeledInverse.unarySumStatement : Prop :=
+∀ (p q : ℕ) [Fact (Nat.Prime p)],
+  2 ≤ q →
+    2 * q < p →
+      ∃ L,
+        1 ≤ L ∧
+          ∀ (n m : ℕ),
+            L * m ≤ (L + 1) * n →
+              ∀ (D : Finset (ArbitraryAffine.Word p n)) (b : ArbitraryAffine.Domain D → ArbitraryAffine.Word p m)
+                (offset : ArbitraryAffine.Domain D → Fin m → ℝ),
+                RelabeledInverse.HasUnarySumInverse b →
+                  QuadraticInverse.Preserves q b offset → D.card ^ L * 2 ^ n ≤ p ^ (L * n)
+def RelabeledInverse.relabeledQuadraticStatement : Prop :=
+∀ (p q : ℕ) [Fact (Nat.Prime p)],
+  2 ≤ q →
+    2 * q < p →
+      ∃ L,
+        1 ≤ L ∧
+          ∀ (n m : ℕ),
+            L * m ≤ (L + 1) * n →
+              ∀ (D : Finset (ArbitraryAffine.Word p n)) (b : ArbitraryAffine.Domain D → ArbitraryAffine.Word p m)
+                (offset : ArbitraryAffine.Domain D → Fin m → ℝ),
+                RelabeledInverse.HasRelabeledQuadraticInverse b →
+                  QuadraticInverse.Preserves q b offset → D.card ^ L * 2 ^ n ≤ p ^ (L * n)
+def RelabeledInverse.chordMatrix : {n m : ℕ} →
+  RelabeledInverse.UnaryTerms 5 n m → ArbitraryAffine.Word 5 m → Matrix (Fin n) (Fin m) (ZMod 5) :=
+fun {n m} g s i j => g j (s j + 1) i - g j (s j) i
+def RelabeledInverse.HasCommonChordMinors : {n m : ℕ} →
+  RelabeledInverse.UnaryTerms 5 n m → ArbitraryAffine.Word 5 m → ℕ → Prop :=
+fun {n m} g s k =>
+  ∃ rows left right,
+    Disjoint (Set.range ⇑left) (Set.range ⇑right) ∧
+      IsUnit ((RelabeledInverse.chordMatrix g s).submatrix ⇑rows ⇑left).det ∧
+        IsUnit ((RelabeledInverse.chordMatrix g s).submatrix ⇑rows ⇑right).det
+def RelabeledInverse.pentagonCommonChordLoss : Prop :=
+∀ (n m k : ℕ) (B : Finset (ArbitraryAffine.Word 5 m)) (a : ArbitraryAffine.Word 5 n)
+  (g : RelabeledInverse.UnaryTerms 5 n m) (s₀ : ArbitraryAffine.Word 5 m),
+  RelabeledInverse.HasCommonChordMinors g s₀ k →
+    (∀ (s : ArbitraryAffine.Word 5 m) (i : Fin n),
+        (Finset.image (fun y => RelabeledInverse.unaryDecoder a g y i)
+              (ArbitraryAffine.restricted B (fun y => y) 2 s)).card ≤
+          2) →
+      B.card * 200 ^ k ≤ 5 ^ m * 199 ^ k
+'RelabeledInverse.unaryDecoder_on_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelabeledInverse.pentagon_fixed_window_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelabeledInverse.chart_row_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelabeledInverse.exists_maximal_chord_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelabeledInverse.hasCommonChordMinors_iff_minorPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelabeledInverse.maximal_chord_residual_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelabeledInverse.pentagon_locality_one_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelabeledInverse.pentagon_chord_budget' depends on axioms: [propext, Quot.sound]
+'RelabeledInverse.pentagon_unary_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelabeledInverse.pentagon_unary_sum_of_commonChordLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelabeledInverse.pentagon_unary_sum_of_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+RelabeledInverse.pentagon_unary_sum_of_commonChordLoss (hCommon : RelabeledInverse.pentagonCommonChordLoss) :
+  RelabeledInverse.pentagonUnarySumStatement
+'RelabeledInverse.pentagon_common_chord_loss_of_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelabeledInverse.pentagon_common_chord_loss_of_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelabeledInverse.pentagon_unary_sum_of_commonChordLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelabeledInverse.pentagon_common_chord_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelabeledInverse.pentagon_unary_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelabeledInverse.pentagon_unary_sum_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conditional pentagon theorem axiom allowlist passed
+Unconditional pentagon theorem axiom allowlist passed
+PrimeAffineSpec kernel replay passed
+PrimeAffineGeometry kernel replay passed
+ArbitraryAffineSpec kernel replay passed
+ArbitraryAffineWindows kernel replay passed
+ArbitraryAffineOneLetter kernel replay passed
+ArbitraryAffineWindowCount kernel replay passed
+ArbitraryAffineMatched kernel replay passed
+ArbitraryAffineRestrictions kernel replay passed
+CountingEnergy kernel replay passed
+ArbitraryAffineMinorBound kernel replay passed
+MaximalMinors kernel replay passed
+QuadraticInverseSpec kernel replay passed
+SparseInverseSpec kernel replay passed
+SparseInverseScalarGeometry kernel replay passed
+SparseInverseScalarLines kernel replay passed
+SparseInverseScalar kernel replay passed
+SparseInverseAligned kernel replay passed
+SparseInverseHubs kernel replay passed
+SparseInverseRules kernel replay passed
+SparseInverseHubDegrees kernel replay passed
+SparseInverseRuleCount kernel replay passed
+WindowLoss kernel replay passed
+ChartWindowLoss kernel replay passed
+SparseInverseNumeric kernel replay passed
+SparseInverseProof kernel replay passed
+RelabeledInverseSpec kernel replay passed
+RelabeledInversePentagonSpec kernel replay passed
+RelabeledInversePentagonWindow kernel replay passed
+RelabeledInversePentagonPivot kernel replay passed
+RelabeledInversePentagonSlice kernel replay passed
+RelabeledInversePentagonBudget kernel replay passed
+RelabeledInversePentagonProof kernel replay passed
+RelabeledInversePentagonAggregation kernel replay passed
+CommonRowThinning kernel replay passed
+MatchingAverage kernel replay passed
+PhysicalChordThinning kernel replay passed
+AdaptiveChordThinning kernel replay passed
+PhysicalStartAverage kernel replay passed
+RelabeledInversePentagonCertified kernel replay passed
+Formal claim generated from rebuilt source

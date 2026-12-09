@@ -1,0 +1,88 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+SHA2-256(quadratic-inverse/QuadraticInverseSpec.lean)= b587076fede4f288f5595ba127827c8fd08799745c01847cee4317b9ff6fd5f7
+SHA2-256(arbitrary-affine/ArbitraryAffineSpec.lean)= f97230646cb46289f91e7811f92fa31715eb7b8e428ba146d1e5960ecaa0f964
+SHA2-256(relabeled-inverse-specification/RelabeledInverseSpec.lean)= 94e5f408a684f0745e90032386cd9cf060e781b5c4492a9cd96960dd0e63daf2
+SHA2-256(relabeled-inverse-specification/RelabeledInversePentagonSpec.lean)= 368d22e02c38b983eb1d5839da80adb5094536beee20af8bafca260059aa01be
+Elaborating RelabeledInverseSpec
+def QuadraticInverse.Preserves : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    ℕ → (ArbitraryAffine.Domain D → ArbitraryAffine.Word p m) → (ArbitraryAffine.Domain D → Fin m → ℝ) → Prop :=
+fun {p n m} {D} q b offset =>
+  (∀ (x : ArbitraryAffine.Domain D) (j : Fin m), 0 ≤ offset x j ∧ offset x j < 1 / ↑p) ∧
+    ∀ (x y : ArbitraryAffine.Domain D),
+      ArbitraryAffine.NativeDistinguishable q ↑x ↑y →
+        ∃ j,
+          ↑q / ↑p < |QuadraticInverse.position b offset x j - QuadraticInverse.position b offset y j| ∧
+            |QuadraticInverse.position b offset x j - QuadraticInverse.position b offset y j| < 1 - ↑q / ↑p
+def QuadraticInverse.position : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    (ArbitraryAffine.Domain D → ArbitraryAffine.Word p m) →
+      (ArbitraryAffine.Domain D → Fin m → ℝ) → ArbitraryAffine.Domain D → Fin m → ℝ :=
+fun {p n m} {D} b offset x j => ↑(b x j).val / ↑p + offset x j
+def QuadraticInverse.HasQuadraticInverse : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} → (ArbitraryAffine.Domain D → ArbitraryAffine.Word p m) → Prop :=
+fun {p n m} {D} b => ∃ Q M a, ∀ (x : ArbitraryAffine.Domain D), (Q (b x)) (b x) + M (b x) + a = ↑x
+def ArbitraryAffine.NativeDistinguishable : {p n : ℕ} →
+  ℕ → ArbitraryAffine.Word p n → ArbitraryAffine.Word p n → Prop :=
+fun {p n} q x y => ∃ i, q ≤ ArbitraryAffine.cyclicDistance (y i - x i)
+def ArbitraryAffine.cyclicDistance : {p : ℕ} → ZMod p → ℕ :=
+fun {p} a => min a.val (p - a.val)
+def RelabeledInverse.unaryDecoder : {p n m : ℕ} →
+  ArbitraryAffine.Word p n → RelabeledInverse.UnaryTerms p n m → ArbitraryAffine.Word p m → ArbitraryAffine.Word p n :=
+fun {p n m} a g y => a + ∑ j, g j (y j)
+def RelabeledInverse.HasUnarySumInverse : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} → (ArbitraryAffine.Domain D → ArbitraryAffine.Word p m) → Prop :=
+fun {p n m} {D} b => ∃ a g, ∀ (x : ArbitraryAffine.Domain D), RelabeledInverse.unaryDecoder a g (b x) = ↑x
+def RelabeledInverse.relabelBins : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    (Fin m → ZMod p ≃ ZMod p) →
+      (ArbitraryAffine.Domain D → ArbitraryAffine.Word p m) → ArbitraryAffine.Domain D → ArbitraryAffine.Word p m :=
+fun {p n m} {D} π b x j => (π j) (b x j)
+def RelabeledInverse.HasRelabeledQuadraticInverse : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} → (ArbitraryAffine.Domain D → ArbitraryAffine.Word p m) → Prop :=
+fun {p n m} {D} b => ∃ π, QuadraticInverse.HasQuadraticInverse (RelabeledInverse.relabelBins π b)
+def RelabeledInverse.unarySumStatement : Prop :=
+∀ (p q : ℕ) [Fact (Nat.Prime p)],
+  2 ≤ q →
+    2 * q < p →
+      ∃ L,
+        1 ≤ L ∧
+          ∀ (n m : ℕ),
+            L * m ≤ (L + 1) * n →
+              ∀ (D : Finset (ArbitraryAffine.Word p n)) (b : ArbitraryAffine.Domain D → ArbitraryAffine.Word p m)
+                (offset : ArbitraryAffine.Domain D → Fin m → ℝ),
+                RelabeledInverse.HasUnarySumInverse b →
+                  QuadraticInverse.Preserves q b offset → D.card ^ L * 2 ^ n ≤ p ^ (L * n)
+def RelabeledInverse.relabeledQuadraticStatement : Prop :=
+∀ (p q : ℕ) [Fact (Nat.Prime p)],
+  2 ≤ q →
+    2 * q < p →
+      ∃ L,
+        1 ≤ L ∧
+          ∀ (n m : ℕ),
+            L * m ≤ (L + 1) * n →
+              ∀ (D : Finset (ArbitraryAffine.Word p n)) (b : ArbitraryAffine.Domain D → ArbitraryAffine.Word p m)
+                (offset : ArbitraryAffine.Domain D → Fin m → ℝ),
+                RelabeledInverse.HasRelabeledQuadraticInverse b →
+                  QuadraticInverse.Preserves q b offset → D.card ^ L * 2 ^ n ≤ p ^ (L * n)
+Elaborating RelabeledInversePentagonSpec
+def RelabeledInverse.chordMatrix : {n m : ℕ} →
+  RelabeledInverse.UnaryTerms 5 n m → ArbitraryAffine.Word 5 m → Matrix (Fin n) (Fin m) (ZMod 5) :=
+fun {n m} g s i j => g j (s j + 1) i - g j (s j) i
+def RelabeledInverse.HasCommonChordMinors : {n m : ℕ} →
+  RelabeledInverse.UnaryTerms 5 n m → ArbitraryAffine.Word 5 m → ℕ → Prop :=
+fun {n m} g s k =>
+  ∃ rows left right,
+    Disjoint (Set.range ⇑left) (Set.range ⇑right) ∧
+      IsUnit ((RelabeledInverse.chordMatrix g s).submatrix ⇑rows ⇑left).det ∧
+        IsUnit ((RelabeledInverse.chordMatrix g s).submatrix ⇑rows ⇑right).det
+def RelabeledInverse.pentagonCommonChordLoss : Prop :=
+∀ (n m k : ℕ) (B : Finset (ArbitraryAffine.Word 5 m)) (a : ArbitraryAffine.Word 5 n)
+  (g : RelabeledInverse.UnaryTerms 5 n m) (s₀ : ArbitraryAffine.Word 5 m),
+  RelabeledInverse.HasCommonChordMinors g s₀ k →
+    (∀ (s : ArbitraryAffine.Word 5 m) (i : Fin n),
+        (Finset.image (fun y => RelabeledInverse.unaryDecoder a g y i)
+              (ArbitraryAffine.restricted B (fun y => y) 2 s)).card ≤
+          2) →
+      B.card * 200 ^ k ≤ 5 ^ m * 199 ^ k
+Serial statement elaboration passed
