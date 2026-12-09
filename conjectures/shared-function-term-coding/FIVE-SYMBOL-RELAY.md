@@ -53,6 +53,11 @@ maximizer therefore has a nonpermutation row and a nonpermutation column.
 
 ## Unrestricted bounds and the convergence question
 
+A single recoloring in the 365-output permutation optimizer creates a
+within-row repeat and increases its image to 367. The five-symbol witness
+uses additional output shapes while avoiding every marked output on
+distinct indices. [Local collision accounting](LOCAL-COLLISIONS.md)
+
 The repeated-input argument gives $D_5\le445$. The 225 inputs with a
 repeated row or column label can reach only the 45 outputs with equal
 rows or equal columns. The other 400 inputs can add at most 400 outputs.
