@@ -1,0 +1,15 @@
+def TraceShiftRelay.localTable.{u} : {K : Type u} → [Field K] → ℕ → K → K → K → K :=
+fun {K} [Field K] p c x y => (x ^ p - x + c) * y + x
+def TraceShiftRelay.output.{u} : {K : Type u} →
+  (K → K → K) → {r k : ℕ} → (Fin r → K) × (Fin k → K) → Fin r → Fin k → K :=
+fun {K} f {r k} input i j => f (input.1 i) (input.2 j)
+def TraceShiftRelay.statement.{u} : Prop :=
+∀ (K : Type u) [inst : Field K] [inst_1 : Fintype K] [inst_2 : DecidableEq K] (p r k : ℕ) [Fact (Nat.Prime p)]
+  [CharP K p] (c : K),
+  2 ≤ r →
+    2 ≤ k →
+      (∀ (x : K), x ^ p - x + c ≠ 0) →
+        have q := Fintype.card K;
+        (Finset.image (TraceShiftRelay.output (TraceShiftRelay.localTable p c)) Finset.univ).card =
+          q ^ r + (q ^ r - (q - 1) * p ^ (r - 1)) * (q ^ k - q)
+TraceShiftRelay.statement_proof.{u_2} : TraceShiftRelay.statement

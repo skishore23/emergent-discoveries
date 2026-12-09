@@ -1,0 +1,119 @@
+[
+  {
+    "alphabet": 4,
+    "rows": 2,
+    "columns": 3,
+    "trace_shift": {
+      "literal_image": 616,
+      "distinct_lines": 10
+    },
+    "reciprocal": {
+      "literal_image": 556,
+      "distinct_lines": 9
+    }
+  },
+  {
+    "alphabet": 4,
+    "rows": 3,
+    "columns": 2,
+    "trace_shift": {
+      "literal_image": 688,
+      "distinct_lines": 52
+    },
+    "reciprocal": {
+      "literal_image": 652,
+      "distinct_lines": 49
+    }
+  },
+  {
+    "alphabet": 4,
+    "rows": 3,
+    "columns": 3,
+    "trace_shift": {
+      "literal_image": 3184,
+      "distinct_lines": 52
+    },
+    "reciprocal": {
+      "literal_image": 3004,
+      "distinct_lines": 49
+    }
+  },
+  {
+    "alphabet": 8,
+    "rows": 2,
+    "columns": 3,
+    "trace_shift": {
+      "literal_image": 25264,
+      "distinct_lines": 50
+    },
+    "reciprocal": {
+      "literal_image": 22744,
+      "distinct_lines": 45
+    }
+  },
+  {
+    "alphabet": 8,
+    "rows": 3,
+    "columns": 2,
+    "trace_shift": {
+      "literal_image": 27616,
+      "distinct_lines": 484
+    },
+    "reciprocal": {
+      "literal_image": 26776,
+      "distinct_lines": 469
+    }
+  },
+  {
+    "alphabet": 8,
+    "rows": 3,
+    "columns": 3,
+    "trace_shift": {
+      "literal_image": 244448,
+      "distinct_lines": 484
+    },
+    "reciprocal": {
+      "literal_image": 236888,
+      "distinct_lines": 469
+    }
+  },
+  {
+    "alphabet": 9,
+    "rows": 2,
+    "columns": 3,
+    "trace_shift": {
+      "literal_image": 41121,
+      "distinct_lines": 57
+    },
+    "reciprocal": {
+      "literal_image": 37521,
+      "distinct_lines": 52
+    }
+  },
+  {
+    "alphabet": 9,
+    "rows": 3,
+    "columns": 2,
+    "trace_shift": {
+      "literal_image": 48033,
+      "distinct_lines": 657
+    },
+    "reciprocal": {
+      "literal_image": 46593,
+      "distinct_lines": 637
+    }
+  },
+  {
+    "alphabet": 9,
+    "rows": 3,
+    "columns": 3,
+    "trace_shift": {
+      "literal_image": 473769,
+      "distinct_lines": 657
+    },
+    "reciprocal": {
+      "literal_image": 459369,
+      "distinct_lines": 637
+    }
+  }
+]
