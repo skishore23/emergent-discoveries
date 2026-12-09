@@ -8,6 +8,7 @@ The Emergent system is private. Emergent Discoveries is the public record of tha
 
 | Question | Review status |
 | --- | --- |
+| [Topology Grand Challenge](conjectures/topology-grand-challenge/README.md) | Conjecture-track manuscripts on the Berner–Juhász game, tiling dynamics, and Bohr-closed polynomial ranges, with Lean statements and reproducible checks. |
 | [Near-perfect recovery in shared-function term coding](conjectures/shared-function-term-coding/README.md) | Conjecture-track manuscript on simultaneous singleton recovery and optimal Rényi rates. Independent finite checks give the four-symbol maximum of 162. |
 | [Finite-graph accumulation in asymptotic spectrum distance](conjectures/graph-spectrum-accumulation/README.md) | Research checkpoint for Problem 7.4. The qualitative classification passes separate kernel replay. The stronger quantitative Lean comparison assumes Tardif’s formula. |
 | [Finite-graph density in asymptotic spectrum distance](conjectures/graph-spectrum-accumulation/DENSITY.md) | Research checkpoint for Problem 7.3. A countable counterexample at distance at least one half from every finite graph passes kernel replay. Independent publication review is pending. |
