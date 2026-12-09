@@ -1,6 +1,8 @@
 # Emergent Discoveries
 
-Emergent develops candidate mathematical results, counterexamples and executable witnesses. The repository separates Lean-checked claims from earlier research notes. A worked example or a successful test replay does not establish a general claim.
+Emergent is an AI-assisted research system for mathematical discovery. It proposes conjectures, searches for proofs and counterexamples, and explores whether the same mathematical ideas can solve other problems.
+
+Emergent Discoveries is the public record of that research. It collects results checked by the Lean proof assistant, open conjectures, and research notes with code and data for reproducing computations. Each study identifies the scope of its evidence, from individual examples to general proofs.
 
 ## Current focus
 
