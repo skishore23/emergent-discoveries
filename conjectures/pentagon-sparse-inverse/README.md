@@ -1,4 +1,8 @@
-# Sparse inverse bins force exponential loss at the pentagon
+# Conjecture: Sparse inverse bins force exponential loss at the pentagon
+
+> **Research manuscript for review.** The Lean modules, replay records,
+> and scope reviews document the verification completed so far.
+> Formal publication approval is pending.
 
 Suppose an inverse rule reconstructs one source digit as \(y_1+y_2\)
 modulo five from two output bins. In the product window

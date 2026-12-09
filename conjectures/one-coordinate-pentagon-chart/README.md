@@ -1,4 +1,8 @@
-# Sharp size of a strict pentagon chart in one circle coordinate
+# Conjecture: Sharp size of a strict pentagon chart in one circle coordinate
+
+> **Research manuscript for review.** The Lean modules, replay records,
+> and scope reviews document the verification completed so far.
+> Formal publication approval is pending.
 
 Take native words whose first label belongs to {0,1,2,3} and whose
 second label belongs to {0,1}. The chart sees one entire word. It

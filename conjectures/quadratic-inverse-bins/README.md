@@ -1,4 +1,8 @@
-# Quadratic inverse charts at prime rational boundaries
+# Conjecture: Quadratic inverse charts at prime rational boundaries
+
+> **Research manuscript for review.** The Lean modules, replay records,
+> and scope reviews document the verification completed so far.
+> Formal publication approval is pending.
 
 Take the pentagon boundary \(p=5,q=2\). A decoder reading three bin labels \(y\) returns \(c(y)=(y_1+y_2y_3,y_2,y_3)\) over \(\mathbb F_5\). The bin words \(000\) and \(111\) would decode to \(000\) and \(211\). The original first digits distinguish this pair, since their cyclic distance is two. The two bin labels on each output axis lie in the same two-bin arc, so no offsets within those bins can produce circular distance strictly above \(2/5\). A valid chart using this decoder must omit at least one of these bin words.
 

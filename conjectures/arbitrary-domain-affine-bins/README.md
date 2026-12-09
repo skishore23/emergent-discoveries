@@ -1,4 +1,8 @@
-# Affine output bins lose density on arbitrary domains
+# Conjecture: Affine output bins lose density on arbitrary domains
+
+> **Research manuscript for review.** The Lean modules, replay records,
+> and scope reviews document the verification completed so far.
+> Formal publication approval is pending.
 
 Take native pentagon labels and an inverse bin relation \(X_1=Y_1+Y_2,\ X_2=Y_2\) over \(\mathbb F_5\). The sender chooses actual output positions inside the two specified bins. In the bin window \(Y_1,Y_2\in\{0,1\}\), the receiver would infer first source labels \(0,1,1,2\) from the four bin words. Labels 0 and 2 distinguish in the native pentagon, while the window confines both output coordinates to confusable arcs. Thus at least one of the four bin words must be absent. This counts original words and allows arbitrary positions inside each occupied bin.
 

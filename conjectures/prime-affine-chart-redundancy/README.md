@@ -1,4 +1,8 @@
-# Affine domains require extra output bins at prime rational boundaries
+# Conjecture: Affine domains require extra output bins at prime rational boundaries
+
+> **Research manuscript for review.** The Lean modules, replay records,
+> and scope reviews document the verification completed so far.
+> Formal publication approval is pending.
 
 At the pentagon boundary, consider the entire native input \(\mathbb F_5\) and a single output bin given by the input label. The sender may select an arbitrary real offset inside each bin. The receiver needs to distinguish the pairs in the native cycle \(0,2,4,1,3,0\). No second output can witness these pairs. Each step goes forward by two bins and needs its offset to grow strictly. The last step returns to the first label, which makes the inequalities impossible. In larger charts the proof selects many directions whose bin image has just one threshold coordinate or none.
 

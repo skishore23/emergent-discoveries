@@ -1,4 +1,8 @@
-# A cubic image loss for semilinear shared-table squares
+# Conjecture: A cubic image loss for semilinear shared-table squares
+
+> **Research manuscript for review.** The Lean modules, replay records,
+> and scope reviews document the verification completed so far.
+> Formal publication approval is pending.
 
 A sender knows its row label and its column label. Each of the four
 senders applies the same table, and the receiver sees the ordered

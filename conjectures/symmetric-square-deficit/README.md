@@ -1,4 +1,8 @@
-# Image deficit for symmetric shared square tables
+# Conjecture: Image deficit for symmetric shared square tables
+
+> **Research manuscript for review.** The Lean modules, replay records,
+> and scope reviews document the verification completed so far.
+> Formal publication approval is pending.
 
 Each sender on a square evaluates the same table on its two endpoint
 labels. For rows \(x,z\) and columns \(y,w\), the receiver sees the

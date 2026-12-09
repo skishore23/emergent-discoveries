@@ -29,6 +29,11 @@ The Emergent system is private. Emergent Discoveries is the public record of tha
 
 [Lean-checked claims](formal/README.md) · [Pending specifications](formal/PENDING.md) · [Publication rules](formal/CONTRIBUTING.md) · [Research archive](archive/README.md)
 
+## Research manuscripts for review
+
+- Shared tables and even cycles. [Universal collision bound](conjectures/shared-table-cycle-collisions/README.md) · [Joint recovery and collision moments](conjectures/joint-cycle-singleton-moment/README.md) · [Semilinear square image bound](conjectures/semilinear-square-image-gap/README.md) · [Symmetric square image bound](conjectures/symmetric-square-deficit/README.md)
+- Circle charts and inverse bins. [One-coordinate pentagon chart](conjectures/one-coordinate-pentagon-chart/README.md) · [Prime affine chart redundancy](conjectures/prime-affine-chart-redundancy/README.md) · [Affine bins on arbitrary domains](conjectures/arbitrary-domain-affine-bins/README.md) · [Sparse inverse bins](conjectures/pentagon-sparse-inverse/README.md) · [Quadratic inverse bins](conjectures/quadratic-inverse-bins/README.md) · [Unary-sum inverse decoders](conjectures/pentagon-unary-sums/README.md)
+
 ## Corrections and comparisons
 
 The binary transport note originally claimed that every optimal wiring had short remaining return cycles. The same input permits a four-cycle. The corrected status distinguishes this retraction from checks of the optimum and constructed witnesses. [Correction and reproduction](studies/binary-periodic-transport/ERRATUM.md)

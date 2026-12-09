@@ -1,4 +1,8 @@
-# Joint singleton recovery and sharp collisions on even cycles
+# Conjecture: Joint singleton recovery and sharp collisions on even cycles
+
+> **Research manuscript for review.** The Lean modules, replay records,
+> and scope reviews document the verification completed so far.
+> Formal publication approval is pending.
 
 On the six-cycle let
 $K=\mathbb F_3[\theta]/(\theta^3-\theta-1)$ and encode

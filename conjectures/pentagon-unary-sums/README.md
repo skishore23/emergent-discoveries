@@ -1,4 +1,8 @@
-# Pentagon charts with arbitrary unary-sum inverse decoders
+# Conjecture: Pentagon charts with arbitrary unary-sum inverse decoders
+
+> **Research manuscript for review.** The Lean modules, replay records,
+> and scope reviews document the verification completed so far.
+> Formal publication approval is pending.
 
 A receiver sees two physical bin labels \(y_1,y_2\) in \(\mathbb F_5\) and reconstructs the native word \((y_1,y_2+h(y_1))\). Use \(y_1\in\{0,1,2,3\}\), \(y_2\in\{0,2\}\), and let \(h\) take values \(0,0,1,1\) on the first axis. Put the four first-axis positions at \(0.18,0.20,0.59,0.62\) and the two second-axis positions at \(0,1/2\). Each position lies in its original half-open bin. If \(y_2\) differs, the second axis witnesses strict separation. If \(y_2\) agrees, the first-label pairs \((0,1),(1,2),(2,3)\) give confusable native digits. Every nonconfusable first-label pair \((0,2),(0,3),(1,3)\) has physical separation strictly between \(2/5\) and \(3/5\). All eight words give a valid strict chart. On the line \(y_2=0\), the two successive second differences of \(h\) are \(1\) and \(-1\), so even on these occupied bins this exact inverse is outside the ambient quadratic class.
 

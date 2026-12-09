@@ -1,4 +1,8 @@
-# Universal collisions on shared-table even cycles
+# Conjecture: Universal collisions on shared-table even cycles
+
+> **Research manuscript for review.** The Lean modules, replay records,
+> and scope reviews document the verification completed so far.
+> Formal publication approval is pending.
 
 Each vertex of an even cycle holds one alphabet label. Every edge sees only
 its endpoints and applies the same lookup table, with its left label first.
