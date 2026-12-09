@@ -1,0 +1,11 @@
+Lean 4.36.0; Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+'CycleCollision.statement_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom allowlist passed
+CycleCollisionSpec kernel replay passed
+CycleCollisionWalk kernel replay passed
+CycleCollisionBlocks kernel replay passed
+CycleCollisionAssignments kernel replay passed
+CycleCollisionSpectral kernel replay passed
+CycleCollisionArithmetic kernel replay passed
+CycleCollisionProof kernel replay passed
+Formal claim generated from the rebuilt proof
