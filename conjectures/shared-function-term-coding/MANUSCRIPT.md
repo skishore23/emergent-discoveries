@@ -248,9 +248,11 @@ Both exhaustions give $D_2=10$, $D_3=51$, and $D_4=162$.
 
 One maximizing four-symbol table has rows $0011$, $0223$, $1230$,
 and $2313$. The second search found a different maximizing table.
-The first two maxima are published. The cover sizes count scored tables.
-A cover may retain multiple members of an orbit. The four-symbol value reproduces
-an exposed preliminary computation. Its publication priority remains open.
+Riis poses this exact image-maximization problem and gives $D_2=10$
+and $D_3=51$ in §8.4. The two exhaustions here establish $D_4=162$.
+The value 162 was an internal candidate before these checks. Its publication
+priority remains unconfirmed. Each cover size counts scored tables and may
+include multiple members of an orbit.
 [Riis, first version §8.4](https://arxiv.org/html/2601.16614v1#S8.SS4) ·
 [Finite receipts](reproduction/evidence/relay-verification.json)
 
@@ -273,6 +275,11 @@ optimum. A separate verifier reads both displayed witnesses and evaluates
 the original map over every ordered quadruple, including repeated inputs.
 [First search](reproduction/relay_exact.cpp) · [Second search](reproduction/relay_replay.cpp) ·
 [Witness verifier](reproduction/verify_relay.py)
+
+A five-symbol witness raises the lower bound to $D_5\ge399$. Two
+restricted exhaustive checks give a maximum of 365 when every row is a
+permutation. The unrestricted five-symbol maximum remains open.
+[Five-symbol evidence and reproduction](FIVE-SYMBOL-RELAY.md)
 
 ## 4. Relationship to earlier work
 
