@@ -19,7 +19,6 @@ the bin-coordinate mixing, check-column multiplicities or placement
 of the within-bin offsets. At \(m=n+o(n)\) their native domain density
 is exponentially small. The proof extends the two-sumset idea from
 the original pentagon by a signed \(q\)-witness argument.
-[Pentagon proof](ternary-basis-frontier.md)
 
 ## Native one-threshold constraint
 
