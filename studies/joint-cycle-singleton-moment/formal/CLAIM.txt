@@ -1,0 +1,25 @@
+def JointCycle.localTable.{u} : {K : Type u} →
+  [inst : Field K] →
+    [Fintype K] →
+      (t : ℕ) → [Fact (Nat.Prime t)] → JointCycle.Alphabet K → JointCycle.Alphabet K → JointCycle.Alphabet K :=
+fun {K} [Field K] [Fintype K] t [Fact (Nat.Prime t)] a y =>
+  if h : JointCycle.Good t a then ⟨(JointCycle.goodEquiv h).symm ↑y, ⋯⟩ else ⟨↑a * ↑y, ⋯⟩
+def JointCycle.output.{u} : {A : Type u} → {l : ℕ} → (A → A → A) → JointCycle.Assignment A l → Fin l → A × A :=
+fun {A} {l} f input i => (f (input.1 i) (input.2 i), f (input.1 (JointCycle.next i)) (input.2 i))
+def JointCycle.singletonDeficit.{u} : {A : Type u} → [Fintype A] → [DecidableEq A] → (A → A → A) → ℕ → ℕ :=
+fun {A} [Fintype A] [DecidableEq A] f l => {x | (JointCycle.fiber f (JointCycle.output f x)).card ≠ 1}.card
+def JointCycle.secondMoment.{u} : {A : Type u} → [Fintype A] → [DecidableEq A] → (A → A → A) → ℕ → ℕ :=
+fun {A} [Fintype A] [DecidableEq A] f l => {xy | JointCycle.output f xy.1 = JointCycle.output f xy.2}.card
+def JointCycle.statement.{u} : Prop :=
+∀ (l : ℕ),
+  3 ≤ l →
+    ∃ C,
+      ∀ (t : ℕ) (K : Type u) [inst : Fact (Nat.Prime t)] [inst_1 : Field K] [inst_2 : Fintype K]
+        [inst_3 : DecidableEq K] [CharP K t],
+        Fintype.card K = t ^ 3 →
+          have f := JointCycle.localTable t;
+          have mass := (t ^ 3 - 1) ^ (2 * l);
+          t * JointCycle.singletonDeficit f l ≤ C * mass ∧
+            t * JointCycle.secondMoment f l - 2 * t * mass ≤ C * mass ∧
+              2 * t * mass - t * JointCycle.secondMoment f l ≤ C * mass
+JointCycle.statement_proof.{u} : JointCycle.statement

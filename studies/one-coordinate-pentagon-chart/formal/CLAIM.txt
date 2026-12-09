@@ -1,0 +1,14 @@
+@[reducible] def OneCoordinate.Word : ℕ → Type :=
+fun n => Fin n → Fin 5
+def OneCoordinate.Distinguishable : {n : ℕ} → OneCoordinate.Word n → OneCoordinate.Word n → Prop :=
+fun {n} x y => ∃ i, x i - y i = 2 ∨ x i - y i = 3
+def OneCoordinate.StrictChart : {n : ℕ} → (D : Finset (OneCoordinate.Word n)) → (↥D → ℝ) → Prop :=
+fun {n} D f =>
+  (∀ (x : ↥D), 0 ≤ f x ∧ f x < 1) ∧
+    ∀ (x y : ↥D), OneCoordinate.Distinguishable ↑x ↑y → 2 / 5 < |f x - f y| ∧ |f x - f y| < 3 / 5
+def OneCoordinate.statement : Prop :=
+∀ (n : ℕ),
+  1 ≤ n →
+    (∀ (D : Finset (OneCoordinate.Word n)) (f : ↥D → ℝ), OneCoordinate.StrictChart D f → D.card ≤ 2 ^ (n + 1)) ∧
+      ∃ D f, OneCoordinate.StrictChart D f ∧ D.card = 2 ^ (n + 1)
+OneCoordinate.statement_proof : OneCoordinate.statement

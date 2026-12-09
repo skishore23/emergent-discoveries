@@ -1,0 +1,38 @@
+def ArbitraryAffine.NativeDistinguishable : {p n : ℕ} →
+  ℕ → ArbitraryAffine.Word p n → ArbitraryAffine.Word p n → Prop :=
+fun {p n} q x y => ∃ i, q ≤ ArbitraryAffine.cyclicDistance (y i - x i)
+def ArbitraryAffine.Preserves : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    ℕ →
+      ArbitraryAffine.Word p m →
+        (ArbitraryAffine.Word p n →ₗ[ZMod p] ArbitraryAffine.Word p m) →
+          (ArbitraryAffine.Domain D → Fin m → ℝ) → Prop :=
+fun {p n m} {D} q b L offset =>
+  (∀ (x : ArbitraryAffine.Domain D) (i : Fin m), 0 ≤ offset x i ∧ offset x i < 1 / ↑p) ∧
+    ∀ (x y : ArbitraryAffine.Domain D),
+      ArbitraryAffine.NativeDistinguishable q ↑x ↑y →
+        ∃ i,
+          ↑q / ↑p < |ArbitraryAffine.position b L offset x i - ArbitraryAffine.position b L offset y i| ∧
+            |ArbitraryAffine.position b L offset x i - ArbitraryAffine.position b L offset y i| < 1 - ↑q / ↑p
+def ArbitraryAffine.K : ℕ → ℕ :=
+fun p => 160 * p ^ 3
+def ArbitraryAffine.squareStatement : Prop :=
+∀ (p q n : ℕ) [inst : Fact (Nat.Prime p)],
+  2 ≤ q →
+    2 * q < p →
+      ∀ (D : Finset (ArbitraryAffine.Word p n)) (b : ArbitraryAffine.Word p n)
+        (L : ArbitraryAffine.Word p n ≃ₗ[ZMod p] ArbitraryAffine.Word p n)
+        (offset : ArbitraryAffine.Domain D → Fin n → ℝ),
+        ArbitraryAffine.Preserves q b (↑L) offset → D.card ^ ArbitraryAffine.K p * p ^ n ≤ p ^ (ArbitraryAffine.K p * n)
+def ArbitraryAffine.rectangularStatement : Prop :=
+∀ (p q n m : ℕ) [inst : Fact (Nat.Prime p)],
+  2 ≤ q →
+    2 * q < p →
+      ∀ (D : Finset (ArbitraryAffine.Word p n)) (b : ArbitraryAffine.Word p m)
+        (L : ArbitraryAffine.Word p n →ₗ[ZMod p] ArbitraryAffine.Word p m)
+        (offset : ArbitraryAffine.Domain D → Fin m → ℝ),
+        ArbitraryAffine.Preserves q b L offset →
+          D.card ^ (2 * ArbitraryAffine.K p) * p ^ n * q ^ (ArbitraryAffine.K p * m) ≤
+            p ^ (ArbitraryAffine.K p * (n + m)) * q ^ (ArbitraryAffine.K p * n)
+ArbitraryAffine.square_bound : ArbitraryAffine.squareStatement
+ArbitraryAffine.rectangular_bound : ArbitraryAffine.rectangularStatement

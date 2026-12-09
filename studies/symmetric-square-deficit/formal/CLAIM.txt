@@ -1,0 +1,12 @@
+'SymmetricSquare.symmetricSquare_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+def SymmetricSquare.orderedOutput : {n : ℕ} →
+  (Fin n → Fin n → Fin n) → Fin n × Fin n × Fin n × Fin n → Fin n × Fin n × Fin n × Fin n :=
+fun {n} f input =>
+  match input with
+  | (x, z, y, w) => (f x y, f x w, f z y, f z w)
+def SymmetricSquare.imageDeficit : {n : ℕ} → (Fin n → Fin n → Fin n) → ℕ :=
+fun {n} f => n ^ 4 - (Finset.image (SymmetricSquare.orderedOutput f) Finset.univ).card
+def SymmetricSquare.DeficitBound : Prop :=
+∀ (n : ℕ) (f : Fin n → Fin n → Fin n),
+  (∀ (x y : Fin n), f x y = f y x) → 3 * n ^ 4 + 2 * n ^ 2 ≤ (n + 1) * SymmetricSquare.imageDeficit f + 7 * n ^ 3
+SymmetricSquare.symmetricSquare_deficit : SymmetricSquare.DeficitBound
