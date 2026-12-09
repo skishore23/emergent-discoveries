@@ -1,0 +1,9 @@
+# Scope check for the formal interval certificate
+
+The numbered question on the author manuscript's third page uses a common escaping real translation to test closeness. The orbit version permits independent initial translates, as reflected by the existential real parameters in `ProximalOrbits`. The disproof targets the phase-flexible version and therefore covers the fixed-representative version too. The proof of the metric statement uses single-orbit hulls. The statement file defines the interval calculation separately so that its kernel result can be quoted at its actual scope. [Author manuscript, p. 3](https://sites.math.unt.edu/~alexc/Clark.pdf#page=3)
+
+In the paper construction, agreement of two translated patches forces both to carry the common tile type in a neighbourhood of the origin, after a translation of magnitude tending to zero. This implies `EscapingOverlap`. That implication and the homeomorphism of the suspensions are paper obligations. The exact computed starts are (4^{n+1}) and (2cdot4^{n+1}-n(n+1)/2), with closed interval length (n+1), in agreement with the independent counting of the first three blocks. Using closed intervals makes absence of overlap harder to prove and covers the endpoints. The formal statement bounds the difference by 1, sufficient since the metric alignment must tend to zero.
+
+The separate minimal-hull argument runs through a distal factor and checks the requirement for every phase without using these interval formulas. It is an independent mathematical derivation authored in the same investigation. This scope check does not stand in for independent expert or post-build semantic review of the complete tiling theorem.
+
+Lean 4.36.0 and Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` elaborated the spec. The statement source SHA-256 at the proof boundary is `6d0eea2f87dda2b1f3779ae7495baed4a8913ddb51dc48f3f306e07d392ea6ec`.

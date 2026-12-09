@@ -1,0 +1,24 @@
+(2, 3): 16 subgroups, 3 transitive on parts, 1 satisfy the fixed-point test
+(2, 4): 98 subgroups, 25 transitive on parts, 0 satisfy the fixed-point test
+(3, 3): 60 subgroups, 13 transitive on parts, 0 satisfy the fixed-point test
+(2, 2, 2): 16 subgroups, 6 transitive on parts, 1 satisfy the fixed-point test
+36*x**2 + 6*x - 12: no integer root; roots for all moduli 1 through 512
+(2*x - 1)*(x**2 - x + 2): no integer root; roots for all moduli 1 through 512
+(x**3 - 19)*(x**2 + x + 1): no integer root; roots for all moduli 1 through 512
+(x**2 - 221)*(x**2 - 17)*(x**2 - 13): no integer root; roots for all moduli 1 through 512
+Quintic discriminant is square-free and has the checked square at target 0
+Quadratic-factor resolvent verified symbolically, including the doubly degenerate quintic
+Quintic infinity: 20 affine permutations, coset orbit sizes [10, 10]
+Cubic discriminant identity and the obstruction modulo 3 verified
+Kummer dimension 1: 0 triples cover the affine slice
+Kummer dimension 2: 8 triples cover the affine slice
+Kummer dimension 3: 32 triples cover the affine slice
+period doubling n=1: 0 ones, discrepancy -1
+period doubling n=5: 1 ones, discrepancy -2
+period doubling n=21: 6 ones, discrepancy -3
+period doubling n=85: 27 ones, discrepancy -4
+period doubling n=341: 112 ones, discrepancy -5
+period doubling n=1365: 453 ones, discrepancy -6
+real 0.50
+user 0.37
+sys 0.04

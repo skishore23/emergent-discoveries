@@ -1,0 +1,16 @@
+def TopologyChallenge.BernerJuhasz.FollowsFirst : {X : Type} →
+  [inst : TopologicalSpace X] →
+    TopologyChallenge.BernerJuhasz.FirstStrategy X → (ℕ → TopologyChallenge.BernerJuhasz.Round X) → Prop :=
+fun {X} [TopologicalSpace X] strategy play =>
+  ∀ (n : ℕ), (play n).fst = strategy (TopologyChallenge.BernerJuhasz.history play n)
+def TopologyChallenge.BernerJuhasz.FollowsSecond : {X : Type} →
+  [inst : TopologicalSpace X] →
+    TopologyChallenge.BernerJuhasz.SecondStrategy X → (ℕ → TopologyChallenge.BernerJuhasz.Round X) → Prop :=
+fun {X} [TopologicalSpace X] strategy play =>
+  ∀ (n : ℕ), (play n).snd = strategy (TopologyChallenge.BernerJuhasz.history play n) (play n).fst
+def TopologyChallenge.BernerJuhasz.SecondWins : {X : Type} →
+  [inst : TopologicalSpace X] → (ℕ → TopologyChallenge.BernerJuhasz.Round X) → Prop :=
+fun {X} [TopologicalSpace X] play => Dense (Set.range fun n => ↑(play n).snd)
+def TopologyChallenge.BernerJuhasz.statement : Prop :=
+∃ X topology, Nonempty X ∧ T1Space X ∧ RegularSpace X ∧ TopologyChallenge.BernerJuhasz.Undetermined X
+aeb0470a08ca74f41735e2bd825c7ebe2cb173391595d59a6f22fd3cdebe33ee  results/topology_grand_challenge_20261209/BernerJuhaszSpec.lean

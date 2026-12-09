@@ -1,0 +1,5 @@
+# Scope check for the formal winding obstruction
+
+The topology claim concerns an actual circle bundle (p) and any equivariant circle map on the same period-doubling flow. If the two maps were homotopic, a real lift of their difference would bound the total deviation along every finite orbit segment from the observation point. `BoundedWindingDeviation` asserts exactly that necessary condition on prefixes of the fixed word. The theorem excludes all real winding rates. The continuous lift, the bundle construction and pure point spectrum remain paper obligations. The independent substitution and 2-adic replay agree on the finite prefixes, including 21 letters and winding 27. [Paper proof](TORUS-BUNDLES.md) · [Exact example replay](EXAMPLE-REPLAY.log)
+
+The statement source SHA-256 at the proof boundary is `c343abb4290c94941a605cce86bf3e4f1f743471a336a97818f977e54dbf4e06`. It elaborated in Lean 4.36.0 with the Mathlib pin used for the interval certificate. This record does not assert post-build independent expert review.

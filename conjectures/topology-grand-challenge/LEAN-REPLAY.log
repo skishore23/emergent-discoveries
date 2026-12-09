@@ -1,0 +1,19 @@
+'TopologyChallenge.sparse_color_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopologyChallenge.period_doubling_winding_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Separate kernel replay completed with Lean 4.36.0 and pinned Mathlib.
+def TopologyChallenge.EscapingOverlap : Set ℝ → Set ℝ → Prop :=
+fun first second => ∃ a b, ∀ (R : ℝ), ∃ u ∈ first, ∃ v ∈ second, R < |u - a| ∧ |u - a - (v - b)| < 1
+def TopologyChallenge.SeparationStatement : Prop :=
+¬TopologyChallenge.EscapingOverlap TopologyChallenge.firstColor TopologyChallenge.secondColor
+TopologyChallenge.sparse_color_separation : TopologyChallenge.SeparationStatement
+def TopologyChallenge.PeriodDoublingRecurrence : (ℕ → ℤ) → Prop :=
+fun u => ∀ (n : ℕ), u (2 * n) = 0 ∧ u (2 * n + 1) = 1 - u n
+def TopologyChallenge.BoundedWindingDeviation : (ℕ → ℤ) → ℝ → Prop :=
+fun u rate => ∃ bound, ∀ (n : ℕ), |↑(TopologyChallenge.winding u n) - rate * ↑n| ≤ bound
+def TopologyChallenge.BundleObstructionStatement : Prop :=
+∀ (u : ℕ → ℤ),
+  TopologyChallenge.PeriodDoublingRecurrence u → ∀ (rate : ℝ), ¬TopologyChallenge.BoundedWindingDeviation u rate
+TopologyChallenge.period_doubling_winding_obstruction : TopologyChallenge.BundleObstructionStatement
+real 24.51
+user 5.90
+sys 10.02
