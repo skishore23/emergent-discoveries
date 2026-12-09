@@ -1,0 +1,117 @@
+Lean 4.36.0, Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+@[reducible] def ArbitraryAffine.Domain : {p n : ℕ} → Finset (ArbitraryAffine.Word p n) → Type :=
+fun {p n} D => ↥D
+def ArbitraryAffine.cyclicDistance : {p : ℕ} → ZMod p → ℕ :=
+fun {p} a => min a.val (p - a.val)
+def ArbitraryAffine.NativeDistinguishable : {p n : ℕ} →
+  ℕ → ArbitraryAffine.Word p n → ArbitraryAffine.Word p n → Prop :=
+fun {p n} q x y => ∃ i, q ≤ ArbitraryAffine.cyclicDistance (y i - x i)
+def ArbitraryAffine.bin : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    ArbitraryAffine.Word p m →
+      (ArbitraryAffine.Word p n →ₗ[ZMod p] ArbitraryAffine.Word p m) →
+        ArbitraryAffine.Domain D → ArbitraryAffine.Word p m :=
+fun {p n m} {D} b L x => b + L ↑x
+def ArbitraryAffine.position : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    ArbitraryAffine.Word p m →
+      (ArbitraryAffine.Word p n →ₗ[ZMod p] ArbitraryAffine.Word p m) →
+        (ArbitraryAffine.Domain D → Fin m → ℝ) → ArbitraryAffine.Domain D → Fin m → ℝ :=
+fun {p n m} {D} b L offset x i => ↑(ArbitraryAffine.bin b L x i).val / ↑p + offset x i
+def ArbitraryAffine.Preserves : {p n m : ℕ} →
+  {D : Finset (ArbitraryAffine.Word p n)} →
+    ℕ →
+      ArbitraryAffine.Word p m →
+        (ArbitraryAffine.Word p n →ₗ[ZMod p] ArbitraryAffine.Word p m) →
+          (ArbitraryAffine.Domain D → Fin m → ℝ) → Prop :=
+fun {p n m} {D} q b L offset =>
+  (∀ (x : ArbitraryAffine.Domain D) (i : Fin m), 0 ≤ offset x i ∧ offset x i < 1 / ↑p) ∧
+    ∀ (x y : ArbitraryAffine.Domain D),
+      ArbitraryAffine.NativeDistinguishable q ↑x ↑y →
+        ∃ i,
+          ↑q / ↑p < |ArbitraryAffine.position b L offset x i - ArbitraryAffine.position b L offset y i| ∧
+            |ArbitraryAffine.position b L offset x i - ArbitraryAffine.position b L offset y i| < 1 - ↑q / ↑p
+def ArbitraryAffine.K : ℕ → ℕ :=
+fun p => 160 * p ^ 3
+def ArbitraryAffine.squareStatement : Prop :=
+∀ (p q n : ℕ) [inst : Fact (Nat.Prime p)],
+  2 ≤ q →
+    2 * q < p →
+      ∀ (D : Finset (ArbitraryAffine.Word p n)) (b : ArbitraryAffine.Word p n)
+        (L : ArbitraryAffine.Word p n ≃ₗ[ZMod p] ArbitraryAffine.Word p n)
+        (offset : ArbitraryAffine.Domain D → Fin n → ℝ),
+        ArbitraryAffine.Preserves q b (↑L) offset → D.card ^ ArbitraryAffine.K p * p ^ n ≤ p ^ (ArbitraryAffine.K p * n)
+def ArbitraryAffine.rectangularStatement : Prop :=
+∀ (p q n m : ℕ) [inst : Fact (Nat.Prime p)],
+  2 ≤ q →
+    2 * q < p →
+      ∀ (D : Finset (ArbitraryAffine.Word p n)) (b : ArbitraryAffine.Word p m)
+        (L : ArbitraryAffine.Word p n →ₗ[ZMod p] ArbitraryAffine.Word p m)
+        (offset : ArbitraryAffine.Domain D → Fin m → ℝ),
+        ArbitraryAffine.Preserves q b L offset →
+          D.card ^ (2 * ArbitraryAffine.K p) * p ^ n * q ^ (ArbitraryAffine.K p * m) ≤
+            p ^ (ArbitraryAffine.K p * (n + m)) * q ^ (ArbitraryAffine.K p * n)
+@[reducible] def SparseInverse.Word : ℕ → Type :=
+fun n => Fin n → ZMod 5
+@[reducible] def SparseInverse.Domain : {n : ℕ} → Finset (SparseInverse.Word n) → Type :=
+fun {n} D => ↥D
+def SparseInverse.cyclicDistance : ZMod 5 → ℕ :=
+fun a => min a.val (5 - a.val)
+def SparseInverse.NativeDistinguishable : {n : ℕ} → SparseInverse.Word n → SparseInverse.Word n → Prop :=
+fun {n} x y => ∃ i, 2 ≤ SparseInverse.cyclicDistance (y i - x i)
+def SparseInverse.position : {n m : ℕ} →
+  {D : Finset (SparseInverse.Word n)} →
+    (SparseInverse.Domain D → SparseInverse.Word m) →
+      (SparseInverse.Domain D → Fin m → ℝ) → SparseInverse.Domain D → Fin m → ℝ :=
+fun {n m} {D} b offset x j => ↑(b x j).val / 5 + offset x j
+def SparseInverse.Preserves : {n m : ℕ} →
+  {D : Finset (SparseInverse.Word n)} →
+    (SparseInverse.Domain D → SparseInverse.Word m) → (SparseInverse.Domain D → Fin m → ℝ) → Prop :=
+fun {n m} {D} b offset =>
+  (∀ (x : SparseInverse.Domain D) (j : Fin m), 0 ≤ offset x j ∧ offset x j < 1 / 5) ∧
+    ∀ (x y : SparseInverse.Domain D),
+      SparseInverse.NativeDistinguishable ↑x ↑y →
+        ∃ j,
+          2 / 5 < |SparseInverse.position b offset x j - SparseInverse.position b offset y j| ∧
+            |SparseInverse.position b offset x j - SparseInverse.position b offset y j| < 1 - 2 / 5
+def SparseInverse.LocallyDetermined : {n m : ℕ} →
+  {D : Finset (SparseInverse.Word n)} → ℕ → (SparseInverse.Domain D → SparseInverse.Word m) → Prop :=
+fun {n m} {D} K b =>
+  ∀ (i : Fin n), ∃ J, J.card ≤ K ∧ ∀ (x y : SparseInverse.Domain D), (∀ j ∈ J, b x j = b y j) → ↑x i = ↑y i
+def SparseInverse.L : ℕ → ℕ :=
+fun K => 1000000 * (K + 1) ^ 2 * 10 ^ K
+def SparseInverse.statement : Prop :=
+∀ (K n m : ℕ),
+  1 ≤ K →
+    SparseInverse.L K * m ≤ (SparseInverse.L K + 1) * n →
+      ∀ (D : Finset (SparseInverse.Word n)) (b : SparseInverse.Domain D → SparseInverse.Word m)
+        (offset : SparseInverse.Domain D → Fin m → ℝ),
+        Function.Injective b →
+          SparseInverse.LocallyDetermined K b →
+            SparseInverse.Preserves b offset → D.card ^ SparseInverse.L K * 2 ^ n ≤ 5 ^ (SparseInverse.L K * n)
+'SparseInverse.scalar_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseInverse.scalar_classification_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseInverse.sparse_inverse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom allowlist passed
+PrimeAffineSpec kernel replay passed
+PrimeAffineGeometry kernel replay passed
+ArbitraryAffineSpec kernel replay passed
+ArbitraryAffineWindows kernel replay passed
+ArbitraryAffineOneLetter kernel replay passed
+ArbitraryAffineWindowCount kernel replay passed
+ArbitraryAffineMatched kernel replay passed
+ArbitraryAffineRestrictions kernel replay passed
+SparseInverseSpec kernel replay passed
+SparseInverseScalarGeometry kernel replay passed
+SparseInverseScalarLines kernel replay passed
+SparseInverseScalar kernel replay passed
+SparseInverseAligned kernel replay passed
+SparseInverseHubs kernel replay passed
+SparseInverseRules kernel replay passed
+SparseInverseHubDegrees kernel replay passed
+SparseInverseRuleCount kernel replay passed
+WindowLoss kernel replay passed
+ChartWindowLoss kernel replay passed
+SparseInverseNumeric kernel replay passed
+SparseInverseProof kernel replay passed
+Formal claim generated from the rebuilt proof
