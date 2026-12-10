@@ -1,0 +1,8 @@
+4 163 exact infeasible 124/124 83613 0
+5 445 relaxed infeasible 720/720 3641534 0
+5 443 relaxed infeasible 720/720 6181423 0
+5 441 relaxed infeasible 720/720 16133452 0
+5 439 relaxed infeasible 720/720 29334521 0
+5 437 relaxed infeasible 720/720 51599652 0
+5 433 relaxed infeasible 720/720 109530381 0
+5 429 relaxed infeasible 720/720 206336308 0

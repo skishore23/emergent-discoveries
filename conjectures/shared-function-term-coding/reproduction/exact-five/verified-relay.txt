@@ -1,0 +1,3 @@
+Two-row orbit cover: 124/3876 at four symbols and 720/118755 at five.
+401 witness: 401 images, 45 marked images, 316 singletons, largest fiber 14.
+Distinct-index images: 152 with no equal adjacent entries, 160 with one equality, 44 with three equal entries.
