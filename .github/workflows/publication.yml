@@ -35,9 +35,10 @@ jobs:
           sudo apt-get install -y bubblewrap
           cd formal
           lake check
-      - name: Replay the Berner–Juhász proof source under review
+      - name: Replay both point-picking proof dossiers under review
         run: |
           dossier=conjectures/topology-grand-challenge
           packages="$PWD/formal/.lake/packages"
           lean_bin="$(cd formal && dirname "$(elan which lean)")"
-          bash "$dossier/lean/replay-dow-tree.sh" "$packages/mathlib" "$lean_bin" "$packages"
+          bash "$dossier/lean/replay-dow-tree.sh" "$packages/mathlib" "$lean_bin" "$packages" \
+            conjectures/somewhere-dense-point-picking

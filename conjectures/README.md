@@ -7,6 +7,7 @@ Each entry links to the result and states the scope of the available evidence. T
 | Project | Evidence |
 | --- | --- |
 | [Topology Grand Challenge](topology-grand-challenge/README.md) | Complete Lean proof of the Berner–Juhász statement. The bundle also contains partial formal certificates for tiling results and computational checks for polynomial ranges. Expert review and priority are pending. |
+| [Somewhere-dense point-picking](somewhere-dense-point-picking/README.md) | Paper argument and complete Lean replay for the somewhere-dense part of Juhász's problem Y3. Publication and priority review are pending. |
 
 ## Graph capacity and storage
 

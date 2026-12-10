@@ -1,0 +1,48 @@
+GameReductionSpec.lean: OK
+../BernerJuhaszSpec.lean: OK
+BoundingScaleSpec.lean: OK
+CutoffAmalgamationSpec.lean: OK
+DowTreeSpec.lean: OK
+FirstStrategySpec.lean: OK
+FrechetBridgeSpec.lean: OK
+ScaleDiagonalSpec.lean: OK
+TreeRefinementSpec.lean: OK
+SomewhereDenseSpec.lean: OK
+BernerJuhaszSpec kernel replay passed
+GameReductionSpec kernel replay passed
+FirstStrategySpec kernel replay passed
+FrechetBridgeSpec kernel replay passed
+TreeRefinementSpec kernel replay passed
+CutoffAmalgamationSpec kernel replay passed
+BoundingScaleSpec kernel replay passed
+ScaleDiagonalSpec kernel replay passed
+DowTreeSpec kernel replay passed
+'TopologyChallenge.BernerJuhasz.secondDefeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+GameReductionProof kernel replay passed
+'TopologyChallenge.BernerJuhasz.firstDefeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopologyChallenge.BernerJuhasz.conditionalGame' depends on axioms: [propext, Classical.choice, Quot.sound]
+FirstStrategyProof kernel replay passed
+'TopologyChallenge.BernerJuhasz.frechetGame' depends on axioms: [propext, Classical.choice, Quot.sound]
+FrechetBridgeProof kernel replay passed
+'TopologyChallenge.BernerJuhasz.treeRefinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+TreeRefinementProof kernel replay passed
+'TopologyChallenge.BernerJuhasz.cutoffAmalgamation' depends on axioms: [propext, Classical.choice, Quot.sound]
+CutoffAmalgamationProof kernel replay passed
+'TopologyChallenge.BernerJuhasz.boundingScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+BoundingScaleProof kernel replay passed
+'TopologyChallenge.BernerJuhasz.scaleRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopologyChallenge.BernerJuhasz.scaleDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ScaleDiagonalProof kernel replay passed
+DowTreeBasic kernel replay passed
+DowTreeCutoffs kernel replay passed
+DowTreeLimits kernel replay passed
+'TopologyChallenge.BernerJuhasz.DowTree.dowTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TopologyChallenge.BernerJuhasz.bernerJuhasz' depends on axioms: [propext, Classical.choice, Quot.sound]
+DowTreeProof kernel replay passed
+SomewhereDenseSpec kernel replay passed
+SomewhereDenseLocal kernel replay passed
+'TopologyChallenge.SomewhereDense.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+SomewhereDenseProof kernel replay passed
+Axiom allowlist passed
+'TopologyChallenge.SomewhereDense.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+Somewhere-dense axiom allowlist passed
