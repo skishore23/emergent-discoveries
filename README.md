@@ -12,7 +12,7 @@ A public record of AI-assisted mathematical research, with proofs and computatio
 
 ## What the research workflow shows
 
-The cases above illustrate three ways the project develops a result: connect existing mathematics to an external question, search for a witness and certify optimality, or find a structural rule and prove it over a family. Start with each worked example, then follow the proof or replay to see which claims it supports.
+These cases show how the project connects existing mathematics to an external question, finds and certifies a finite optimum, and proves a structural rule over a family of problems. Start with each worked example, then follow the proof or replay to see which claims it supports.
 
 Comparative performance has separate evidence. In the Latin-square comparison, all five arms solved all 16 masked cases in each of three blocks. The experiment found no advantage from theorem reuse on that workload. The archive also retains failed approaches and corrections, including the four-cycle that refuted the original universal claim about binary transport. [Matched comparison](studies/latin-witness-capacity/data/five-arm-summary.json) · [Binary transport correction](studies/binary-periodic-transport/ERRATUM.md)
 
