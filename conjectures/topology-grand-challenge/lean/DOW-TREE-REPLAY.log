@@ -1,5 +1,5 @@
 GameReductionSpec.lean: OK
-BernerJuhaszSpec.lean: OK
+../BernerJuhaszSpec.lean: OK
 BoundingScaleSpec.lean: OK
 CutoffAmalgamationSpec.lean: OK
 DowTreeSpec.lean: OK

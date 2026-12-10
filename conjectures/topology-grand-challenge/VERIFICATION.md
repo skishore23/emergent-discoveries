@@ -5,11 +5,10 @@
 The final declaration `TopologyChallenge.BernerJuhasz.bernerJuhasz` has type
 `TopologyChallenge.BernerJuhasz.statement`. The proof bundle includes the
 bounding scale, the refinement of the finite-sequence tree, and the two
-counterplays. The statement in the bundle is byte-for-byte identical
-to the one already published with this dossier. Legal rounds consist
-of a dense subset of points and a selected member. Strategies see
-the full previous histories, and II's payoff is density of the selected
-range. [Final declaration](lean/DowTreeProof.lean) · [Statement](BernerJuhaszSpec.lean)
+counterplays. Replay builds the original pinned statement directly from
+the dossier. A legal round consists of a dense subset of points and a
+selected member. Strategies see the full previous histories. Player II
+wins when the selected range is dense. [Final declaration](lean/DowTreeProof.lean) · [Statement](BernerJuhaszSpec.lean)
 
 Run the following from the repository root with Elan, Python 3, and
 a Mathlib checkout with its build cache. The script requires Lean

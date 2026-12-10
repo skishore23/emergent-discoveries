@@ -2,7 +2,7 @@
 
 These are historical research notes and computational evidence. Their original release tags preserve what was published at the time. A successful reproduction reports what happened on the specified inputs. Independent mathematical review and Lean status are recorded separately. Some notes are applications of established methods. None of the archived release labels confers admission to the current publication gate.
 
-The archive includes negative results, comparator ties and corrections. Dependency-specific reproduction commands live with each note. Read the [current research focus](../README.md) before relying on a claim.
+The archive includes negative results, comparator ties and corrections. Dependency-specific reproduction commands live with each note. The [study index](../studies/README.md) and [research under review](../conjectures/README.md) connect these records to the current work.
 
 The [structural rounding evidence bundle](rounding-research/README.md) includes exact synthesis software, native factor-recovery comparisons, and the archived directed-triangle and dictionary retrieval studies.
 
