@@ -1,6 +1,6 @@
 # Sparse inverse bins at the pentagon
 
-This is the statement and finite constant analysis reviewed before proof development. The resulting proof is in SparseInverseProof.lean. [Reviewed argument](../proof-notes.md)
+This is a statement-only artifact for assignment 28. The Lean declaration defines a proposition and does not provide its proof or finalize admission. The numerical deductions below specialize the reviewed paper argument to the requested finite bound. [Assignment](../control/assignment-28.md) · [Reviewed argument](../control/sparse-inverse-bin-obstruction.md)
 
 ## Literal scope
 

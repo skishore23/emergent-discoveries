@@ -28,7 +28,11 @@ modules=(
   DowTreeBasic DowTreeCutoffs DowTreeLimits DowTreeProof
 )
 for module in "${modules[@]}"; do
-  lean -j 1 -DwarningAsError=true --root="$source_dir" -o "$build/$module.olean" "$source_dir/$module.lean" |
+  module_root="$source_dir"
+  if [[ "$module" == BernerJuhaszSpec ]]; then
+    module_root="$(cd "$source_dir/.." && pwd)"
+  fi
+  lean -j 1 -DwarningAsError=true --root="$module_root" -o "$build/$module.olean" "$module_root/$module.lean" |
     tee "$build/$module.log"
   leanchecker "$module"
   printf '%s kernel replay passed\n' "$module"

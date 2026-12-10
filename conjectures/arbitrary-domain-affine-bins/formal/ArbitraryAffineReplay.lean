@@ -1,0 +1,12 @@
+import ArbitraryAffineRestrictions
+
+#print axioms ArbitraryAffine.window_not_separated
+#print axioms ArbitraryAffine.oneLetterClique_card
+#print axioms ArbitraryAffine.no_oneLetter_chart
+#print axioms ArbitraryAffine.sum_restricted_card
+#print axioms ArbitraryAffine.exists_restriction_large
+#print axioms ArbitraryAffine.matched_card
+#print axioms ArbitraryAffine.clique_card_of_information_coordinates
+#print axioms ArbitraryAffine.matched_slice_card
+#print axioms ArbitraryAffine.matched_window_cost
+#print axioms ArbitraryAffine.preserves_completed_outputs
