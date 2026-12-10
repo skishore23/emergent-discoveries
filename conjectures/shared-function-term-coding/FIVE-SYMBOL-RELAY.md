@@ -61,10 +61,10 @@ distinct indices. [Local collision accounting](LOCAL-COLLISIONS.md)
 The repeated-input argument gives $D_5\le445$. The 225 inputs with a
 repeated row or column label can reach only the 45 outputs with equal
 rows or equal columns. The other 400 inputs can add at most 400 outputs.
-The current interval is $399\le D_5\le445$. The search found the lower
+This earlier search gave $399\le D_5\le445$. The follow-up
+computes $D_5=401$ by exhaustive orbit pruning. [Exact value](EXACT-D5.md) The search found the lower
 witness by a deterministic finite run. A complete pass over single-line
-replacements and two-cell recolorings left its score unchanged. Global
-optimality and publication priority remain open.
+replacements and two-cell recolorings left its score unchanged. Publication priority remains open.
 [Riis, §8.4](https://arxiv.org/html/2601.16614v1#S8.SS4)
 
 For binary-field sizes $q$, the trace-shift construction gives the

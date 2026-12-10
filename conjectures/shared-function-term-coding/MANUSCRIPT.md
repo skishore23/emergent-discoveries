@@ -276,10 +276,11 @@ the original map over every ordered quadruple, including repeated inputs.
 [First search](reproduction/relay_exact.cpp) · [Second search](reproduction/relay_replay.cpp) ·
 [Witness verifier](reproduction/verify_relay.py)
 
-A five-symbol witness raises the lower bound to $D_5\ge399$. Two
-restricted exhaustive checks give a maximum of 365 when every row is a
-permutation. The unrestricted five-symbol maximum remains open.
-[Five-symbol evidence and reproduction](FIVE-SYMBOL-RELAY.md)
+The unrestricted five-symbol maximum is $D_5=401$. Complete orbit
+searches certify the upper bound, and a literal replay checks the witness.
+The restricted maximum is 365 when every row is a permutation.
+[Exact five-symbol certificate](EXACT-D5.md) ·
+[Permutation-row evidence](FIVE-SYMBOL-RELAY.md)
 
 ## 4. Relationship to earlier work
 

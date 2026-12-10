@@ -19,8 +19,9 @@ The manuscript also gives proposed proofs for the exact reciprocal image
 formula on complete rectangular grids and the leading information-loss
 coefficient when the two sides have different sizes over finite fields.
 Two exhaustive implementations establish $D_4=162$ and reproduce the
-published two- and three-symbol values. A five-symbol table gives
-$D_5\ge399$. The exact five-symbol maximum is 365 with permutation rows.
+published two- and three-symbol values. The unrestricted five-symbol
+maximum is $D_5=401$. Restricting to permutation rows gives 365.
+[Exact five-symbol certificate](EXACT-D5.md)
 [Five-symbol evidence](FIVE-SYMBOL-RELAY.md) · [Trace-shift construction](TRACE-SHIFT.md)
 [Manuscript](MANUSCRIPT.md) · [Reproduction](reproduction/README.md)
 
