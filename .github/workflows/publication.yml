@@ -35,3 +35,10 @@ jobs:
           sudo apt-get install -y bubblewrap
           cd formal
           lake check
+      - name: Replay the Berner–Juhász proof source under review
+        run: |
+          dossier=conjectures/topology-grand-challenge
+          packages="$PWD/formal/.lake/packages"
+          lean_bin="$(cd formal && dirname "$(elan which lean)")"
+          cmp "$dossier/BernerJuhaszSpec.lean" "$dossier/lean/BernerJuhaszSpec.lean"
+          bash "$dossier/lean/replay-dow-tree.sh" "$packages/mathlib" "$lean_bin" "$packages"

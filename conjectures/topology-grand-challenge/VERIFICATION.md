@@ -2,7 +2,32 @@
 
 ## Berner–Juhász game statement and tree reconstruction
 
-The Lean specification elaborates under the same pinned toolchain. Legal rounds use a dependent pair of a dense set and a point belonging to it. Strategies know all previous legal rounds. The payoff tests density of the range of the selected points, and the existential statement asks for a nonempty regular $T_1$ space with a counterplay for each strategy of each player. The current source hash identifies a draft pending independent scope approval. There is no formal proof of its `statement` yet. The paper check verifies the sequence amalgamation on Dow's actual generators and independently derives the space properties for the simpler single-deletion generators, including the exact role of the bounding number. [Statement receipt](BERNER-JUHASZ-SPEC.log) · [Direct tree reconstruction](DOW-TREE-RECONSTRUCTION.md) · [Game proof](BERNER-JUHASZ.md)
+The final declaration `TopologyChallenge.BernerJuhasz.bernerJuhasz` has type
+`TopologyChallenge.BernerJuhasz.statement`. The proof bundle includes the
+bounding scale, the refinement of the finite-sequence tree, and the two
+counterplays. The statement in the bundle is byte-for-byte identical
+to the one already published with this dossier. Legal rounds consist
+of a dense subset of points and a selected member. Strategies see
+the full previous histories, and II's payoff is density of the selected
+range. [Final declaration](lean/DowTreeProof.lean) · [Statement](BernerJuhaszSpec.lean)
+
+Run the following from the repository root with Elan, Python 3, and
+a Mathlib checkout with its build cache. The script requires Lean
+4.36.0 and Mathlib commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`.
+
+```bash
+mathlib_checkout=/path/to/mathlib4
+lean_bin="$(cd "$mathlib_checkout" && dirname "$(elan which lean)")"
+bash conjectures/topology-grand-challenge/lean/replay-dow-tree.sh \
+  "$mathlib_checkout" "$lean_bin"
+```
+
+The script checks the pinned statements, builds all 20 modules with
+warnings as errors, and runs `leanchecker` in a separate process
+for each module. The final declaration depends on `propext`,
+`Classical.choice`, and `Quot.sound`. The proof is available for
+independent review of its scope and priority. [Build and kernel receipt](lean/DOW-TREE-REPLAY.log) ·
+[Direct tree reconstruction](DOW-TREE-RECONSTRUCTION.md)
 
 ## Exact interval certificate
 
