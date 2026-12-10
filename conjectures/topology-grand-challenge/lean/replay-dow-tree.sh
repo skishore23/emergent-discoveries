@@ -5,6 +5,7 @@ source_dir="$(cd "$(dirname "$0")" && pwd)"
 mathlib="$(cd "$1" && pwd)"
 lean_bin="$(cd "$2" && pwd)"
 packages="${3:-$mathlib/.lake/packages}"
+sibling_dir="${4:-}"
 build="$(mktemp -d)"
 trap 'rm -rf "$build"' EXIT
 export PATH="$lean_bin:$PATH"
@@ -27,10 +28,17 @@ modules=(
   TreeRefinementProof CutoffAmalgamationProof BoundingScaleProof ScaleDiagonalProof
   DowTreeBasic DowTreeCutoffs DowTreeLimits DowTreeProof
 )
+if [[ -n "$sibling_dir" ]]; then
+  sibling_dir="$(cd "$sibling_dir" && pwd)"
+  (cd "$sibling_dir" && shasum -a 256 -c STATEMENT-SHA256SUMS)
+  modules+=(SomewhereDenseSpec SomewhereDenseLocal SomewhereDenseProof)
+fi
 for module in "${modules[@]}"; do
   module_root="$source_dir"
   if [[ "$module" == BernerJuhaszSpec ]]; then
     module_root="$(cd "$source_dir/.." && pwd)"
+  elif [[ "$module" == SomewhereDense* ]]; then
+    module_root="$sibling_dir"
   fi
   lean -j 1 -DwarningAsError=true --root="$module_root" -o "$build/$module.olean" "$module_root/$module.lean" |
     tee "$build/$module.log"
@@ -67,3 +75,8 @@ for module, names in expected.items():
         raise SystemExit(f"Axiom audit failed for {module}: {found}")
 print("Axiom allowlist passed")
 PYTHON
+
+if [[ -n "$sibling_dir" ]]; then
+  grep -Fx "'TopologyChallenge.SomewhereDense.result' depends on axioms: [propext, Classical.choice, Quot.sound]" "$build/SomewhereDenseProof.log"
+  printf 'Somewhere-dense axiom allowlist passed\n'
+fi
